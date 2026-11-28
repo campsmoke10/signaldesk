@@ -1,0 +1,258 @@
+settings:
+  user_agent: 'SignalDesk/1.0 personal research tracker (contact: {email})'
+  timeout_seconds: 25
+  retention_days: 120
+  max_items_per_source: 40
+  polite_delay_seconds: 1.5
+sources:
+- id: fed-press
+  name: Federal Reserve press releases
+  org: Federal Reserve
+  group: us_federal
+  weight: 1.4
+  type: feed
+  url: https://www.federalreserve.gov/feeds/press_all.xml
+  home: https://www.federalreserve.gov/newsevents/pressreleases.htm
+- id: fed-speeches
+  name: Federal Reserve speeches
+  org: Federal Reserve
+  group: us_federal
+  weight: 1.2
+  type: feed
+  url: https://www.federalreserve.gov/feeds/speeches.xml
+  home: https://www.federalreserve.gov/newsevents/speeches.htm
+- id: treasury-press
+  name: US Treasury press releases
+  org: US Treasury
+  group: us_federal
+  weight: 1.3
+  type: html
+  url: https://home.treasury.gov/news/press-releases
+  link_pattern: /news/press-releases/[a-z]{2}\d+
+- id: whitehouse-actions
+  name: White House presidential actions
+  org: White House
+  group: us_federal
+  weight: 1.4
+  type: feed
+  url: https://www.whitehouse.gov/presidential-actions/feed/
+  home: https://www.whitehouse.gov/presidential-actions/
+- id: whitehouse-briefings
+  name: White House briefings and statements
+  org: White House
+  group: us_federal
+  weight: 1.2
+  type: feed
+  url: https://www.whitehouse.gov/briefings-statements/feed/
+  home: https://www.whitehouse.gov/briefings-statements/
+- id: whitehouse-news
+  name: White House news (everything else)
+  org: White House
+  group: us_federal
+  weight: 1.0
+  type: feed
+  url: https://www.whitehouse.gov/news/feed/
+  home: https://www.whitehouse.gov/news/
+- id: fedreg-presidential
+  name: Federal Register presidential documents
+  org: Federal Register
+  group: us_federal
+  weight: 1.3
+  type: federal_register
+  url: https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU
+- id: ftc-press
+  name: FTC press releases
+  org: FTC
+  group: us_federal
+  weight: 1.2
+  type: feed
+  url: https://www.ftc.gov/feeds/press-release.xml
+  home: https://www.ftc.gov/news-events/news/press-releases
+- id: ftc-hsr
+  name: FTC merger filings cleared early (HSR early termination)
+  org: FTC
+  group: us_federal
+  weight: 1.1
+  type: feed
+  url: https://www.ftc.gov/feeds/hsr-early-termination-notices.xml
+- id: sec-press
+  name: SEC press releases
+  org: SEC
+  group: us_federal
+  weight: 1.1
+  type: feed
+  url: https://www.sec.gov/news/pressreleases.rss
+  home: https://www.sec.gov/newsroom/press-releases
+- id: cbo-pubs
+  name: Congressional Budget Office publications
+  org: CBO
+  group: us_federal
+  weight: 1.0
+  type: feed
+  url: https://www.cbo.gov/publications/all/rss.xml
+  home: https://www.cbo.gov/
+- id: bls-latest
+  name: Bureau of Labor Statistics latest numbers
+  org: BLS
+  group: us_federal
+  weight: 1.0
+  type: feed
+  url: https://www.bls.gov/feed/bls_latest.rss
+  home: https://www.bls.gov/
+- id: govinfo-bills
+  name: Bill text versions (GovInfo)
+  org: GovInfo
+  group: legislative
+  weight: 1.0
+  type: feed
+  url: https://www.govinfo.gov/rss/bills.xml
+  max_items: 300
+- id: govinfo-record
+  name: Congressional Record, House and Senate floor (GovInfo)
+  org: Congressional Record
+  group: legislative
+  weight: 1.0
+  type: feed
+  url: https://www.govinfo.gov/rss/crec.xml
+- id: govinfo-hearings
+  name: Committee hearing transcripts (GovInfo)
+  org: GovInfo
+  group: legislative
+  weight: 1.0
+  type: feed
+  url: https://www.govinfo.gov/rss/chrg.xml
+  max_items: 100
+- id: senate-committees
+  name: Senate committee hearings and meetings
+  org: US Senate
+  group: legislative
+  weight: 1.1
+  type: senate_hearings
+  url: https://www.senate.gov/general/committee_schedules/hearings.xml
+- id: house-committees
+  name: House committee hearings and markups
+  org: US House
+  group: legislative
+  weight: 1.1
+  type: house_committees
+  url: https://docs.house.gov/Committee/RSS.ashx?Code={code}
+  per_committee: 15
+  committees:
+    WM00: Ways and Means
+- id: congress-bills
+  name: Bill status updates (Congress.gov API)
+  org: Congress.gov
+  group: legislative
+  weight: 1.0
+  type: congress_api
+  url: https://api.congress.gov/v3/bill
+  key_env: CONGRESS_API_KEY
+  lookback_days: 3
+- id: doe-science
+  name: DOE Office of Science news
+  org: DOE Office of Science
+  group: energy
+  weight: 1.1
+  type: feed
+  url: https://www.energy.gov/rss/science/3662436
+  home: https://www.energy.gov/science/listings/office-science-news
+- id: sec-8k-watchlist
+  name: SEC 8-K filings, corporate watchlist
+  org: SEC EDGAR
+  group: corporate
+  weight: 1.2
+  type: sec_8k
+  url: https://data.sec.gov/submissions/CIK{cik}.json
+  lookback_days: 30
+- id: ecb-press
+  name: European Central Bank press
+  org: ECB
+  group: international
+  weight: 1.2
+  type: feed
+  url: https://www.ecb.europa.eu/rss/press.html
+  home: https://www.ecb.europa.eu/press/html/index.en.html
+- id: boe-news
+  name: Bank of England news
+  org: Bank of England
+  group: international
+  weight: 1.1
+  type: feed
+  url: https://www.bankofengland.co.uk/rss/news
+  home: https://www.bankofengland.co.uk/news
+- id: bis-press
+  name: BIS and Basel Committee press releases
+  org: BIS
+  group: international
+  weight: 1.0
+  type: feed
+  url: https://www.bis.org/doclist/all_pressrels.rss
+  home: https://www.bis.org/press/index.htm
+- id: boj-whatsnew
+  name: Bank of Japan what's new
+  org: Bank of Japan
+  group: international
+  weight: 1.0
+  type: feed
+  url: https://www.boj.or.jp/en/rss/whatsnew.xml
+  home: https://www.boj.or.jp/en/
+- id: un-press
+  name: UN press releases and meeting coverage
+  org: UN
+  group: international
+  weight: 1.1
+  type: feed
+  url: https://press.un.org/en/rss.xml
+- id: imf-news
+  name: IMF news (experimental)
+  org: IMF
+  group: international
+  weight: 1.1
+  type: html
+  url: https://www.imf.org/en/News
+  link_pattern: /en/News/Articles/
+ftc_aliases:
+  MWI: COR
+  Ruger: RGR
+  Hims and Hers: HIMS
+spreads:
+- id: brent_wti
+  label: Brent minus WTI
+  a: brent
+  b: wti
+  note: International premium over US crude. A widening gap usually reflects US export
+    constraints or overseas supply risk.
+watchlist:
+- name: Apple
+  ticker: AAPL
+  cik: 320193
+- name: Microsoft
+  ticker: MSFT
+  cik: 789019
+- name: NVIDIA
+  ticker: NVDA
+  cik: 1045810
+- name: Amazon
+  ticker: AMZN
+  cik: 1018724
+- name: Alphabet
+  ticker: GOOGL
+  cik: 1652044
+- name: Meta Platforms
+  ticker: META
+  cik: 1326801
+- name: JPMorgan Chase
+  ticker: JPM
+  cik: 19617
+- name: Exxon Mobil
+  ticker: XOM
+  cik: 34088
+- name: Berkshire Hathaway
+  ticker: BRK
+  cik: 1067983
+- name: Walmart
+  ticker: WMT
+  cik: 104169
+- name: Tesla
+  ticker: TSLA
+  cik: 1318605

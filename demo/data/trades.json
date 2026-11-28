@@ -1,0 +1,230 @@
+{
+ "generated": "2026-11-27T12:00:00+00:00",
+ "insiders": [
+  {
+   "sample": true,
+   "company": "SAMPLE CORP (fictional)",
+   "ticker": "SMPL",
+   "filed": "2026-11-20",
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/edgar/search/",
+   "owned_after": null,
+   "insider": "Sample Officer A",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-18",
+   "code": "P",
+   "code_label": "Open-market purchase",
+   "shares": 5000,
+   "price": 42.1,
+   "value": 210500.0,
+   "direction": "buy",
+   "plan_10b5_1": false
+  },
+  {
+   "sample": true,
+   "company": "SAMPLE CORP (fictional)",
+   "ticker": "SMPL",
+   "filed": "2026-11-20",
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/edgar/search/",
+   "owned_after": null,
+   "insider": "Sample Director B",
+   "role": "Director",
+   "date": "2026-11-12",
+   "code": "P",
+   "code_label": "Open-market purchase",
+   "shares": 1200,
+   "price": 41.35,
+   "value": 49620.0,
+   "direction": "buy",
+   "plan_10b5_1": false
+  },
+  {
+   "sample": true,
+   "company": "SAMPLE CORP (fictional)",
+   "ticker": "SMPL",
+   "filed": "2026-11-20",
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/edgar/search/",
+   "owned_after": null,
+   "insider": "Sample Officer C",
+   "role": "Chief Financial Officer",
+   "date": "2026-11-05",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 3000,
+   "price": 44.8,
+   "value": 134400.0,
+   "direction": "sell",
+   "plan_10b5_1": true
+  },
+  {
+   "sample": true,
+   "company": "SAMPLE CORP (fictional)",
+   "ticker": "SMPL",
+   "filed": "2026-11-20",
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/edgar/search/",
+   "owned_after": null,
+   "insider": "Sample Officer A",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-01",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 10000,
+   "price": null,
+   "value": null,
+   "direction": "buy",
+   "plan_10b5_1": false
+  }
+ ],
+ "clusters": {
+  "SMPL": [
+   "Sample Director B",
+   "Sample Officer A"
+  ]
+ },
+ "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Pat Example (fictional)",
+   "matched": true,
+   "party": "Independent",
+   "state_dst": "CT02",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-11-21",
+   "doc_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "report_status": "parsed",
+   "owner": "Joint",
+   "asset": "Sample Refining Inc. (SRFX)",
+   "ticker": "SRFX",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-11-02",
+   "amount": "$1,001 - $15,000",
+   "company": "SAMPLE REFINING INC",
+   "sic": "2911",
+   "sic_desc": "Petroleum Refining",
+   "days_to_file": 19,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Petroleum refining",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   },
+   "sample": true
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Pat Example (fictional)",
+   "matched": true,
+   "party": "Independent",
+   "state_dst": "CT02",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-11-21",
+   "doc_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Sample Defense Co. - Common Stock (SDCO)",
+   "ticker": "SDCO",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-10-03",
+   "amount": "$15,001 - $50,000",
+   "company": "SAMPLE DEFENSE CO",
+   "sic": "3760",
+   "sic_desc": "Guided Missiles & Space Vehicles & Parts",
+   "days_to_file": 49,
+   "late": true,
+   "overlap": {
+    "level": 2,
+    "industry": "Guided missiles and space vehicles",
+    "committees": [
+     "HSAS"
+    ],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": [
+     {
+      "committee": "HSAS",
+      "date": "2026-10-20",
+      "title": "Sample: Armed Services subcommittee markup (fictional)",
+      "url": "https://docs.house.gov/Committee/Calendar/ByDay.aspx",
+      "kind": "house_markup",
+      "days_from_trade": 17
+     }
+    ]
+   },
+   "sample": true
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Pat Example (fictional)",
+   "matched": true,
+   "party": "Independent",
+   "state_dst": "CT02",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-11-21",
+   "doc_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Sample County, TX bond",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Purchase",
+   "date": "2026-08-25",
+   "amount": "$100,001 - $250,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 88,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   },
+   "sample": true
+  }
+ ],
+ "demo": true
+}

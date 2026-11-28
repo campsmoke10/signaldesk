@@ -1,0 +1,576 @@
+# ─────────────────────────────────────────────────────────────
+# SignalDesk source registry
+# Add a source = add a block here. Remove = delete it or set enabled: false.
+# The interface's "Add source" form generates these blocks for you.
+#
+# type options:
+#   feed             RSS/Atom feed (most reliable; preferred whenever a site offers one)
+#   federal_register Federal Register JSON API
+#   sec_8k           SEC EDGAR 8-K filings for every company in the watchlist below
+#   html             A web page listing articles (self-heals when the layout changes)
+#   senate_hearings  Senate committee schedule XML
+#   house_committees House Clerk committee repository, one feed per committee code
+#   congress_api     Congress.gov API bill updates (optional; needs a free key)
+#   osti_api         OSTI.gov records API (DOE-funded research output)
+# discover: true     the url is a listing page that advertises its own feed; the
+#                    tracker finds the feed each run and reads the page if it can't.
+# include_pattern    keep only items whose title or summary matches this regex
+#
+# weight: how much an item from this source counts in the scoring (0.5 to 1.5).
+# group:  us_federal | legislative | energy | corporate | international
+# channel: press (outlets that promote: White House, agency press offices) or
+#          record (outlets that publish everything: GovInfo, committee repositories,
+#          APIs). Set automatically; the quiet-publication detector compares the two.
+# Every feed URL marked (verified) was confirmed live on 2026-11-27.
+# ─────────────────────────────────────────────────────────────
+
+settings:
+  # Government sites (SEC and BLS especially) block requests that lack a contact.
+  # The workflow fills {email} from the CONTACT_EMAIL repository variable.
+  user_agent: "SignalDesk/1.0 personal research tracker (contact: {email})"
+  timeout_seconds: 25
+  retention_days: 120
+  max_items_per_source: 40
+  polite_delay_seconds: 1.5   # wait between requests to the same host
+
+sources:
+  # ── US federal ────────────────────────────────────────────
+  - id: fed-press
+    name: Federal Reserve press releases
+    org: Federal Reserve
+    group: us_federal
+    weight: 1.4
+    type: feed
+    url: https://www.federalreserve.gov/feeds/press_all.xml          # (verified)
+    home: https://www.federalreserve.gov/newsevents/pressreleases.htm
+
+  - id: fed-speeches
+    name: Federal Reserve speeches
+    org: Federal Reserve
+    group: us_federal
+    weight: 1.2
+    type: feed
+    url: https://www.federalreserve.gov/feeds/speeches.xml           # (verified)
+    home: https://www.federalreserve.gov/newsevents/speeches.htm
+
+  - id: treasury-press
+    name: US Treasury press releases
+    org: US Treasury
+    group: us_federal
+    weight: 1.3
+    type: html                                                       # no RSS offered
+    url: https://home.treasury.gov/news/press-releases               # (verified)
+    link_pattern: "/news/press-releases/[a-z]{2}\\d+"
+
+  - id: whitehouse-actions
+    name: White House presidential actions
+    org: White House
+    group: us_federal
+    weight: 1.4
+    type: feed
+    url: https://www.whitehouse.gov/presidential-actions/feed/       # (verified) orders, proclamations, memoranda
+    home: https://www.whitehouse.gov/presidential-actions/
+
+  - id: whitehouse-briefings
+    name: White House briefings and statements
+    org: White House
+    group: us_federal
+    weight: 1.2
+    type: feed
+    url: https://www.whitehouse.gov/briefings-statements/feed/       # (verified) includes "bills signed into law"
+    home: https://www.whitehouse.gov/briefings-statements/
+
+  - id: whitehouse-news
+    name: White House news (everything else)
+    org: White House
+    group: us_federal
+    weight: 1.0
+    type: feed
+    url: https://www.whitehouse.gov/news/feed/                       # (verified) items already seen in the two feeds above are not duplicated
+    home: https://www.whitehouse.gov/news/
+
+  - id: fedreg-presidential
+    name: Federal Register presidential documents
+    org: Federal Register
+    group: us_federal
+    weight: 1.3
+    type: federal_register
+    url: "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU"   # (verified)
+
+  - id: fedreg-rules
+    name: Federal Register final rules (Treasury, Commerce, Energy)
+    org: Federal Register
+    group: us_federal
+    weight: 0.9
+    type: federal_register
+    url: "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department"
+
+  # ── Federal Trade Commission ──────────────────────────────
+  - id: ftc-press
+    name: FTC press releases
+    org: FTC
+    group: us_federal
+    weight: 1.2
+    type: feed
+    url: https://www.ftc.gov/feeds/press-release.xml                 # (verified) all releases: competition and consumer protection
+    home: https://www.ftc.gov/news-events/news/press-releases
+
+  - id: ftc-hsr
+    name: FTC merger filings cleared early (HSR early termination)
+    org: FTC
+    group: us_federal
+    weight: 1.1
+    type: feed
+    url: https://www.ftc.gov/feeds/hsr-early-termination-notices.xml # (verified) buyer; target for each deal
+
+  - id: ftc-business-blog
+    name: FTC business guidance blog
+    org: FTC
+    group: us_federal
+    weight: 0.8
+    type: feed
+    url: https://www.ftc.gov/feeds/blog-business.xml                 # (listed in a feed directory; not yet confirmed)
+    home: https://www.ftc.gov/business-guidance/blog
+
+  - id: stlfed-fred-blog
+    name: St. Louis Fed FRED Blog
+    org: St. Louis Fed
+    group: us_federal
+    weight: 1.0
+    type: feed
+    url: https://fredblog.stlouisfed.org/feed/                       # (WordPress site; feed address standard, not yet confirmed)
+    home: https://fredblog.stlouisfed.org/
+
+  - id: stlfed-research-news
+    name: St. Louis Fed research and FRED announcements
+    org: St. Louis Fed
+    group: us_federal
+    weight: 0.9
+    type: feed
+    url: https://news.research.stlouisfed.org/feed/                  # (WordPress site; announces new and removed FRED data)
+    home: https://news.research.stlouisfed.org/
+
+  - id: sec-press
+    name: SEC press releases
+    org: SEC
+    group: us_federal
+    weight: 1.1
+    type: feed
+    url: https://www.sec.gov/news/pressreleases.rss                  # (verified)
+    home: https://www.sec.gov/newsroom/press-releases
+
+  - id: cbo-pubs
+    name: Congressional Budget Office publications
+    org: CBO
+    group: us_federal
+    weight: 1.0
+    type: feed
+    url: https://www.cbo.gov/publications/all/rss.xml                # (verified)
+    home: https://www.cbo.gov/
+
+  - id: bls-latest
+    name: Bureau of Labor Statistics latest numbers
+    org: BLS
+    group: us_federal
+    weight: 1.0
+    type: feed
+    url: https://www.bls.gov/feed/bls_latest.rss                     # (verified; single rolling item)
+    home: https://www.bls.gov/
+
+  # ── Congress ──────────────────────────────────────────────
+  # GovInfo is the Government Publishing Office's official repository. It posts
+  # every bill version, law, Congressional Record issue and hearing transcript,
+  # usually with no announcement: this is the main "record" channel.
+  - id: govinfo-bills
+    name: Bill text versions (GovInfo)
+    org: GovInfo
+    group: legislative
+    weight: 1.0
+    type: feed
+    url: https://www.govinfo.gov/rss/bills.xml                       # (verified) IDs encode the stage: ih, rh, eh, enr...
+    max_items: 300
+
+  - id: govinfo-enrolled
+    name: Enrolled bills, passed both chambers (GovInfo)
+    org: GovInfo
+    group: legislative
+    weight: 1.4
+    type: feed
+    url: https://www.govinfo.gov/rss/bills-enr.xml                   # (listed on govinfo.gov/feeds)
+
+  - id: govinfo-laws
+    name: Public laws (GovInfo)
+    org: GovInfo
+    group: legislative
+    weight: 1.4
+    type: feed
+    url: https://www.govinfo.gov/rss/plaw.xml                        # (listed on govinfo.gov/feeds)
+
+  - id: govinfo-record
+    name: Congressional Record, House and Senate floor (GovInfo)
+    org: Congressional Record
+    group: legislative
+    weight: 1.0
+    type: feed
+    url: https://www.govinfo.gov/rss/crec.xml                        # (verified) whole daily issues; re-posted issues are flagged
+
+  - id: govinfo-hearings
+    name: Committee hearing transcripts (GovInfo)
+    org: GovInfo
+    group: legislative
+    weight: 1.0
+    type: feed
+    url: https://www.govinfo.gov/rss/chrg.xml                        # (verified) often posted months after the hearing; old Congresses are marked archival
+    max_items: 100
+
+  - id: govinfo-reports
+    name: Committee reports (GovInfo)
+    org: GovInfo
+    group: legislative
+    weight: 1.1
+    type: feed
+    url: https://www.govinfo.gov/rss/crpt.xml                        # (listed on govinfo.gov/feeds)
+
+  - id: senate-committees
+    name: Senate committee hearings and meetings
+    org: US Senate
+    group: legislative
+    weight: 1.1
+    type: senate_hearings
+    url: https://www.senate.gov/general/committee_schedules/hearings.xml   # (verified) lists bills attached to each meeting
+
+  - id: house-committees
+    name: House committee hearings and markups
+    org: US House
+    group: legislative
+    weight: 1.1
+    type: house_committees
+    url: https://docs.house.gov/Committee/RSS.ashx?Code={code}       # (verified for WM00, AP00, BA00, IG00, PW00)
+    per_committee: 15
+    committees:
+      AG00: Agriculture
+      AP00: Appropriations
+      AS00: Armed Services
+      BA00: Financial Services
+      BU00: Budget
+      ED00: Education and Workforce
+      IF00: Energy and Commerce
+      FA00: Foreign Affairs
+      HM00: Homeland Security
+      JU00: Judiciary
+      II00: Natural Resources
+      GO00: Oversight
+      RU00: Rules
+      SY00: Science, Space, and Technology
+      SM00: Small Business
+      PW00: Transportation and Infrastructure
+      VR00: Veterans' Affairs
+      WM00: Ways and Means
+      IG00: Intelligence
+
+  - id: house-floor-week
+    name: Bills on the House floor this week
+    org: US House
+    group: legislative
+    weight: 1.2
+    type: feed
+    channel: record
+    url: https://docs.house.gov/BillsThisWeek-RSS.xml                # (address from a feed directory; not yet confirmed live)
+    home: https://docs.house.gov/floor/
+
+  - id: congress-bills
+    name: Bill status updates (Congress.gov API)
+    org: Congress.gov
+    group: legislative
+    weight: 1.0
+    type: congress_api
+    url: https://api.congress.gov/v3/bill                            # free key from api.congress.gov; 5,000 requests/hour
+    key_env: CONGRESS_API_KEY
+    lookback_days: 3
+
+  # ── Energy (Department of Energy) ──────────────────────────
+  - id: doe-newsroom
+    name: DOE press releases
+    org: Dept. of Energy
+    group: energy
+    weight: 1.3
+    type: feed
+    discover: true
+    url: https://www.energy.gov/newsroom                             # (verified page; articles at /articles/...)
+    link_pattern: "/articles/"
+
+  - id: doe-science
+    name: DOE Office of Science news
+    org: DOE Office of Science
+    group: energy
+    weight: 1.1
+    type: feed
+    url: https://www.energy.gov/rss/science/3662436                  # (verified from the listing page's RSS link)
+    home: https://www.energy.gov/science/listings/office-science-news
+
+  - id: doe-eere
+    name: DOE energy efficiency and renewable energy news
+    org: DOE EERE
+    group: energy
+    weight: 1.0
+    type: feed
+    discover: true
+    url: https://www.energy.gov/eere/listings/eere-news             # (listing shows an RSS link; address found each run)
+
+  - id: doe-hgeo
+    name: DOE hydrocarbons and geothermal office releases
+    org: DOE HGEO
+    group: energy
+    weight: 1.0
+    type: feed
+    discover: true
+    url: https://www.energy.gov/hgeo/listings/hgeo-press-releases-and-techlines
+
+  - id: doe-infrastructure
+    name: DOE infrastructure program news
+    org: Dept. of Energy
+    group: energy
+    weight: 1.0
+    type: feed
+    discover: true
+    url: https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news
+
+  - id: arpa-e
+    name: ARPA-E news (experimental)
+    org: ARPA-E
+    group: energy
+    weight: 1.2
+    type: feed
+    discover: true
+    url: https://arpa-e.energy.gov/news-and-events/news-and-insights  # page body loads by script; may fail
+
+  - id: osti-research
+    name: DOE-funded research output (OSTI.gov)
+    org: OSTI
+    group: energy
+    weight: 1.0
+    type: osti_api
+    url: "https://www.osti.gov/api/v1/records?entry_date_start={since}&sort=entry_date&order=desc&rows=100"   # (parameters verified in OSTI docs; sort field assumed)
+    lookback_days: 7
+
+  - id: grants-doe
+    name: New DOE grant opportunities (Grants.gov, experimental)
+    org: Grants.gov
+    group: energy
+    weight: 1.3
+    type: feed
+    url: https://www.grants.gov/rss/GG_NewOppByAgency.xml            # (all agencies; not yet confirmed live)
+    include_pattern: "Department of Energy|\\bDOE\\b|ARPA-E|NNSA"
+    max_items: 300
+
+  # ── Corporate ─────────────────────────────────────────────
+  - id: sec-8k-watchlist
+    name: SEC 8-K filings, corporate watchlist
+    org: SEC EDGAR
+    group: corporate
+    weight: 1.2
+    type: sec_8k
+    url: https://data.sec.gov/submissions/CIK{cik}.json              # (verified format)
+    lookback_days: 30
+
+  # ── International ─────────────────────────────────────────
+  - id: ecb-press
+    name: European Central Bank press
+    org: ECB
+    group: international
+    weight: 1.2
+    type: feed
+    url: https://www.ecb.europa.eu/rss/press.html                    # (verified)
+    home: https://www.ecb.europa.eu/press/html/index.en.html
+
+  - id: boe-news
+    name: Bank of England news
+    org: Bank of England
+    group: international
+    weight: 1.1
+    type: feed
+    url: https://www.bankofengland.co.uk/rss/news                    # (verified)
+    home: https://www.bankofengland.co.uk/news
+
+  - id: bis-press
+    name: BIS and Basel Committee press releases
+    org: BIS
+    group: international
+    weight: 1.0
+    type: feed
+    url: https://www.bis.org/doclist/all_pressrels.rss               # (verified)
+    home: https://www.bis.org/press/index.htm
+
+  - id: boj-whatsnew
+    name: Bank of Japan what's new
+    org: Bank of Japan
+    group: international
+    weight: 1.0
+    type: feed
+    url: https://www.boj.or.jp/en/rss/whatsnew.xml                   # (verified)
+    home: https://www.boj.or.jp/en/
+
+  - id: un-press
+    name: UN press releases and meeting coverage
+    org: UN
+    group: international
+    weight: 1.1
+    type: feed
+    url: https://press.un.org/en/rss.xml                             # (verified) Secretary-General, General Assembly, Security Council, committees
+
+  - id: un-news
+    name: UN News, all stories (experimental)
+    org: UN News
+    group: international
+    weight: 1.0
+    type: feed
+    url: https://news.un.org/feed/subscribe/en/news/all/rss.xml      # (refused our check on 2026-11-27; healing will try the feeds page)
+    home: https://news.un.org/en/rss-feeds
+
+  - id: un-news-economy
+    name: UN News, economic development (experimental)
+    org: UN News
+    group: international
+    weight: 1.1
+    type: feed
+    url: https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml
+    home: https://news.un.org/en/rss-feeds
+
+  - id: un-ilibrary
+    name: UN iLibrary new publications
+    org: UN iLibrary
+    group: international
+    weight: 1.2
+    type: feed
+    discover: true
+    url: https://www.un-ilibrary.org/                                # (page offers a "Latest content" RSS feed; address found each run)
+
+  - id: imf-news
+    name: IMF news (experimental)
+    org: IMF
+    group: international
+    weight: 1.1
+    type: html
+    # Both IMF RSS addresses refused automated requests on 2026-11-27.
+    # Left enabled so the self-healing ladder can try; expect "failing" on the health tab.
+    url: https://www.imf.org/en/News
+    link_pattern: "/en/News/Articles/"
+
+# ── Market prices (one snapshot per run; Markets tab) ────────────
+# providers are tried in order. gold-api.com needs no key; FRED's CSV route needs
+# no key; set the FRED_API_KEY secret only if you want the API route as backup.
+markets:
+  - {id: gold, label: Gold, unit: "$/troy oz", group: Precious metals, providers: [{type: gold_api, symbol: XAU}]}
+  - {id: silver, label: Silver, unit: "$/troy oz", group: Precious metals, providers: [{type: gold_api, symbol: XAG}]}
+  - {id: platinum, label: Platinum, unit: "$/troy oz", group: Precious metals, providers: [{type: gold_api, symbol: XPT}]}
+  - {id: palladium, label: Palladium, unit: "$/troy oz", group: Precious metals, providers: [{type: gold_api, symbol: XPD}]}
+  - id: wti
+    label: "Crude oil, WTI (US benchmark)"
+    note: "West Texas Intermediate, priced at Cushing, Oklahoma. EIA spot price via FRED; usually 2 to 5 days behind."
+    unit: "$/barrel"
+    group: Energy
+    providers: [{type: fred_csv, series: DCOILWTICO}, {type: fred_api, series: DCOILWTICO}]
+  - id: brent
+    label: "Crude oil, Brent (international benchmark)"
+    note: "North Sea crude, the reference for about two-thirds of world oil trade. EIA spot via FRED."
+    unit: "$/barrel"
+    group: Energy
+    providers: [{type: fred_csv, series: DCOILBRENTEU}, {type: fred_api, series: DCOILBRENTEU}]
+  - id: henryhub
+    label: "Natural gas, Henry Hub (US)"
+    note: "Henry Hub, Louisiana, spot price. EIA via FRED."
+    unit: "$/MMBtu"
+    group: Energy
+    providers: [{type: fred_csv, series: DHHNGSP}, {type: fred_api, series: DHHNGSP}]
+  - {id: fedfunds, label: Fed funds rate (effective), unit: "%", group: Rates, providers: [{type: fred_csv, series: DFF}, {type: fred_api, series: DFF}]}
+  - {id: ust10, label: 10-year Treasury yield, unit: "%", group: Rates, providers: [{type: fred_csv, series: DGS10}, {type: fred_api, series: DGS10}]}
+
+  # Stock indexes: FRED notes these are copyrighted (S&P Dow Jones Indices, Nasdaq) and that
+  # reproduction needs permission, so only percentage changes are published, never index levels.
+  - {id: sp500, label: S&P 500, unit: "%", group: Stock indexes, pct_only: true, providers: [{type: fred_csv, series: SP500}, {type: fred_api, series: SP500}]}
+  - {id: dow, label: Dow Jones Industrial Average, unit: "%", group: Stock indexes, pct_only: true, providers: [{type: fred_csv, series: DJIA}, {type: fred_api, series: DJIA}]}
+  - {id: nasdaq, label: Nasdaq Composite, unit: "%", group: Stock indexes, pct_only: true, providers: [{type: fred_csv, series: NASDAQCOM}, {type: fred_api, series: NASDAQCOM}]}
+
+crypto:
+  url: https://api.coinpaprika.com/v1/tickers?limit=40               # (verified 2026-11-27; free, no key)
+  top_n: 10
+  # Staked or wrapped copies of another coin are skipped so the list counts distinct projects.
+  exclude_pattern: "staked|wrapped|steth|wbtc|weth|cbeth|reth"
+  # What each project is for. Edit freely; anything missing shows as Uncategorized.
+  functions:
+    BTC: Digital money and store of value
+    LTC: Digital money and store of value
+    BCH: Digital money and store of value
+    ETH: Smart-contract platform
+    SOL: Smart-contract platform
+    TRX: Smart-contract platform
+    ADA: Smart-contract platform
+    AVAX: Smart-contract platform
+    SUI: Smart-contract platform
+    TON: Smart-contract platform
+    BNB: Exchange ecosystem
+    HYPE: Exchange ecosystem
+    USDT: Stablecoin (dollar-pegged)
+    USDC: Stablecoin (dollar-pegged)
+    USDE: Stablecoin (dollar-pegged)
+    DAI: Stablecoin (dollar-pegged)
+    XRP: Payments and settlement
+    XLM: Payments and settlement
+    ZEC: Privacy payments
+    XMR: Privacy payments
+    DOGE: Meme coin
+    SHIB: Meme coin
+    LINK: Data infrastructure (oracles)
+
+fiscal:
+  enabled: true      # Treasury Fiscal Data + USAspending.gov (Nation tab); free, no key
+
+# Pin names that automatic matching misses to a ticker (FTC watch).
+ftc_aliases:
+  MWI: COR                     # MWI Animal Health / MWI Veterinary Supply, a unit of Cencora
+  Ruger: RGR                   # Sturm, Ruger & Co.
+  Hims and Hers: HIMS
+
+spreads:
+  - {id: brent_wti, label: "Brent minus WTI", a: brent, b: wti, note: "International premium over US crude. A widening gap usually reflects US export constraints or overseas supply risk."}
+
+# ── Trades (Markets tab) ─────────────────────────────────────────
+# Personal research use only: 5 U.S.C. 13107(c) makes it unlawful to use
+# congressional financial disclosure reports for most commercial purposes (news
+# media excepted), for credit ratings, or to solicit money.
+trades:
+  insiders:
+    enabled: true
+    lookback_days: 45
+    max_filings_per_company: 10
+  house_ptr:
+    enabled: true
+    lookback_days: 90
+    max_new_pdfs_per_run: 60
+    index_url: https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{year}FD.zip
+    pdf_url: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{year}/{docid}.pdf   # (pattern verified on a 2025 report)
+    overlap_window_days: 30
+    filing_deadline_days: 45      # STOCK Act: 30 days from notice or 45 from the trade
+  senate_ptr:
+    enabled: false                # see README: efdsearch.senate.gov requires you to accept its terms first
+  roster:
+    legislators: https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml
+    committees: https://raw.githubusercontent.com/unitedstates/congress-legislators/main/committees-current.yaml
+    membership: https://raw.githubusercontent.com/unitedstates/congress-legislators/main/committee-membership-current.yaml
+  sec_tickers: https://www.sec.gov/files/company_tickers.json
+  max_sic_lookups: 80
+
+# Companies whose 8-K filings are pulled by the sec_8k source.
+# Find a CIK at https://www.sec.gov/edgar/searchedgar/companysearch
+watchlist:
+  - {name: Apple, ticker: AAPL, cik: 320193}
+  - {name: Microsoft, ticker: MSFT, cik: 789019}
+  - {name: NVIDIA, ticker: NVDA, cik: 1045810}
+  - {name: Amazon, ticker: AMZN, cik: 1018724}
+  - {name: Alphabet, ticker: GOOGL, cik: 1652044}
+  - {name: Meta Platforms, ticker: META, cik: 1326801}
+  - {name: JPMorgan Chase, ticker: JPM, cik: 19617}
+  - {name: Exxon Mobil, ticker: XOM, cik: 34088}
+  - {name: Berkshire Hathaway, ticker: BRK, cik: 1067983}
+  - {name: Walmart, ticker: WMT, cik: 104169}
+  - {name: Tesla, ticker: TSLA, cik: 1318605}

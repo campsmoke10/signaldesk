@@ -1,0 +1,362 @@
+{
+ "generated": "2026-11-28T01:19:50+00:00",
+ "watch": [
+  {
+   "id": "a1590c0d912ba4a9",
+   "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+   "date": "2026-11-25",
+   "action": "merger_order",
+   "action_label": "Merger cleared with conditions",
+   "why": "The deal goes ahead under conditions such as selling off parts of the business or following conduct rules.",
+   "companies": [
+    {
+     "ticker": "RGR",
+     "company": null,
+     "how": "alias"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "0910f6ede3af46c4",
+   "title": "FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
+   "date": "2026-11-25",
+   "action": "order_change",
+   "action_label": "Existing FTC order changed",
+   "why": "An older FTC order was loosened, tightened or extended; this changes the company's compliance obligations.",
+   "companies": [
+    {
+     "ticker": "NOC",
+     "company": "NORTHROP GRUMMAN CORP /DE/",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "3c2845eda72854b9",
+   "title": "Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=3",
+   "date": "2026-11-20",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "DG",
+     "company": "DOLLAR GENERAL CORP",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "9abf740263a71714",
+   "title": "FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=5",
+   "date": "2026-11-13",
+   "action": "merger_challenge",
+   "action_label": "Merger challenge",
+   "why": "The FTC is trying to stop a deal. Expect delay; the deal may be restructured or abandoned, which changes the seller's expected cash and the buyer's growth plan.",
+   "companies": [
+    {
+     "ticker": "COR",
+     "company": null,
+     "how": "alias"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "a6147255cbe21ccc",
+   "title": "Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=7",
+   "date": "2026-11-10",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "HIMS",
+     "company": null,
+     "how": "alias"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "b96ca43d5778ab06",
+   "title": "20270043: PT Danantara Investment Management; HighPeak Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=2",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "HPK",
+     "company": "HighPeak Energy, Inc.",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "0378e6182edb8b83",
+   "title": "20270047: Teradyne, Inc.; FormFactor, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=3",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "FORM",
+     "company": "FORMFACTOR INC",
+     "how": "name",
+     "role": "target"
+    },
+    {
+     "ticker": "TER",
+     "company": "TERADYNE, INC",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  }
+ ],
+ "all": [
+  {
+   "id": "a1590c0d912ba4a9",
+   "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+   "date": "2026-11-25",
+   "action": "merger_order",
+   "action_label": "Merger cleared with conditions",
+   "why": "The deal goes ahead under conditions such as selling off parts of the business or following conduct rules.",
+   "companies": [
+    {
+     "ticker": "RGR",
+     "company": null,
+     "how": "alias"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "0910f6ede3af46c4",
+   "title": "FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
+   "date": "2026-11-25",
+   "action": "order_change",
+   "action_label": "Existing FTC order changed",
+   "why": "An older FTC order was loosened, tightened or extended; this changes the company's compliance obligations.",
+   "companies": [
+    {
+     "ticker": "NOC",
+     "company": "NORTHROP GRUMMAN CORP /DE/",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e3df3f4a4476f095",
+   "title": "SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
+   "date": "2026-11-24",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "3c2845eda72854b9",
+   "title": "Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=3",
+   "date": "2026-11-20",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "DG",
+     "company": "DOLLAR GENERAL CORP",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "c0a56a9b690931d5",
+   "title": "FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=4",
+   "date": "2026-11-17",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "9abf740263a71714",
+   "title": "FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=5",
+   "date": "2026-11-13",
+   "action": "merger_challenge",
+   "action_label": "Merger challenge",
+   "why": "The FTC is trying to stop a deal. Expect delay; the deal may be restructured or abandoned, which changes the seller's expected cash and the buyer's growth plan.",
+   "companies": [
+    {
+     "ticker": "COR",
+     "company": null,
+     "how": "alias"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "f866ad9070de8b1b",
+   "title": "FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=6",
+   "date": "2026-11-12",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "a6147255cbe21ccc",
+   "title": "Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=7",
+   "date": "2026-11-10",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "HIMS",
+     "company": null,
+     "how": "alias"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "77bbfd3f914d2180",
+   "title": "FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=8",
+   "date": "2026-11-09",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "bb348513e71de901",
+   "title": "FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+   "url": "https://www.ftc.gov/news-events/news/press-releases?signaldesk_demo=9",
+   "date": "2026-11-09",
+   "action": "other",
+   "action_label": "Other FTC news",
+   "why": "",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "d552f329110c28de",
+   "title": "20270052: Hanwha Defense & Energy Corp.; Hanwha Systems Co., Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=4",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "b96ca43d5778ab06",
+   "title": "20270043: PT Danantara Investment Management; HighPeak Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=2",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "HPK",
+     "company": "HighPeak Energy, Inc.",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "c9196372fb607a2f",
+   "title": "20270025: BRC Group Holdings, Inc.; Sangoma Technologies Corporation",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=1",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "0378e6182edb8b83",
+   "title": "20270047: Teradyne, Inc.; FormFactor, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=3",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "FORM",
+     "company": "FORMFACTOR INC",
+     "how": "name",
+     "role": "target"
+    },
+    {
+     "ticker": "TER",
+     "company": "TERADYNE, INC",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "d6408fa6acdaf25c",
+   "title": "20270076: Celsius Holdco, LP; Alcanza Clinical Research Holdings, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=0",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": true
+  }
+ ],
+ "crypto": [
+  {
+   "id": "d6408fa6acdaf25c",
+   "title": "20270076: Celsius Holdco, LP; Alcanza Clinical Research Holdings, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices?signaldesk_demo=0",
+   "date": "2026-10-28",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": true
+  }
+ ]
+}

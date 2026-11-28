@@ -1,0 +1,709 @@
+{
+ "generated": "2026-11-27T12:00:00+00:00",
+ "instruments": [
+  {
+   "id": "gold",
+   "label": "Gold",
+   "unit": "$/troy oz",
+   "group": "Precious metals",
+   "note": null,
+   "price": 3668.5,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     4254.813
+    ],
+    [
+     "2026-05-29",
+     4593.089
+    ],
+    [
+     "2026-08-28",
+     4530.131
+    ],
+    [
+     "2026-10-28",
+     4031.319
+    ],
+    [
+     "2026-11-20",
+     3651.339
+    ],
+    [
+     "2026-11-26",
+     3535.904
+    ],
+    [
+     "2026-11-27",
+     3668.5
+    ]
+   ],
+   "chg_1d": 3.75,
+   "chg_7d": 0.47,
+   "chg_30d": -9.0,
+   "chg_365d": -13.78
+  },
+  {
+   "id": "silver",
+   "label": "Silver",
+   "unit": "$/troy oz",
+   "group": "Precious metals",
+   "note": null,
+   "price": 43.7,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     56.445
+    ],
+    [
+     "2026-05-29",
+     75.868
+    ],
+    [
+     "2026-08-28",
+     67.783
+    ],
+    [
+     "2026-10-28",
+     52.379
+    ],
+    [
+     "2026-11-20",
+     43.173
+    ],
+    [
+     "2026-11-26",
+     40.055
+    ],
+    [
+     "2026-11-27",
+     43.7
+    ]
+   ],
+   "chg_1d": 9.1,
+   "chg_7d": 1.22,
+   "chg_30d": -16.57,
+   "chg_365d": -22.58
+  },
+  {
+   "id": "platinum",
+   "label": "Platinum",
+   "unit": "$/troy oz",
+   "group": "Precious metals",
+   "note": null,
+   "price": 1316.2,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     1677.757
+    ],
+    [
+     "2026-05-29",
+     1929.629
+    ],
+    [
+     "2026-08-28",
+     1854.325
+    ],
+    [
+     "2026-10-28",
+     1493.306
+    ],
+    [
+     "2026-11-20",
+     1324.145
+    ],
+    [
+     "2026-11-26",
+     1242.401
+    ],
+    [
+     "2026-11-27",
+     1316.2
+    ]
+   ],
+   "chg_1d": 5.94,
+   "chg_7d": -0.6,
+   "chg_30d": -11.86,
+   "chg_365d": -21.55
+  },
+  {
+   "id": "palladium",
+   "label": "Palladium",
+   "unit": "$/troy oz",
+   "group": "Precious metals",
+   "note": null,
+   "price": 879.0,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     1468.672
+    ],
+    [
+     "2026-05-29",
+     1361.103
+    ],
+    [
+     "2026-08-28",
+     1428.571
+    ],
+    [
+     "2026-10-28",
+     1004.457
+    ],
+    [
+     "2026-11-20",
+     896.39
+    ],
+    [
+     "2026-11-26",
+     832.781
+    ],
+    [
+     "2026-11-27",
+     879.0
+    ]
+   ],
+   "chg_1d": 5.55,
+   "chg_7d": -1.94,
+   "chg_30d": -12.49,
+   "chg_365d": -40.15
+  },
+  {
+   "id": "wti",
+   "label": "Crude oil, WTI (US benchmark)",
+   "unit": "$/barrel",
+   "group": "Energy",
+   "note": "West Texas Intermediate, priced at Cushing, Oklahoma. EIA spot price via FRED; usually 2 to 5 days behind.",
+   "price": 83.33,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     58.551
+    ],
+    [
+     "2026-05-29",
+     87.357
+    ],
+    [
+     "2026-08-28",
+     83.397
+    ],
+    [
+     "2026-10-28",
+     101.995
+    ],
+    [
+     "2026-11-20",
+     80.171
+    ],
+    [
+     "2026-11-26",
+     83.681
+    ],
+    [
+     "2026-11-27",
+     83.33
+    ]
+   ],
+   "chg_1d": -0.42,
+   "chg_7d": 3.94,
+   "chg_30d": -18.3,
+   "chg_365d": 42.32
+  },
+  {
+   "id": "brent",
+   "label": "Crude oil, Brent (international benchmark)",
+   "unit": "$/barrel",
+   "group": "Energy",
+   "note": "North Sea crude, the reference for about two-thirds of world oil trade. EIA spot via FRED.",
+   "price": 90.84,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     63.202
+    ],
+    [
+     "2026-05-29",
+     91.122
+    ],
+    [
+     "2026-08-28",
+     88.1
+    ],
+    [
+     "2026-10-28",
+     110.794
+    ],
+    [
+     "2026-11-20",
+     89.374
+    ],
+    [
+     "2026-11-26",
+     94.605
+    ],
+    [
+     "2026-11-27",
+     90.84
+    ]
+   ],
+   "chg_1d": -3.98,
+   "chg_7d": 1.64,
+   "chg_30d": -18.01,
+   "chg_365d": 43.73
+  },
+  {
+   "id": "henryhub",
+   "label": "Natural gas, Henry Hub (US)",
+   "unit": "$/MMBtu",
+   "group": "Energy",
+   "note": "Henry Hub, Louisiana, spot price. EIA via FRED.",
+   "price": 3.49,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     4.849
+    ],
+    [
+     "2026-05-29",
+     3.289
+    ],
+    [
+     "2026-08-28",
+     2.887
+    ],
+    [
+     "2026-10-28",
+     2.951
+    ],
+    [
+     "2026-11-20",
+     3.183
+    ],
+    [
+     "2026-11-26",
+     3.657
+    ],
+    [
+     "2026-11-27",
+     3.49
+    ]
+   ],
+   "chg_1d": -4.57,
+   "chg_7d": 9.64,
+   "chg_30d": 18.26,
+   "chg_365d": -28.03
+  },
+  {
+   "id": "fedfunds",
+   "label": "Fed funds rate (effective)",
+   "unit": "%",
+   "group": "Rates",
+   "note": null,
+   "price": null,
+   "stale": true,
+   "history": [],
+   "source": "awaiting first live run"
+  },
+  {
+   "id": "ust10",
+   "label": "10-year Treasury yield",
+   "unit": "%",
+   "group": "Rates",
+   "note": null,
+   "price": 4.94,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [
+    [
+     "2025-11-27",
+     4.02
+    ],
+    [
+     "2026-05-29",
+     4.45
+    ],
+    [
+     "2026-08-28",
+     4.73
+    ],
+    [
+     "2026-10-28",
+     4.98
+    ],
+    [
+     "2026-11-20",
+     4.92
+    ],
+    [
+     "2026-11-26",
+     4.85
+    ],
+    [
+     "2026-11-27",
+     4.94
+    ]
+   ],
+   "chg_1d": 1.86,
+   "chg_7d": 0.41,
+   "chg_30d": -0.8,
+   "chg_365d": 22.89
+  },
+  {
+   "id": "sp500",
+   "label": "S&P 500",
+   "unit": "%",
+   "group": "Stock indexes",
+   "note": null,
+   "price": null,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [],
+   "chg_1d": 1.6,
+   "chg_7d": 0.83,
+   "chg_30d": -5.48,
+   "chg_365d": 6.55,
+   "pct_only": true
+  },
+  {
+   "id": "dow",
+   "label": "Dow Jones Industrial Average",
+   "unit": "%",
+   "group": "Stock indexes",
+   "note": null,
+   "price": null,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [],
+   "chg_1d": 1.18,
+   "chg_7d": 2.38,
+   "chg_30d": -2.99,
+   "chg_365d": 6.41,
+   "pct_only": true
+  },
+  {
+   "id": "nasdaq",
+   "label": "Nasdaq Composite",
+   "unit": "%",
+   "group": "Stock indexes",
+   "note": null,
+   "price": null,
+   "as_of": "2026-11-27",
+   "source": "Bigdata.com (FMP futures), demo",
+   "source_url": "https://bigdata.com",
+   "stale": false,
+   "history": [],
+   "chg_1d": 2.31,
+   "chg_7d": 0.17,
+   "chg_30d": -7.85,
+   "chg_365d": 3.27,
+   "pct_only": true
+  }
+ ],
+ "spreads": [
+  {
+   "id": "brent_wti",
+   "label": "Brent minus WTI",
+   "unit": "$/barrel",
+   "value": 7.51,
+   "as_of": "2026-11-27",
+   "history": [
+    [
+     "2025-11-27",
+     4.65
+    ],
+    [
+     "2026-05-29",
+     3.77
+    ],
+    [
+     "2026-08-28",
+     4.7
+    ],
+    [
+     "2026-10-28",
+     8.8
+    ],
+    [
+     "2026-11-20",
+     9.2
+    ],
+    [
+     "2026-11-26",
+     10.92
+    ],
+    [
+     "2026-11-27",
+     7.51
+    ]
+   ],
+   "note": "International premium over US crude. A widening gap usually reflects US export constraints or overseas supply risk."
+  }
+ ],
+ "demo": true,
+ "crypto": {
+  "coins": [
+   {
+    "id": "btc-bitcoin",
+    "rank": 1,
+    "symbol": "BTC",
+    "name": "Bitcoin",
+    "function": "Digital money and store of value",
+    "price": 59778.877496,
+    "market_cap": 1202639886288,
+    "volume_24h": null,
+    "chg_24h": -1.42,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      59778.877496
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/btc-bitcoin/"
+   },
+   {
+    "id": "eth-ethereum",
+    "rank": 2,
+    "symbol": "ETH",
+    "name": "Ethereum",
+    "function": "Smart-contract platform",
+    "price": 1658.770596,
+    "market_cap": 202795731169,
+    "volume_24h": null,
+    "chg_24h": -2.34,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      1658.770596
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/eth-ethereum/"
+   },
+   {
+    "id": "usdt-tether",
+    "rank": 3,
+    "symbol": "USDT",
+    "name": "Tether",
+    "function": "Stablecoin (dollar-pegged)",
+    "price": 0.999097,
+    "market_cap": 173859115334,
+    "volume_24h": null,
+    "chg_24h": 0.03,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      0.999097
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/usdt-tether/"
+   },
+   {
+    "id": "bnb-binance-coin",
+    "rank": 4,
+    "symbol": "BNB",
+    "name": "BNB",
+    "function": "Exchange ecosystem",
+    "price": 553.734943,
+    "market_cap": 72821597059,
+    "volume_24h": null,
+    "chg_24h": -0.28,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      553.734943
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/bnb-binance-coin/"
+   },
+   {
+    "id": "usdc-usd-coin",
+    "rank": 5,
+    "symbol": "USDC",
+    "name": "USDC",
+    "function": "Stablecoin (dollar-pegged)",
+    "price": 1.000051,
+    "market_cap": 69375870772,
+    "volume_24h": null,
+    "chg_24h": 0.0,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      1.000051
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/usdc-usd-coin/"
+   },
+   {
+    "id": "xrp-xrp",
+    "rank": 6,
+    "symbol": "XRP",
+    "name": "XRP",
+    "function": "Payments and settlement",
+    "price": 0.947886,
+    "market_cap": 60206517305,
+    "volume_24h": null,
+    "chg_24h": 0.25,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      0.947886
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/xrp-xrp/"
+   },
+   {
+    "id": "sol-solana",
+    "rank": 7,
+    "symbol": "SOL",
+    "name": "Solana",
+    "function": "Smart-contract platform",
+    "price": 71.435594,
+    "market_cap": 42306878232,
+    "volume_24h": null,
+    "chg_24h": 0.2,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      71.435594
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/sol-solana/"
+   },
+   {
+    "id": "trx-tron",
+    "rank": 8,
+    "symbol": "TRX",
+    "name": "TRON",
+    "function": "Smart-contract platform",
+    "price": 0.30061,
+    "market_cap": 28576327135,
+    "volume_24h": null,
+    "chg_24h": -1.03,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      0.30061
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/trx-tron/"
+   },
+   {
+    "id": "hype-hyperliquid",
+    "rank": 10,
+    "symbol": "HYPE",
+    "name": "Hyperliquid",
+    "function": "Exchange ecosystem",
+    "price": 63.194019,
+    "market_cap": 15018111214,
+    "volume_24h": null,
+    "chg_24h": 0.29,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      63.194019
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/hype-hyperliquid/"
+   },
+   {
+    "id": "zec-zcash",
+    "rank": 11,
+    "symbol": "ZEC",
+    "name": "Zcash",
+    "function": "Privacy payments",
+    "price": 729.696988,
+    "market_cap": 11914688711,
+    "volume_24h": null,
+    "chg_24h": 5.0,
+    "chg_7d": null,
+    "chg_30d": null,
+    "chg_1y": null,
+    "as_of": "2026-11-27T23:47:05Z",
+    "history": [
+     [
+      "2026-11-27",
+      729.696988
+     ]
+    ],
+    "url": "https://coinpaprika.com/coin/zec-zcash/"
+   }
+  ],
+  "excluded": [
+   "Lido Staked Ether"
+  ],
+  "source": "CoinPaprika",
+  "source_url": "https://coinpaprika.com",
+  "generated": "2026-11-27T12:00:00+00:00"
+ }
+}

@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────────────────────
+# Committee jurisdiction map for the congressional-trade overlap check.
+#
+# Each rule maps a range of SEC Standard Industrial Classification (SIC) codes
+# (every public company files one; it's on its EDGAR page) to the committees
+# whose legislative jurisdiction covers that industry. IDs are the standard
+# committee codes used by Congress.gov and the congress-legislators project.
+#
+# This is a judgment-based map, kept short and readable on purpose. Edit it
+# freely; every trade is re-checked on the next run.
+#
+# "broad" committees touch nearly every industry (taxes, spending, oversight).
+# Sitting on one is shown but never counted as an overlap, or almost every
+# trade would match.
+# ─────────────────────────────────────────────────────────────
+
+broad: [HSAP, SSAP, HSBU, SSBU, HSRU, SSRA, HSWM, SSFI, HSGO, SSGA, HSHA, JSEC, JSTX]
+
+rules:
+  - {sic: "0100-0999", label: "Agriculture, forestry, fishing", committees: [HSAG, SSAF]}
+  - {sic: "1000-1099", label: "Metal mining", committees: [HSII, SSEG]}
+  - {sic: "1200-1299", label: "Coal mining", committees: [HSII, HSIF, SSEG]}
+  - {sic: "1300-1399", label: "Oil and gas extraction", committees: [HSII, HSIF, SSEG, SSEV]}
+  - {sic: "1400-1499", label: "Nonmetallic minerals", committees: [HSII, SSEG]}
+  - {sic: "1500-1799", label: "Construction", committees: [HSPW, SSEV]}
+  - {sic: "2000-2099", label: "Food products", committees: [HSAG, SSAF, HSIF, SSHR]}
+  - {sic: "2100-2199", label: "Tobacco", committees: [HSIF, SSHR]}
+  - {sic: "2800-2829", label: "Chemicals", committees: [HSIF, SSEV]}
+  - {sic: "2830-2836", label: "Pharmaceuticals and biologics", committees: [HSIF, SSHR]}
+  - {sic: "2840-2899", label: "Other chemicals", committees: [HSIF, SSEV]}
+  - {sic: "2900-2999", label: "Petroleum refining", committees: [HSIF, SSEG, SSEV]}
+  - {sic: "3300-3399", label: "Primary metals (steel, aluminum)", committees: [HSIF, SSCM]}
+  - {sic: "3480-3489", label: "Ordnance and ammunition", committees: [HSAS, SSAS]}
+  - {sic: "3570-3579", label: "Computers and office equipment", committees: [HSIF, SSCM]}
+  - {sic: "3600-3669", label: "Electrical equipment and communications gear", committees: [HSIF, SSCM]}
+  - {sic: "3670-3679", label: "Semiconductors and electronic components", committees: [HSIF, SSCM, HSSY]}
+  - {sic: "3710-3716", label: "Motor vehicles", committees: [HSIF, SSCM, HSPW]}
+  - {sic: "3720-3729", label: "Aircraft and parts", committees: [HSAS, SSAS, HSPW, SSCM]}
+  - {sic: "3730-3739", label: "Ship building", committees: [HSAS, SSAS]}
+  - {sic: "3760-3769", label: "Guided missiles and space vehicles", committees: [HSAS, SSAS, HSSY, SSCM]}
+  - {sic: "3790-3799", label: "Tanks and other transportation equipment", committees: [HSAS, SSAS]}
+  - {sic: "3810-3812", label: "Defense electronics and navigation", committees: [HSAS, SSAS, HLIG, SLIN]}
+  - {sic: "3840-3851", label: "Medical devices and instruments", committees: [HSIF, SSHR]}
+  - {sic: "4000-4099", label: "Railroads", committees: [HSPW, SSCM]}
+  - {sic: "4100-4299", label: "Transit and trucking", committees: [HSPW, SSCM]}
+  - {sic: "4400-4499", label: "Water transportation", committees: [HSPW, SSCM]}
+  - {sic: "4500-4599", label: "Air transportation", committees: [HSPW, SSCM]}
+  - {sic: "4600-4699", label: "Pipelines", committees: [HSIF, HSPW, SSEG, SSCM]}
+  - {sic: "4800-4899", label: "Telecommunications and broadcasting", committees: [HSIF, SSCM]}
+  - {sic: "4900-4999", label: "Electric, gas and water utilities", committees: [HSIF, SSEG, SSEV]}
+  - {sic: "6000-6299", label: "Banking, credit, securities", committees: [HSBA, SSBK]}
+  - {sic: "6300-6411", label: "Insurance", committees: [HSBA, SSBK]}
+  - {sic: "6500-6799", label: "Real estate and investment trusts", committees: [HSBA, SSBK]}
+  - {sic: "7370-7379", label: "Software, data processing, IT services", committees: [HSIF, SSCM, HSHM]}
+  - {sic: "8000-8099", label: "Health services and hospitals", committees: [HSIF, SSHR]}
+  - {sic: "8700-8799", label: "Engineering and research services", committees: [HSSY, SSCM]}

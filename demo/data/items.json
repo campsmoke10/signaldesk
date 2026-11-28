@@ -1,0 +1,3260 @@
+{
+ "generated": "2026-11-27T12:00:00+00:00",
+ "count": 75,
+ "items": [
+  {
+   "id": "a1590c0d912ba4a9",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+   "summary": "",
+   "published": "2026-11-25T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 13.5,
+     "hits": [
+      "antitrust (title, +9)",
+      "ftc (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 9.094,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 2.0,
+    "recency": 0.758,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.76 recency = 9.09 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "571d8387e7a836d7",
+   "source_id": "un-press",
+   "source_name": "UN press releases and meeting coverage",
+   "org": "UN",
+   "group": "international",
+   "title": "Second Committee Concludes Work, Approving Resolutions on Women in Development, International Migration",
+   "url": "https://press.un.org/en",
+   "summary": "",
+   "published": "2026-11-26T00:26:41+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "score": 12.0,
+     "hits": [
+      "resolution* (title, +4.5)",
+      "migration (title, +7.5)"
+     ]
+    }
+   ],
+   "importance": 11.0,
+   "rank_score": 8.958,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 1.5,
+    "recency": 0.814,
+    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.81 recency = 8.96 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "e568a0f8d30e9423",
+   "source_id": "boe-news",
+   "source_name": "Bank of England news",
+   "org": "Bank of England",
+   "group": "international",
+   "title": "Financial Policy Committee Record – November 2026",
+   "url": "https://www.bankofengland.co.uk/news",
+   "summary": "",
+   "published": "2026-11-26T10:30:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 9.0,
+     "hits": [
+      "financial policy committee (title, +9)"
+     ]
+    }
+   ],
+   "importance": 9.9,
+   "rank_score": 8.544,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 9.0,
+    "age_days": 1.1,
+    "recency": 0.863,
+    "formula": "1.1 x 1 x 9.0 = 9.90 importance; x 0.86 recency = 8.54 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f47dca226df30922",
+   "source_id": "boj-whatsnew",
+   "source_name": "Bank of Japan what's new",
+   "org": "Bank of Japan",
+   "group": "international",
+   "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
+   "url": "https://www.boj.or.jp/en/",
+   "summary": "",
+   "published": "2026-11-27T01:15:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "speech",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "digital_money",
+     "label": "Digital money, payments and crypto",
+     "score": 9.0,
+     "hits": [
+      "digital money (title, +9)"
+     ]
+    }
+   ],
+   "importance": 9.0,
+   "rank_score": 8.458,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "speech",
+    "doc_type_boost": 1.0,
+    "theme_strength": 9.0,
+    "age_days": 0.4,
+    "recency": 0.94,
+    "formula": "1 x 1 x 9.0 = 9.00 importance; x 0.94 recency = 8.46 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "8c13db05c6c06be7",
+   "source_id": "fed-speeches",
+   "source_name": "Federal Reserve speeches",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+   "url": "https://www.federalreserve.gov/newsevents/speeches.htm",
+   "summary": "",
+   "published": "2026-11-25T12:25:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 9.0,
+     "hits": [
+      "supervision (title, +6)",
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 10.8,
+   "rank_score": 8.205,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 9.0,
+    "age_days": 2.0,
+    "recency": 0.76,
+    "formula": "1.2 x 1 x 9.0 = 10.80 importance; x 0.76 recency = 8.20 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "52d7c195e4795b17",
+   "source_id": "boj-whatsnew",
+   "source_name": "Bank of Japan what's new",
+   "org": "Bank of Japan",
+   "group": "international",
+   "title": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
+   "url": "https://www.boj.or.jp/en/",
+   "summary": "",
+   "published": "2026-11-26T01:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "speech",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "monetary_policy",
+     "label": "Monetary policy and rates",
+     "score": 9.0,
+     "hits": [
+      "monetary policy (title, +9)"
+     ]
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "score": 6.0,
+     "hits": [
+      "economic activity (title, +6)"
+     ]
+    },
+    {
+     "id": "inflation_prices",
+     "label": "Inflation and prices",
+     "score": 3.0,
+     "hits": [
+      "prices (title, +3)"
+     ]
+    }
+   ],
+   "importance": 10.0,
+   "rank_score": 8.17,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "speech",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 1.5,
+    "recency": 0.817,
+    "formula": "1 x 1 x 10.0 = 10.00 importance; x 0.82 recency = 8.17 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "e3df3f4a4476f095",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
+   "summary": "",
+   "published": "2026-11-24T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 12.0,
+     "hits": [
+      "deceptive (title, +7.5)",
+      "unfair (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 7.917,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 3.0,
+    "recency": 0.66,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.66 recency = 7.92 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a4523133d4b24d6d",
+   "source_id": "bis-press",
+   "source_name": "BIS and Basel Committee press releases",
+   "org": "BIS",
+   "group": "international",
+   "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+   "url": "https://www.bis.org/press/index.htm",
+   "summary": "",
+   "published": "2026-11-25T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 21.0,
+     "hits": [
+      "basel (title, +9)",
+      "systemically important (title, +9)",
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 10.0,
+   "rank_score": 7.071,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 2.5,
+    "recency": 0.707,
+    "formula": "1 x 1 x 10.0 = 10.00 importance; x 0.71 recency = 7.07 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "207b949e769c3391",
+   "source_id": "treasury-press",
+   "source_name": "US Treasury press releases",
+   "org": "US Treasury",
+   "group": "us_federal",
+   "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
+   "url": "https://home.treasury.gov/news/press-releases",
+   "summary": "",
+   "published": "2026-11-23T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "score": 13.5,
+     "hits": [
+      "iran* (title, +6)",
+      "shadow banking (title, +7.5)"
+     ]
+    },
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 3.0,
+     "hits": [
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 13.0,
+   "rank_score": 6.967,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 4.5,
+    "recency": 0.536,
+    "formula": "1.3 x 1 x 10.0 = 13.00 importance; x 0.54 recency = 6.97 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "afccea137fd2a811",
+   "source_id": "treasury-press",
+   "source_name": "US Treasury press releases",
+   "org": "US Treasury",
+   "group": "us_federal",
+   "title": "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking",
+   "url": "https://home.treasury.gov/news/press-releases",
+   "summary": "",
+   "published": "2026-11-23T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "score": 13.5,
+     "hits": [
+      "iran* (title, +6)",
+      "shadow banking (title, +7.5)"
+     ]
+    },
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 3.0,
+     "hits": [
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 13.0,
+   "rank_score": 6.967,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 4.5,
+    "recency": 0.536,
+    "formula": "1.3 x 1 x 10.0 = 13.00 importance; x 0.54 recency = 6.97 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f0cbc66f101ad986",
+   "source_id": "fed-press",
+   "source_name": "Federal Reserve press releases",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules…",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+   "summary": "",
+   "published": "2026-11-25T20:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "score": 6.0,
+     "hits": [
+      "truth in lending (title, +6)"
+     ]
+    }
+   ],
+   "importance": 8.4,
+   "rank_score": 6.667,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.4,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 1.7,
+    "recency": 0.794,
+    "formula": "1.4 x 1 x 6.0 = 8.40 importance; x 0.79 recency = 6.67 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a233e8f8eabb5a8f",
+   "source_id": "fed-press",
+   "source_name": "Federal Reserve press releases",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements…",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+   "summary": "",
+   "published": "2026-11-25T20:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "score": 6.0,
+     "hits": [
+      "appraisal (title, +6)"
+     ]
+    }
+   ],
+   "importance": 8.4,
+   "rank_score": 6.667,
+   "lean": "easing",
+   "breakdown": {
+    "source_weight": 1.4,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 1.7,
+    "recency": 0.794,
+    "formula": "1.4 x 1 x 6.0 = 8.40 importance; x 0.79 recency = 6.67 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 1
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ce714667b9ab5b63",
+   "source_id": "boe-news",
+   "source_name": "Bank of England news",
+   "org": "Bank of England",
+   "group": "international",
+   "title": "Payments systems Memorandum of Understanding",
+   "url": "https://www.bankofengland.co.uk/news",
+   "summary": "",
+   "published": "2026-11-26T15:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 6.0,
+     "hits": [
+      "payment* system* (title, +6)"
+     ]
+    }
+   ],
+   "importance": 6.6,
+   "rank_score": 5.846,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 0.9,
+    "recency": 0.886,
+    "formula": "1.1 x 1 x 6.0 = 6.60 importance; x 0.89 recency = 5.85 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "9ff6c8e4ad43df07",
+   "source_id": "fed-press",
+   "source_name": "Federal Reserve press releases",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+   "summary": "",
+   "published": "2026-11-24T19:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "monetary_policy",
+     "label": "Monetary policy and rates",
+     "score": 6.0,
+     "hits": [
+      "discount rate (title, +6)"
+     ]
+    }
+   ],
+   "importance": 8.4,
+   "rank_score": 5.771,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.4,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 2.7,
+    "recency": 0.687,
+    "formula": "1.4 x 1 x 6.0 = 8.40 importance; x 0.69 recency = 5.77 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "4afa6ef621324152",
+   "source_id": "ecb-press",
+   "source_name": "European Central Bank press",
+   "org": "ECB",
+   "group": "international",
+   "title": "Card payments edge past cash in shops; euro area consumers want both",
+   "url": "https://www.ecb.europa.eu/press/html/index.en.html",
+   "summary": "",
+   "published": "2026-11-25T10:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "digital_money",
+     "label": "Digital money, payments and crypto",
+     "score": 6.0,
+     "hits": [
+      "card payment* (title, +6)"
+     ]
+    }
+   ],
+   "importance": 7.2,
+   "rank_score": 5.394,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 2.1,
+    "recency": 0.749,
+    "formula": "1.2 x 1 x 6.0 = 7.20 importance; x 0.75 recency = 5.39 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a977ac4393487598",
+   "source_id": "whitehouse-news",
+   "source_name": "White House news (everything else)",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
+   "url": "https://www.whitehouse.gov/news/",
+   "summary": "",
+   "published": "2026-11-26T00:38:59+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "score": 6.0,
+     "hits": [
+      "critical infrastructure (title, +6)"
+     ]
+    }
+   ],
+   "importance": 6.0,
+   "rank_score": 4.892,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 1.5,
+    "recency": 0.815,
+    "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.82 recency = 4.89 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ba4c3b2e7fdd4027",
+   "source_id": "treasury-press",
+   "source_name": "US Treasury press releases",
+   "org": "US Treasury",
+   "group": "us_federal",
+   "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
+   "url": "https://home.treasury.gov/news/press-releases",
+   "summary": "",
+   "published": "2026-11-20T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "score": 6.0,
+     "hits": [
+      "iran* (title, +6)"
+     ]
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 6.0,
+     "hits": [
+      "oil (title, +6)"
+     ]
+    }
+   ],
+   "importance": 13.0,
+   "rank_score": 4.596,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 7.5,
+    "recency": 0.354,
+    "formula": "1.3 x 1 x 10.0 = 13.00 importance; x 0.35 recency = 4.60 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "3c2845eda72854b9",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-20T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "score": 13.5,
+     "hits": [
+      "charged (title, +6)",
+      "lawsuit (title, +7.5)"
+     ]
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 4.5,
+     "hits": [
+      "ftc (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 4.547,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 7.0,
+    "recency": 0.379,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.38 recency = 4.55 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "77421aaca903403e",
+   "source_id": "sec-press",
+   "source_name": "SEC press releases",
+   "org": "SEC",
+   "group": "us_federal",
+   "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud…",
+   "url": "https://www.sec.gov/newsroom/press-releases",
+   "summary": "",
+   "published": "2026-11-20T14:28:28+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "score": 15.0,
+     "hits": [
+      "fraud (title, +9)",
+      "charges (title, +6)"
+     ]
+    }
+   ],
+   "importance": 11.0,
+   "rank_score": 4.228,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 6.9,
+    "recency": 0.384,
+    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.38 recency = 4.23 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "0910f6ede3af46c4",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
+   "summary": "",
+   "published": "2026-11-25T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 4.5,
+     "hits": [
+      "ftc (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 5.4,
+   "rank_score": 4.092,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 2.0,
+    "recency": 0.758,
+    "formula": "1.2 x 1 x 4.5 = 5.40 importance; x 0.76 recency = 4.09 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "7331ab422c1aaec8",
+   "source_id": "un-press",
+   "source_name": "UN press releases and meeting coverage",
+   "org": "UN",
+   "group": "international",
+   "title": "Marking Centenary of Slavery Convention, Secretary-General Calls for Renewed Push to End Exploitation",
+   "url": "https://press.un.org/en",
+   "summary": "",
+   "published": "2026-11-25T21:42:18+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "score": 4.5,
+     "hits": [
+      "secretary-general (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.95,
+   "rank_score": 3.968,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 1.6,
+    "recency": 0.802,
+    "formula": "1.1 x 1 x 4.5 = 4.95 importance; x 0.80 recency = 3.97 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f6e60ce40679fd33",
+   "source_id": "un-press",
+   "source_name": "UN press releases and meeting coverage",
+   "org": "UN",
+   "group": "international",
+   "title": "Every Contribution Matters, Secretary-General Says, Honouring Volunteers on International Day",
+   "url": "https://press.un.org/en",
+   "summary": "",
+   "published": "2026-11-25T21:38:01+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "score": 4.5,
+     "hits": [
+      "secretary-general (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.95,
+   "rank_score": 3.966,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 1.6,
+    "recency": 0.801,
+    "formula": "1.1 x 1 x 4.5 = 4.95 importance; x 0.80 recency = 3.97 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "63488586ed2626b7",
+   "source_id": "doe-science",
+   "source_name": "DOE Office of Science news",
+   "org": "DOE Office of Science",
+   "group": "energy",
+   "title": "DOE to Convene First National Isotope Summit in February 2027",
+   "url": "https://www.energy.gov/science/listings/office-science-news",
+   "summary": "",
+   "published": "2026-11-23T15:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 6.0,
+     "hits": [
+      "isotope* (title, +6)"
+     ]
+    }
+   ],
+   "importance": 6.6,
+   "rank_score": 3.857,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 3.9,
+    "recency": 0.584,
+    "formula": "1.1 x 1 x 6.0 = 6.60 importance; x 0.58 recency = 3.86 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "c0a56a9b690931d5",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-17T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "score": 9.0,
+     "hits": [
+      "enforcement action (title, +9)"
+     ]
+    },
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 6.0,
+     "hits": [
+      "enforcement action (title, +6)"
+     ]
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 4.5,
+     "hits": [
+      "ftc (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 3.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 10.0,
+    "recency": 0.25,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.25 recency = 3.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ba757968563942ae",
+   "source_id": "fed-speeches",
+   "source_name": "Federal Reserve speeches",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Cook, The U.S. Economy in Global Context",
+   "url": "https://www.federalreserve.gov/newsevents/speeches.htm",
+   "summary": "",
+   "published": "2026-11-20T17:15:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "score": 6.0,
+     "hits": [
+      "economy (title, +6)"
+     ]
+    }
+   ],
+   "importance": 7.2,
+   "rank_score": 2.812,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 6.8,
+    "recency": 0.391,
+    "formula": "1.2 x 1 x 6.0 = 7.20 importance; x 0.39 recency = 2.81 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "1b194800f7c6b4d2",
+   "source_id": "bis-press",
+   "source_name": "BIS and Basel Committee press releases",
+   "org": "BIS",
+   "group": "international",
+   "title": "Basel Committee discusses risks and vulnerabilities faced by global banking system",
+   "url": "https://www.bis.org/press/index.htm",
+   "summary": "",
+   "published": "2026-11-18T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 12.0,
+     "hits": [
+      "basel (title, +9)",
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 10.0,
+   "rank_score": 2.679,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 9.5,
+    "recency": 0.268,
+    "formula": "1 x 1 x 10.0 = 10.00 importance; x 0.27 recency = 2.68 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "fe3c4a2d669a4ad0",
+   "source_id": "sec-press",
+   "source_name": "SEC press releases",
+   "org": "SEC",
+   "group": "us_federal",
+   "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
+   "url": "https://www.sec.gov/newsroom/press-releases",
+   "summary": "",
+   "published": "2026-11-20T18:03:24+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 6.0,
+     "hits": [
+      "consolidated audit trail (title, +6)"
+     ]
+    }
+   ],
+   "importance": 6.6,
+   "rank_score": 2.59,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 6.7,
+    "recency": 0.392,
+    "formula": "1.1 x 1 x 6.0 = 6.60 importance; x 0.39 recency = 2.59 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f1d8dae4c420b53f",
+   "source_id": "bls-latest",
+   "source_name": "Bureau of Labor Statistics latest numbers",
+   "org": "BLS",
+   "group": "us_federal",
+   "title": "Major Economic Indicators Latest Numbers",
+   "url": "https://www.bls.gov/",
+   "summary": "",
+   "published": "2026-11-20T15:03:24+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "score": 6.0,
+     "hits": [
+      "economic indicators (title, +6)"
+     ]
+    }
+   ],
+   "importance": 6.0,
+   "rank_score": 2.314,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 6.0,
+    "age_days": 6.9,
+    "recency": 0.386,
+    "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.39 recency = 2.31 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "99c5b5d79566e59f",
+   "source_id": "boj-whatsnew",
+   "source_name": "Bank of Japan what's new",
+   "org": "Bank of Japan",
+   "group": "international",
+   "title": "Japanese Government Bonds Held by the Bank of Japan",
+   "url": "https://www.boj.or.jp/en/",
+   "summary": "",
+   "published": "2026-11-25T08:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 3.0,
+     "hits": [
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 3.0,
+   "rank_score": 2.222,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 3.0,
+    "age_days": 2.2,
+    "recency": 0.741,
+    "formula": "1 x 1 x 3.0 = 3.00 importance; x 0.74 recency = 2.22 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "9abf740263a71714",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-13T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 7.5,
+     "hits": [
+      "acquisition (title, +7.5)"
+     ]
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 4.5,
+     "hits": [
+      "ftc (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 1.723,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 14.0,
+    "recency": 0.144,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.14 recency = 1.72 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f866ad9070de8b1b",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-12T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 12.0,
+     "hits": [
+      "price transparency (title, +7.5)",
+      "ftc (title, +4.5)"
+     ]
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "score": 6.0,
+     "hits": [
+      "settlement (title, +6)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 1.5,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 15.0,
+    "recency": 0.125,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.12 recency = 1.50 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a6147255cbe21ccc",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-10T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 18.0,
+     "hits": [
+      "deceptive (title, +7.5)",
+      "privacy (title, +6)",
+      "ftc (title, +4.5)"
+     ]
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "score": 7.5,
+     "hits": [
+      "lawsuit (title, +7.5)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 1.137,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 17.0,
+    "recency": 0.095,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.09 recency = 1.14 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "77bbfd3f914d2180",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-09T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 12.0,
+     "hits": [
+      "price transparency (title, +7.5)",
+      "ftc (title, +4.5)"
+     ]
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "score": 6.0,
+     "hits": [
+      "settlement (title, +6)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 0.99,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 18.0,
+    "recency": 0.082,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.08 recency = 0.99 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "518c2ee16a739546",
+   "source_id": "sec-8k-watchlist",
+   "source_name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "title": "MICROSOFT CORP (MSFT) 8-K: Officer/director departure or appointment",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/",
+   "summary": "Filed 2026-11-05. Items: 5.02.",
+   "published": "2026-11-05T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "8k:5.02",
+   "meta": {
+    "company": "MICROSOFT CORP",
+    "ticker": "MSFT",
+    "items_8k": [
+     "5.02"
+    ]
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 7.5,
+     "hits": [
+      "8-k (title, +3)",
+      "appoint* (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 10.8,
+   "rank_score": 0.477,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "8k:5.02",
+    "doc_type_boost": 1.2,
+    "theme_strength": 7.5,
+    "age_days": 22.5,
+    "recency": 0.044,
+    "formula": "1.2 x 1.2 x 7.5 = 10.80 importance; x 0.04 recency = 0.48 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "bb348513e71de901",
+   "source_id": "ftc-press",
+   "source_name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+   "url": "https://www.ftc.gov/news-events/news/press-releases",
+   "summary": "",
+   "published": "2026-11-09T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 4.5,
+     "hits": [
+      "ftc (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 5.4,
+   "rank_score": 0.445,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 18.0,
+    "recency": 0.082,
+    "formula": "1.2 x 1 x 4.5 = 5.40 importance; x 0.08 recency = 0.45 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "5eb3408b0685ec41",
+   "source_id": "bis-press",
+   "source_name": "BIS and Basel Committee press releases",
+   "org": "BIS",
+   "group": "international",
+   "title": "Appointments to BIS global payments standard-setting body and Consultative Council for the Americas",
+   "url": "https://www.bis.org/press/index.htm",
+   "summary": "",
+   "published": "2026-11-10T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 4.5,
+     "hits": [
+      "appoint* (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.5,
+   "rank_score": 0.398,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 17.5,
+    "recency": 0.088,
+    "formula": "1 x 1 x 4.5 = 4.50 importance; x 0.09 recency = 0.40 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "cefb7ca2983d2911",
+   "source_id": "sec-8k-watchlist",
+   "source_name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "title": "MICROSOFT CORP (MSFT) 8-K: Results of operations",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/",
+   "summary": "Filed 2026-10-28. Items: 2.02, 9.01.",
+   "published": "2026-10-28T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "8k:2.02",
+   "meta": {
+    "company": "MICROSOFT CORP",
+    "ticker": "MSFT",
+    "items_8k": [
+     "2.02",
+     "9.01"
+    ]
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 9.0,
+     "hits": [
+      "8-k (title, +3)",
+      "results of operations (title, +6)"
+     ]
+    }
+   ],
+   "importance": 14.04,
+   "rank_score": 0.205,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "8k:2.02",
+    "doc_type_boost": 1.3,
+    "theme_strength": 9.0,
+    "age_days": 30.5,
+    "recency": 0.015,
+    "formula": "1.2 x 1.3 x 9.0 = 14.04 importance; x 0.01 recency = 0.20 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d552f329110c28de",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270052: Hanwha Defense & Energy Corp.; Hanwha Systems Co., Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices",
+   "summary": "",
+   "published": "2026-10-28T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "score": 4.5,
+     "hits": [
+      "defense (title, +4.5)"
+     ]
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 4.5,
+     "hits": [
+      "energy (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 9.9,
+   "rank_score": 0.155,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 9.0,
+    "age_days": 30.0,
+    "recency": 0.016,
+    "formula": "1.1 x 1 x 9.0 = 9.90 importance; x 0.02 recency = 0.15 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "aa6c2e380485fbf6",
+   "source_id": "sec-8k-watchlist",
+   "source_name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "title": "MICROSOFT CORP (MSFT) 8-K: Other events",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/",
+   "summary": "Filed 2026-11-04. Items: 8.01, 9.01.",
+   "published": "2026-11-04T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "8k:8.01",
+   "meta": {
+    "company": "MICROSOFT CORP",
+    "ticker": "MSFT",
+    "items_8k": [
+     "8.01",
+     "9.01"
+    ]
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 3.0,
+     "hits": [
+      "8-k (title, +3)"
+     ]
+    }
+   ],
+   "importance": 3.6,
+   "rank_score": 0.139,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "8k:8.01",
+    "doc_type_boost": 1.0,
+    "theme_strength": 3.0,
+    "age_days": 23.5,
+    "recency": 0.038,
+    "formula": "1.2 x 1 x 3.0 = 3.60 importance; x 0.04 recency = 0.14 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a6e97c08150f2317",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "House Hearing, 119th Congress - DEPARTMENTS OF LABOR, HEALTH AND HUMAN SERVICES, EDUCATION, AND RELATED AGENCIES APPROPRIATIONS FOR 2027",
+   "url": "https://www.govinfo.gov/app/details/CHRG-119hhrg64333",
+   "summary": "",
+   "published": "2026-10-26T14:36:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "hearing_transcript",
+   "meta": {
+    "govinfo": "CHRG-119hhrg64333",
+    "congress": 119,
+    "archival": false
+   },
+   "themes": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "score": 7.5,
+     "hits": [
+      "appropriation* (title, +7.5)"
+     ]
+    }
+   ],
+   "importance": 6.75,
+   "rank_score": 0.081,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript",
+    "doc_type_boost": 0.9,
+    "theme_strength": 7.5,
+    "age_days": 31.9,
+    "recency": 0.012,
+    "formula": "1 x 0.9 x 7.5 = 6.75 importance; x 0.01 recency = 0.08 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "b96ca43d5778ab06",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270043: PT Danantara Investment Management; HighPeak Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices",
+   "summary": "",
+   "published": "2026-10-28T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 4.5,
+     "hits": [
+      "energy (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.95,
+   "rank_score": 0.077,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 30.0,
+    "recency": 0.016,
+    "formula": "1.1 x 1 x 4.5 = 4.95 importance; x 0.02 recency = 0.08 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ac99eaa47678ff0e",
+   "source_id": "sec-8k-watchlist",
+   "source_name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "title": "MICROSOFT CORP (MSFT) 8-K: Other events",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/",
+   "summary": "Filed 2026-10-28. Items: 8.01, 9.01.",
+   "published": "2026-10-28T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "8k:8.01",
+   "meta": {
+    "company": "MICROSOFT CORP",
+    "ticker": "MSFT",
+    "items_8k": [
+     "8.01",
+     "9.01"
+    ]
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 3.0,
+     "hits": [
+      "8-k (title, +3)"
+     ]
+    }
+   ],
+   "importance": 3.6,
+   "rank_score": 0.052,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "8k:8.01",
+    "doc_type_boost": 1.0,
+    "theme_strength": 3.0,
+    "age_days": 30.5,
+    "recency": 0.015,
+    "formula": "1.2 x 1 x 3.0 = 3.60 importance; x 0.01 recency = 0.05 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "6da25f10fa749244",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "Senate Hearing, 90th Congress - National flood insurance act of 1967: Hearings before the Subcommittee on Securities of the Committee on Banking and Currency",
+   "url": "https://www.govinfo.gov/app/details/CHRG-90shrg81080",
+   "summary": "",
+   "published": "2026-10-26T12:21:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "hearing_transcript_archival",
+   "meta": {
+    "govinfo": "CHRG-90shrg81080",
+    "congress": 90,
+    "archival": true
+   },
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 3.0,
+     "hits": [
+      "bank* (title, +3)"
+     ]
+    }
+   ],
+   "importance": 0.6,
+   "rank_score": 0.007,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript_archival",
+    "doc_type_boost": 0.2,
+    "theme_strength": 3.0,
+    "age_days": 32.0,
+    "recency": 0.012,
+    "formula": "1 x 0.2 x 3.0 = 0.60 importance; x 0.01 recency = 0.01 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d2e3d6e2ebd7ac51",
+   "source_id": "house-committees",
+   "source_name": "House committee hearings and markups",
+   "org": "US House",
+   "group": "legislative",
+   "title": "House Ways and Means: The One, Big, Beautiful Bill Delivering for Small Business, Manufacturing, and Working Families",
+   "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119575",
+   "summary": "",
+   "published": "2026-10-06T14:30:27+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "house_hearing",
+   "meta": {
+    "enclosure": "http://docs.house.gov/Meetings/WM/WM00/20261006/119575/HHRG-119-WM00-20261006.xml",
+    "event_date": "2026-10-06",
+    "meeting_xml": "http://docs.house.gov/Meetings/WM/WM00/20261006/119575/HHRG-119-WM00-20261006.xml",
+    "chamber": "house",
+    "committee": "Ways and Means",
+    "committee_code": "WM00",
+    "pub_lag_days": 0
+   },
+   "themes": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 4.5,
+     "hits": [
+      "manufacturing (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.46,
+   "rank_score": 0.003,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "house_hearing",
+    "doc_type_boost": 0.9,
+    "theme_strength": 4.5,
+    "age_days": 51.9,
+    "recency": 0.001,
+    "formula": "1.1 x 0.9 x 4.5 = 4.46 importance; x 0.00 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "c9196372fb607a2f",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270025: BRC Group Holdings, Inc.; Sangoma Technologies Corporation",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices",
+   "summary": "",
+   "published": "2026-10-28T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 30.0,
+    "recency": 0.016,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.02 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "0378e6182edb8b83",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270047: Teradyne, Inc.; FormFactor, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices",
+   "summary": "",
+   "published": "2026-10-28T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 30.0,
+    "recency": 0.016,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.02 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d6408fa6acdaf25c",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270076: Celsius Holdco, LP; Alcanza Clinical Research Holdings, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices",
+   "summary": "",
+   "published": "2026-10-28T12:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 30.0,
+    "recency": 0.016,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.02 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "74e5476f3a77560b",
+   "source_id": "fedreg-presidential",
+   "source_name": "Federal Register presidential documents",
+   "org": "Federal Register",
+   "group": "us_federal",
+   "title": "Advancing Women's Health To Improve Outcomes in All Phases of Life",
+   "url": "https://www.federalregister.gov/presidential-documents",
+   "summary": "",
+   "published": "2026-10-22T00:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "agencies": [],
+    "fr_type": "Presidential Document",
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 36.5,
+    "recency": 0.006,
+    "formula": "1.3 x 1 x 0.0 = 0.00 importance; x 0.01 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "b4eb06c00996e04a",
+   "source_id": "whitehouse-briefings",
+   "source_name": "White House briefings and statements",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/",
+   "summary": "",
+   "published": "2026-11-23T23:39:52+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "bills": [
+     "119-hr-1550",
+     "119-hr-4930",
+     "119-hr-8552"
+    ],
+    "stage": 5,
+    "signed": true,
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 3.5,
+    "recency": 0.614,
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.61 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ad3c1cb40eab56a5",
+   "source_id": "ecb-press",
+   "source_name": "European Central Bank press",
+   "org": "ECB",
+   "group": "international",
+   "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+   "url": "https://www.ecb.europa.eu/press/html/index.en.html",
+   "summary": "",
+   "published": "2026-11-25T17:30:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.8,
+    "recency": 0.782,
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.78 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "76af0ccbb0d6b063",
+   "source_id": "whitehouse-actions",
+   "source_name": "White House presidential actions",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+   "url": "https://www.whitehouse.gov/presidential-actions/",
+   "summary": "",
+   "published": "2026-11-23T23:36:12+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.4,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 3.5,
+    "recency": 0.614,
+    "formula": "1.4 x 1 x 0.0 = 0.00 importance; x 0.61 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "88b550dba62e928d",
+   "source_id": "whitehouse-briefings",
+   "source_name": "White House briefings and statements",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "First Lady Melania Trump Hails America’s Armed Forces",
+   "url": "https://www.whitehouse.gov/briefings-statements/",
+   "summary": "",
+   "published": "2026-11-23T19:20:12+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 3.7,
+    "recency": 0.599,
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.60 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "046140bac2a98750",
+   "source_id": "whitehouse-briefings",
+   "source_name": "White House briefings and statements",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
+   "url": "https://www.whitehouse.gov/briefings-statements/",
+   "summary": "",
+   "published": "2026-11-25T12:01:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 2.0,
+    "recency": 0.758,
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.76 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "4f7f0dfb0df46a3a",
+   "source_id": "govinfo-bills",
+   "source_name": "Bill text versions (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "H.R. 11056 (IH) - Protect Our Workers from Exploitation and Retaliation Act",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11056ih",
+   "summary": "",
+   "published": "2026-11-24T06:21:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "bill:introduced",
+   "meta": {
+    "govinfo": "BILLS-119hr11056ih",
+    "bill_version": "ih",
+    "version_label": "Introduced in House",
+    "stage": 1,
+    "bills": [
+     "119-hr-11056"
+    ]
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "bill:introduced",
+    "doc_type_boost": 0.6,
+    "theme_strength": 0,
+    "age_days": 3.2,
+    "recency": 0.639,
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.64 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "bbdf2058e26d7773",
+   "source_id": "govinfo-bills",
+   "source_name": "Bill text versions (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "H.R. 11060 (IH) - Pardon Accountability and Victim Protection Act",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11060ih",
+   "summary": "",
+   "published": "2026-11-24T06:21:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "bill:introduced",
+   "meta": {
+    "govinfo": "BILLS-119hr11060ih",
+    "bill_version": "ih",
+    "version_label": "Introduced in House",
+    "stage": 1,
+    "bills": [
+     "119-hr-11060"
+    ]
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "bill:introduced",
+    "doc_type_boost": 0.6,
+    "theme_strength": 0,
+    "age_days": 3.2,
+    "recency": 0.639,
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.64 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "4c56c1e05d750702",
+   "source_id": "govinfo-bills",
+   "source_name": "Bill text versions (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "H.R. 11083 (IH) - Pathways to Academic Triumph for Homefront Students Act",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11083ih",
+   "summary": "",
+   "published": "2026-11-24T06:21:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "bill:introduced",
+   "meta": {
+    "govinfo": "BILLS-119hr11083ih",
+    "bill_version": "ih",
+    "version_label": "Introduced in House",
+    "stage": 1,
+    "bills": [
+     "119-hr-11083"
+    ]
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "bill:introduced",
+    "doc_type_boost": 0.6,
+    "theme_strength": 0,
+    "age_days": 3.2,
+    "recency": 0.639,
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.64 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "452a1500307bd10b",
+   "source_id": "govinfo-bills",
+   "source_name": "Bill text versions (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "H.R. 11133 (IH) - Toxic Exposure and Women Veterans' Health Outcomes Act",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11133ih",
+   "summary": "",
+   "published": "2026-11-24T06:21:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "bill:introduced",
+   "meta": {
+    "govinfo": "BILLS-119hr11133ih",
+    "bill_version": "ih",
+    "version_label": "Introduced in House",
+    "stage": 1,
+    "bills": [
+     "119-hr-11133"
+    ]
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "bill:introduced",
+    "doc_type_boost": 0.6,
+    "theme_strength": 0,
+    "age_days": 3.2,
+    "recency": 0.639,
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.64 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "dec5160f6a32a2c5",
+   "source_id": "cbo-pubs",
+   "source_name": "Congressional Budget Office publications",
+   "org": "CBO",
+   "group": "us_federal",
+   "title": "H.R. 7495, a bill to authorize the establishment of memorials to the Wisconsin infantry officers and…",
+   "url": "https://www.cbo.gov/",
+   "summary": "",
+   "published": "2026-11-24T19:37:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "bills": [
+     "119-hr-7495"
+    ],
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 2.7,
+    "recency": 0.689,
+    "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.69 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "e597a11e4e3c5074",
+   "source_id": "house-committees",
+   "source_name": "House committee hearings and markups",
+   "org": "US House",
+   "group": "legislative",
+   "title": "House Ways and Means: Full Committee Hearing on Strategic Partnerships to Secure Critical Resources and Supply Chains",
+   "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119530",
+   "summary": "",
+   "published": "2026-09-03T17:01:38+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "house_hearing",
+   "meta": {
+    "enclosure": "http://docs.house.gov/Meetings/WM/WM00/20260902/119530/HHRG-119-WM00-20260902.xml",
+    "event_date": "2026-09-02",
+    "meeting_xml": "http://docs.house.gov/Meetings/WM/WM00/20260902/119530/HHRG-119-WM00-20260902.xml",
+    "chamber": "house",
+    "committee": "Ways and Means",
+    "committee_code": "WM00",
+    "pub_lag_days": 1
+   },
+   "themes": [
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "score": 6.0,
+     "hits": [
+      "supply chain* (title, +6)"
+     ]
+    }
+   ],
+   "importance": 5.94,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "house_hearing",
+    "doc_type_boost": 0.9,
+    "theme_strength": 6.0,
+    "age_days": 84.8,
+    "recency": 0.0,
+    "formula": "1.1 x 0.9 x 6.0 = 5.94 importance; x 0.00 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "b008942de7c75ff3",
+   "source_id": "house-committees",
+   "source_name": "House committee hearings and markups",
+   "org": "US House",
+   "group": "legislative",
+   "title": "House Ways and Means: H.R. 10357, H.R. 10334, H.R. 6130, H.R. 5439, H.R. 4093, H.R. 10346, and H.R. 10356",
+   "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119574",
+   "summary": "",
+   "published": "2026-09-23T20:18:01+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "house_markup",
+   "meta": {
+    "enclosure": "http://docs.house.gov/Meetings/WM/WM00/20260916/119574/HMKP-119-WM00-20260916.xml",
+    "event_date": "2026-09-16",
+    "meeting_xml": "http://docs.house.gov/Meetings/WM/WM00/20260916/119574/HMKP-119-WM00-20260916.xml",
+    "chamber": "house",
+    "committee": "Ways and Means",
+    "committee_code": "WM00",
+    "bills": [
+     "119-hr-10357",
+     "119-hr-10334",
+     "119-hr-6130",
+     "119-hr-5439",
+     "119-hr-4093",
+     "119-hr-10346",
+     "119-hr-10356"
+    ],
+    "pub_lag_days": 7
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "house_markup",
+    "doc_type_boost": 1.2,
+    "theme_strength": 0,
+    "age_days": 64.7,
+    "recency": 0.0,
+    "formula": "1.1 x 1.2 x 0.0 = 0.00 importance; x 0.00 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [
+    {
+     "code": "no_press",
+     "text": "No White House or agency press item mentions H.R. 10357, H.R. 10334, H.R. 6130 within 7 days"
+    }
+   ],
+   "quiet": true
+  },
+  {
+   "id": "336183878fb10567",
+   "source_id": "cbo-pubs",
+   "source_name": "Congressional Budget Office publications",
+   "org": "CBO",
+   "group": "us_federal",
+   "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of November 30, 2026",
+   "url": "https://www.cbo.gov/",
+   "summary": "",
+   "published": "2026-11-25T13:43:23+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.9,
+    "recency": 0.765,
+    "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.77 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "bb87ae1116a6b31c",
+   "source_id": "ecb-press",
+   "source_name": "European Central Bank press",
+   "org": "ECB",
+   "group": "international",
+   "title": "Meeting of 28-29 October 2026",
+   "url": "https://www.ecb.europa.eu/press/html/index.en.html",
+   "summary": "",
+   "published": "2026-11-26T12:30:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.0,
+    "recency": 0.873,
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.87 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "3cdceb236c9fede1",
+   "source_id": "whitehouse-actions",
+   "source_name": "White House presidential actions",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "NATIONAL ADOPTION MONTH, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/",
+   "summary": "",
+   "published": "2026-11-21T02:31:38+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.4,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 6.4,
+    "recency": 0.412,
+    "formula": "1.4 x 1 x 0.0 = 0.00 importance; x 0.41 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ee2ebb48a79952b8",
+   "source_id": "doe-science",
+   "source_name": "DOE Office of Science news",
+   "org": "DOE Office of Science",
+   "group": "energy",
+   "title": "Research News Update: November 9, 2026",
+   "url": "https://www.energy.gov/science/listings/office-science-news",
+   "summary": "",
+   "published": "2026-11-09T15:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 17.9,
+    "recency": 0.084,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.08 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "9d359466f13faefc",
+   "source_id": "cbo-pubs",
+   "source_name": "Congressional Budget Office publications",
+   "org": "CBO",
+   "group": "us_federal",
+   "title": "S. 2887, Route 66 National Historic Trail Designation Act",
+   "url": "https://www.cbo.gov/",
+   "summary": "",
+   "published": "2026-11-24T19:36:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "sanctions_action",
+   "meta": {
+    "bills": [
+     "119-s-2887"
+    ],
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "sanctions_action",
+    "doc_type_boost": 1.3,
+    "theme_strength": 0,
+    "age_days": 2.7,
+    "recency": 0.689,
+    "formula": "1 x 1.3 x 0.0 = 0.00 importance; x 0.69 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "c8a8e6c3fed85067",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "S. Hrg. 119-354 - FUELING INNOVATION: THE ROLE OF SMALL BUSINESSES IN AMERICA'S BIOECONOMY",
+   "url": "https://www.govinfo.gov/app/details/CHRG-119shrg63367",
+   "summary": "",
+   "published": "2026-10-26T13:50:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "hearing_transcript",
+   "meta": {
+    "govinfo": "CHRG-119shrg63367",
+    "congress": 119,
+    "archival": false
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript",
+    "doc_type_boost": 0.9,
+    "theme_strength": 0,
+    "age_days": 31.9,
+    "recency": 0.012,
+    "formula": "1 x 0.9 x 0.0 = 0.00 importance; x 0.01 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "45427b08fe67183b",
+   "source_id": "doe-science",
+   "source_name": "DOE Office of Science news",
+   "org": "DOE Office of Science",
+   "group": "energy",
+   "title": "SCAC Presents Initial Facilities Report",
+   "url": "https://www.energy.gov/science/listings/office-science-news",
+   "summary": "",
+   "published": "2026-11-12T15:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 14.9,
+    "recency": 0.127,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.13 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "b034277d8003d60b",
+   "source_id": "sec-press",
+   "source_name": "SEC press releases",
+   "org": "SEC",
+   "group": "us_federal",
+   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+   "url": "https://www.sec.gov/newsroom/press-releases",
+   "summary": "",
+   "published": "2026-11-25T14:10:24+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.9,
+    "recency": 0.767,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.77 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "6786d6a10532d599",
+   "source_id": "senate-committees",
+   "source_name": "Senate committee hearings and meetings",
+   "org": "US Senate",
+   "group": "legislative",
+   "title": "Senate Commerce, Science, and Transportation: A hearing on the nominations of Peter A. Feldman, Christopher Mufarrige, and Loren Smith, Jr.",
+   "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+   "summary": "Open Hearing. Tuesday 01-DEC-2026 10:00 AM,",
+   "published": "2026-12-01T10:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "senate_hearing",
+   "meta": {
+    "event_date": "2026-12-01T10:00:00+00:00",
+    "committee": "Commerce, Science, and Transportation",
+    "bills": [],
+    "chamber": "senate",
+    "meeting_type": "Open Hearing",
+    "source_updated": "",
+    "pub_lag_days": 0
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "senate_hearing",
+    "doc_type_boost": 0.9,
+    "theme_strength": 0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.1 x 0.9 x 0.0 = 0.00 importance; x 1.00 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "76f12ea8868cafb6",
+   "source_id": "senate-committees",
+   "source_name": "Senate committee hearings and meetings",
+   "org": "US Senate",
+   "group": "legislative",
+   "title": "Senate Foreign Relations: Business meeting to consider pending nominations.",
+   "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+   "summary": "Open Business Meeting. Tuesday 01-DEC-2026 9:00 AM,",
+   "published": "2026-12-01T09:00:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "senate_markup",
+   "meta": {
+    "event_date": "2026-12-01T09:00:00+00:00",
+    "committee": "Foreign Relations",
+    "bills": [],
+    "chamber": "senate",
+    "meeting_type": "Open Business Meeting",
+    "source_updated": "",
+    "pub_lag_days": 0
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "senate_markup",
+    "doc_type_boost": 1.2,
+    "theme_strength": 0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.1 x 1.2 x 0.0 = 0.00 importance; x 1.00 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "c6007041a0b7d855",
+   "source_id": "boe-news",
+   "source_name": "Bank of England news",
+   "org": "Bank of England",
+   "group": "international",
+   "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
+   "url": "https://www.bankofengland.co.uk/news",
+   "summary": "",
+   "published": "2026-11-26T12:33:57+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.0,
+    "recency": 0.873,
+    "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.87 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "cd26779add5371f2",
+   "source_id": "whitehouse-actions",
+   "source_name": "White House presidential actions",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "Thanksgiving Day, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/",
+   "summary": "",
+   "published": "2026-11-25T14:30:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.4,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.9,
+    "recency": 0.769,
+    "formula": "1.4 x 1 x 0.0 = 0.00 importance; x 0.77 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "457032b425eb8f48",
+   "source_id": "whitehouse-news",
+   "source_name": "White House news (everything else)",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "Thanksgiving Day, 2026",
+   "url": "https://www.whitehouse.gov/news/",
+   "summary": "",
+   "published": "2026-11-25T14:30:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.9,
+    "recency": 0.769,
+    "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.77 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "4599fd7338b0dd69",
+   "source_id": "whitehouse-news",
+   "source_name": "White House news (everything else)",
+   "org": "White House",
+   "group": "us_federal",
+   "title": "Trump Administration Leads Whole-of-Government Effort to Safely Neutralize Obama-Era Explosives Threat in Iowa",
+   "url": "https://www.whitehouse.gov/news/",
+   "summary": "",
+   "published": "2026-11-25T23:10:56+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "release",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 1.5,
+    "recency": 0.808,
+    "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.81 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "3b78e36a60f86f7f",
+   "source_id": "fed-speeches",
+   "source_name": "Federal Reserve speeches",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Waller, Opening Remarks",
+   "url": "https://www.federalreserve.gov/newsevents/speeches.htm",
+   "summary": "",
+   "published": "2026-11-20T13:25:00+00:00",
+   "first_seen": "2026-11-27T12:00:00+00:00",
+   "doc_type": "speech",
+   "meta": {
+    "demo_link": true
+   },
+   "themes": [],
+   "importance": 0.0,
+   "rank_score": 0.0,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "speech",
+    "doc_type_boost": 1.0,
+    "theme_strength": 0,
+    "age_days": 6.9,
+    "recency": 0.382,
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.38 recency = 0.00 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  }
+ ],
+ "demo": true
+}

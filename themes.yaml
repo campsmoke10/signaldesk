@@ -1,0 +1,392 @@
+# ─────────────────────────────────────────────────────────────
+# SignalDesk inference rules, version 1 (transparent and hand-tunable)
+#
+# Each theme is a bucket of phrases. A phrase match in the title counts
+# 3x more than a match in the summary, because titles state the point.
+# Edit weights, add phrases, add themes; every past item is re-scored on
+# the next run, so a change shows up across the whole history at once.
+#
+# Phrases are matched as whole words, case-insensitive.
+# A * at the end of a word means "starts with" (tariff* matches tariffs, tariffed).
+# Keep stems long enough to be unambiguous: import* would match "important".
+# ─────────────────────────────────────────────────────────────
+
+version: 1
+
+scoring:
+  title_multiplier: 3.0
+  summary_multiplier: 1.0
+  min_theme_score: 1.0          # below this, the theme tag is not applied
+  recency_half_life_days: 5     # an item's weight halves every 5 days
+  window_days: 7                # "current" window for signals
+  baseline_days: 28             # comparison window before the current one
+  momentum_alert: 1.5           # flag when current pace >= 1.5x the baseline pace
+  breadth_alert: 3              # ...and at least 3 different sources are talking about it
+
+# Bonus multipliers for document types that historically carry more weight.
+doc_type_boost:
+  fomc_statement: 1.6
+  executive_order: 1.5
+  sanctions_action: 1.3
+  funding_opportunity: 1.3   # new money on offer: a leading indicator of where research goes next
+  funding_award: 1.3         # money awarded: where it actually went
+  research_output: 0.7       # individual DOE-funded papers and reports (high volume)
+  public_law: 1.6            # signed into law
+  "bill:enrolled": 1.5       # passed both chambers, headed to the President
+  "bill:passed_chamber": 1.3
+  "bill:committee": 1.1      # reported or placed on calendar
+  "bill:introduced": 0.6     # thousands per Congress; most never move
+  "bill:update": 0.9
+  house_markup: 1.2          # committee votes on bill text
+  senate_markup: 1.2
+  house_hearing: 0.9
+  senate_hearing: 0.9
+  committee_report: 1.2
+  floor_record: 0.8
+  hearing_transcript: 0.9
+  hearing_transcript_archival: 0.2   # decades-old hearings being digitized
+  "8k:2.02": 1.3     # results of operations (earnings)
+  "8k:1.01": 1.3     # material definitive agreement
+  "8k:2.01": 1.4     # completed acquisition or disposition
+  "8k:2.05": 1.5     # exit or restructuring costs (layoffs, plant closures)
+  "8k:2.06": 1.4     # material impairments
+  "8k:1.05": 1.5     # material cybersecurity incident
+  "8k:5.02": 1.2     # executive or director departures and appointments
+  "8k:7.01": 1.0     # Regulation FD disclosure
+  "8k:8.01": 1.0     # other events
+
+# Direction words. Shown beside each item so you can see the lean of the
+# language; they do not change the score.
+direction:
+  tightening: [raise, raises, raised, raising, increas*, tighten*, restrict*, hike*, impose*, ban, bans, banned, sanction*, penalt*, higher]
+  easing: [cut, cuts, cutting, lower, lowers, lowered, lowering, ease, eases, eased, easing, reduc*, relief, lift*, suspend*, waive*, exempt*, pause*]
+
+themes:
+  monetary_policy:
+    label: Monetary policy and rates
+    phrases:
+      fomc: 3
+      federal open market committee: 3
+      monetary policy: 3
+      interest rate*: 2
+      policy rate: 3
+      federal funds: 3
+      rate decision: 3
+      discount rate: 2
+      balance sheet: 1.5
+      quantitative: 2
+      bank rate: 2
+      deposit facility: 2
+      basis points: 1.5
+      governing council: 1.5
+
+  inflation_prices:
+    label: Inflation and prices
+    phrases:
+      inflation: 3
+      consumer price*: 3
+      cpi: 3
+      pce: 2.5
+      producer price*: 2.5
+      price stability: 2.5
+      prices: 1
+      cost of living: 2
+
+  labor_market:
+    label: Labor market
+    phrases:
+      employment: 2
+      unemployment: 3
+      payroll*: 2.5
+      jobs report: 3
+      labor market: 3
+      labour market: 3
+      wages: 2
+      layoff*: 2.5
+      workforce reduction: 2.5
+      jobless claims: 3
+
+  fiscal_budget:
+    label: Fiscal policy, budget and debt
+    phrases:
+      budget: 2
+      deficit: 3
+      debt limit: 3
+      debt ceiling: 3
+      appropriation*: 2.5
+      continuing resolution: 3
+      treasury securities: 2
+      borrowing: 1.5
+      tax: 1.5
+      cost estimate: 2
+      spending: 1.5
+      shutdown: 3
+
+  trade_tariffs:
+    label: Trade and tariffs
+    phrases:
+      tariff*: 3
+      trade agreement: 3
+      trade deal: 3
+      export control*: 3
+      imports: 1.5
+      importer*: 1.5
+      exports: 1.5
+      exporter*: 1.5
+      section 232: 3
+      section 301: 3
+      customs: 2
+      trade deficit: 2.5
+      supply chain*: 2
+
+  sanctions_geopolitics:
+    label: Sanctions, security and geopolitics
+    phrases:
+      sanction*: 3
+      ofac: 3
+      designates: 1.5
+      designated: 1.5
+      national security: 2.5
+      iran*: 2
+      russia*: 2
+      china: 1.5
+      chinese: 1.5
+      ukrain*: 2
+      shadow banking: 2.5
+      critical infrastructure: 2
+      defense: 1.5
+
+  banking_financial_stability:
+    label: Banking, capital rules and financial stability
+    phrases:
+      financial stability: 3
+      financial policy committee: 3
+      basel: 3
+      capital requirement*: 3
+      stress test*: 3
+      systemically important: 3
+      supervision: 2
+      bank*: 1
+      liquidity: 2
+      resolution plan*: 2.5
+      enforcement action: 2
+      consolidated audit trail: 2
+      payment* system*: 2
+
+  energy_commodities:
+    label: Energy and commodities
+    phrases:
+      oil: 2
+      crude: 2.5
+      natural gas: 2.5
+      lng: 2.5
+      energy: 1.5
+      opec: 3
+      petroleum: 2
+      electricity: 1.5
+      grid: 1.5
+      critical mineral*: 3
+      rare earth*: 3
+
+  tech_ai_semis:
+    label: Technology, AI and semiconductors
+    phrases:
+      artificial intelligence: 3
+      ai: 2
+      semiconductor*: 3
+      chip*: 2
+      data center*: 2.5
+      cybersecurity: 2
+      quantum: 2
+      cloud: 1
+
+  digital_money:
+    label: Digital money, payments and crypto
+    phrases:
+      stablecoin*: 3
+      crypto*: 3
+      digital asset*: 3
+      digital euro: 3
+      cbdc: 3
+      digital money: 3
+      tokeniz*: 2.5
+      card payment*: 2
+      instant payment*: 2
+
+  housing_credit:
+    label: Housing and consumer credit
+    phrases:
+      housing: 3
+      mortgage*: 3
+      home price*: 2.5
+      appraisal: 2
+      consumer credit: 2.5
+      truth in lending: 2
+      credit card*: 1.5
+
+  energy_technology:
+    label: Energy technology, machinery and processes
+    phrases:
+      nuclear: 2.5
+      reactor*: 3
+      small modular: 3
+      smr*: 3
+      fusion: 3
+      fission: 2.5
+      uranium: 2.5
+      isotope*: 2
+      geothermal: 3
+      hydrogen: 3
+      electrolyz*: 3
+      fuel cell*: 3
+      battery: 3
+      batteries: 3
+      energy storage: 3
+      long-duration: 2.5
+      grid: 2
+      transmission: 2.5
+      transformer*: 2
+      turbine*: 2.5
+      carbon capture: 3
+      direct air capture: 3
+      carbon storage: 2.5
+      solar: 2.5
+      photovoltaic*: 2.5
+      wind: 2
+      offshore wind: 3
+      hydropower: 2.5
+      pipeline*: 2
+      refiner*: 2
+      manufacturing: 1.5
+      supercomputer*: 2
+      exascale: 2.5
+      generation: 1
+      power plant*: 2.5
+      data center*: 2
+
+  research_funding:
+    label: Research grants and funding opportunities
+    phrases:
+      funding opportunity: 3
+      funding opportunities: 3
+      notice of intent: 3
+      request for information: 2.5
+      research grant*: 3
+      grant program*: 3
+      grant funding: 3
+      grants for: 2.5
+      new grants: 2.5
+      awards for: 2.5
+      award*: 1.5
+      selects: 2
+      selections: 2.5
+      cooperative agreement*: 2.5
+      sbir: 3
+      sttr: 3
+      prize: 2
+      competition: 1.5
+      early career: 2
+      research and development: 2
+      r&d: 2
+
+  climate_environment:
+    label: Climate and environment
+    phrases:
+      climate: 3
+      emissions: 2.5
+      greenhouse: 2.5
+      net zero: 3
+      net-zero: 3
+      paris agreement: 3
+      cop3*: 3
+      adaptation: 2
+      biodiversity: 2.5
+      pollution: 2
+      ocean*: 1.5
+      drought: 2
+      wildfire*: 2
+
+  global_development:
+    label: Global development and the UN agenda
+    phrases:
+      sustainable development: 3
+      sdg*: 3
+      general assembly: 2.5
+      security council: 2.5
+      resolution*: 1.5
+      humanitarian: 2.5
+      migration: 2.5
+      refugee*: 2.5
+      poverty: 2.5
+      food security: 3
+      debt relief: 3
+      financing for development: 3
+      developing countries: 2.5
+      least developed: 2.5
+      landlocked: 2
+      secretary-general: 1.5
+      peacekeep*: 2.5
+
+  macro_outlook:
+    label: Growth and economic outlook
+    phrases:
+      economy: 2
+      economic outlook: 3
+      economic activity: 2
+      gdp: 3
+      gross domestic product: 3
+      recession: 3
+      growth: 1.5
+      economic indicators: 2
+      productivity: 2
+
+  competition_consumer:
+    label: Competition and consumer protection
+    phrases:
+      antitrust: 3
+      monopol*: 3
+      anticompetitive: 3
+      merger*: 2
+      early termination: 2
+      deceptive: 2.5
+      unfair: 1.5
+      consumer protection: 2.5
+      price transparency: 2.5
+      junk fees: 3
+      subscription*: 1.5
+      privacy: 2
+      data broker*: 2.5
+      made in usa: 2
+      ftc: 1.5
+
+  enforcement_legal:
+    label: Enforcement and legal actions
+    phrases:
+      fraud: 3
+      charges: 2
+      charged: 2
+      settlement: 2
+      indict*: 3
+      lawsuit: 2.5
+      enforcement action: 3
+      penalt*: 2
+      investigation: 2
+
+  corporate_actions:
+    label: Corporate actions (deals, earnings, leadership)
+    phrases:
+      8-k: 1          # every 8-K gets a base tag; its item code adds the doc_type boost
+      acquisition: 2.5
+      merger: 3
+      definitive agreement: 2.5
+      earnings: 2
+      results of operations: 2
+      guidance: 1.5
+      buyback: 2.5
+      repurchase: 2
+      dividend: 2
+      chief executive: 2
+      resign*: 2
+      appoint*: 1.5
+      restructuring: 2.5
+      impairment: 2.5

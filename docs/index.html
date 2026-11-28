@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SignalDesk</title>
+<meta name="theme-color" content="#0f1419">
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --panel2:#f0f2f5; --ink:#14181f; --ink2:#4a5361; --ink3:#7a8494;
+  --line:#e1e5eb; --accent:#1f5fbf; --accent-soft:#e6eefb;
+  --ok:#1a7f4b; --healed:#1f5fbf; --warn:#a86500; --bad:#c0392b; --muted:#7a8494;
+  --us:#1f5fbf; --corp:#7b4bb7; --intl:#0f8a8a; --leg:#b0412e; --quiet:#6b4fd8; --nrg:#c77700;
+  --radius:12px; --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.08);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+[data-theme="dark"]{
+  --bg:#0f1419; --panel:#161c24; --panel2:#1d2430; --ink:#e8ecf1; --ink2:#a9b3c1; --ink3:#7d8898;
+  --line:#2a3340; --accent:#6ea2ff; --accent-soft:#1c2a42;
+  --ok:#3ccf86; --healed:#6ea2ff; --warn:#f0b04a; --bad:#ff6b5e;
+  --us:#6ea2ff; --corp:#b48cf0; --intl:#3fc7c7; --leg:#ff8a6b; --quiet:#a993ff; --nrg:#ffb547; --shadow:none;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.45;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:12px;height:56px}
+.brand{font-weight:700;letter-spacing:-.01em;font-size:17px;display:flex;align-items:center;gap:8px}
+.brand .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.meta{color:var(--ink3);font-size:13px;margin-left:auto;display:flex;gap:10px;align-items:center;white-space:nowrap}
+.iconbtn{border:1px solid var(--line);background:var(--panel);border-radius:8px;height:32px;min-width:32px;padding:0 8px;cursor:pointer}
+nav.tabs{display:flex;gap:4px}
+nav.tabs button{border:0;background:none;padding:8px 12px;border-radius:8px;cursor:pointer;color:var(--ink2);font-weight:500}
+nav.tabs button[aria-selected="true"]{background:var(--accent-soft);color:var(--accent)}
+@media (max-width:760px){
+  nav.tabs.top{display:none}
+  nav.tabs.bottom{position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);
+    justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  nav.tabs.bottom button{flex:1;font-size:12px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:2px}
+  body{padding-bottom:76px}
+  .meta .upd{display:none}
+}
+@media (min-width:761px){ nav.tabs.bottom{display:none} }
+nav.tabs .ico{font-size:16px;line-height:1}
+#moreMenu{position:fixed;right:8px;bottom:calc(64px + env(safe-area-inset-bottom));background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px;display:flex;flex-direction:column;min-width:180px;z-index:40}
+#moreMenu button{flex-direction:row!important;justify-content:flex-start;gap:10px!important;font-size:15px!important;padding:12px 12px!important;border-radius:8px;text-align:left}
+#moreMenu .mi{width:20px;text-align:center}
+.hbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,2fr) auto;gap:8px;align-items:center;padding:5px 0;font-size:13.5px}
+.hbar .tr{height:10px;background:var(--panel2);border-radius:5px;overflow:hidden}.hbar .tr i{display:block;height:100%;background:var(--accent);border-radius:5px}
+.hbar .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:600px){.hbar{grid-template-columns:minmax(0,1fr) auto;row-gap:3px}.hbar .tr{grid-column:1/-1;order:3}}
+.coin{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.coin:last-child{border-bottom:0}
+.coin .sym{font-family:var(--mono);font-weight:700;font-size:12.5px;background:var(--panel2);border-radius:6px;padding:4px 6px;min-width:52px;text-align:center}
+@media (min-width:761px){ nav.tabs .ico{display:none} }
+
+/* generic */
+main{padding:18px 0 40px}
+.banner{border:1px solid var(--line);background:var(--panel2);border-radius:var(--radius);padding:10px 14px;margin-bottom:14px;color:var(--ink2);font-size:14px}
+.banner.warn{border-color:color-mix(in srgb,var(--warn) 40%,var(--line));background:color-mix(in srgb,var(--warn) 9%,var(--panel))}
+.banner b{color:var(--ink)}
+h2{font-size:18px;margin:6px 0 12px;letter-spacing:-.01em}
+h3{font-size:15px;margin:0 0 8px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);min-width:0}
+.kpi .v{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.kpi .l{color:var(--ink3);font-size:13px}
+.muted{color:var(--ink3)} .small{font-size:13px} .tiny{font-size:12px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.spacer{flex:1}
+.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--panel2);color:var(--ink2);white-space:nowrap}
+.pill .sw{width:8px;height:8px;border-radius:50%}
+.st-ok{color:var(--ok)} .st-healed{color:var(--healed)} .st-degraded,.st-stale{color:var(--warn)} .st-failing{color:var(--bad)} .st-blocked{color:var(--muted)}
+.bg-ok{background:var(--ok)} .bg-healed{background:var(--healed)} .bg-degraded,.bg-stale{background:var(--warn)} .bg-failing{background:var(--bad)} .bg-blocked{background:var(--muted)}
+.grp-us_federal{color:var(--us)} .grp-corporate{color:var(--corp)} .grp-international{color:var(--intl)} .grp-legislative{color:var(--leg)} .grp-energy{color:var(--nrg)}
+.sw-us_federal{background:var(--us)} .sw-corporate{background:var(--corp)} .sw-international{background:var(--intl)} .sw-legislative{background:var(--leg)} .sw-energy{background:var(--nrg)}
+.term{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 11px;margin:0 6px 8px 0;cursor:pointer;font-size:13.5px}
+.term b{font-weight:600}.term .lift{font-family:var(--mono);font-size:11.5px;color:var(--ink3)}
+.term.new{border-color:var(--nrg)}.term.new .lift{color:var(--nrg)}
+.term[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.fund{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line)}
+.fund:last-child{border-bottom:0}
+.bg-needs_key{background:var(--muted)} .st-needs_key{color:var(--muted)}
+.qpill{color:var(--quiet);border-color:var(--quiet);background:transparent;cursor:help}
+.qbox{margin-top:6px;font-size:12.5px;color:var(--quiet)}
+.stagebar{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:8px 0 4px}
+.stagebar i{height:6px;border-radius:3px;background:var(--panel2);border:1px solid var(--line)}
+.stagebar i.on{background:var(--leg);border-color:var(--leg)}
+.stagelbl{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;font-size:10.5px;color:var(--ink3)}
+.stagelbl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bill .lbl{font-family:var(--mono);font-weight:700;font-size:13px;color:var(--leg)}
+.ev{border-left:2px solid var(--line);margin-left:4px;padding:2px 0 6px 10px;font-size:13px}
+.ev.q{border-left-color:var(--quiet)}
+.meet{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.meet:last-child{border-bottom:0}
+.meet .d{text-align:center;background:var(--panel2);border-radius:8px;padding:4px}
+.meet .d b{display:block;font-size:18px;line-height:1.1}
+.meet .d span{font-size:11px;color:var(--ink3);text-transform:uppercase}
+.bchip{font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:5px;padding:0 5px;color:var(--leg);background:var(--panel)}
+@media (max-width:760px){ nav.tabs.bottom button{font-size:10.5px;padding:6px 0} }
+.px .v{font-size:24px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.px .u{font-size:12px;color:var(--ink3);margin-left:4px;font-weight:500}
+.up{color:var(--ok)} .down{color:var(--bad)}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}
+.ovl1{color:var(--warn);border-color:var(--warn);background:transparent}
+.ovl2{color:var(--quiet);border-color:var(--quiet);background:transparent}
+.trade{padding:10px 0;border-bottom:1px solid var(--line)} .trade:last-child{border-bottom:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:12px}
+.strip .card{padding:10px 12px}
+
+/* toolbar */
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.toolbar input[type=search]{flex:1 1 240px;min-width:0;height:38px;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:0 12px}
+@media (max-width:760px){
+  .toolbar.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .toolbar.filters input[type=search],.toolbar.filters #theme{grid-column:1/-1}
+  .toolbar.filters select{width:100%}
+  .banner{padding:8px 12px;margin-bottom:10px}
+}
+.toolbar select{height:38px;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:0 8px;max-width:100%}
+.chip{white-space:nowrap;flex:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:500;color:var(--ink2)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+
+/* feed items */
+.item{display:grid;grid-template-columns:4px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px 12px 0;box-shadow:var(--shadow);overflow:hidden}
+.item + .item{margin-top:8px}
+.item .bar{border-radius:0 4px 4px 0}
+.item.read .ttl{color:var(--ink2);font-weight:500}
+.item{position:relative}
+.item .star{position:absolute;top:8px;right:10px}
+.item .top{padding-right:26px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--ink3)}
+.item .org{font-weight:700}
+.item .ttl{font-size:15.5px;font-weight:600;margin:4px 0;display:block;color:var(--ink);overflow-wrap:anywhere}
+.item .sum{color:var(--ink2);font-size:14px;margin:2px 0 6px;overflow-wrap:anywhere}
+.tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{font-size:12px;border-radius:6px;padding:1px 7px;background:var(--panel2);color:var(--ink2);border:1px solid var(--line);cursor:pointer}
+.lean{font-size:12px;font-weight:600}
+.lean.tightening{color:var(--warn)} .lean.easing{color:var(--healed)}
+.score{font-family:var(--mono);font-size:12px;color:var(--ink3)}
+.why{margin-top:8px;padding:10px;background:var(--panel2);border-radius:8px;font-size:13px;color:var(--ink2)}
+.why code{font-family:var(--mono);font-size:12px;color:var(--ink);overflow-wrap:anywhere}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font-size:12.5px}
+.star{background:none;border:0;cursor:pointer;font-size:16px;color:var(--ink3);padding:0 2px}
+.star.on{color:#e0a100}
+
+/* signals */
+.sig .head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.sig .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
+.sig .nums div{background:var(--panel2);border-radius:8px;padding:6px 8px}
+.sig .nums b{display:block;font-size:17px}
+.sig .nums span{font-size:11.5px;color:var(--ink3)}
+.flag{background:var(--bad);color:#fff;border-color:transparent}
+.early{color:var(--warn);border-color:var(--warn);background:transparent}
+.spark{width:100%;height:42px;display:block}
+.bar-h{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.bar-h i{display:block;height:100%;background:var(--accent);border-radius:4px}
+
+/* sources */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--ink3);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+@media (max-width:760px){
+  table.resp thead{display:none}
+  table.resp tr{display:block;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:8px;background:var(--panel);padding:8px}
+  table.resp td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 4px}
+  table.resp td::before{content:attr(data-l);color:var(--ink3);font-size:12px;flex:0 0 auto}
+  table.resp td.full{display:block} table.resp td.full::before{display:none}
+}
+.log{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink2);background:var(--panel2);border-radius:8px;padding:8px;margin-top:6px}
+form.add label{display:block;font-size:13px;color:var(--ink2);margin:8px 0 3px}
+form.add input,form.add select{width:100%;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:0 10px}
+pre.yaml{font-family:var(--mono);font-size:12.5px;background:var(--panel2);border-radius:8px;padding:10px;overflow:auto;white-space:pre}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent)}
+.empty{padding:40px 16px;text-align:center;color:var(--ink3)}
+.method p,.method li{color:var(--ink2)} .method code{font-family:var(--mono);font-size:13px;background:var(--panel2);padding:1px 5px;border-radius:4px}
+.method table td,.method table th{font-size:13.5px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hrow">
+    <div class="brand"><span class="dot"></span>SignalDesk</div>
+    <nav class="tabs top" id="tabsTop" role="tablist"></nav>
+    <div class="meta">
+      <span class="upd" id="updated"></span>
+      <span id="healthPill"></span>
+      <button class="iconbtn" id="themeBtn" title="Toggle light/dark" aria-label="Toggle light or dark theme">◐</button>
+    </div>
+  </div>
+</header>
+<nav class="tabs bottom" id="tabsBottom" role="tablist"></nav>
+
+<main class="wrap">
+  <div id="banners"></div>
+  <section id="view-brief"></section>
+  <section id="view-feed" class="hidden"></section>
+  <section id="view-congress" class="hidden"></section>
+  <section id="view-take" class="hidden"></section>
+  <section id="view-markets" class="hidden"></section>
+  <section id="view-nation" class="hidden"></section>
+  <section id="view-signals" class="hidden"></section>
+  <section id="view-sources" class="hidden"></section>
+  <section id="view-method" class="hidden"></section>
+</main>
+<footer class="wrap tiny muted" style="padding:0 16px 24px">SignalDesk summarizes what official sources publish. It is a research and reading tool, not financial advice.</footer>
+
+<script>
+/* SignalDesk interface. Reads data/items.json, data/signals.json, data/health.json.
+   Everything from the network is treated as untrusted text: it is escaped before display
+   and only http(s) links are rendered. */
+(function(){
+"use strict";
+const TABS=[["brief","Brief","◎"],["take","Take","✦"],["feed","Feed","☰"],["markets","Money","$"],["nation","Nation","⌂"],["congress","Congress","⚖"],["signals","Signals","▲"],["sources","Sources","⛁"],["method","Method","ƒ"]];
+const MOBILE_MAIN=["brief","take","feed","markets","nation"];
+const GROUPS={us_federal:"US federal",legislative:"Congress",energy:"Energy",corporate:"Corporate",international:"International"};
+const STATUS_LABEL={ok:"OK",healed:"Healed",degraded:"Degraded",stale:"Stale",failing:"Failing",blocked:"Blocked by robots.txt",needs_key:"Needs API key (optional)"};
+const OK_STATES=["ok","healed","needs_key"];
+const S={lens:"all",term:null,items:[],signals:null,health:null,bills:null,view:"brief",q:"",group:"all",theme:"all",lean:"all",sort:"rank",unread:false,saved:false,quiet:false,limit:60,
+  bq:"",bstage:0,bquiet:false,blimit:40,archival:false};
+
+/* storage: per-browser conveniences only; never required */
+const store={get(k,d){try{const v=localStorage.getItem("sd:"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},
+             set(k,v){try{localStorage.setItem("sd:"+k,JSON.stringify(v))}catch(e){}}};
+let readSet=new Set(store.get("read",[])), savedSet=new Set(store.get("saved",[]));
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?esc(u):"#";
+const $=id=>document.getElementById(id);
+const itemDate=it=>{const fs=new Date(it.first_seen);if(it.published){const p=new Date(it.published);if(p<=new Date(fs.getTime()+864e5))return p}return fs};
+function ago(d){const s=(Date.now()-d.getTime())/1e3;if(s<3600)return Math.max(1,Math.round(s/60))+"m ago";if(s<86400)return Math.round(s/3600)+"h ago";if(s<86400*30)return Math.round(s/86400)+"d ago";return d.toLocaleDateString()}
+const fmtDate=d=>d.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
+
+/* theme */
+function applyTheme(t){document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="dark"?"#0f1419":"#f6f7f9"}
+applyTheme(store.get("theme",matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+$("themeBtn").onclick=()=>{const t=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(t);store.set("theme",t)};
+
+/* tabs */
+function renderTabs(){
+  const btn=([k,l,i])=>`<button role="tab" data-v="${k}" aria-selected="${S.view===k}"><span class="ico">${i}</span>${l}</button>`;
+  $("tabsTop").innerHTML=TABS.map(btn).join("");
+  const more=TABS.filter(t=>!MOBILE_MAIN.includes(t[0]));
+  const inMore=more.some(t=>t[0]===S.view);
+  $("tabsBottom").innerHTML=TABS.filter(t=>MOBILE_MAIN.includes(t[0])).map(btn).join("")+
+    `<button id="moreBtn" aria-selected="${inMore}" aria-expanded="false"><span class="ico">⋯</span>${inMore?TABS.find(t=>t[0]===S.view)[1]:"More"}</button>
+     <div id="moreMenu" class="hidden">${more.map(([k,l,i])=>`<button data-v="${k}" aria-selected="${S.view===k}"><span class="mi">${i}</span>${l}</button>`).join("")}</div>`;
+  document.querySelectorAll("#tabsTop [data-v],#tabsBottom [data-v]").forEach(b=>b.onclick=()=>go(b.dataset.v));
+  $("moreBtn").onclick=e=>{e.stopPropagation();const m=$("moreMenu");m.classList.toggle("hidden");$("moreBtn").setAttribute("aria-expanded",!m.classList.contains("hidden"))};
+}
+document.addEventListener("click",e=>{const m=$("moreMenu");if(m&&!m.contains(e.target))m.classList.add("hidden")});
+function go(v){S.view=v;location.hash=v;renderTabs();TABS.forEach(([k])=>$("view-"+k).classList.toggle("hidden",k!==v));render();window.scrollTo({top:0})}
+
+/* data */
+async function load(){
+  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc]}
+  const bust="?t="+Date.now();
+  const get=async f=>{const r=await fetch("data/"+f+bust);if(!r.ok)throw new Error(f+" "+r.status);return r.json()};
+  const opt=f=>get(f).catch(()=>null);
+  const [bills,mk,tr,fi,ft]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json"].map(opt));
+  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft]);
+}
+
+/* banners */
+function renderBanners(){
+  const parts=[];
+  if(S.itemsDoc&&S.itemsDoc.demo) parts.push(`<b>Demo data</b>: headlines verified Nov 27, 2026; links open each source's list page. Prices are a Bigdata.com snapshot with approximate history; all trade rows are fictional samples.`);
+  if(S.signals&&S.signals.provisional){const n=S.signals.params.window_days+S.signals.params.baseline_days;parts.push(`<b>Baseline day ${S.signals.tracked_days}/${n}</b>: momentum is provisional.`)}
+  $("banners").innerHTML=parts.length?`<div class="banner small${S.itemsDoc&&S.itemsDoc.demo?" warn":""}">${parts.join(" ")}</div>`:"";
+}
+/* ── BRIEF ─────────────────────────────────────────────── */
+function renderBrief(){
+  const h=S.health,sig=S.signals;
+  const now=Date.now(),day=864e5;
+  const last24=S.items.filter(i=>now-new Date(i.first_seen).getTime()<day*1.2).length;
+  const flagged=sig.themes.filter(t=>t.flagged), early=sig.themes.filter(t=>t.early_signal);
+  const issues=h.sources.filter(r=>!OK_STATES.includes(r.status));
+  const topThemes=sig.themes.filter(t=>t.heat>0).slice(0,5);
+  const maxHeat=Math.max(1,...topThemes.map(t=>t.heat));
+  $("view-brief").innerHTML=priceStrip()+`
+    <div class="grid g4" style="margin-bottom:12px">
+      ${kpi(S.items.length,"items in archive")}
+      ${kpi(last24,"new since last run")}
+      ${kpi(flagged.length+(early.length?` <span class="small muted">+${early.length} early</span>`:""),"flagged themes",true)}
+      ${kpi(S.items.filter(i=>i.quiet&&Date.now()-itemDate(i)<7*864e5).length,"quiet publications (7d)")}
+      ${kpi(`${h.sources.length-issues.length}/${h.sources.length}`,"sources healthy")}
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>Hottest themes this week</h3>
+        ${topThemes.length?topThemes.map(t=>`
+          <div style="margin:10px 0">
+            <div class="row small"><b>${esc(t.label)}</b>${pillFor(t)}<span class="spacer"></span>
+              <span class="muted">${t.items_in_window} items · ${t.breadth} sources</span></div>
+            <div class="bar-h" style="margin-top:5px"><i style="width:${(t.heat/maxHeat*100).toFixed(0)}%"></i></div>
+          </div>`).join(""):'<div class="muted small">No tagged items in the current window yet.</div>'}
+        <button class="linkbtn" data-go="signals">All signals →</button>
+      </div>
+      <div class="card"><h3>Top items</h3>
+        ${S.items.slice(0,6).map(i=>`<div style="margin:8px 0" class="small">
+          <span class="pill"><span class="sw sw-${esc(i.group)}"></span>${esc(i.org)}</span>
+          <a href="${safeUrl(i.url)}" target="_blank" rel="noopener" data-read="${esc(i.id)}">${esc(i.title)}</a></div>`).join("")}
+        <button class="linkbtn" data-go="feed">Open feed →</button>
+      </div>
+      ${issues.length?`<div class="card"><h3>Sources needing attention</h3>
+        ${issues.map(r=>`<div class="small" style="margin:6px 0"><span class="pill"><span class="sw bg-${r.status}"></span>${STATUS_LABEL[r.status]}</span> <b>${esc(r.name)}</b><div class="muted tiny">${esc(r.message)}</div></div>`).join("")}
+        <button class="linkbtn" data-go="sources">Source health →</button></div>`:""}
+    </div>`;
+  $("view-brief").querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+  bindRead($("view-brief"));
+}
+const pillFor=t=>t.flagged?'<span class="pill flag">flagged</span>':t.early_signal?'<span class="pill early" title="Meets the flag rule, but the baseline is still filling in">early signal</span>':"";
+const kpi=(v,l,raw)=>`<div class="card kpi"><div class="v">${raw?v:esc(v)}</div><div class="l">${esc(l)}</div></div>`;
+
+/* ── FEED ─────────────────────────────────────────────── */
+function feedFilter(){
+  const q=S.q.trim().toLowerCase();
+  let list=S.items.filter(i=>
+    (S.group==="all"||i.group===S.group)&&
+    (S.theme==="all"||(S.theme==="_none"?!i.themes.length:i.themes.some(t=>t.id===S.theme)))&&
+    (S.lean==="all"||i.lean===S.lean)&&
+    (!S.unread||!readSet.has(i.id))&&(!S.saved||savedSet.has(i.id))&&(!S.quiet||i.quiet)&&
+    (!q||(i.title+" "+i.summary+" "+i.org+" "+i.themes.map(t=>t.label).join(" ")).toLowerCase().includes(q)));
+  if(S.sort==="newest") list=list.slice().sort((a,b)=>itemDate(b)-itemDate(a));
+  if(S.sort==="importance") list=list.slice().sort((a,b)=>b.importance-a.importance);
+  return list;
+}
+function renderFeed(){
+  const v=$("view-feed");
+  if(!v.dataset.built){
+    const themeOpts=S.signals.themes.map(t=>`<option value="${esc(t.id)}">${esc(t.label)}</option>`).join("");
+    v.innerHTML=`
+      <div class="toolbar filters">
+        <input type="search" id="q" placeholder="Search titles, summaries, sources…" aria-label="Search">
+        <select id="theme" aria-label="Theme"><option value="all">All themes</option>${themeOpts}<option value="_none">Untagged (tune the rules)</option></select>
+        <select id="lean" aria-label="Lean"><option value="all">Any lean</option><option value="tightening">Tightening language</option><option value="easing">Easing language</option><option value="neutral">Neutral</option></select>
+        <select id="sort" aria-label="Sort"><option value="rank">Sort: rank</option><option value="newest">Sort: newest</option><option value="importance">Sort: importance</option></select>
+      </div>
+      <div class="toolbar"><div class="chips" id="grpChips"></div><span class="spacer"></span>
+        <button class="chip" id="quietT" aria-pressed="false" title="Published by a record channel with no matching announcement, posted late, or edited after publication">◐ Quiet</button>
+        <button class="chip" id="unread" aria-pressed="false">Unread</button>
+        <button class="chip" id="saved" aria-pressed="false">★ Saved</button>
+        <button class="chip" id="markAll">Mark all read</button></div>
+      <div id="count" class="muted small" style="margin-bottom:8px"></div>
+      <div id="list"></div>`;
+    $("q").oninput=e=>{S.q=e.target.value;S.limit=60;drawFeed()};
+    $("theme").onchange=e=>{S.theme=e.target.value;S.limit=60;drawFeed()};
+    $("lean").onchange=e=>{S.lean=e.target.value;drawFeed()};
+    $("sort").onchange=e=>{S.sort=e.target.value;drawFeed()};
+    $("quietT").onclick=e=>{S.quiet=!S.quiet;e.target.setAttribute("aria-pressed",S.quiet);drawFeed()};
+    $("unread").onclick=e=>{S.unread=!S.unread;e.target.setAttribute("aria-pressed",S.unread);drawFeed()};
+    $("saved").onclick=e=>{S.saved=!S.saved;e.target.setAttribute("aria-pressed",S.saved);drawFeed()};
+    $("markAll").onclick=()=>{feedFilter().forEach(i=>readSet.add(i.id));store.set("read",[...readSet]);drawFeed()};
+    v.dataset.built=1;
+  }
+  $("theme").value=S.theme;
+  $("grpChips").innerHTML=[["all","All"],...Object.entries(GROUPS)].map(([k,l])=>`<button class="chip" data-g="${k}" aria-pressed="${S.group===k}">${l}</button>`).join("");
+  $("grpChips").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.group=b.dataset.g;S.limit=60;renderFeed()});
+  drawFeed();
+}
+function itemCard(i){
+  const d=itemDate(i);
+  return `<article class="item ${readSet.has(i.id)?"read":""}" data-id="${esc(i.id)}">
+    <div class="bar sw-${esc(i.group)}"></div>
+    <div style="min-width:0">
+      <div class="top"><span class="org grp-${esc(i.group)}">${esc(i.org)}</span><span>${esc(i.source_name)}</span>
+        <span title="${esc(d.toISOString())}">· ${ago(d)}</span>
+        <button class="star ${savedSet.has(i.id)?"on":""}" data-star="${esc(i.id)}" aria-label="Save">★</button></div>
+      <a class="ttl" href="${safeUrl(i.url)}" target="_blank" rel="noopener" data-read="${esc(i.id)}">${esc(i.title)}</a>
+      ${i.summary?`<div class="sum">${esc(i.summary)}</div>`:""}
+      ${quietLine(i)}
+      <div class="tags">
+        ${i.themes.map(t=>`<span class="tag" data-theme="${esc(t.id)}" title="score ${t.score}">${esc(t.label)}</span>`).join("")||'<span class="tiny muted">untagged</span>'}
+        ${i.lean!=="neutral"?`<span class="lean ${esc(i.lean)}">${i.lean==="tightening"?"▲ tightening language":"▼ easing language"}</span>`:""}
+        <span class="spacer"></span><span class="score">imp ${i.importance}</span>
+        <button class="linkbtn" data-why="${esc(i.id)}">why?</button>
+      </div>
+      <div class="why hidden" id="why-${esc(i.id)}"></div>
+    </div></article>`;
+}
+function quietLine(i){
+  if(!i.quiet)return "";
+  return `<div class="qbox">◐ <b>Quiet:</b> ${i.quiet_reasons.map(r=>esc(r.text)).join(" · ")}</div>`;
+}
+function whyHtml(i){
+  const b=i.breakdown;
+  return `<div><b>Score:</b> <code>${esc(b.formula)}</code></div>
+    <div class="tiny" style="margin-top:4px">source weight × doc-type boost (${esc(b.doc_type)}) × theme strength (capped at 10) = importance. Recency halves every ${S.signals.params.recency_half_life_days} days.</div>
+    ${i.themes.map(t=>`<div style="margin-top:6px"><b>${esc(t.label)}</b> = ${t.score}: <span class="tiny">${t.hits.map(esc).join(" · ")}</span></div>`).join("")}
+    <div class="tiny" style="margin-top:6px">Direction words: tightening ${b.lean_counts.tightening||0}, easing ${b.lean_counts.easing||0}.
+    ${i.meta&&i.meta.items_8k?` 8-K items: ${esc(i.meta.items_8k.join(", "))}.`:""}</div>
+    ${(i.revisions||[]).map(r=>`<div class="tiny" style="margin-top:6px"><b>Changed ${esc(fmtDate(new Date(r.at)))}:</b> ${r.changes.map(c=>esc(c.field)+" was “"+esc(String(c.was).slice(0,160))+"”").join("; ")}</div>`).join("")}`;
+}
+function drawFeed(){
+  const list=feedFilter();
+  $("count").textContent=`${list.length} item${list.length===1?"":"s"}`;
+  $("list").innerHTML=list.length?list.slice(0,S.limit).map(itemCard).join("")+(list.length>S.limit?`<div style="text-align:center;margin:14px"><button class="btn ghost" id="more">Show more (${list.length-S.limit})</button></div>`:""):'<div class="empty">Nothing matches these filters.</div>';
+  const more=$("more"); if(more) more.onclick=()=>{S.limit+=60;drawFeed()};
+  const L=$("list");
+  bindRead(L);
+  L.querySelectorAll("[data-star]").forEach(b=>b.onclick=()=>{const id=b.dataset.star;savedSet.has(id)?savedSet.delete(id):savedSet.add(id);store.set("saved",[...savedSet]);b.classList.toggle("on")});
+  L.querySelectorAll("[data-why]").forEach(b=>b.onclick=()=>{const el=$("why-"+b.dataset.why);if(!el.innerHTML)el.innerHTML=whyHtml(S.items.find(x=>x.id===b.dataset.why));el.classList.toggle("hidden")});
+  L.querySelectorAll("[data-theme]").forEach(t=>t.onclick=()=>{S.theme=t.dataset.theme;renderFeed()});
+}
+function bindRead(root){root.querySelectorAll("[data-read]").forEach(a=>a.addEventListener("click",()=>{readSet.add(a.dataset.read);store.set("read",[...readSet]);const card=a.closest(".item");if(card)card.classList.add("read")}))}
+
+/* ── CONGRESS ─────────────────────────────────────────── */
+const STAGE_SHORT=["Introduced","Committee","Passed one","Passed both","Law"];
+const MEETING_TYPES=["house_markup","house_hearing","house_meeting","senate_markup","senate_hearing"];
+function stageBar(n){return `<div class="stagebar" aria-label="Stage ${n} of 5">${[1,2,3,4,5].map(k=>`<i class="${k<=n?"on":""}"></i>`).join("")}</div>
+  <div class="stagelbl">${STAGE_SHORT.map((l,k)=>`<span style="${k+1===n?"color:var(--ink);font-weight:600":""}">${l}</span>`).join("")}</div>`}
+function billCard(b){
+  return `<div class="card bill">
+    <div class="row"><a class="lbl" href="${safeUrl(b.url)}" target="_blank" rel="noopener">${esc(b.label)}</a>
+      ${b.quiet?'<span class="pill qpill" title="At least one event for this bill was published quietly">◐ quiet</span>':""}
+      <span class="spacer"></span><span class="tiny muted">${ago(new Date(b.last_activity))}</span></div>
+    ${/^Title appears/.test(b.title)?`<div class="small muted" style="margin-top:4px;font-style:italic">Title not captured yet; open on Congress.gov</div>`:`<div style="font-weight:600;margin-top:4px;overflow-wrap:anywhere">${esc(b.title)}</div>`}
+    ${stageBar(b.stage)}
+    <button class="linkbtn" data-bev="${esc(b.id)}" style="margin-top:6px">${b.events.length} event${b.events.length>1?"s":""}</button>
+    <div class="hidden" id="bev-${esc(b.id)}" style="margin-top:6px">${b.events.slice(0,12).map(e=>`<div class="ev ${e.quiet?"q":""}">
+      <span class="tiny muted">${esc(fmtDate(new Date(e.date)))} · ${esc(e.org||e.source)}</span><br>
+      <a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(String(e.what).slice(0,180))}</a>${e.quiet?' <span class="tiny" style="color:var(--quiet)">◐ quiet</span>':""}</div>`).join("")}</div>
+  </div>`;
+}
+function renderCongress(){
+  const v=$("view-congress"), B=(S.bills&&S.bills.bills)||[];
+  const today=new Date(); today.setHours(0,0,0,0);
+  const meetings=S.items.filter(i=>MEETING_TYPES.includes(i.doc_type)&&i.meta&&i.meta.event_date)
+    .map(i=>({i,d:new Date(i.meta.event_date)}));
+  const upcoming=meetings.filter(m=>m.d>=today).sort((a,b)=>a.d-b.d);
+  const recent=meetings.filter(m=>m.d<today).sort((a,b)=>b.d-a.d).slice(0,8);
+  const record=S.items.filter(i=>["floor_record","hearing_transcript","committee_report","public_law"].includes(i.doc_type)||(S.archival&&i.doc_type==="hearing_transcript_archival"))
+    .sort((a,b)=>itemDate(b)-itemDate(a)).slice(0,12);
+  const moved=B.filter(b=>b.stage>=2).length, wk=Date.now()-7*864e5;
+  const meetRow=({i,d})=>`<div class="meet"><div class="d"><span>${d.toLocaleDateString(undefined,{month:"short"})}</span><b>${d.getDate()}</b><span>${d.toLocaleDateString(undefined,{weekday:"short"})}</span></div>
+    <div style="min-width:0"><div class="tiny"><span class="pill">${i.meta.chamber==="senate"?"Senate":"House"}</span> <span class="muted">${esc(i.meta.meeting_type||(i.doc_type.includes("markup")?"Markup":"Hearing"))}</span>${i.quiet?' <span class="pill qpill" title="'+esc(i.quiet_reasons.map(r=>r.text).join("; "))+'">◐ quiet</span>':""}</div>
+    <a href="${safeUrl(i.url)}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">${esc(i.title)}</a>
+    ${(i.meta.bills||[]).length?`<div class="row" style="margin-top:3px">${i.meta.bills.slice(0,8).map(k=>`<span class="bchip">${esc(billLabel(k))}</span>`).join("")}</div>`:""}</div></div>`;
+  if(!v.dataset.built){
+    v.innerHTML=`<div class="grid g4" style="margin-bottom:12px" id="cKpi"></div>
+      <div class="grid g2">
+        <div class="card"><h3>Upcoming committee meetings</h3><div id="cUp"></div></div>
+        <div class="card"><h3>Transcripts and official record</h3><div class="tiny muted" style="margin-bottom:6px">Floor transcripts (Congressional Record), hearing transcripts, committee reports and new laws, as GovInfo posts them.</div>
+          <div id="cRec"></div><label class="tiny muted"><input type="checkbox" id="arch"> include archival hearings (older Congresses being digitized)</label></div>
+      </div>
+      <h2 style="margin-top:18px">Bill tracker <span class="muted small" id="bCount"></span></h2>
+      <div class="toolbar filters"><input type="search" id="bq" placeholder="Search bill number or title…" aria-label="Search bills">
+        <select id="bstage" aria-label="Stage"><option value="0">Any stage</option><option value="2">Committee action or later</option><option value="3">Passed a chamber or later</option><option value="4">Passed both chambers or later</option><option value="5">Became law</option></select></div>
+      <div class="toolbar"><button class="chip" id="bquiet" aria-pressed="false">◐ Quiet only</button></div>
+      <div class="grid g2" id="bList"></div>
+      <div class="card" style="margin-top:12px"><h3>Recent committee meetings</h3><div id="cPast"></div></div>`;
+    $("bq").oninput=e=>{S.bq=e.target.value;S.blimit=40;drawBills()};
+    $("bstage").onchange=e=>{S.bstage=+e.target.value;S.blimit=40;drawBills()};
+    $("bquiet").onclick=e=>{S.bquiet=!S.bquiet;e.target.setAttribute("aria-pressed",S.bquiet);drawBills()};
+    $("arch").onchange=e=>{S.archival=e.target.checked;renderCongress()};
+    v.dataset.built=1;
+  }
+  $("cKpi").innerHTML=kpi(B.length,"bills tracked")+kpi(moved,"past introduction")+kpi(S.items.filter(i=>i.group==="legislative"&&i.quiet&&itemDate(i)>wk).length,"quiet Congress items (7d)")+kpi(upcoming.length,"upcoming meetings");
+  $("cUp").innerHTML=upcoming.length?upcoming.slice(0,10).map(meetRow).join(""):'<div class="muted small">None scheduled in the latest feeds.</div>';
+  $("cPast").innerHTML=recent.length?recent.map(meetRow).join(""):'<div class="muted small">None yet.</div>';
+  $("cRec").innerHTML=record.length?record.map(i=>`<div class="small" style="margin:7px 0"><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+    <div class="tiny muted">${esc(i.org)} · posted ${ago(itemDate(i))}${i.meta.pub_lag_days!=null?` · ${i.meta.pub_lag_days} days after the date it covers`:""}${i.meta.archival?" · archival":""}</div>${quietLine(i)}</div>`).join(""):'<div class="muted small">Nothing yet.</div>';
+  drawBills();
+}
+function billLabel(k){const[c,t,n]=k.split("-");return ({hr:"H.R.",s:"S.",hres:"H.Res.",sres:"S.Res.",hjres:"H.J.Res.",sjres:"S.J.Res.",hconres:"H.Con.Res.",sconres:"S.Con.Res."}[t]||t.toUpperCase())+" "+n}
+function drawBills(){
+  const q=S.bq.trim().toLowerCase().replace(/[\s.]/g,"");
+  const B=((S.bills&&S.bills.bills)||[]).filter(b=>b.stage>=S.bstage&&(!S.bquiet||b.quiet)&&
+    (!q||(b.label+b.title).toLowerCase().replace(/[\s.]/g,"").includes(q)));
+  $("bCount").textContent=`${B.length} bill${B.length===1?"":"s"}`;
+  $("bList").innerHTML=B.length?B.slice(0,S.blimit).map(billCard).join("")+(B.length>S.blimit?`<div><button class="btn ghost" id="bMore">Show more (${B.length-S.blimit})</button></div>`:""):'<div class="empty">No bills match.</div>';
+  const m=$("bMore"); if(m) m.onclick=()=>{S.blimit+=40;drawBills()};
+  $("bList").querySelectorAll("[data-bev]").forEach(b=>b.onclick=()=>$("bev-"+b.dataset.bev).classList.toggle("hidden"));
+}
+
+/* ── MARKETS ──────────────────────────────────────────── */
+const fmtNum=(v,d=2)=>v==null?"–":Number(v).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtUsd=v=>v==null?"–":"$"+Number(v).toLocaleString(undefined,{maximumFractionDigits:0});
+const chg=v=>v==null?'<span class="muted">–</span>':`<span class="${v>=0?"up":"down"}">${v>=0?"+":""}${fmtNum(v)}%</span>`;
+function priceStrip(){
+  const m=S.markets; if(!m) return "";
+  const pick=["gold","silver","wti","brent"].map(id=>m.instruments.find(i=>i.id===id)).filter(i=>i&&i.price!=null);
+  if(!pick.length) return "";
+  return `<div class="strip">${pick.map(i=>`<button class="card" data-go="markets" style="text-align:left;cursor:pointer;font:inherit;color:inherit">
+    <div class="tiny muted">${esc(i.label.replace(/ \(.*\)/,""))}</div><div style="font-weight:700;font-size:18px" class="num" >${i.unit.startsWith("%")?fmtNum(i.price)+"%":"$"+fmtNum(i.price)}</div>
+    <div class="tiny">${chg(i.chg_1d)} <span class="muted">1d</span></div></button>`).join("")}</div>`;
+}
+function priceCard(i){
+  if(i.pct_only) return `<div class="card px"><b style="font-size:14px">${esc(i.label)}</b>
+    <div style="margin:4px 0"><span class="v">${i.chg_1d==null?"–":chg(i.chg_1d)}</span><span class="u">1 day</span></div>
+    <div class="tiny">${chg(i.chg_7d)} 1w · ${chg(i.chg_30d)} 30d · ${chg(i.chg_365d)} 1y</div>
+    <div class="tiny muted" style="margin-top:6px">${i.as_of?"close of "+esc(String(i.as_of).slice(0,10)):"no data yet"} · ${esc(i.source||"")}. Percent changes only: index levels are copyrighted.</div></div>`;
+  const pct=i.unit==="%";
+  const hist=(i.history||[]).slice(-90).map(x=>x[1]);
+  return `<div class="card px">
+    <div class="row"><b style="font-size:14px">${esc(i.label)}</b><span class="spacer"></span>${i.stale?'<span class="pill" title="Not updated on the last run; showing the last good value">stale</span>':""}</div>
+    <div style="margin:4px 0"><span class="v">${i.price==null?"–":(pct?fmtNum(i.price):"$"+fmtNum(i.price))}</span><span class="u">${esc(pct?"%":i.unit)}</span></div>
+    <div class="tiny">${chg(i.chg_1d)} 1d · ${chg(i.chg_30d)} 30d · ${chg(i.chg_365d)} 1y</div>
+    ${hist.length>2?spark(hist):'<div class="tiny muted" style="height:42px;display:flex;align-items:center">History builds one point per run</div>'}
+    <div class="tiny muted">${i.as_of?"as of "+esc(String(i.as_of).slice(0,10)):"no data yet"} · ${i.source_url?`<a href="${safeUrl(i.source_url)}" target="_blank" rel="noopener">${esc(i.source||"")}</a>`:esc(i.source||"")}</div>
+    ${i.note?`<div class="tiny muted" style="margin-top:4px">${esc(i.note)}</div>`:""}
+  </div>`;
+}
+function renderMarkets(){
+  const v=$("view-markets"), m=S.markets, t=S.trades;
+  let html="";
+  if(m){
+    const groups=[...new Set(m.instruments.map(i=>i.group))];
+    html+=`<h2>Prices <span class="muted small">snapshot from the morning run; not live</span></h2>`;
+    for(const g of groups){
+      html+=`<h3 style="margin-top:10px">${esc(g)}</h3><div class="grid g4">${m.instruments.filter(i=>i.group===g).map(priceCard).join("")}
+        ${g==="Energy"?(m.spreads||[]).map(sp=>`<div class="card px"><b style="font-size:14px">${esc(sp.label)}</b>
+          <div style="margin:4px 0"><span class="v">${sp.value>=0?"+":""}$${fmtNum(sp.value)}</span><span class="u">${esc(sp.unit)}</span></div>
+          ${sp.history.length>2?spark(sp.history.map(x=>x[1])):""}<div class="tiny muted">as of ${esc(sp.as_of)} · Brent price minus WTI price on the same day</div>
+          ${sp.note?`<div class="tiny muted" style="margin-top:4px">${esc(sp.note)}</div>`:""}</div>`).join(""):""}</div>`;
+    }
+  } else html+='<div class="banner">Prices appear after the first run.</div>';
+  html+=cryptoHtml()+ftcHtml();
+  html+=`<h2 style="margin-top:22px">Corporate insider trades <span class="muted small">SEC Form 4, watchlist companies</span></h2>`;
+  if(t){
+    const cl=Object.entries(t.clusters||{});
+    if(cl.length) html+=`<div class="banner small"><b>Cluster buying:</b> ${cl.map(([tk,n])=>`${esc(tk)} (${n.map(esc).join(", ")})`).join("; ")}. Two or more different insiders bought on the open market within 30 days.</div>`;
+    const showAll=S.insAll;
+    const ins=(t.insiders||[]).filter(r=>showAll||["P","S"].includes(r.code));
+    html+=`<div class="toolbar"><button class="chip" id="insAll" aria-pressed="${!!showAll}">${showAll?"Showing all codes":"Open-market buys and sells only"}</button>
+      <span class="tiny muted">Awards, option exercises and tax withholding are routine pay mechanics; the open-market trades are the ones insiders chose to make.</span></div>
+      ${ins.length?`<div class="card scroll" style="padding:4px 10px"><table class="resp"><thead><tr><th>Date</th><th>Company</th><th>Insider</th><th>Type</th><th class="num">Shares</th><th class="num">Price</th><th class="num">Value</th></tr></thead><tbody>
+      ${ins.slice(0,80).map(r=>`<tr><td data-l="Date">${esc(r.date)}</td><td data-l="Company"><b>${esc(r.ticker)}</b>${r.sample?' <span class="pill">sample</span>':""} <span class="tiny muted">${esc(r.company)}</span></td>
+        <td data-l="Insider">${esc(r.insider)}<div class="tiny muted">${esc(r.role)}</div></td>
+        <td data-l="Type"><span class="${r.code==="P"?"up":r.code==="S"?"down":""}">${esc(r.code_label)}</span>${r.plan_10b5_1?' <span class="pill" title="Pre-scheduled under a Rule 10b5-1 trading plan">10b5-1 plan</span>':""}</td>
+        <td data-l="Shares" class="num">${fmtNum(r.shares,0)}</td><td data-l="Price" class="num">${r.price?"$"+fmtNum(r.price):"–"}</td>
+        <td data-l="Value" class="num"><a href="${safeUrl(r.url)}" target="_blank" rel="noopener">${fmtUsd(r.value)}</a></td></tr>`).join("")}</tbody></table></div>`
+      :'<div class="muted small">No matching insider transactions in the lookback window.</div>'}`;
+    // congress
+    const cg=(t.congress||[]).filter(r=>(!S.ovOnly||r.overlap.level>0)&&(!S.cq||(r.member+" "+(r.ticker||"")+" "+(r.asset||"")+" "+(r.company||"")).toLowerCase().includes(S.cq.toLowerCase())));
+    html+=`<h2 style="margin-top:22px">House member trades <span class="muted small">STOCK Act transaction reports</span></h2>
+      <div class="banner small">Rows show what members disclosed: amounts are ranges, many trades are by a spouse or an adviser, and an overlap flag describes a coincidence of committee, industry and timing. It is not evidence of wrongdoing. Personal research use only: federal law (5 U.S.C. 13107) bars most commercial use of these reports.</div>
+      <div class="toolbar filters"><input type="search" id="cq" placeholder="Search member, ticker or company…" value="${esc(S.cq||"")}"></div>
+      <div class="toolbar"><button class="chip" id="ovOnly" aria-pressed="${!!S.ovOnly}">Committee overlap only</button><span class="tiny muted">${cg.length} rows</span></div>
+      <div class="card">${cg.length?cg.slice(0,S.climit||40).map((r,k)=>congressRow(r,k)).join("")+(cg.length>(S.climit||40)?`<button class="btn ghost" id="cMore" style="margin-top:8px">Show more</button>`:""):'<div class="muted small">No House transaction reports in the window.</div>'}</div>
+      <div class="tiny muted" style="margin-top:6px">Senate trades are not included yet. The Senate's disclosure site asks each visitor to accept its terms before searching (see README).</div>`;
+  } else html+='<div class="banner">Trades appear after the first run.</div>';
+  v.innerHTML=html;
+  v.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+  const ia=$("insAll"); if(ia) ia.onclick=()=>{S.insAll=!S.insAll;renderMarkets()};
+  const oo=$("ovOnly"); if(oo) oo.onclick=()=>{S.ovOnly=!S.ovOnly;renderMarkets()};
+  const cq=$("cq"); if(cq) cq.onchange=e=>{S.cq=e.target.value;renderMarkets()};
+  const cm=$("cMore"); if(cm) cm.onclick=()=>{S.climit=(S.climit||40)+40;renderMarkets()};
+  v.querySelectorAll("[data-ov]").forEach(b=>b.onclick=()=>$("ov-"+b.dataset.ov).classList.toggle("hidden"));
+}
+function congressRow(r,k){
+  const o=r.overlap||{level:0};
+  const badge=o.level===2?'<span class="pill ovl2">overlap + timing</span>':o.level===1?'<span class="pill ovl1">committee overlap</span>':"";
+  return `<div class="trade">
+    <div class="row"><b>${esc(r.member)}</b><span class="tiny muted">${esc(r.party||"")} ${esc(r.state_dst||"")}</span>${r.sample?'<span class="pill">fictional sample</span>':""}<span class="spacer"></span><span class="tiny muted">filed ${esc(r.filed||"")}</span></div>
+    ${r.report_status&&r.report_status!=="parsed"?`<div class="small muted">Report could not be read automatically (${esc(r.report_status)}). <a href="${safeUrl(r.doc_url)}" target="_blank" rel="noopener">Open the filing</a></div>`:`
+    <div class="small" style="margin-top:3px"><span class="${r.type==="Purchase"?"up":/Sale/.test(r.type||"")?"down":""}" style="font-weight:600">${esc(r.type||"")}</span>
+      ${r.ticker?`<b>${esc(r.ticker)}</b>`:""} <span class="muted">${esc(r.asset||"")}</span></div>
+    <div class="tiny" style="margin-top:2px">${esc(r.amount||"amount not read")} · traded ${esc(r.date||"?")} · owner: ${esc(r.owner||"")} · filed ${r.days_to_file!=null?r.days_to_file+" days later":""}
+      ${r.late?'<span class="pill" style="color:var(--warn);border-color:var(--warn)" title="The STOCK Act deadline is 45 days after the trade">late filing</span>':""}
+      · <a href="${safeUrl(r.doc_url)}" target="_blank" rel="noopener">filing</a></div>`}
+    <div class="row" style="margin-top:5px">${badge}${r.sic_desc?`<span class="tiny muted">${esc(r.sic_desc)}</span>`:""}
+      ${(o.level||o.broad&&o.broad.length)?`<button class="linkbtn" data-ov="${k}">why?</button>`:""}</div>
+    <div class="why hidden" id="ov-${k}">
+      ${o.level?`<div><b>Industry:</b> ${esc(o.industry||"")}; covered by ${o.committees.map(c=>esc(cname(r,c))).join(", ")}, where this member sits.</div>`:""}
+      ${(o.meetings||[]).map(m=>`<div style="margin-top:4px">• ${esc(m.date.slice(0,10))} (${m.days_from_trade>0?m.days_from_trade+" days after":Math.abs(m.days_from_trade)+" days before"} the trade): <a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a></div>`).join("")}
+      ${o.broad&&o.broad.length?`<div class="tiny" style="margin-top:4px">Also sits on broad committees (${o.broad.map(c=>esc(cname(r,c))).join(", ")}), which are shown but never counted.</div>`:""}
+      <div class="tiny" style="margin-top:4px">All committees: ${(r.committees||[]).map(c=>esc(c.name.replace(/^(House|Senate) Committee on (the )?/,""))).join(", ")||"not matched"}</div>
+    </div></div>`;
+}
+const cname=(r,id)=>((r.committees||[]).find(c=>c.id===id)||{name:id}).name.replace(/^(House|Senate) Committee on (the )?/,"");
+
+const fmtBig=v=>{if(v==null)return"–";const a=Math.abs(v);const sgn=v<0?"−":"";return sgn+"$"+(a>=1e12?(a/1e12).toFixed(2)+"T":a>=1e9?(a/1e9).toFixed(1)+"B":a>=1e6?(a/1e6).toFixed(1)+"M":a.toLocaleString())};
+const fmtPx=v=>v==null?"–":v>=1000?"$"+fmtNum(v,0):v>=1?"$"+fmtNum(v,2):"$"+Number(v).toPrecision(3);
+function cryptoHtml(){
+  const c=S.markets&&S.markets.crypto; if(!c||!c.coins||!c.coins.length) return "";
+  const groups=[...new Set(c.coins.map(x=>x.function))];
+  return `<h2 style="margin-top:22px">Crypto: top ${c.coins.length} projects <span class="muted small">by market value, grouped by what they do</span></h2>
+    <div class="grid g2">${groups.map(g=>`<div class="card"><h3>${esc(g)}</h3>${c.coins.filter(x=>x.function===g).map(x=>`<div class="coin">
+      <span class="sym">${esc(x.symbol)}</span><div style="min-width:0"><a href="${safeUrl(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b></a>
+      <div class="tiny muted">#${x.rank} · value ${fmtBig(x.market_cap)}</div></div>
+      <div class="num"><b>${fmtPx(x.price)}</b><div class="tiny">${chg(x.chg_24h)} 24h${x.chg_7d!=null?" · "+chg(x.chg_7d)+" 7d":""}</div></div></div>`).join("")}</div>`).join("")}</div>
+    <div class="tiny muted" style="margin-top:6px">Source: <a href="${safeUrl(c.source_url)}" target="_blank" rel="noopener">${esc(c.source)}</a>, as of ${esc((c.coins[0].as_of||"").replace("T"," ").slice(0,16))} UTC.${c.excluded&&c.excluded.length?` Not counted as separate projects: ${c.excluded.map(esc).join(", ")} (a staked or wrapped copy of another coin).`:""} Groupings are editable in sources.yaml.</div>`;
+}
+function ftcHtml(){
+  const f=S.ftc; if(!f) return "";
+  const w=f.watch||[];
+  return `<h2 style="margin-top:22px">FTC watch <span class="muted small">public companies named in recent FTC actions</span></h2>
+    <div class="banner small">Each row explains what that kind of FTC action usually means for a company. It doesn't predict the stock. Names are matched automatically; check the filing before acting on anything.</div>
+    <div class="card">${w.length?w.slice(0,S.flimit||12).map(r=>`<div class="trade">
+      <div class="row"><span class="pill">${esc(r.action_label)}</span>${r.companies.map(c=>`<span class="bchip" style="color:var(--accent)" title="${esc(c.company||"")}">${esc(c.ticker)}${c.role?" · "+esc(c.role):""}</span>`).join("")}<span class="spacer"></span><span class="tiny muted">${esc(r.date)}</span></div>
+      <a href="${safeUrl(r.url)}" target="_blank" rel="noopener" style="display:block;margin-top:4px;font-weight:600">${esc(r.title)}</a>
+      ${r.why?`<div class="tiny" style="margin-top:3px;color:var(--ink2)"><b>Why watch:</b> ${esc(r.why)}</div>`:""}</div>`).join("")
+      :'<div class="muted small">No public companies matched in recent FTC actions.</div>'}</div>
+    ${(f.crypto||[]).length?`<div class="tiny" style="margin-top:8px"><b>FTC crypto items:</b> ${f.crypto.slice(0,5).map(r=>`<a href="${safeUrl(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a> (${esc(r.date)})`).join("; ")}</div>`:""}`;
+}
+
+/* ── TAKE ─────────────────────────────────────────────── */
+const SECTORS={"Energy":["energy_technology","energy_commodities"],"Financials and banking":["banking_financial_stability","monetary_policy"],
+  "Technology and semiconductors":["tech_ai_semis"],"Defense and security":["sanctions_geopolitics"],"Trade and industry":["trade_tariffs","corporate_actions"],
+  "Housing and credit":["housing_credit"],"Crypto and payments":["digital_money"],"Consumer and competition":["competition_consumer","enforcement_legal"],
+  "Labor and growth":["labor_market","macro_outlook","inflation_prices"],"Government finance":["fiscal_budget"],"Climate and global development":["climate_environment","global_development"]};
+const uniq=a=>[...new Set(a.filter(Boolean))];
+const listJoin=a=>a.length<=1?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
+function takeSection(title,body){return `<div class="card" style="margin-bottom:12px"><h3>${title}</h3>${body}</div>`}
+function renderTake(){
+  const v=$("view-take"), sig=S.signals, wk=Date.now()-7*864e5;
+  const recent=S.items.filter(i=>itemDate(i)>wk);
+  const byId=Object.fromEntries(S.items.map(i=>[i.id,i]));
+  let html=`<h2>The take <span class="muted small">written by rules from everything SignalDesk collected; not advice</span></h2>`;
+  // 1. research next
+  const ranked=sig.themes.filter(t=>t.heat>0).map(t=>({...t,score:(t.flagged?2:0)+(t.early_signal?1:0)+t.heat/100})).sort((a,b)=>b.score-a.score).slice(0,3);
+  html+=takeSection("What I would research next",ranked.length?ranked.map((t,k)=>{
+    const orgs=uniq(t.top_items.map(id=>byId[id]&&byId[id].org)).slice(0,4);
+    const ex=t.top_items.map(id=>byId[id]).filter(Boolean)[0];
+    return `<p style="margin:${k?"12px":"0"} 0 0"><b>${k+1}. ${esc(t.label)}.</b> ${t.items_in_window} items from ${t.breadth} source${t.breadth>1?"s":""} (${esc(listJoin(orgs))}) in the last 7 days${t.momentum!=null?`, at ${t.momentum}× its usual pace${sig.provisional?" (provisional)":""}`:""}.
+      ${t.top_phrases.length?`Recurring language: ${t.top_phrases.slice(0,4).map(([p])=>"“"+esc(p.replace(/\*/g,""))+"”").join(", ")}.`:""}
+      ${ex?`Start with <a href="${safeUrl(ex.url)}" target="_blank" rel="noopener">${esc(ex.title)}</a>.`:""}</p>`}).join(""):'<p class="muted">Not enough tagged items yet.</p>');
+  // 2. signals talked about
+  const r=sig.radar&&sig.radar.lenses||{};
+  const lensRows=Object.entries({"Everything":r.all,"Energy":r.energy,"Congress":r.congress,"United Nations":r.un}).filter(([,x])=>x&&x.length);
+  html+=takeSection("Signals I see being talked about",lensRows.length?lensRows.map(([l,x])=>`<p style="margin:0 0 8px"><b>${esc(l)}:</b> ${x.slice(0,5).map(t=>`<b>${esc(t.term)}</b> <span class="tiny muted">(${t.recent}${t.new?", new":`, ${t.lift}×`})</span>`).join(", ")}.</p>`).join("")+
+    `<div class="tiny muted">Terms rising in titles over the last 14 days vs. the 56 before. Early in the tracker's life, almost everything looks new.</div>`:'<p class="muted">The radar needs a few weeks of history.</p>');
+  // 3. sector activity
+  const sect=Object.entries(SECTORS).map(([name,ths])=>{const its=recent.filter(i=>i.themes.some(t=>ths.includes(t.id)));
+    return {name,n:its.length,imp:its.reduce((a,i)=>a+i.importance,0),orgs:uniq(its.map(i=>i.org))}}).filter(x=>x.n).sort((a,b)=>b.imp-a.imp);
+  const maxImp=Math.max(1,...sect.map(x=>x.imp));
+  html+=takeSection("Where I see economic activity",sect.length?`<p style="margin:0 0 8px">Most activity this week is in <b>${esc(sect[0].name)}</b>, based on ${esc(listJoin(sect[0].orgs.slice(0,5)))}.${sect[1]?` Next: <b>${esc(sect[1].name)}</b> (${esc(listJoin(sect[1].orgs.slice(0,3)))}).`:""}</p>`+
+    sect.map(x=>`<div class="hbar"><div class="nm">${esc(x.name)}</div><div class="tr"><i style="width:${(x.imp/maxImp*100).toFixed(0)}%"></i></div><div class="num small">${x.n} item${x.n>1?"s":""} · ${x.orgs.length} source${x.orgs.length>1?"s":""}</div></div>`).join("")+
+    `<div class="tiny muted" style="margin-top:6px">Bar = total importance of the week's items in each sector (themes grouped into sectors; see Method).</div>`:'<p class="muted">No tagged items this week.</p>');
+  // 4. markets
+  const ins=(S.markets&&S.markets.instruments)||[], idx=ins.filter(i=>i.group==="Stock indexes");
+  const coins=(S.markets&&S.markets.crypto&&S.markets.crypto.coins)||[];
+  const capSum=coins.reduce((a,c)=>a+(c.market_cap||0),0);
+  const wtd=capSum?coins.reduce((a,c)=>a+(c.market_cap||0)*(c.chg_24h||0),0)/capSum:null;
+  const nonStable=coins.filter(c=>!/Stablecoin/.test(c.function));
+  const best=[...nonStable].sort((a,b)=>(b.chg_24h??-1e9)-(a.chg_24h??-1e9))[0], worst=[...nonStable].sort((a,b)=>(a.chg_24h??1e9)-(b.chg_24h??1e9))[0];
+  html+=takeSection("Markets in percentages",(idx.length?`<div><table class="resp"><thead><tr><th>Index</th><th class="num">1 day</th><th class="num">1 week</th><th class="num">30 days</th><th class="num">1 year</th></tr></thead><tbody>
+    ${idx.map(i=>`<tr><td class="full"><b>${esc(i.label)}</b></td><td data-l="1 day" class="num">${chg(i.chg_1d)}</td><td data-l="1 week" class="num">${chg(i.chg_7d)}</td><td data-l="30 days" class="num">${chg(i.chg_30d)}</td><td data-l="1 year" class="num">${chg(i.chg_365d)}</td></tr>`).join("")}</tbody></table></div>`:"")+
+    (coins.length?`<p style="margin:12px 0 6px">Crypto top ${coins.length}: market-value-weighted move of <b>${chg(wtd)}</b> in 24 hours${best?`; best ${esc(best.symbol)} ${chg(best.chg_24h)}, weakest ${esc(worst.symbol)} ${chg(worst.chg_24h)}`:""}.</p>
+    <div class="row">${coins.map(c=>`<span class="pill" title="${esc(c.name)}">${esc(c.symbol)} ${chg(c.chg_24h)}</span>`).join("")}</div>
+    <div class="tiny muted" style="margin-top:6px">Weighted move = each coin's 24-hour change weighted by its market value, so Bitcoin counts most. Stablecoins are included in the weighting (they barely move) and left out of best/weakest.</div>`:""));
+  // 5. whales
+  const t=S.trades||{}, agg={};
+  const add=(tk,company,who,dir,date,sample)=>{if(!tk)return;const a=agg[tk]||(agg[tk]={tk,company,ib:0,is:0,cb:0,cs:0,last:"",sample:false});
+    a.company=a.company||company;a[who+dir]++;if(date>a.last)a.last=date;a.sample=a.sample||!!sample};
+  (t.insiders||[]).forEach(x=>{if(x.code==="P")add(x.ticker,x.company,"i","b",x.date,x.sample);if(x.code==="S")add(x.ticker,x.company,"i","s",x.date,x.sample)});
+  (t.congress||[]).forEach(x=>{if(x.type==="Purchase")add(x.ticker,x.company,"c","b",x.date,x.sample);if(/Sale/.test(x.type||""))add(x.ticker,x.company,"c","s",x.date,x.sample)});
+  const ftcT=new Set(((S.ftc&&S.ftc.watch)||[]).flatMap(w=>w.companies.map(c=>c.ticker)));
+  const rows=Object.values(agg).sort((a,b)=>(b.ib+b.is+b.cb+b.cs)-(a.ib+a.is+a.cb+a.cs)||b.last.localeCompare(a.last)).slice(0,15);
+  const lean=a=>{const b=a.ib+a.cb,s=a.is+a.cs;return b>s?'<span class="up">more buying</span>':s>b?'<span class="down">more selling</span>':'<span class="muted">mixed</span>'};
+  html+=takeSection("What the whales are doing <span class=\"muted small\">corporate insiders and House members</span>",rows.length?`<div><table class="resp"><thead><tr><th>Ticker</th><th class="num">Insider buys / sells</th><th class="num">Congress buys / sells</th><th>Lean</th><th>Latest</th></tr></thead><tbody>
+    ${rows.map(a=>`<tr><td class="full"><b>${esc(a.tk)}</b>${a.sample?' <span class="pill">sample</span>':""}${ftcT.has(a.tk)?' <span class="pill" title="Also named in a recent FTC action">FTC</span>':""}<div class="tiny muted">${esc(a.company||"")}</div></td>
+      <td data-l="Insider buys / sells" class="num">${a.ib} / ${a.is}</td><td data-l="Congress buys / sells" class="num">${a.cb} / ${a.cs}</td><td data-l="Lean">${lean(a)}</td><td data-l="Latest" class="tiny">${esc(a.last||"")}</td></tr>`).join("")}</tbody></table></div>
+    <div class="tiny muted" style="margin-top:6px">Counts of disclosed open-market buys and sells (insiders: last 45 days; House: last 90 days). Members' trades are often by a spouse or adviser and amounts are ranges. A count is not a recommendation.</div>`:'<p class="muted">No trades collected yet.</p>');
+  html+=`<div class="tiny muted">Every sentence above is generated by fixed rules from the Signals, Money and Nation data; the Method tab lists the rules. Nothing here is financial advice.</div>`;
+  v.innerHTML=html;
+}
+
+/* ── NATION ───────────────────────────────────────────── */
+const FN_THEME={"National Defense":"sanctions_geopolitics","Customs Duties":"trade_tariffs","Net Interest":"fiscal_budget","Energy":"energy_technology",
+  "General Science, Space, and Technology":"tech_ai_semis","Natural Resources and Environment":"climate_environment","International Affairs":"global_development",
+  "Income Security":"labor_market","Education, Training, Employment, and Social Services":"labor_market","Corporation Income Taxes":"corporate_actions",
+  "Individual Income Taxes":"fiscal_budget","Commerce and Housing Credit":"housing_credit","Agriculture":"trade_tariffs"};
+function bars(rows,key){
+  const max=Math.max(...rows.map(r=>Math.abs(r.fytd||0)),1);
+  return rows.filter(r=>r.fytd).sort((a,b)=>b.fytd-a.fytd).map(r=>{const th=FN_THEME[r.name];const n=th?S.items.filter(i=>i.themes.some(t=>t.id===th)&&Date.now()-itemDate(i)<30*864e5).length:0;
+    return `<div class="hbar"><div class="nm" title="${esc(r.name)}">${esc(r.name)}${n?` <button class="linkbtn" data-ftheme="${th}" title="Related coverage in the last 30 days">${n} related</button>`:""}</div>
+    <div class="tr"><i style="width:${Math.max(1,Math.abs(r.fytd)/max*100).toFixed(1)}%;${r.fytd<0?"background:var(--muted)":""}"></i></div>
+    <div class="num small"><b>${fmtBig(r.fytd)}</b> ${r.change_pct!=null?`<span class="muted">${r.change_pct>=0?"+":""}${r.change_pct}%</span>`:""}</div></div>`}).join("");
+}
+function renderNation(){
+  const v=$("view-nation"), f=S.fiscal;
+  if(!f){v.innerHTML='<div class="banner">Fiscal data appears after the first run.</div>';return}
+  const d=f.debt, m=f.mts, t=m&&m.totals, ag=f.agencies;
+  const pct=(a,b)=>b?((a/b-1)*100).toFixed(1):null;
+  v.innerHTML=`<h2>The nation's books <span class="muted small">Treasury and USAspending.gov, official figures</span></h2>
+    <div class="grid g4">
+      ${d?`<div class="card kpi"><div class="v">${fmtBig(d.total)}</div><div class="l">total public debt, ${esc(d.as_of)}</div>
+        <div class="tiny" style="margin-top:4px">${d.change_30d!=null?`${d.change_30d>=0?"+":""}${fmtBig(d.change_30d)} in 30 days`:"30-day change after more history"}</div>
+        ${d.history&&d.history.length>2?spark(d.history.slice(-120).map(x=>x[1])):""}
+        <div class="tiny muted">${fmtBig(d.held_by_public)} held by the public · ${fmtBig(d.intragovernmental)} owed to government trust funds</div></div>`:""}
+      ${t?`<div class="card kpi"><div class="v">${fmtBig(t.deficit_fytd)}</div><div class="l">deficit, FY${m.fiscal_year} through ${esc(m.through_month)}</div>
+        <div class="tiny" style="margin-top:4px">same point last year: ${fmtBig(t.prior_deficit_fytd)}</div></div>
+      <div class="card kpi"><div class="v">${fmtBig(t.receipts.fytd)}</div><div class="l">revenue so far</div><div class="tiny" style="margin-top:4px">${pct(t.receipts.fytd,t.receipts.prior_fytd)}% vs last year</div></div>
+      <div class="card kpi"><div class="v">${fmtBig(t.outlays.fytd)}</div><div class="l">spending so far</div><div class="tiny" style="margin-top:4px">+${pct(t.outlays.fytd,t.outlays.prior_fytd)}% vs last year</div></div>`:""}
+      ${f.interest?`<div class="card kpi"><div class="v">${fmtNum(f.interest.rate)}%</div><div class="l">average rate the Treasury pays on marketable debt</div>
+        <div class="tiny" style="margin-top:4px">${f.interest.year_ago!=null?"a year ago: "+fmtNum(f.interest.year_ago)+"%":""}</div></div>`:""}
+    </div>
+    ${m&&m.through_month==="October"?`<div class="banner small" style="margin-top:12px">The federal fiscal year starts October 1, so these comparisons cover one month. Single-month numbers swing on payment timing; read the trend after a few months.</div>`:""}
+    ${m?`<div class="grid g2" style="margin-top:12px">
+      <div class="card"><h3>Where the money goes <span class="muted small">FY${m.fiscal_year} to date, by budget function</span></h3>${bars(m.outlays,"out")}
+        <div class="tiny muted" style="margin-top:6px">Change is vs. the same point last fiscal year. "Undistributed offsetting receipts" are payments into the government that net against spending. "N related" opens matching news.</div></div>
+      <div class="card"><h3>Where the money comes from</h3>${bars(m.receipts,"in")}
+        <div class="tiny muted" style="margin-top:6px">Source: <a href="${safeUrl(m.source_url)}" target="_blank" rel="noopener">Monthly Treasury Statement</a>, table 9, through ${esc(m.record_date)}.</div></div>
+    </div>`:""}
+    ${ag?`<div class="card" style="margin-top:12px"><h3>Largest agencies by budget authority <span class="muted small">FY${esc(ag.fiscal_year)}</span></h3>
+      ${ag.rows.map(a=>`<div class="hbar"><div class="nm"><a href="${safeUrl(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a></div>
+        <div class="tr"><i style="width:${((a.share||0)/ag.rows[0].share*100).toFixed(1)}%"></i></div>
+        <div class="num small"><b>${fmtBig(a.budget_authority)}</b> <span class="muted">${a.share!=null?(a.share*100).toFixed(1)+"%":""}</span></div></div>`).join("")}
+      <div class="tiny muted" style="margin-top:6px">Budget authority is what Congress allowed the agency to commit; obligations are what it has committed so far. Source: <a href="${safeUrl(ag.source_url)}" target="_blank" rel="noopener">USAspending.gov</a>.</div></div>`:""}`;
+  v.querySelectorAll("[data-ftheme]").forEach(b=>b.onclick=()=>{S.theme=b.dataset.ftheme;S.group="all";go("feed")});
+}
+
+/* ── SIGNALS ──────────────────────────────────────────── */
+function spark(vals){
+  const w=300,h=42,max=Math.max(1,...vals),n=vals.length;
+  const pts=vals.map((v,i)=>`${(i/(n-1)*w).toFixed(1)},${(h-3-(v/max)*(h-8)).toFixed(1)}`).join(" ");
+  const wx=((n-1-7)/(n-1)*w).toFixed(1);
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="Daily importance, last 35 days">
+    <rect x="${wx}" y="0" width="${w-wx}" height="${h}" fill="var(--accent-soft)"/>
+    <polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function renderSignals(){
+  const sig=S.signals,p=sig.params;
+  const byId=Object.fromEntries(S.items.map(i=>[i.id,i]));
+  const cards=sig.themes.map(t=>{
+    const mom=t.momentum==null?"n/a":t.momentum.toFixed(2)+"×";
+    const leanTxt=Object.entries(t.lean||{}).map(([k,v])=>`${v} ${k}`).join(" · ")||"none";
+    return `<div class="card sig">
+      <div class="head"><h3>${esc(t.label)}</h3>${pillFor(t)||(t.heat?'':'<span class="pill">quiet</span>')}</div>
+      ${spark(t.daily)}
+      <div class="nums">
+        <div><b>${t.heat}</b><span>heat</span></div>
+        <div><b>${mom}</b><span>momentum${sig.provisional&&t.momentum!=null?"*":""}</span></div>
+        <div><b>${t.breadth}</b><span>sources</span></div>
+        <div><b>${t.convergence}/${Object.keys(GROUPS).length}</b><span>groups</span></div>
+      </div>
+      ${t.top_phrases.length?`<div class="tiny"><b>Driving phrases:</b> ${t.top_phrases.map(([ph,n])=>esc(ph)+" ("+n+")").join(", ")}</div>`:""}
+      <div class="tiny muted" style="margin-top:3px">Language lean: ${esc(leanTxt)}</div>
+      ${t.top_items.length?`<div style="margin-top:8px">${t.top_items.slice(0,3).map(id=>byId[id]).filter(Boolean).map(i=>`<div class="small" style="margin:4px 0"><span class="grp-${esc(i.group)}" style="font-weight:600">${esc(i.org)}:</span> <a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>`).join("")}</div>
+        <button class="linkbtn" data-feedtheme="${esc(t.id)}">All ${t.items_in_window} items →</button>`:""}
+    </div>`}).join("");
+  $("view-signals").innerHTML=radarHtml(byId)+`
+    <h2>Theme signals <span class="muted small">window: last ${p.window_days} days vs. the ${p.baseline_days} days before</span></h2>
+    <div class="banner small">A theme is <b>flagged</b> when momentum ≥ ${p.momentum_alert}× its usual pace <b>and</b> at least ${p.breadth_alert} different sources are publishing on it. Corroboration across independent sources is what separates a trend from one agency's busy week. Sparklines show 35 days of daily importance; the shaded band is the current window.${sig.provisional?" Until the baseline fills in, a theme that meets this rule shows as an <b>early signal</b> instead.":""}</div>
+    <div class="grid g2">${cards}</div>`;
+  bindRadar();
+  $("view-signals").querySelectorAll("[data-feedtheme]").forEach(b=>b.onclick=()=>{S.theme=b.dataset.feedtheme;S.group="all";go("feed")});
+}
+
+const LENSES={all:"Everything",energy:"Energy",un:"United Nations",congress:"Congress",us_federal:"US federal"};
+function radarHtml(byId){
+  const r=S.signals.radar; if(!r) return "";
+  const rows=r.lenses[S.lens]||[];
+  const term=rows.find(x=>x.term===S.term);
+  const fund=(S.signals.funding||[]).map(id=>byId[id]).filter(Boolean);
+  return `<h2>Trend radar <span class="muted small">terms rising in the last ${r.recent_days} days vs. the ${r.baseline_days} before</span></h2>
+    <div class="grid g2" style="margin-bottom:18px">
+    <div class="card">
+      <div class="chips" style="margin-bottom:10px">${Object.entries(LENSES).map(([k,l])=>`<button class="chip" data-lens="${k}" aria-pressed="${S.lens===k}">${l}</button>`).join("")}</div>
+      ${rows.length?`<div>${rows.map(x=>`<button class="term ${x.new?"new":""}" data-term="${esc(x.term)}" aria-pressed="${S.term===x.term}" title="${x.recent} recent vs ${x.baseline} before">
+        <b>${esc(x.term)}</b><span class="lift">${x.new?"new":x.lift+"×"} · ${x.recent}</span></button>`).join("")}</div>`
+        :'<div class="muted small">Nothing rising yet. The radar needs a few weeks of history to compare against.</div>'}
+      ${term?`<div class="why" style="margin-top:4px"><b>${esc(term.term)}</b>: ${term.recent} mention${term.recent>1?"s":""} in the last ${r.recent_days} days, ${term.baseline} in the ${r.baseline_days} before${term.new?" (never seen before)":` (${term.lift}× the usual rate)`}.
+        ${term.examples.map(id=>byId[id]).filter(Boolean).map(i=>`<div style="margin-top:5px"><span class="grp-${esc(i.group)}" style="font-weight:600">${esc(i.org)}:</span> <a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>`).join("")}</div>`:""}
+      <div class="tiny muted" style="margin-top:8px">Orange outline = a term never seen before in this lens. Tap a term to see where it came from.${S.signals.provisional?" Provisional until the baseline fills in: early on, almost everything looks new.":""}</div>
+    </div>
+    <div class="card"><h3>Grants and funding</h3>
+      <div class="tiny muted" style="margin-bottom:4px">Funding opportunities (money on offer) and awards (money given), detected from titles across all sources.</div>
+      ${fund.length?fund.slice(0,10).map(i=>`<div class="fund"><span class="pill" style="${i.doc_type==="funding_award"?"":"color:var(--nrg);border-color:var(--nrg)"}">${i.doc_type==="funding_award"?"Award":"Opportunity"}</span>
+        <div style="min-width:0"><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a><div class="tiny muted">${esc(i.org)} · ${ago(itemDate(i))}</div></div></div>`).join("")
+        :'<div class="muted small">No funding announcements in the current archive.</div>'}
+    </div></div>`;
+}
+function bindRadar(){
+  const v=$("view-signals");
+  v.querySelectorAll("[data-lens]").forEach(b=>b.onclick=()=>{S.lens=b.dataset.lens;S.term=null;renderSignals()});
+  v.querySelectorAll("[data-term]").forEach(b=>b.onclick=()=>{S.term=S.term===b.dataset.term?null:b.dataset.term;renderSignals()});
+}
+
+/* ── SOURCES ──────────────────────────────────────────── */
+function renderSources(){
+  const h=S.health;
+  const rows=h.sources.map(r=>`<tr>
+    <td data-l="Source"><b>${esc(r.name)}</b><div class="tiny muted"><span class="grp-${esc(r.group)}">${esc(GROUPS[r.group]||r.group)}</span> · ${esc(r.type)}</div></td>
+    <td data-l="Status"><span class="pill"><span class="sw bg-${esc(r.status)}"></span><span class="st-${esc(r.status)}">${esc(STATUS_LABEL[r.status]||r.status)}</span></span></td>
+    <td data-l="Method">${esc(r.strategy||"none")}</td>
+    <td data-l="Found / new">${r.items_found} / ${r.new_items}${r.usual_items!=null?`<div class="tiny muted">usual ${r.usual_items}</div>`:""}</td>
+    <td data-l="Last success">${r.last_success?ago(new Date(r.last_success)):"never"}</td>
+    <td class="full"><div class="small">${esc(r.message)}</div><button class="linkbtn" data-log="${esc(r.id)}">attempt log</button>
+      <div class="log hidden" id="log-${esc(r.id)}">${(r.attempts||[]).map(a=>esc(`${a.strategy.padEnd(9)} ${a.result.padEnd(12)} ${a.url}\n          ${a.detail||""}`)+(a.candidates&&a.candidates.length?"\n          candidates: "+esc(a.candidates.map(c=>c.links+" links/"+c.dated+" dated").join(", ")):"")).join("\n")}</div></td>
+  </tr>`).join("");
+  const learned=Object.entries(h.learned_fixes||{});
+  $("view-sources").innerHTML=`
+    <h2>Source health</h2>
+    <div class="row small" style="margin-bottom:10px">${Object.entries(h.counts).map(([k,v])=>`<span class="pill"><span class="sw bg-${esc(k)}"></span>${v} ${esc(STATUS_LABEL[k]||k)}</span>`).join("")}<span class="muted">last run ${ago(new Date(h.generated))}</span></div>
+    <div class="card" style="padding:4px 10px"><table class="resp"><thead><tr><th>Source</th><th>Status</th><th>Method</th><th>Found / new</th><th>Last success</th><th>Detail</th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${learned.length?`<div class="card" style="margin-top:12px"><h3>Fixes the tracker learned on its own</h3>${learned.map(([id,f])=>`<div class="small"><b>${esc(id)}</b>: using ${esc(f.strategy)} at <code>${esc(f.url)}</code> (${f.streak} runs). Copy this URL into sources.yaml to make it permanent.</div>`).join("")}</div>`:""}
+    <div class="grid g2" style="margin-top:12px">
+      <div class="card"><h3>Add a source</h3>
+        <form class="add" id="addForm" autocomplete="off">
+          <label>Name</label><input id="a_name" required placeholder="e.g. Department of Commerce news">
+          <label>Organization</label><input id="a_org" placeholder="e.g. Commerce">
+          <label>Group</label><select id="a_group">${Object.entries(GROUPS).map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select>
+          <label>Type</label><select id="a_type"><option value="feed">RSS / Atom feed (most reliable)</option><option value="html">Web page listing articles</option></select>
+          <label>URL</label><input id="a_url" required type="url" placeholder="https://…">
+          <label id="a_pat_l">Link pattern (optional regex every article link contains)</label><input id="a_pat" placeholder="/news/press-releases/">
+          <label>Weight (0.5 to 1.5)</label><input id="a_w" type="number" min="0.5" max="1.5" step="0.1" value="1.0">
+          <div style="margin-top:12px"><button class="btn" type="submit">Generate YAML</button></div>
+        </form></div>
+      <div class="card"><h3>Paste into sources.yaml</h3>
+        <pre class="yaml" id="yamlOut"># Fill in the form, then paste the block under "sources:"</pre>
+        <div class="row"><button class="btn ghost" id="copyY">Copy</button>
+          <span class="tiny muted">Tip: for a web page with no feed, the tracker finds the article list itself. Add a link pattern only if it picks the wrong list.</span></div>
+        <label class="small muted" style="display:block;margin-top:10px">Your GitHub repo (owner/name) for a one-tap edit link</label>
+        <div class="row"><input id="repo" style="flex:1;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:0 10px" placeholder="yourname/signaldesk" value="${esc(store.get("repo",""))}"><a class="btn ghost" id="editLink" target="_blank" rel="noopener">Edit on GitHub</a></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px"><h3>Corporate watchlist (SEC 8-K filings)</h3><div class="small">${(h.watchlist||[]).map(c=>esc(`${c.name} (${c.ticker})`)).join(" · ")}</div><div class="tiny muted" style="margin-top:4px">Edit the watchlist block at the bottom of sources.yaml.</div></div>`;
+  $("view-sources").querySelectorAll("[data-log]").forEach(b=>b.onclick=()=>$("log-"+b.dataset.log).classList.toggle("hidden"));
+  const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,30);
+  $("addForm").onsubmit=e=>{e.preventDefault();
+    const n=$("a_name").value.trim(),t=$("a_type").value,u=$("a_url").value.trim(),pat=$("a_pat").value.trim();
+    const y=[`  - id: ${slug(n)}`,`    name: ${JSON.stringify(n)}`,`    org: ${JSON.stringify($("a_org").value.trim()||n)}`,`    group: ${$("a_group").value}`,`    weight: ${$("a_w").value||1}`,`    type: ${t}`,`    url: ${u}`];
+    if(pat)y.push(`    link_pattern: ${JSON.stringify(pat)}`);
+    $("yamlOut").textContent=y.join("\n")};
+  $("copyY").onclick=()=>{try{navigator.clipboard.writeText($("yamlOut").textContent);$("copyY").textContent="Copied"}catch(e){}};
+  const setEdit=()=>{const r=$("repo").value.trim();store.set("repo",r);$("editLink").href=/^[\w.-]+\/[\w.-]+$/.test(r)?`https://github.com/${r}/edit/main/sources.yaml`:"#"};
+  $("repo").oninput=setEdit;setEdit();
+}
+
+/* ── METHOD ───────────────────────────────────────────── */
+function renderMethod(){
+  const p=S.signals.params;
+  $("view-method").innerHTML=`<div class="card method">
+    <h2>How SignalDesk scores things (rules v1)</h2>
+    <p>Every number is computed from rules you can read and edit in <code>themes.yaml</code>. Change a weight, and the next run re-scores the whole archive. Nothing is a black box.</p>
+    <h3>1. Theme tagging</h3>
+    <p>Each theme is a list of phrases with weights. A phrase in the <b>title</b> counts ${p.title_multiplier}× its weight; in the <b>summary</b>, ${p.summary_multiplier}×. Each phrase counts once per item, so repeating a word can't inflate a score. A theme tag needs a score of at least ${p.min_theme_score}.</p>
+    <h3>2. Item importance (custom metric)</h3>
+    <p><code>importance = source weight × doc-type boost × theme strength</code></p>
+    <ul><li><b>Source weight</b> (0.5 to 1.5, set per source): how much you trust or care about that publisher. The Fed and Treasury start at 1.3 to 1.4.</li>
+    <li><b>Doc-type boost</b>: FOMC statements ×1.6, executive orders ×1.5, 8-K restructuring or cyber-incident items ×1.5, and so on. These reflect document types that usually carry policy weight. They're judgment calls to revisit together.</li>
+    <li><b>Theme strength</b>: the sum of the item's theme scores, capped at 10 so one keyword-stuffed release can't dominate.</li></ul>
+    <p><b>Why this metric:</b> it separates <i>who said it</i>, <i>what kind of document</i> and <i>what it's about</i> into three dials you can tune independently. It is a ranking aid, not a measure of market impact.</p>
+    <h3>3. Feed rank</h3><p><code>rank = importance × 0.5^(age in days ÷ ${p.recency_half_life_days})</code>. An item loses half its rank every ${p.recency_half_life_days} days.</p>
+    <h3>4. Theme signals (custom metrics)</h3>
+    <table><tr><th>Metric</th><th>Definition</th><th>Why</th></tr>
+      <tr><td>Heat</td><td>Sum of importance for the theme over the last ${p.window_days} days</td><td>How much weighty material is out there right now</td></tr>
+      <tr><td>Momentum</td><td>Heat ÷ the theme's average ${p.window_days}-day heat over the prior ${p.baseline_days} days</td><td>Compares the theme with its own normal pace, since some themes (banking) are always busy</td></tr>
+      <tr><td>Breadth</td><td>Distinct sources publishing on the theme in the window</td><td>One agency's busy week is not a trend</td></tr>
+      <tr><td>Convergence</td><td>Distinct groups (US federal, corporate, international) in the window</td><td>Government and companies moving on the same thing at once is the strongest pattern</td></tr></table>
+    <p><b>Flag rule:</b> momentum ≥ ${p.momentum_alert} and breadth ≥ ${p.breadth_alert}.</p>
+    <h3>5. Language lean</h3><p>Counts "tightening" words (raise, restrict, impose, sanction…) against "easing" words (cut, lower, ease, relief…). It describes the wording only. It does not change scores, and it can misread context (for example, "cut" in "cut red tape").</p>
+    <h3>6. Quiet publications (custom metric)</h3>
+    <p>Sources are split into two channels. <b>Record</b> channels publish everything: GovInfo, the House and Senate committee repositories, Congress.gov, the Federal Register and SEC EDGAR. <b>Press</b> channels publish what someone chose to promote: the White House and agency press offices. An item is marked <b>◐ quiet</b> for any of these reasons:</p>
+    <ul><li><b>No press mention:</b> a record item moves a bill past introduction (committee markup, reported, passed, enrolled, law), and no press item names that bill number within 7 days either side. Introduced bills are excluded because thousands appear with no press release.</li>
+    <li><b>Late post:</b> posted 30 or more days after the date it covers, such as a hearing transcript or a re-posted Congressional Record issue.</li>
+    <li><b>Revised:</b> its title, summary or source timestamp changed after the tracker first saw it. The old wording is kept and shown under "why?".</li>
+    <li><b>Silent text change:</b> Congress.gov reports new bill text, but the latest recorded action is unchanged (needs the optional API key).</li></ul>
+    <p><b>Why this metric:</b> "published but not advertised" is measurable as the gap between what the record channels post and what the press channels promote. It's a lead for you to read, not proof that anything was hidden. Many quiet items are simply routine.</p>
+    <h3>7. Bill stages</h3><p>Stages come from GovInfo version codes (IH/IS introduced; RH/RS reported; EH/ES engrossed = passed one chamber; ENR enrolled = passed both), committee markups, White House "signed into law" statements and Congress.gov actions. A bill shows its highest stage seen.</p>
+    <h3>8. Trend radar (custom metric)</h3>
+    <p>The radar catches what no theme lists yet, such as a new reactor design, a new UN initiative or a new grant program. It counts every word and two-word phrase in titles and compares the last 14 days with the 56 days before:</p>
+    <p><code>lift = ((recent count + 0.5) ÷ 14) ÷ ((earlier count + 0.5) ÷ 56)</code>, ranked by <code>lift × log(1 + recent count)</code>, with single words weighted 0.7 because two-word phrases name specific things. A term needs at least 2 recent items and a lift of 1.5 or more. Common words (department, announces, secretary…) are ignored.</p>
+    <p><b>Why this metric:</b> it compares each term with its own history, so a constant topic like "grid reliability" doesn't crowd out a sudden one. The +0.5 stops a word seen once from looking like a surge. When a term keeps showing up, it's a candidate to add to <code>themes.yaml</code> as a permanent theme.</p>
+    <h3>9. Grants and funding</h3>
+    <p>Titles are classified as a <b>funding opportunity</b> ("funding opportunity", notice of intent, request for information, SBIR/STTR, "announces $X million for…") or an <b>award</b> (selects, awards, invests…). Opportunities are a leading indicator: they show where an agency wants research to go before the results exist. OSTI.gov research output shows what DOE-funded work is actually producing.</p>
+    <h3>10. Insider trades</h3>
+    <p>From SEC Form 4 filings for the watchlist. Open-market purchases (code P) and sales (code S) are shown by default, because grants, option exercises and tax withholding are mostly automatic. A sale pre-scheduled under a <b>Rule 10b5-1 plan</b> is marked; those are arranged months ahead. <b>Cluster buying</b> means two or more different insiders bought on the open market within 30 days.</p>
+    <h3>11. Congressional committee overlap (custom metric)</h3>
+    <p><b>Level 1, committee overlap:</b> the member sits on a committee whose jurisdiction covers the traded company's industry (SEC industry code → committee map in <code>jurisdiction.yaml</code>). <b>Level 2, overlap + timing:</b> that committee also held a hearing or markup within 30 days before or after the trade. Broad committees (Appropriations, Budget, Rules, Ways and Means, Finance, Oversight) are listed but never counted, or nearly every trade would match.</p>
+    <p><b>Why this metric:</b> it lines up three public facts (who sits where, what the company does, when the committee met) so you can see where they coincide. It doesn't know what was discussed, who placed the trade, or why. A <b>late filing</b> flag means the report came more than 45 days after the trade, past the STOCK Act deadline.</p>
+    <h3>12. FTC watch</h3>
+    <p>FTC press releases and merger early-termination notices are sorted into action types (merger challenge, merger cleared with conditions, merger cleared early, order changed, settlement, enforcement action, publication). Company names are matched against SEC's public-company list, plus aliases you set in <code>sources.yaml</code>. The "why watch" line describes what that kind of action usually means; it isn't a price forecast.</p>
+    <h3>13. The Take page</h3>
+    <p>Fixed rules, no AI writing. <b>Research next</b> = the three themes ranked by flagged (2 points), early signal (1 point), then heat. <b>Signals</b> = the top radar terms per lens. <b>Economic activity</b> groups themes into sectors (energy = energy technology + energy and commodities, and so on) and ranks sectors by the week's total importance. <b>Crypto weighted move</b> (custom metric) = Σ(market value × 24h change) ÷ Σ(market value), so it reflects where the money is rather than averaging a small coin equally with Bitcoin. <b>Whales</b> counts disclosed open-market buys and sells per ticker; "lean" just compares the two counts.</p>
+    <h3>Known limits</h3>
+    <ul><li>Headline-only sources (no summary) get tagged from the title alone, so some relevant items stay untagged. Use the "Untagged" filter in the Feed to find phrases worth adding.</li>
+    <li>Keyword rules can't read sarcasm, negation ("will not raise rates") or significance a headline doesn't state.</li>
+    <li>Momentum needs ${p.window_days+p.baseline_days} days of the tracker's own history before it can be trusted.</li></ul>
+    <p class="small muted">Rules version ${esc(String(S.signals.version||1))} · not financial advice.</p></div>`;
+}
+
+/* ── main ─────────────────────────────────────────────── */
+function renderHeader(){
+  const h=S.health,bad=h.sources.filter(r=>!OK_STATES.includes(r.status)).length;
+  $("updated").textContent="Updated "+ago(new Date(h.generated));
+  $("healthPill").innerHTML=`<button class="pill" id="hp" style="cursor:pointer"><span class="sw ${bad?"bg-degraded":"bg-ok"}"></span>${bad?bad+" source issue"+(bad>1?"s":""):"All sources OK"}</button>`;
+  $("hp").onclick=()=>go("sources");
+}
+function render(){
+  if(!S.health)return;
+  ({take:renderTake,nation:renderNation,markets:renderMarkets,brief:renderBrief,feed:renderFeed,congress:renderCongress,signals:renderSignals,sources:renderSources,method:renderMethod})[S.view]();
+}
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==S.view&&TABS.some(t=>t[0]===h))go(h)});
+(async function init(){
+  const h=location.hash.slice(1); if(TABS.some(t=>t[0]===h)) S.view=h;
+  renderTabs(); TABS.forEach(([k])=>$("view-"+k).classList.toggle("hidden",k!==S.view));
+  try{
+    const [items,signals,health,bills,mk,tr,fi,ft]=await load();
+    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft;
+    S.itemsDoc=items; S.items=items.items||[]; S.signals=signals; S.health=health; S.bills=bills;
+    renderHeader(); renderBanners(); render();
+  }catch(e){
+    $("view-"+S.view).innerHTML=`<div class="empty"><h2>No data yet</h2><p>The first scheduled run hasn't happened yet, or the data files couldn't load.</p>
+      <p class="small">On GitHub, open <b>Actions → Daily scrape → Run workflow</b>, wait about two minutes, then reload this page.</p><p class="tiny">${esc(e.message)}</p></div>`;
+  }
+})();
+})();
+</script>
+</body>
+</html>
