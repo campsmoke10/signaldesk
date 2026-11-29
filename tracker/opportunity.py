@@ -387,6 +387,7 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
         return (sics.get(str(cik)) or {}).get("sic")
 
     ev = defaultdict(lambda: defaultdict(list))      # ticker -> family -> evidence rows
+    new_contracts = []
 
     # 1. federal contracts
     try:
@@ -394,8 +395,17 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
         unmatched = 0
         new_cut = (now - timedelta(days=90)).date().isoformat()
         awards = [a for a in awards if (a.get("Start Date") or "") >= new_cut]      # new contracts, not modifications
+        aliases = {norm_name(k): v for k, v in (cfg.get("recipient_aliases") or {}).items()}
         for a in awards:
-            hit = names.recipient(a.get("Recipient Name", ""))
+            rn = a.get("Recipient Name", "")
+            alias = next((tk for k, tk in aliases.items() if norm_name(rn).startswith(k)), None)
+            hit = (alias, rn) if alias else names.recipient(rn)
+            new_contracts.append({"recipient": rn, "ticker": hit[0] if hit else None, "amount": a.get("Award Amount"),
+                                  "agency": a.get("Awarding Sub Agency") or a.get("Awarding Agency"),
+                                  "start": a.get("Start Date"), "naics": a.get("NAICS"),
+                                  "description": (a.get("Description") or "")[:160].strip().capitalize(),
+                                  "url": f"https://www.usaspending.gov/award/{a['generated_internal_id']}"
+                                         if a.get("generated_internal_id") else None})
             if not hit:
                 unmatched += 1
                 continue
@@ -579,7 +589,7 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
     ocache_path.parent.mkdir(parents=True, exist_ok=True)
     ocache_path.write_text(json.dumps(ocache))
     out = {"updated": now.isoformat(timespec="seconds"), "board": board[:40], "sectors": sectors[:12],
-           "movers": movers[:25], "politician_followthrough": {"rows": follow[-60:], "tally": tally},
+           "movers": movers[:25], "contracts": sorted(new_contracts, key=lambda c: -(c["amount"] or 0))[:40], "politician_followthrough": {"rows": follow[-60:], "tally": tally},
            "cash": cash, "families": FAMILY, "notes": notes, "errors": errors,
            "price_data": bool(prices.trading_days()), "price_through": (prices.trading_days() or [None])[-1]}
     status = "needs_key" if not key else ("ok" if not errors else "degraded")

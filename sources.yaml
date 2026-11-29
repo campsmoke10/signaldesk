@@ -604,6 +604,19 @@ recession:
 opportunity:
   enabled: true
   min_contract: 25000000      # federal contracts of $25M and up (new awards only)
+  recipient_aliases:          # federal recipient name (start of it) -> parent ticker, for subsidiaries
+    RAYTHEON: RTX
+    ELECTRIC BOAT: GD
+    GENERAL DYNAMICS: GD
+    NORTHROP GRUMMAN: NOC
+    BOOZ ALLEN HAMILTON: BAH
+    SIKORSKY: LMT
+    BELL TEXTRON: TXT
+    PRATT & WHITNEY: RTX
+    COLLINS AEROSPACE: RTX
+    HUNTINGTON INGALLS: HII
+    L3HARRIS: LHX
+    LEIDOS: LDOS
   min_insider_total: 100000   # insider buying counts at $100K+ total, or 2+ different insiders
   min_price: 5                # movers: skip stocks under $5
   min_dollar_volume_m: 2      # skip names trading under $2M a day (movers need 5x this)
