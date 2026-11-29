@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:19:09+00:00",
+ "generated": "2026-11-29T00:30:58+00:00",
  "tracking_since": "2026-11-29T00:19:09+00:00",
  "tracked_days": 0,
  "provisional": true,
@@ -18,17 +18,18 @@
   {
    "id": "global_development",
    "label": "Global development and the UN agenda",
-   "heat": 178.15,
+   "heat": 185.15,
    "baseline_per_window": 19.96,
-   "momentum": 8.92,
-   "breadth": 4,
-   "convergence": 3,
+   "momentum": 9.27,
+   "breadth": 5,
+   "convergence": 4,
    "groups": [
+    "energy",
     "international",
     "legislative",
     "us_federal"
    ],
-   "items_in_window": 25,
+   "items_in_window": 26,
    "flagged": false,
    "early_signal": true,
    "top_phrases": [
@@ -37,11 +38,11 @@
      12
     ],
     [
-     "security council",
-     5
+     "resolution*",
+     6
     ],
     [
-     "resolution*",
+     "security council",
      5
     ],
     [
@@ -59,7 +60,7 @@
    ],
    "lean": {
     "tightening": 1,
-    "neutral": 22,
+    "neutral": 23,
     "easing": 2
    },
    "top_items": [
@@ -100,11 +101,103 @@
     0,
     20.0,
     20.0,
-    56.15,
+    63.15,
     59.1,
     18.9,
     4.0,
     0,
+    0
+   ]
+  },
+  {
+   "id": "tech_ai_semis",
+   "label": "Technology, AI and semiconductors",
+   "heat": 126.98,
+   "baseline_per_window": 41.53,
+   "momentum": 3.06,
+   "breadth": 7,
+   "convergence": 4,
+   "groups": [
+    "energy",
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 17,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "artificial intelligence",
+     7
+    ],
+    [
+     "ai",
+     5
+    ],
+    [
+     "cybersecurity",
+     4
+    ],
+    [
+     "data center*",
+     2
+    ],
+    [
+     "semiconductor*",
+     1
+    ],
+    [
+     "chip*",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 17
+   },
+   "top_items": [
+    "08855b638be52660",
+    "ca8a42b70f017698",
+    "df941b8b964eb6b1",
+    "ef4727089511248c",
+    "b6f8417c285eca3f",
+    "3b14f99caa1ea5b0"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    0,
+    0,
+    0,
+    2.97,
+    0,
+    9.9,
+    7.2,
+    0,
+    0,
+    0,
+    25.97,
+    0,
+    30.94,
+    25.94,
+    43.4,
+    0,
+    0,
+    19.0,
+    57.1,
+    39.3,
+    3.6,
+    1.98,
+    6.0,
     0
    ]
   },
@@ -292,92 +385,92 @@
    ]
   },
   {
-   "id": "tech_ai_semis",
-   "label": "Technology, AI and semiconductors",
-   "heat": 112.98,
-   "baseline_per_window": 41.53,
-   "momentum": 2.72,
-   "breadth": 6,
+   "id": "energy_technology",
+   "label": "Energy technology, machinery and processes",
+   "heat": 84.9,
+   "baseline_per_window": 52.36,
+   "momentum": 1.62,
+   "breadth": 5,
    "convergence": 3,
    "groups": [
+    "energy",
     "international",
-    "legislative",
-    "us_federal"
+    "legislative"
    ],
-   "items_in_window": 15,
+   "items_in_window": 13,
    "flagged": false,
    "early_signal": true,
    "top_phrases": [
     [
-     "artificial intelligence",
-     7
-    ],
-    [
-     "cybersecurity",
-     4
-    ],
-    [
-     "ai",
-     3
+     "nuclear",
+     5
     ],
     [
      "data center*",
      2
     ],
     [
-     "semiconductor*",
+     "grid",
      1
     ],
     [
-     "chip*",
+     "fuel cell*",
+     1
+    ],
+    [
+     "hydrogen",
+     1
+    ],
+    [
+     "isotope*",
      1
     ]
    ],
    "lean": {
-    "neutral": 15
+    "neutral": 13
    },
    "top_items": [
-    "08855b638be52660",
-    "ca8a42b70f017698",
-    "df941b8b964eb6b1",
-    "ef4727089511248c",
-    "b6f8417c285eca3f",
-    "3b14f99caa1ea5b0"
+    "d195b85d5017d3dd",
+    "8c6e44e331076733",
+    "67d17308d9ce1b11",
+    "5fceaba2308d90b4",
+    "252ff3ccc9f4ac8e",
+    "80ded31e4b79c371"
    ],
    "daily": [
+    24.3,
+    0,
+    13.0,
+    0,
+    16.9,
+    0,
+    0,
+    14.3,
+    3.5,
+    9.9,
+    0,
+    0,
+    12.35,
     0,
     0,
     0,
     9.9,
     0,
     0,
+    9.75,
     0,
     0,
-    0,
-    9.9,
-    0,
-    0,
-    0,
-    0,
-    2.97,
-    0,
-    9.9,
-    7.2,
+    18.1,
+    13.0,
+    16.43,
+    48.0,
     0,
     0,
-    0,
-    25.97,
-    0,
-    30.94,
-    25.94,
-    43.4,
+    27.8,
+    38.5,
+    12.6,
     0,
     0,
-    19.0,
-    50.1,
-    32.3,
-    3.6,
-    1.98,
     6.0,
     0
    ]
@@ -404,15 +497,15 @@
      5
     ],
     [
-     "truth in lending",
-     2
-    ],
-    [
      "mortgage*",
      2
     ],
     [
      "appraisal",
+     2
+    ],
+    [
+     "truth in lending",
      2
     ],
     [
@@ -473,23 +566,24 @@
   {
    "id": "climate_environment",
    "label": "Climate and environment",
-   "heat": 47.45,
+   "heat": 55.85,
    "baseline_per_window": 23.36,
-   "momentum": 2.03,
-   "breadth": 4,
-   "convergence": 3,
+   "momentum": 2.39,
+   "breadth": 5,
+   "convergence": 4,
    "groups": [
+    "energy",
     "international",
     "legislative",
     "us_federal"
    ],
-   "items_in_window": 6,
+   "items_in_window": 8,
    "flagged": false,
    "early_signal": true,
    "top_phrases": [
     [
      "climate",
-     4
+     5
     ],
     [
      "cop3*",
@@ -498,18 +592,23 @@
     [
      "ocean*",
      2
+    ],
+    [
+     "adaptation",
+     1
     ]
    ],
    "lean": {
-    "neutral": 6
+    "neutral": 7,
+    "tightening": 1
    },
    "top_items": [
     "1be2723bd8d76536",
     "0e71b2d3ffbf414e",
     "6e4fb4168ed0de04",
     "db97d027b1c3c94f",
-    "a9ac24ee4d0c2193",
-    "66683e41449f7a20"
+    "793aea797b160b68",
+    "a9ac24ee4d0c2193"
    ],
    "daily": [
     0,
@@ -540,8 +639,8 @@
     0,
     0,
     20.0,
-    12.0,
-    9.9,
+    13.4,
+    16.9,
     4.05,
     0,
     0,
@@ -865,23 +964,24 @@
   {
    "id": "energy_commodities",
    "label": "Energy and commodities",
-   "heat": 73.51,
+   "heat": 93.81,
    "baseline_per_window": 74.8,
-   "momentum": 0.98,
-   "breadth": 7,
-   "convergence": 3,
+   "momentum": 1.25,
+   "breadth": 8,
+   "convergence": 4,
    "groups": [
+    "energy",
     "international",
     "legislative",
     "us_federal"
    ],
-   "items_in_window": 10,
+   "items_in_window": 14,
    "flagged": false,
    "early_signal": false,
    "top_phrases": [
     [
      "energy",
-     8
+     12
     ],
     [
      "oil",
@@ -901,16 +1001,16 @@
     ]
    ],
    "lean": {
-    "tightening": 1,
-    "neutral": 9
+    "tightening": 2,
+    "neutral": 12
    },
    "top_items": [
     "ec86a7d016192b7d",
     "d195b85d5017d3dd",
     "8c6e44e331076733",
     "67d17308d9ce1b11",
-    "0717633d8f4b62a5",
-    "1cef3414ba700331"
+    "b72e3eebf291140f",
+    "e1f57f513370672b"
    ],
    "daily": [
     24.3,
@@ -942,8 +1042,8 @@
     0,
     0,
     10.0,
-    23.35,
-    25.19,
+    33.5,
+    35.34,
     0,
     2.97,
     12.0,
@@ -1030,89 +1130,6 @@
     2.75,
     0,
     0,
-    0
-   ]
-  },
-  {
-   "id": "energy_technology",
-   "label": "Energy technology, machinery and processes",
-   "heat": 50.6,
-   "baseline_per_window": 52.36,
-   "momentum": 0.97,
-   "breadth": 4,
-   "convergence": 3,
-   "groups": [
-    "energy",
-    "international",
-    "legislative"
-   ],
-   "items_in_window": 6,
-   "flagged": false,
-   "early_signal": false,
-   "top_phrases": [
-    [
-     "nuclear",
-     2
-    ],
-    [
-     "data center*",
-     2
-    ],
-    [
-     "grid",
-     1
-    ],
-    [
-     "isotope*",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 6
-   },
-   "top_items": [
-    "d195b85d5017d3dd",
-    "8c6e44e331076733",
-    "67d17308d9ce1b11",
-    "5fceaba2308d90b4",
-    "1cef3414ba700331",
-    "7f50ee3db0cadc3f"
-   ],
-   "daily": [
-    24.3,
-    0,
-    13.0,
-    0,
-    16.9,
-    0,
-    0,
-    14.3,
-    3.5,
-    9.9,
-    0,
-    0,
-    12.35,
-    0,
-    0,
-    0,
-    9.9,
-    0,
-    0,
-    9.75,
-    0,
-    0,
-    18.1,
-    13.0,
-    16.43,
-    48.0,
-    0,
-    0,
-    16.6,
-    28.0,
-    0,
-    0,
-    0,
-    6.0,
     0
    ]
   },
@@ -1282,11 +1299,90 @@
    ]
   },
   {
+   "id": "macro_outlook",
+   "label": "Growth and economic outlook",
+   "heat": 35.13,
+   "baseline_per_window": 28.15,
+   "momentum": 1.25,
+   "breadth": 6,
+   "convergence": 3,
+   "groups": [
+    "energy",
+    "international",
+    "legislative"
+   ],
+   "items_in_window": 9,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "growth",
+     7
+    ],
+    [
+     "economy",
+     2
+    ],
+    [
+     "economic activity",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 9
+   },
+   "top_items": [
+    "8d943872aaa7a804",
+    "e3de6d75b1a861f7",
+    "e85e012450095b04",
+    "777682189fa6f92e",
+    "75a6985ac9a76129",
+    "184e888caef65445"
+   ],
+   "daily": [
+    3.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    4.95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24.0,
+    11.4,
+    0,
+    0,
+    7.2,
+    0,
+    22.6,
+    0,
+    0,
+    0,
+    28.45,
+    2.0,
+    0,
+    0,
+    3.75,
+    1.65,
+    14.7,
+    11.88,
+    3.15,
+    0
+   ]
+  },
+  {
    "id": "competition_consumer",
    "label": "Competition and consumer protection",
    "heat": 34.2,
-   "baseline_per_window": 21.75,
-   "momentum": 1.57,
+   "baseline_per_window": 23.4,
+   "momentum": 1.46,
    "breadth": 1,
    "convergence": 1,
    "groups": [
@@ -1349,7 +1445,7 @@
     0,
     0,
     12.0,
-    6.6,
+    13.2,
     0,
     12.0,
     0,
@@ -1359,84 +1455,6 @@
     22.2,
     0,
     0,
-    0,
-    0
-   ]
-  },
-  {
-   "id": "macro_outlook",
-   "label": "Growth and economic outlook",
-   "heat": 30.93,
-   "baseline_per_window": 28.15,
-   "momentum": 1.1,
-   "breadth": 5,
-   "convergence": 2,
-   "groups": [
-    "international",
-    "legislative"
-   ],
-   "items_in_window": 7,
-   "flagged": false,
-   "early_signal": false,
-   "top_phrases": [
-    [
-     "growth",
-     5
-    ],
-    [
-     "economy",
-     2
-    ],
-    [
-     "economic activity",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 7
-   },
-   "top_items": [
-    "8d943872aaa7a804",
-    "e3de6d75b1a861f7",
-    "777682189fa6f92e",
-    "75a6985ac9a76129",
-    "184e888caef65445",
-    "b3393ebcc0c24bf8"
-   ],
-   "daily": [
-    3.0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    9.0,
-    4.95,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    24.0,
-    11.4,
-    0,
-    0,
-    7.2,
-    0,
-    22.6,
-    0,
-    0,
-    0,
-    28.45,
-    2.0,
-    0,
-    0,
-    2.7,
-    1.65,
-    14.7,
-    11.88,
     0,
     0
    ]
@@ -1586,8 +1604,8 @@
      "new": true,
      "examples": [
       "7166d8273552594f",
-      "73b1e4b100d69ef6",
-      "a922205edaf3f94d"
+      "a922205edaf3f94d",
+      "cfa7391426ee68c2"
      ]
     },
     {
@@ -1734,6 +1752,19 @@
      ]
     },
     {
+     "term": "nuclear",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "d195b85d5017d3dd",
+      "8c6e44e331076733",
+      "0fb72e2b5151f624"
+     ]
+    },
+    {
      "term": "chief",
      "recent": 6,
      "baseline": 0,
@@ -1747,33 +1778,72 @@
      ]
     },
     {
-     "term": "artificial intelligence",
-     "recent": 4,
-     "baseline": 0,
-     "lift": 36.0,
-     "score": 57.94,
-     "new": true,
+     "term": "security",
+     "recent": 23,
+     "baseline": 3,
+     "lift": 26.9,
+     "score": 59.75,
+     "new": false,
      "examples": [
-      "df941b8b964eb6b1",
-      "a375b66d7271cb68",
-      "16d9996b155e82e8"
-     ]
-    },
-    {
-     "term": "boris vuj",
-     "recent": 4,
-     "baseline": 0,
-     "lift": 36.0,
-     "score": 57.94,
-     "new": true,
-     "examples": [
-      "17153b2f94661254",
-      "187457c925c6dda0",
-      "e761572b8212c00f"
+      "ec86a7d016192b7d",
+      "ca8a42b70f017698",
+      "df941b8b964eb6b1"
      ]
     }
    ],
    "energy": [
+    {
+     "term": "learning",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 40.56,
+     "new": true,
+     "examples": [
+      "e1f57f513370672b",
+      "404fa50a91b181d7",
+      "fc5a0229f5eb6406"
+     ]
+    },
+    {
+     "term": "characterization",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "0fb72e2b5151f624",
+      "75e5daa3482467f3",
+      "4b31e93100a7e9a8"
+     ]
+    },
+    {
+     "term": "mid-atlantic",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "32b3c106caa48f9b",
+      "7b97ac22d1db0f2b",
+      "85b8a57a188e5726"
+     ]
+    },
+    {
+     "term": "efficient",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "252ff3ccc9f4ac8e",
+      "fc5a0229f5eb6406",
+      "8dcf26bba032af53"
+     ]
+    },
     {
      "term": "joint",
      "recent": 3,
@@ -1788,39 +1858,124 @@
      ]
     },
     {
-     "term": "mid-atlantic",
+     "term": "via",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "e85e012450095b04",
+      "fc5a0229f5eb6406",
+      "8dcf26bba032af53"
+     ]
+    },
+    {
+     "term": "atmospheric river",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "b865cd910dbffc1f",
+      "f262b1817c92a2be"
+     ]
+    },
+    {
+     "term": "machine learning",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "e1f57f513370672b",
+      "404fa50a91b181d7"
+     ]
+    },
+    {
+     "term": "investigating",
      "recent": 2,
      "baseline": 0,
      "lift": 20.0,
      "score": 15.38,
      "new": true,
      "examples": [
-      "32b3c106caa48f9b",
-      "7b97ac22d1db0f2b"
+      "8b18792ecc3bcf6d",
+      "ebe204a84194f01a"
      ]
     },
     {
-     "term": "countries",
+     "term": "sustainable",
      "recent": 2,
      "baseline": 0,
      "lift": 20.0,
      "score": 15.38,
      "new": true,
      "examples": [
-      "e48229c67c129257",
-      "1a855ddbf341e825"
+      "252ff3ccc9f4ac8e",
+      "f5aeb15571a38eaa"
      ]
     },
     {
-     "term": "grid",
+     "term": "abbreviated",
      "recent": 2,
-     "baseline": 1,
-     "lift": 6.7,
-     "score": 5.13,
-     "new": false,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
      "examples": [
-      "5e451cde3ea16a0c",
-      "7b97ac22d1db0f2b"
+      "1e5ff9e8fda92fdc",
+      "dac6edd6c24f8b2a"
+     ]
+    },
+    {
+     "term": "deployment",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "b72e3eebf291140f",
+      "d12003a0750c5c45"
+     ]
+    },
+    {
+     "term": "conversion",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "75e5daa3482467f3",
+      "8dcf26bba032af53"
+     ]
+    },
+    {
+     "term": "composites",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "cab38dd66d92e9fd",
+      "c5b79457c326cf9c"
+     ]
+    },
+    {
+     "term": "scattering",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "8f9e6065f2db8e2b",
+      "6c22a3d55c32a65a"
      ]
     }
    ],
@@ -2026,8 +2181,8 @@
      "new": true,
      "examples": [
       "7166d8273552594f",
-      "73b1e4b100d69ef6",
-      "a922205edaf3f94d"
+      "a922205edaf3f94d",
+      "cfa7391426ee68c2"
      ]
     },
     {
@@ -2200,7 +2355,7 @@
      ]
     },
     {
-     "term": "science",
+     "term": "related",
      "recent": 5,
      "baseline": 0,
      "lift": 44.0,
@@ -2208,8 +2363,8 @@
      "new": true,
      "examples": [
       "7166d8273552594f",
-      "45026050c0dd7128",
-      "9e0df8d56bc00812"
+      "219854e5badcb01c",
+      "a6e97c08150f2317"
      ]
     }
    ],
@@ -2280,7 +2435,7 @@
      ]
     },
     {
-     "term": "victims heinous",
+     "term": "pursuit justice",
      "recent": 3,
      "baseline": 0,
      "lift": 28.0,
@@ -2293,7 +2448,7 @@
      ]
     },
     {
-     "term": "pursuit justice",
+     "term": "victims heinous",
      "recent": 3,
      "baseline": 0,
      "lift": 28.0,
@@ -2397,16 +2552,16 @@
      ]
     },
     {
-     "term": "banking",
+     "term": "partners",
      "recent": 3,
      "baseline": 0,
      "lift": 28.0,
      "score": 27.17,
      "new": true,
      "examples": [
-      "ab6f331aa4cd9839",
-      "4fc117019bfe72da",
-      "f8e3d423507afea6"
+      "d22399492f9b6614",
+      "be4cd755d828fee0",
+      "3decd0b6cff40a90"
      ]
     }
    ]

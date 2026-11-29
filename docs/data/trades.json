@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:19:09+00:00",
+ "generated": "2026-11-29T00:30:58+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -8749,6 +8749,4289 @@
    ],
    "filed": "2026-10-14",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035651.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Daniel Meuser",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "PA09",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-10-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035487.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-10-13",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+   "report_status": "parsed",
+   "owner": "Joint",
+   "asset": "Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-23",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 20,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-10-13",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Marsh Common Stock (MRSH)",
+   "ticker": "MRSH",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-23",
+   "amount": "$50,001 - $100,000",
+   "company": "MARSH & MCLENNAN COMPANIES, INC.",
+   "sic": "6411",
+   "sic_desc": "Insurance Agents, Brokers & Service",
+   "days_to_file": 20,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-10-13",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Marsh Common Stock (MRSH)",
+   "ticker": "MRSH",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-17",
+   "amount": "$50,001 - $100,000",
+   "company": "MARSH & MCLENNAN COMPANIES, INC.",
+   "sic": "6411",
+   "sic_desc": "Insurance Agents, Brokers & Service",
+   "days_to_file": 26,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Rick Larsen",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "WA02",
+   "committees": [
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-10-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035635.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-10-08",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 4,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-10-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America ITT Inc. Common Stock (ITT)",
+   "ticker": "ITT",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-29",
+   "amount": "$15,001 - $50,000",
+   "company": "ITT INC.",
+   "sic": "3561",
+   "sic_desc": "Pumps & Pumping Equipment",
+   "days_to_file": 13,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-10-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America ITT Inc. Common Stock (ITT)",
+   "ticker": "ITT",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-21",
+   "amount": "$15,001 - $50,000",
+   "company": "ITT INC.",
+   "sic": "3561",
+   "sic_desc": "Pumps & Pumping Equipment",
+   "days_to_file": 21,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-10-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America PTC Inc. - Common Stock (PTC)",
+   "ticker": "PTC",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-17",
+   "amount": "$1,001 - $15,000",
+   "company": "PTC INC.",
+   "sic": "7372",
+   "sic_desc": "Services-Prepackaged Software",
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Software, data processing, IT services",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Lisa C. McClain",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "MI09",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    }
+   ],
+   "filed": "2026-10-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035585.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Charles Schwab 401K (Hantz) > Schwab 824 SP Novagold Resources Inc. (NG)",
+   "ticker": "NG",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-09-14",
+   "amount": "$1,001 - $15,000",
+   "company": "NOVAGOLD RESOURCES INC",
+   "sic": "1040",
+   "sic_desc": "Gold and Silver Ores",
+   "days_to_file": 28,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Metal mining",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Lisa C. McClain",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "MI09",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    }
+   ],
+   "filed": "2026-10-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035585.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Charles Schwab 401K (Hantz) > Schwab 824 SP Transocean Ltd (RIG)",
+   "ticker": "RIG",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-09-14",
+   "amount": "$15,001 - $50,000",
+   "company": "Transocean Ltd.",
+   "sic": "1381",
+   "sic_desc": "Drilling Oil & Gas Wells",
+   "days_to_file": 28,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Oil and gas extraction",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Maria Elvira Salazar",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL27",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-10-07",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035562.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS IRA Account Boeing Company (BA)",
+   "ticker": "BA",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-24",
+   "amount": "$1,001 - $15,000",
+   "company": "BOEING CO",
+   "sic": "3721",
+   "sic_desc": "Aircraft",
+   "days_to_file": 13,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Aircraft and parts",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Maria Elvira Salazar",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL27",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-10-07",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035562.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS IRA Account Goldman Sachs Group, Inc. (GS)",
+   "ticker": "GS",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-24",
+   "amount": "$1,001 - $15,000",
+   "company": "GOLDMAN SACHS GROUP INC",
+   "sic": "6211",
+   "sic_desc": "Security Brokers, Dealers & Flotation Companies",
+   "days_to_file": 13,
+   "late": false,
+   "overlap": {
+    "level": 2,
+    "industry": "Banking, credit, securities",
+    "committees": [
+     "HSBA"
+    ],
+    "broad": [],
+    "meetings": [
+     {
+      "committee": "HSBA",
+      "date": "2026-09-18",
+      "title": "House Financial Services: Main Street Capital Access Act: Empowering Community Banks to Drive Economic Growth",
+      "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119564",
+      "kind": "house_hearing",
+      "days_from_trade": -6
+     },
+     {
+      "committee": "HSBA",
+      "date": "2026-09-16",
+      "title": "House Financial Services: Various Measures",
+      "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119565",
+      "kind": "house_markup",
+      "days_from_trade": -8
+     },
+     {
+      "committee": "HSBA",
+      "date": "2026-09-15",
+      "title": "House Financial Services: The Annual Testimony of the Secretary of the Treasury on the State of the International Financial System",
+      "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119546",
+      "kind": "house_hearing",
+      "days_from_trade": -9
+     },
+     {
+      "committee": "HSBA",
+      "date": "2026-09-02",
+      "title": "House Financial Services: Strengthening the American Economy: Promoting Growth, Opportunity, and Prosperity",
+      "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119522",
+      "kind": "house_hearing",
+      "days_from_trade": -22
+     }
+    ]
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Maria Elvira Salazar",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL27",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-10-07",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035562.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS IRA Account RH Common Stock (RH)",
+   "ticker": "RH",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-24",
+   "amount": "$1,001 - $15,000",
+   "company": "RH",
+   "sic": "5712",
+   "sic_desc": "Retail-Furniture Stores",
+   "days_to_file": 13,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Josh Gottheimer",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "NJ05",
+   "committees": [
+    {
+     "id": "HLIG",
+     "name": "House Permanent Select Committee on Intelligence"
+    },
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-10-07",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035590.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Ro Khanna",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA17",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    },
+    {
+     "id": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "filed": "2026-10-07",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116376.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Lloyd Doggett",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "TX37",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSTX",
+     "name": "Joint Committee on Taxation"
+    }
+   ],
+   "filed": "2026-10-05",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035580.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-09-17",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 18,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU",
+     "HSWM",
+     "JSTX"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Vince Fong",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "CA20",
+   "committees": [
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-10-05",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035539.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Nancy Pelosi",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA11",
+   "committees": [],
+   "filed": "2026-10-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035553.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "REOF XXX, LLC",
+   "ticker": null,
+   "asset_type": "AB",
+   "type": "Purchase",
+   "date": "2026-09-08",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 24,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Michael A. Rulli",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH06",
+   "committees": [
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-10-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035558.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Goldman Sachs Group, Inc. (GS)",
+   "ticker": "GS",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-09-03",
+   "amount": "$1,001 - $15,000",
+   "company": "GOLDMAN SACHS GROUP INC",
+   "sic": "6211",
+   "sic_desc": "Security Brokers, Dealers & Flotation Companies",
+   "days_to_file": 29,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Banking, credit, securities",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Tony Wied",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WI08",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-10-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "David J. Taylor",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH02",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-09-22",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 9,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "David J. Taylor",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH02",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-09-22",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 9,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Donald S. Beyer, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "VA08",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSEC",
+     "name": "Joint Economic Committee"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035555.pdf",
+   "report_status": "parsed",
+   "owner": "Joint",
+   "asset": "Indiana ST 5.00% 02/01/32",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-09-15",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 16,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM",
+     "JSEC"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Cleo Fields",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "LA06",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035464.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116355.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116356.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-10-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116357.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Suzan K. DelBene",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "WA01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-30",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035498.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Max L. Miller",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH07",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-27",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035528.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation CenterPoint Energy, Inc (CNP)",
+   "ticker": "CNP",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-15",
+   "amount": "$15,001 - $50,000",
+   "company": "CENTERPOINT ENERGY INC",
+   "sic": "4911",
+   "sic_desc": "Electric Services",
+   "days_to_file": 10,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Electric, gas and water utilities",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust STERIS plc (STE)",
+   "ticker": "STE",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-15",
+   "amount": "$15,001 - $50,000",
+   "company": "STERIS plc",
+   "sic": "3842",
+   "sic_desc": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "days_to_file": 10,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Medical devices and instruments",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA TJX Companies, Inc. (TJX)",
+   "ticker": "TJX",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-15",
+   "amount": "$1,001 - $15,000",
+   "company": "TJX COMPANIES INC /DE/",
+   "sic": "5651",
+   "sic_desc": "Retail-Family Clothing Stores",
+   "days_to_file": 10,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-14",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 11,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-14",
+   "amount": "$15,001 - $50,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 11,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Marsh Common Stock (MRSH)",
+   "ticker": "MRSH",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-14",
+   "amount": "$1,001 - $15,000",
+   "company": "MARSH & MCLENNAN COMPANIES, INC.",
+   "sic": "6411",
+   "sic_desc": "Insurance Agents, Brokers & Service",
+   "days_to_file": 11,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-10",
+   "amount": "$15,001 - $50,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 15,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Marsh Common Stock (MRSH)",
+   "ticker": "MRSH",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-09",
+   "amount": "$100,001 - $250,000",
+   "company": "MARSH & MCLENNAN COMPANIES, INC.",
+   "sic": "6411",
+   "sic_desc": "Insurance Agents, Brokers & Service",
+   "days_to_file": 16,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT PTC Inc. - Common Stock (PTC)",
+   "ticker": "PTC",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-09",
+   "amount": "$50,001 - $100,000",
+   "company": "PTC INC.",
+   "sic": "7372",
+   "sic_desc": "Services-Prepackaged Software",
+   "days_to_file": 16,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Software, data processing, IT services",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation DC Vuzix Corporation (VUZI)",
+   "ticker": "VUZI",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-03",
+   "amount": "$1,001 - $15,000",
+   "company": "Vuzix Corp",
+   "sic": "3663",
+   "sic_desc": "Radio & Tv Broadcasting & Communications Equipment",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Electrical equipment and communications gear",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Gabrielle Ashtyn Hern Trust DC Vuzix Corporation (VUZI)",
+   "ticker": "VUZI",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-09-03",
+   "amount": "$1,001 - $15,000",
+   "company": "Vuzix Corp",
+   "sic": "3663",
+   "sic_desc": "Radio & Tv Broadcasting & Communications Equipment",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Electrical equipment and communications gear",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-02",
+   "amount": "$15,001 - $50,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 23,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Marsh Common Stock (MRSH)",
+   "ticker": "MRSH",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-02",
+   "amount": "$1,001 - $15,000",
+   "company": "MARSH & MCLENNAN COMPANIES, INC.",
+   "sic": "6411",
+   "sic_desc": "Insurance Agents, Brokers & Service",
+   "days_to_file": 23,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA JT TJX Companies, Inc. (TJX)",
+   "ticker": "TJX",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-09-02",
+   "amount": "$15,001 - $50,000",
+   "company": "TJX COMPANIES INC /DE/",
+   "sic": "5651",
+   "sic_desc": "Retail-Family Clothing Stores",
+   "days_to_file": 23,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Coca-Cola Company (KO)",
+   "ticker": "KO",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-08-31",
+   "amount": "$1,001 - $15,000",
+   "company": "COCA COLA CO",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation CSX Corporation (CSX)",
+   "ticker": "CSX",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-31",
+   "amount": "$1,001 - $15,000",
+   "company": "CSX CORP",
+   "sic": "4011",
+   "sic_desc": "Railroads, Line-Haul Operating",
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Railroads",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-31",
+   "amount": "$15,001 - $50,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT PTC Inc. - Common Stock (PTC)",
+   "ticker": "PTC",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-31",
+   "amount": "$50,001 - $100,000",
+   "company": "PTC INC.",
+   "sic": "7372",
+   "sic_desc": "Services-Prepackaged Software",
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Software, data processing, IT services",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT TJX Companies, Inc. (TJX)",
+   "ticker": "TJX",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-31",
+   "amount": "$15,001 - $50,000",
+   "company": "TJX COMPANIES INC /DE/",
+   "sic": "5651",
+   "sic_desc": "Retail-Family Clothing Stores",
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA CSX Corporation (CSX)",
+   "ticker": "CSX",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-27",
+   "amount": "$1,001 - $15,000",
+   "company": "CSX CORP",
+   "sic": "4011",
+   "sic_desc": "Railroads, Line-Haul Operating",
+   "days_to_file": 29,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Railroads",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-27",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 29,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-25",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation TJX Companies, Inc. (TJX)",
+   "ticker": "TJX",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-27",
+   "amount": "$1,001 - $15,000",
+   "company": "TJX COMPANIES INC /DE/",
+   "sic": "5651",
+   "sic_desc": "Retail-Family Clothing Stores",
+   "days_to_file": 29,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Harold Rogers",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "KY05",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    }
+   ],
+   "filed": "2026-09-23",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116342.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-09-22",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035489.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Bank of Nova Scotia",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Purchase",
+   "date": "2026-09-01",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 21,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-09-22",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035489.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Bank of Nova Scotia",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Sale",
+   "date": "2026-08-19",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 34,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Rick W. Allen",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "GA12",
+   "committees": [
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-22",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035492.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Pete Sessions",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TX17",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    }
+   ],
+   "filed": "2026-09-22",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035499.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "New York, NY City COMB TX",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Sale",
+   "date": "2026-08-31",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 21,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Partial sale",
+   "date": "2026-08-31",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 21,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Irvine Ranch CA WRSR UTIL",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-08-20",
+   "amount": "$100,001 - $250,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 32,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Partial sale",
+   "date": "2026-08-13",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 39,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Partial sale",
+   "date": "2026-08-13",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 39,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP UNIV CA PUB EDUC",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-08-13",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 39,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Kent Street O&M Holdings LLC",
+   "ticker": null,
+   "asset_type": "OT",
+   "type": "Purchase",
+   "date": "2026-08-12",
+   "amount": "$100,001 - $250,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 40,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-08-10",
+   "amount": "$250,001 - $500,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 42,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP West VY Mission CMN EDUC",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-08-06",
+   "amount": "$250,001 - $500,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 46,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Smash Capital Fund II LP",
+   "ticker": null,
+   "asset_type": "OT",
+   "type": "Purchase",
+   "date": "2026-08-05",
+   "amount": "$15,001 - $50,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 47,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Partial sale",
+   "date": "2026-08-05",
+   "amount": "$100,001 - $250,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 47,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Enterprise CA",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Sale",
+   "date": "2026-08-04",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 48,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Palmdale CA Sch",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Sale",
+   "date": "2026-08-03",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 49,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Ro",
+   "ticker": null,
+   "asset_type": "OL",
+   "type": "Purchase",
+   "date": "2026-08-03",
+   "amount": "$250,001 - $500,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 49,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-08-03",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 49,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Pete Sessions",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TX17",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    }
+   ],
+   "filed": "2026-09-18",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott Franklin",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL18",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-09-17",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035450.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Fidelity Roth IRA Pepsico, Inc. (PEP)",
+   "ticker": "PEP",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-08-26",
+   "amount": "$1,001 - $15,000",
+   "company": "PEPSICO INC",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [
+     "HSAP"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott Franklin",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL18",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-09-17",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035450.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Fidelity Roth IRA SP Pepsico, Inc. (PEP)",
+   "ticker": "PEP",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-08-26",
+   "amount": "$1,001 - $15,000",
+   "company": "PEPSICO INC",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [
+     "HSAP"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "David J. Taylor",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH02",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-09-17",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035471.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Byron Donalds",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL19",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    }
+   ],
+   "filed": "2026-09-15",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Suzan K. DelBene",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "WA01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035400.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Josh Gottheimer",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "NJ05",
+   "committees": [
+    {
+     "id": "HLIG",
+     "name": "House Permanent Select Committee on Intelligence"
+    },
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-09-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "August Pfluger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TX11",
+   "committees": [
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035432.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Thomas H. Kean, Jr.",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "NJ07",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "John W. Rose",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN06",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-09-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035444.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "John W. Rose",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN06",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-09-12",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035445.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-11",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116331.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-10",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America - municipal securities Nike, Inc. Common Stock (NKE)",
+   "ticker": "NKE",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-27",
+   "amount": "$15,001 - $50,000",
+   "company": "NIKE, Inc.",
+   "sic": "3021",
+   "sic_desc": "Rubber & Plastics Footwear",
+   "days_to_file": 14,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-10",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Goldman Sachs Group, Inc. (GS)",
+   "ticker": "GS",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-08-26",
+   "amount": "$1,001 - $15,000",
+   "company": "GOLDMAN SACHS GROUP INC",
+   "sic": "6211",
+   "sic_desc": "Security Brokers, Dealers & Flotation Companies",
+   "days_to_file": 15,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Banking, credit, securities",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-10",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America CarMax Inc (KMX)",
+   "ticker": "KMX",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-08-19",
+   "amount": "$1,001 - $15,000",
+   "company": "CARMAX INC",
+   "sic": "5500",
+   "sic_desc": "Retail-Auto Dealers & Gasoline Stations",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-10",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Coherent Corp. (COHR)",
+   "ticker": "COHR",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-18",
+   "amount": "$1,001 - $15,000",
+   "company": "COHERENT CORP.",
+   "sic": "3827",
+   "sic_desc": "Optical Instruments & Lenses",
+   "days_to_file": 23,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "April McClain Delaney",
+   "matched": false,
+   "party": "",
+   "state_dst": "MD06",
+   "committees": [],
+   "filed": "2026-09-09",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "P 08/03/2026 09/01/2026 $1,001 - $15,000 F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New DC ITT Inc. Common Stock (ITT)",
+   "ticker": "ITT",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-25",
+   "amount": "$250,001 - $500,000",
+   "company": "ITT INC.",
+   "sic": "3561",
+   "sic_desc": "Pumps & Pumping Equipment",
+   "days_to_file": 15,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "April McClain Delaney",
+   "matched": false,
+   "party": "",
+   "state_dst": "MD06",
+   "committees": [],
+   "filed": "2026-09-09",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New DC STERIS plc (STE)",
+   "ticker": "STE",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-25",
+   "amount": "$100,001 - $250,000",
+   "company": "STERIS plc",
+   "sic": "3842",
+   "sic_desc": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "days_to_file": 15,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Medical devices and instruments",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Brandon Gill",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TX26",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    }
+   ],
+   "filed": "2026-09-09",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035410.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "RSP ETF",
+   "ticker": null,
+   "asset_type": "OT",
+   "type": "Purchase",
+   "date": "2026-08-13",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 27,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU",
+     "HSGO"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Maria Elvira Salazar",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL27",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-09-09",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035411.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Lloyd Doggett",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "TX37",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSTX",
+     "name": "Joint Committee on Taxation"
+    }
+   ],
+   "filed": "2026-09-08",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035401.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Procter & Gamble Company (PG)",
+   "ticker": "PG",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-08-17",
+   "amount": "$1,001 - $15,000",
+   "company": "PROCTER & GAMBLE Co",
+   "sic": "2840",
+   "sic_desc": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Other chemicals",
+    "committees": [],
+    "broad": [
+     "HSBU",
+     "HSWM",
+     "JSTX"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Mike Kelly",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "PA16",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-08",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035403.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "David J. Taylor",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH02",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-09-05",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035392.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Glacier Bancorp, Inc. (GBCI)",
+   "ticker": "GBCI",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-07-21",
+   "amount": "$1,001 - $15,000",
+   "company": "GLACIER BANCORP, INC.",
+   "sic": "6022",
+   "sic_desc": "State Commercial Banks",
+   "days_to_file": 45,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Banking, credit, securities",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Progressive Corporation (PGR)",
+   "ticker": "PGR",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-07-17",
+   "amount": "$1,001 - $15,000",
+   "company": "PROGRESSIVE CORP/OH/",
+   "sic": "6331",
+   "sic_desc": "Fire, Marine & Casualty Insurance",
+   "days_to_file": 49,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA31",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Fabrinet Ordinary Shares (FN)",
+   "ticker": "FN",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-07-16",
+   "amount": "$15,001 - $50,000",
+   "company": "Fabrinet",
+   "sic": "3661",
+   "sic_desc": "Telephone & Telegraph Apparatus",
+   "days_to_file": 50,
+   "late": true,
+   "overlap": {
+    "level": 0,
+    "industry": "Electrical equipment and communications gear",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Ro Khanna",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA17",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    },
+    {
+     "id": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "filed": "2026-09-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116328.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Jonathan L. Jackson",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "IL01",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-09-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035370.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Michael A. Rulli",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH06",
+   "committees": [
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-09-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035365.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Allstate Corporation (ALL)",
+   "ticker": "ALL",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-12",
+   "amount": "$1,001 - $15,000",
+   "company": "ALLSTATE CORP",
+   "sic": "6331",
+   "sic_desc": "Fire, Marine & Casualty Insurance",
+   "days_to_file": 21,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Cleo Fields",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "LA06",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-09-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035345.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "John J. McGuire III",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "VA05",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    }
+   ],
+   "filed": "2026-09-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035367.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Tony Wied",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WI08",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-09-02",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116326.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA JT Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-24",
+   "amount": "$50,001 - $100,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 8,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Marsh Common Stock (MRSH)",
+   "ticker": "MRSH",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-24",
+   "amount": "$1,001 - $15,000",
+   "company": "MARSH & MCLENNAN COMPANIES, INC.",
+   "sic": "6411",
+   "sic_desc": "Insurance Agents, Brokers & Service",
+   "days_to_file": 8,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Insurance",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA JT Boeing Company (BA)",
+   "ticker": "BA",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-13",
+   "amount": "$1,001 - $15,000",
+   "company": "BOEING CO",
+   "sic": "3721",
+   "sic_desc": "Aircraft",
+   "days_to_file": 19,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Aircraft and parts",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Boeing Company (BA)",
+   "ticker": "BA",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-13",
+   "amount": "$15,001 - $50,000",
+   "company": "BOEING CO",
+   "sic": "3721",
+   "sic_desc": "Aircraft",
+   "days_to_file": 19,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Aircraft and parts",
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation Gap, Inc. (GAP)",
+   "ticker": "GAP",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-13",
+   "amount": "$1,001 - $15,000",
+   "company": "GAP INC",
+   "sic": "5651",
+   "sic_desc": "Retail-Family Clothing Stores",
+   "days_to_file": 19,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation Nike, Inc. Common Stock (NKE)",
+   "ticker": "NKE",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-08-13",
+   "amount": "$1,001 - $15,000",
+   "company": "NIKE, Inc.",
+   "sic": "3021",
+   "sic_desc": "Rubber & Plastics Footwear",
+   "days_to_file": 19,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OK01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Walt Disney Company (DIS)",
+   "ticker": "DIS",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-08-10",
+   "amount": "$15,001 - $50,000",
+   "company": "Walt Disney Co",
+   "sic": "7990",
+   "sic_desc": "Services-Miscellaneous Amusement & Recreation",
+   "days_to_file": 22,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Donald S. Beyer, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "VA08",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSEC",
+     "name": "Joint Economic Committee"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
+   "report_status": "parsed",
+   "owner": "Joint",
+   "asset": "Long Is Pwr Auth Var 9/01/55",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-08-05",
+   "amount": "$15,001 - $50,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 27,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM",
+     "JSEC"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Donald S. Beyer, Jr.",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "VA08",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSEC",
+     "name": "Joint Economic Committee"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
+   "report_status": "parsed",
+   "owner": "Joint",
+   "asset": "California St 4.00% 8/01/36",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Exchange",
+   "date": "2026-08-03",
+   "amount": "$15,001 - $50,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 29,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM",
+     "JSEC"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Steve Cohen",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "TN09",
+   "committees": [
+    {
+     "id": "HLIG",
+     "name": "House Permanent Select Committee on Intelligence"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    }
+   ],
+   "filed": "2026-09-01",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035350.pdf",
    "report_status": "unparsed",
    "company": null,
    "sic": null,

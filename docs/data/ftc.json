@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:26:25+00:00",
+ "generated": "2026-11-29T00:35:40+00:00",
  "watch": [
   {
    "id": "a1590c0d912ba4a9",
@@ -161,6 +161,24 @@
    "crypto": false
   },
   {
+   "id": "48b8ef3e4a054de7",
+   "title": "20270127: Proofpoint Co-Invest Fund, L.P.; Varonis Systems, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270127",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "VRNS",
+     "company": "VARONIS SYSTEMS INC",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "c6e94cea5f0b7a9d",
    "title": "20270134: William Dillard, II; Dillard's, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270134",
@@ -188,14 +206,38 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
+     "how": "name",
+     "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "2e1d2186ddb2da03",
+   "title": "20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270193",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "SLN",
+     "company": "Silence Therapeutics plc",
+     "how": "name",
+     "role": "target"
+    },
+    {
+     "ticker": "MRK",
+     "company": "Merck & Co., Inc.",
      "how": "name",
      "role": null
     }
@@ -576,6 +618,24 @@
    "crypto": false
   },
   {
+   "id": "48b8ef3e4a054de7",
+   "title": "20270127: Proofpoint Co-Invest Fund, L.P.; Varonis Systems, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270127",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "VRNS",
+     "company": "VARONIS SYSTEMS INC",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "c6e94cea5f0b7a9d",
    "title": "20270134: William Dillard, II; Dillard's, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270134",
@@ -594,6 +654,17 @@
    "crypto": false
   },
   {
+   "id": "d22399492f9b6614",
+   "title": "20270141: Silver Lake Partners Evergreen -- Aggregator, L.P.; Michael G. Rubin",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270141",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "be4cd755d828fee0",
    "title": "20270160: Sentinel Capital Partners VII, L.P.; Crown Investment Fund LLC",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270160",
@@ -603,18 +674,29 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
-     "how": "name",
-     "role": null
-    },
-    {
      "ticker": "CCK",
      "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
+    },
+    {
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
+     "how": "name",
+     "role": null
     }
    ],
+   "crypto": false
+  },
+  {
+   "id": "c8e11979ab78030f",
+   "title": "20270177: Strategic Value Special Situations Feeder Fund VI, L.P.; Nexamp, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270177",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
    "crypto": false
   },
   {
@@ -626,6 +708,30 @@
    "action_label": "Merger cleared early (HSR)",
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "2e1d2186ddb2da03",
+   "title": "20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270193",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "SLN",
+     "company": "Silence Therapeutics plc",
+     "how": "name",
+     "role": "target"
+    },
+    {
+     "ticker": "MRK",
+     "company": "Merck & Co., Inc.",
+     "how": "name",
+     "role": null
+    }
+   ],
    "crypto": false
   },
   {

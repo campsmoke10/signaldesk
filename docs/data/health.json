@@ -1,9 +1,8 @@
 {
- "generated": "2026-11-29T00:19:09+00:00",
+ "generated": "2026-11-29T00:30:58+00:00",
  "counts": {
-  "ok": 40,
-  "needs_key": 1,
-  "failing": 7
+  "ok": 41,
+  "needs_key": 1
  },
  "sources": [
   {
@@ -17,9 +16,9 @@
    "strategy": "sec_api",
    "url_used": "11/11 companies",
    "items_found": 17,
-   "new_items": 17,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -92,74 +91,6 @@
    ]
   },
   {
-   "id": "arpa-e",
-   "name": "ARPA-E news (experimental)",
-   "org": "ARPA-E",
-   "group": "energy",
-   "type": "feed",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
-   "usual_items": null,
-   "attempts": [
-    {
-     "strategy": "discover",
-     "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights",
-     "result": "candidates",
-     "detail": "6 feed candidates"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://arpa-e.energy.gov/feed/",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://arpa-e.energy.gov/feed/"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://arpa-e.energy.gov/rss",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://arpa-e.energy.gov/rss"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://arpa-e.energy.gov/rss.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://arpa-e.energy.gov/rss.xml"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://arpa-e.energy.gov/feed.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://arpa-e.energy.gov/feed.xml"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://arpa-e.energy.gov/atom.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://arpa-e.energy.gov/atom.xml"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://arpa-e.energy.gov/index.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://arpa-e.energy.gov/index.xml"
-    },
-    {
-     "strategy": "heuristic",
-     "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights",
-     "result": "no_items",
-     "detail": "no repeated link list found",
-     "candidates": []
-    }
-   ]
-  },
-  {
    "id": "doe-science",
    "name": "DOE Office of Science news",
    "org": "DOE Office of Science",
@@ -170,9 +101,9 @@
    "strategy": "feed",
    "url_used": "https://www.energy.gov/rss/science/3662436",
    "items_found": 10,
-   "new_items": 10,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -181,37 +112,6 @@
      "url": "https://www.energy.gov/rss/science/3662436",
      "result": "ok",
      "detail": "10 items"
-    }
-   ]
-  },
-  {
-   "id": "doe-eere",
-   "name": "DOE energy efficiency and renewable energy news",
-   "org": "DOE EERE",
-   "group": "energy",
-   "type": "feed",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
-   "usual_items": null,
-   "attempts": [
-    {
-     "strategy": "discover",
-     "url": "https://www.energy.gov/eere/listings/eere-news",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.energy.gov/eere/listings/eere-news"
-    },
-    {
-     "strategy": "heuristic",
-     "url": "https://www.energy.gov/eere/listings/eere-news",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.energy.gov/eere/listings/eere-news"
     }
    ]
   },
@@ -226,9 +126,9 @@
    "strategy": "feed",
    "url_used": "https://www.energy.gov/rss/hgeo/2282977",
    "items_found": 10,
-   "new_items": 10,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -247,37 +147,6 @@
    ]
   },
   {
-   "id": "doe-infrastructure",
-   "name": "DOE infrastructure program news",
-   "org": "Dept. of Energy",
-   "group": "energy",
-   "type": "feed",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
-   "usual_items": null,
-   "attempts": [
-    {
-     "strategy": "discover",
-     "url": "https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news"
-    },
-    {
-     "strategy": "heuristic",
-     "url": "https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news"
-    }
-   ]
-  },
-  {
    "id": "doe-newsroom",
    "name": "DOE press releases",
    "org": "Dept. of Energy",
@@ -288,9 +157,9 @@
    "strategy": "feed",
    "url_used": "https://www.energy.gov/feed/",
    "items_found": 10,
-   "new_items": 10,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -314,65 +183,22 @@
    "org": "OSTI",
    "group": "energy",
    "type": "osti_api",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "osti_api",
+   "url_used": "https://www.osti.gov/api/v1/records?entry_date_start=11/22/2026&sort=entry_date&order=desc&rows=100",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
      "strategy": "osti_api",
      "url": "https://www.osti.gov/api/v1/records?entry_date_start=11/22/2026&sort=entry_date&order=desc&rows=100",
-     "result": "parse_error",
-     "detail": "Expecting value: line 1 column 1 (char 0)"
-    }
-   ]
-  },
-  {
-   "id": "grants-doe",
-   "name": "New DOE grant opportunities (Grants.gov, experimental)",
-   "org": "Grants.gov",
-   "group": "energy",
-   "type": "feed",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
-   "usual_items": null,
-   "attempts": [
-    {
-     "strategy": "feed",
-     "url": "https://www.grants.gov/rss/GG_NewOppByAgency.xml",
-     "result": "network",
-     "detail": "HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: /rss/GG_NewOppByAgency.xml (Caused by SSLError(SSLCertVerificationError(1, "
-    },
-    {
-     "strategy": "discover",
-     "url": "https://www.grants.gov/",
-     "result": "network",
-     "detail": "HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY"
-    },
-    {
-     "strategy": "heuristic",
-     "url": "https://www.grants.gov/",
-     "result": "network",
-     "detail": "HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY"
-    },
-    {
-     "strategy": "filter",
-     "url": "",
      "result": "ok",
-     "detail": "kept 0 of 0 matching Department of Energy|\\bDOE\\b|ARPA-E|NNSA"
+     "detail": "100 items"
     }
    ]
   },
@@ -387,9 +213,9 @@
    "strategy": "feed",
    "url_used": "https://www.bis.org/doclist/all_pressrels.rss",
    "items_found": 3,
-   "new_items": 3,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -412,9 +238,9 @@
    "strategy": "feed",
    "url_used": "https://www.bankofengland.co.uk/rss/news",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -437,12 +263,24 @@
    "strategy": "feed",
    "url_used": "https://www.boj.or.jp/en/rss/whatsnew.xml",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+     "result": "no_items",
+     "detail": "0 items"
+    },
+    {
+     "strategy": "discover",
+     "url": "https://www.boj.or.jp/en/",
+     "result": "candidates",
+     "detail": "7 feed candidates"
+    },
     {
      "strategy": "feed",
      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
@@ -462,9 +300,9 @@
    "strategy": "feed",
    "url_used": "https://www.ecb.europa.eu/rss/press.html",
    "items_found": 15,
-   "new_items": 15,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -473,74 +311,6 @@
      "url": "https://www.ecb.europa.eu/rss/press.html",
      "result": "ok",
      "detail": "15 items"
-    }
-   ]
-  },
-  {
-   "id": "imf-news",
-   "name": "IMF news (experimental)",
-   "org": "IMF",
-   "group": "international",
-   "type": "html",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
-   "usual_items": null,
-   "attempts": [
-    {
-     "strategy": "heuristic",
-     "url": "https://www.imf.org/en/News",
-     "result": "no_items",
-     "detail": "no repeated link list found",
-     "candidates": []
-    },
-    {
-     "strategy": "discover",
-     "url": "https://www.imf.org/en/News",
-     "result": "candidates",
-     "detail": "6 feed candidates"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://www.imf.org/feed/",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.imf.org/feed/"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://www.imf.org/rss",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.imf.org/rss"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://www.imf.org/rss.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.imf.org/rss.xml"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://www.imf.org/feed.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.imf.org/feed.xml"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://www.imf.org/atom.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.imf.org/atom.xml"
-    },
-    {
-     "strategy": "feed",
-     "url": "https://www.imf.org/index.xml",
-     "result": "http_error",
-     "detail": "HTTP 404 for https://www.imf.org/index.xml"
     }
    ]
   },
@@ -555,9 +325,9 @@
    "strategy": "feed",
    "url_used": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "items_found": 30,
-   "new_items": 30,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -580,9 +350,9 @@
    "strategy": "feed",
    "url_used": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml",
    "items_found": 30,
-   "new_items": 27,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -591,37 +361,6 @@
      "url": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml",
      "result": "ok",
      "detail": "30 items"
-    }
-   ]
-  },
-  {
-   "id": "un-ilibrary",
-   "name": "UN iLibrary new publications",
-   "org": "UN iLibrary",
-   "group": "international",
-   "type": "feed",
-   "status": "failing",
-   "message": "Every strategy failed (1 run(s) in a row).",
-   "strategy": null,
-   "url_used": null,
-   "items_found": 0,
-   "new_items": 0,
-   "consecutive_failures": 1,
-   "last_success": null,
-   "last_new_item": null,
-   "usual_items": null,
-   "attempts": [
-    {
-     "strategy": "discover",
-     "url": "https://www.un-ilibrary.org/",
-     "result": "http_error",
-     "detail": "HTTP 403 for https://www.un-ilibrary.org/"
-    },
-    {
-     "strategy": "heuristic",
-     "url": "https://www.un-ilibrary.org/",
-     "result": "http_error",
-     "detail": "HTTP 403 for https://www.un-ilibrary.org/"
     }
    ]
   },
@@ -636,9 +375,9 @@
    "strategy": "feed",
    "url_used": "https://press.un.org/en/rss.xml",
    "items_found": 10,
-   "new_items": 10,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -686,9 +425,9 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/bills.xml",
    "items_found": 100,
-   "new_items": 100,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -713,8 +452,8 @@
    "items_found": 40,
    "new_items": 5,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -736,9 +475,9 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/chrg.xml",
    "items_found": 100,
-   "new_items": 100,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -761,9 +500,9 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/crpt.xml",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -786,10 +525,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/crec.xml",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 18,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -813,8 +552,8 @@
    "items_found": 40,
    "new_items": 40,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -836,10 +575,10 @@
    "strategy": "house_rss",
    "url_used": "19/19 committees",
    "items_found": 285,
-   "new_items": 285,
+   "new_items": 121,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -927,10 +666,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/plaw.xml",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 37,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -952,9 +691,9 @@
    "strategy": "senate_xml",
    "url_used": "https://www.senate.gov/general/committee_schedules/hearings.xml",
    "items_found": 17,
-   "new_items": 17,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -979,7 +718,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -998,13 +737,13 @@
    "group": "markets",
    "type": "trades",
    "status": "ok",
-   "message": "221 insider transactions, 117 House transaction rows.",
+   "message": "221 insider transactions, 230 House transaction rows.",
    "strategy": "official filings",
    "url_used": null,
-   "items_found": 338,
+   "items_found": 451,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1084,7 +823,7 @@
      "strategy": "house_ptr_pdf",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{year}/{docid}.pdf",
      "result": "ok",
-     "detail": "60 new reports read, 115 in window"
+     "detail": "55 new reports read, 115 in window"
     }
    ]
   },
@@ -1101,7 +840,7 @@
    "items_found": 12,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1190,9 +929,9 @@
    "strategy": "feed",
    "url_used": "https://www.bls.gov/feed/bls_latest.rss",
    "items_found": 1,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1215,9 +954,9 @@
    "strategy": "feed",
    "url_used": "https://www.cbo.gov/publications/all/rss.xml",
    "items_found": 30,
-   "new_items": 30,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1242,8 +981,8 @@
    "items_found": 10,
    "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -1265,10 +1004,10 @@
    "strategy": "feed",
    "url_used": "https://www.ftc.gov/feeds/hsr-early-termination-notices.xml",
    "items_found": 20,
-   "new_items": 20,
+   "new_items": 4,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -1290,9 +1029,9 @@
    "strategy": "feed",
    "url_used": "https://www.ftc.gov/feeds/press-release.xml",
    "items_found": 10,
-   "new_items": 10,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1315,9 +1054,9 @@
    "strategy": "fr_api",
    "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1340,9 +1079,9 @@
    "strategy": "fr_api",
    "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1365,9 +1104,9 @@
    "strategy": "feed",
    "url_used": "https://www.federalreserve.gov/feeds/press_all.xml",
    "items_found": 20,
-   "new_items": 20,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1390,9 +1129,9 @@
    "strategy": "feed",
    "url_used": "https://www.federalreserve.gov/feeds/speeches.xml",
    "items_found": 15,
-   "new_items": 15,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1415,9 +1154,9 @@
    "strategy": "feed",
    "url_used": "https://www.sec.gov/news/pressreleases.rss",
    "items_found": 25,
-   "new_items": 25,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1440,10 +1179,10 @@
    "strategy": "feed",
    "url_used": "https://fredblog.stlouisfed.org/feed/",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 9,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -1465,10 +1204,10 @@
    "strategy": "feed",
    "url_used": "https://news.research.stlouisfed.org/feed/",
    "items_found": 40,
-   "new_items": 40,
+   "new_items": 29,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
+   "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": null,
    "attempts": [
     {
@@ -1490,9 +1229,9 @@
    "strategy": "heuristic",
    "url_used": "https://home.treasury.gov/news/press-releases",
    "items_found": 10,
-   "new_items": 10,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1525,7 +1264,7 @@
    "items_found": 4,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1566,9 +1305,9 @@
    "strategy": "feed",
    "url_used": "https://www.whitehouse.gov/briefings-statements/feed/",
    "items_found": 30,
-   "new_items": 30,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1591,9 +1330,9 @@
    "strategy": "feed",
    "url_used": "https://www.whitehouse.gov/news/feed/",
    "items_found": 30,
-   "new_items": 16,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
@@ -1616,9 +1355,9 @@
    "strategy": "feed",
    "url_used": "https://www.whitehouse.gov/presidential-actions/feed/",
    "items_found": 30,
-   "new_items": 30,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-29T00:30:58+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": null,
    "attempts": [
