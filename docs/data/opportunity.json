@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-29T21:45:22+00:00",
+ "updated": "2026-11-29T21:50:19+00:00",
  "board": [
+  {
+   "ticker": "SNEX",
+   "company": "StoneX Group Inc.",
+   "sector": "Financial services & fintech",
+   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "score": 2,
+   "families": [
+    "gov_money",
+    "insiders"
+   ],
+   "evidence": {
+    "gov_money": [
+     {
+      "text": "$34M from United States Mint: Silver raw material mint mac silver bullion",
+      "amount": 34457385.24,
+      "date": "2026-11-18",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044",
+      "recipient": "STONEX FINANCIAL LTD"
+     },
+     {
+      "text": "$28M from United States Mint: Silver raw material mint mac silver bullion",
+      "amount": 28127882.58,
+      "date": "2026-11-12",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56096_2044_2031JG21D00023_2044",
+      "recipient": "STONEX FINANCIAL LTD"
+     }
+    ],
+    "insiders": [
+     {
+      "text": "Thamodaran Dhamu R. (Director) bought $95,750 on 2026-11-24",
+      "value": 95750.0,
+      "who": "Thamodaran Dhamu R.",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1531352/0001531352-26-000016.txt"
+     },
+     {
+      "text": "Lyon Charles M (President) bought $401,718 on 2026-11-23",
+      "value": 401718.08,
+      "who": "Lyon Charles M",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1620576/0001620576-26-000010.txt"
+     },
+     {
+      "text": "Thamodaran Dhamu R. (Director) bought $95,750 on 2026-11-24",
+      "value": 95750.0,
+      "who": "Thamodaran Dhamu R.",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/913760/0001531352-26-000016.txt"
+     },
+     {
+      "text": "Lyon Charles M (President) bought $401,718 on 2026-11-23",
+      "value": 401718.08,
+      "who": "Lyon Charles M",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/913760/0001620576-26-000010.txt"
+     }
+    ]
+   },
+   "tech": null
+  },
   {
    "ticker": "T",
    "company": "AT&T INC.",
@@ -214,7 +274,7 @@
   },
   {
    "recipient": "STONEX FINANCIAL LTD",
-   "ticker": null,
+   "ticker": "SNEX",
    "amount": 34457385.24,
    "agency": "United States Mint",
    "start": "2026-11-18",
@@ -266,7 +326,7 @@
   },
   {
    "recipient": "STONEX FINANCIAL LTD",
-   "ticker": null,
+   "ticker": "SNEX",
    "amount": 28127882.58,
    "agency": "United States Mint",
    "start": "2026-11-12",
@@ -415,7 +475,7 @@
  },
  "notes": {
   "prices": "needs MASSIVE_API_KEY",
-  "contracts": "21 new awards (started in 90 days) of $25M+, 0 matched to listed companies",
+  "contracts": "21 new awards (started in 90 days) of $25M+, 2 matched to listed companies",
   "insiders": "1488 open-market purchases in 60 days, all companies"
  },
  "errors": [],
