@@ -309,6 +309,7 @@ sources:
     home: https://www.energy.gov/science/listings/office-science-news
 
   - id: doe-eere
+    enabled: false   # 2026-11-29: returned HTTP 404 to GitHub's servers; re-enable with a working listing URL
     name: DOE energy efficiency and renewable energy news
     org: DOE EERE
     group: energy
@@ -327,6 +328,7 @@ sources:
     url: https://www.energy.gov/hgeo/listings/hgeo-press-releases-and-techlines
 
   - id: doe-infrastructure
+    enabled: false   # 2026-11-29: returned HTTP 404 to GitHub's servers
     name: DOE infrastructure program news
     org: Dept. of Energy
     group: energy
@@ -336,6 +338,7 @@ sources:
     url: https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news
 
   - id: arpa-e
+    enabled: false   # 2026-11-29: no feed and the page loads by script; nothing readable
     name: ARPA-E news (experimental)
     org: ARPA-E
     group: energy
@@ -350,10 +353,12 @@ sources:
     group: energy
     weight: 1.0
     type: osti_api
+    accept: application/json        # OSTI answers in XML unless asked for JSON (fixed 2026-11-29)
     url: "https://www.osti.gov/api/v1/records?entry_date_start={since}&sort=entry_date&order=desc&rows=100"   # (parameters verified in OSTI docs; sort field assumed)
     lookback_days: 7
 
   - id: grants-doe
+    enabled: false   # 2026-11-29: grants.gov's security certificate failed from GitHub's servers
     name: New DOE grant opportunities (Grants.gov, experimental)
     org: Grants.gov
     group: energy
@@ -437,6 +442,7 @@ sources:
     home: https://news.un.org/en/rss-feeds
 
   - id: un-ilibrary
+    enabled: false   # 2026-11-29: refuses automated readers (HTTP 403)
     name: UN iLibrary new publications
     org: UN iLibrary
     group: international
@@ -446,6 +452,7 @@ sources:
     url: https://www.un-ilibrary.org/                                # (page offers a "Latest content" RSS feed; address found each run)
 
   - id: imf-news
+    enabled: false   # 2026-11-29: no feed found and the page loads by script
     name: IMF news (experimental)
     org: IMF
     group: international

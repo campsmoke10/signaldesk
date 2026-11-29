@@ -76,7 +76,7 @@ class Fetcher:
         return True if rp is None else rp.can_fetch(self.user_agent, url)
 
     # main GET ---------------------------------------------------------------
-    def get(self, url: str) -> Response:
+    def get(self, url: str, accept: str | None = None) -> Response:
         if self.fixtures is not None:
             return self._from_fixture(url)
         if not self.allowed(url):
@@ -86,7 +86,8 @@ class Fetcher:
         if wait > 0:
             time.sleep(wait)
         try:
-            r = self.session.get(url, timeout=self.timeout, allow_redirects=True)
+            r = self.session.get(url, timeout=self.timeout, allow_redirects=True,
+                                 headers={"Accept": accept} if accept else None)
         except requests.RequestException as e:
             raise FetchError("network", str(e)[:200])
         finally:

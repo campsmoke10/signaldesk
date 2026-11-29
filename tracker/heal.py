@@ -64,7 +64,7 @@ def _run_strategy(name: str, url: str, src: dict, fetcher: Fetcher, attempts: li
     """Returns (items, strategy_label, url_that_worked). Empty items = failed."""
     now = now or datetime.now(timezone.utc)
     try:
-        resp = fetcher.get(url)
+        resp = fetcher.get(url, accept=src.get("accept")) if src.get("accept") else fetcher.get(url)
     except FetchError as e:
         attempts.append({"strategy": name, "url": url, "result": e.kind, "detail": e.detail[:160]})
         return [], name, url
