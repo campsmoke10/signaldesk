@@ -16,7 +16,7 @@ SIC = {936468: "3760", 1045810: "3674", 27419: "5331", 111: "4911", 222: "1311"}
 FORM4 = """<SEC-DOCUMENT><ownershipDocument><issuer><issuerTradingSymbol>OKLO</issuerTradingSymbol><issuerName>Oklo Inc.</issuerName></issuer>
 <reportingOwner><reportingOwnerId><rptOwnerName>Doe Jane</rptOwnerName></reportingOwnerId><reportingOwnerRelationship><isDirector>1</isDirector></reportingOwnerRelationship></reportingOwner>
 <nonDerivativeTable><nonDerivativeTransaction><securityTitle><value>Common</value></securityTitle><transactionDate><value>2026-11-25</value></transactionDate>
-<transactionCoding><transactionCode>P</transactionCode></transactionCoding><transactionAmounts><transactionShares><value>1000</value></transactionShares>
+<transactionCoding><transactionCode>P</transactionCode></transactionCoding><transactionAmounts><transactionShares><value>3000</value></transactionShares>
 <transactionPricePerShare><value>50</value></transactionPricePerShare><transactionAcquiredDisposedCode><value>A</value></transactionAcquiredDisposedCode></transactionAmounts>
 <postTransactionAmounts><sharesOwnedFollowingTransaction><value>5000</value></sharesOwnedFollowingTransaction></postTransactionAmounts></nonDerivativeTransaction></nonDerivativeTable></ownershipDocument></SEC-DOCUMENT>"""
 
@@ -33,7 +33,9 @@ class Session:
         return R(js={"results": [{"Recipient Name": "LOCKHEED MARTIN AERONAUTICS COMPANY", "Award Amount": 250e6,
                                   "Awarding Agency": "Department of Defense", "Awarding Sub Agency": "Department of the Navy",
                                   "Description": "F-35 SUSTAINMENT", "Start Date": "2026-11-20", "generated_internal_id": "CONT_AWD_1"},
-                                 {"Recipient Name": "SOME PRIVATE LLC", "Award Amount": 90e6, "Description": "x"}],
+                                 {"Recipient Name": "SOME PRIVATE LLC", "Award Amount": 90e6, "Description": "x"},
+                                 {"Recipient Name": "NVIDIA CORPORATION", "Award Amount": 9e9, "Description": "old contract, new modification",
+                                  "Start Date": "2019-01-01"}],
                      "page_metadata": {"hasNext": False}})
 
 
@@ -106,7 +108,7 @@ def test_board_end_to_end(tmp_path, monkeypatch):
     assert "committee overseeing" in b["OKLO"]["evidence"]["politicians"][0]["text"]
     assert b["OKLO"]["tech"]["uptrend"] and b["OKLO"]["tech"]["low_20d"] < b["OKLO"]["tech"]["close"]
     assert "LMT" in b and "gov_money" in b["LMT"]["families"]                # contract + uptrend
-    assert "NVDA" not in b                                                    # a sale and a downtrend: nothing
+    assert "NVDA" not in b          # a sale, a downtrend, and only a modification of a 2019 contract: nothing
     f = out["politician_followthrough"]
     assert f["rows"][0]["ticker"] == "OKLO" and f["rows"][0]["d20"] > 0 and f["tally"]["d10"]["n"] == 1
     assert out["cash"]["rows"][0]["after_inflation"] == 1.0
@@ -118,3 +120,11 @@ def test_technicals_levels():
     s = [(f"d{i}", b) for i, b in enumerate(bars(60, 100, 0.5))]
     t = O.technicals(s)
     assert t["high_20d"] > t["close"] > t["low_20d"] and t["typical_10d_move_pct"] > 0 and t["above_sma50"]
+
+
+def test_ordinary_phrases_are_not_companies():
+    n = O.Names({"0": {"cik_str": 1, "ticker": "FISI", "title": "FINANCIAL INSTITUTIONS INC"},
+                 "1": {"cik_str": 2, "ticker": "AMAT", "title": "APPLIED MATERIALS INC"}})
+    corpus = "rules for financial institutions; financial institutions must; all financial institutions"
+    text = "Financial Institutions must comply. Applied Materials sells tools."
+    assert {t for t, _ in n.in_text(text, Counter(), corpus)} == {"AMAT"}

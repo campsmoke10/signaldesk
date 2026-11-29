@@ -603,7 +603,8 @@ recession:
 # everything else (contracts, insider and politician buys, mentions, cash yields) works without it.
 opportunity:
   enabled: true
-  min_contract: 25000000      # federal contracts of $25M and up
+  min_contract: 25000000      # federal contracts of $25M and up (new awards only)
+  min_insider_total: 100000   # insider buying counts at $100K+ total, or 2+ different insiders
   min_price: 5                # movers: skip stocks under $5
   min_dollar_volume_m: 2      # skip names trading under $2M a day (movers need 5x this)
   max_form4: 2500             # SEC insider filings read per run (all companies)

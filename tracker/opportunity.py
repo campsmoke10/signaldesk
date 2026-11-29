@@ -121,7 +121,7 @@ class Names:
                     return hit
         return None
 
-    def in_text(self, text: str, lowercase_counts: Counter) -> list:
+    def in_text(self, text: str, lowercase_counts: Counter, corpus: str = "") -> list:
         """Company names written in text. One-word names count only if the word is rarely written
         in lower case in the feed (so 'Target' the store, not 'target' the verb)."""
         found = {}
@@ -135,6 +135,10 @@ class Names:
                 if not hit:
                     continue
                 if k == 1 and (len(n) < 4 or n in TOO_GENERIC or lowercase_counts[n.lower()] > 2):
+                    break
+                if k > 1 and corpus and len(re.findall(r"\b" + re.escape(cand.lower()) + r"\b", corpus)) > 2:
+                    break                    # "financial institutions" is a phrase, not the bank
+                if k > 1 and set(n.split()) <= TOO_GENERIC | {"AND", "OF", "INSTITUTIONS", "BANK", "BANCORP"}:
                     break
                 found[hit[0]] = hit
                 break
@@ -384,6 +388,8 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
     try:
         awards = contracts(fetcher, now, cfg.get("min_contract", 25_000_000))
         unmatched = 0
+        new_cut = (now - timedelta(days=90)).date().isoformat()
+        awards = [a for a in awards if (a.get("Start Date") or "") >= new_cut]      # new contracts, not modifications
         for a in awards:
             hit = names.recipient(a.get("Recipient Name", ""))
             if not hit:
@@ -396,7 +402,7 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
                 "url": f"https://www.usaspending.gov/award/{a.get('generated_internal_id') or ''}"
                        if a.get("generated_internal_id") else "https://www.usaspending.gov/search",
                 "recipient": a.get("Recipient Name")})
-        notes["contracts"] = f"{len(awards)} awards of ${cfg.get('min_contract', 25_000_000) / 1e6:.0f}M+, " \
+        notes["contracts"] = f"{len(awards)} new awards (started in 90 days) of ${cfg.get('min_contract', 25_000_000) / 1e6:.0f}M+, " \
                              f"{len(awards) - unmatched} matched to listed companies"
     except Exception as e:
         errors.append(f"contracts: {str(e)[:100]}")
@@ -405,8 +411,14 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
     try:
         buys = form4_purchases(sec, ocache, now, cfg.get("max_form4", 2500), log)
         cutoff = (now - timedelta(days=30)).date().isoformat()
+        recent = defaultdict(list)
         for r in buys:
             if r["date"] >= cutoff:
+                recent[r["ticker"]].append(r)
+        meaningful = {tk for tk, rs in recent.items()
+                      if sum(r["value"] for r in rs) >= cfg.get("min_insider_total", 100_000) or len({r["insider"] for r in rs}) >= 2}
+        for r in buys:
+            if r["date"] >= cutoff and r["ticker"] in meaningful:
                 ev[r["ticker"]]["insiders"].append({"text": f"{r['insider']} ({r['role'][:40]}) bought "
                                                             f"${r['value']:,.0f} on {r['date']}",
                                                     "value": r["value"], "who": r["insider"], "date": r["date"],
@@ -427,23 +439,28 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
                 "date": r["date"], "who": r["member"], "overlap": ov.get("level", 0), "url": r.get("doc_url")})
 
     # 4. named in official record (Congress digests, gov items)
-    lower = Counter()
+    lower, parts = Counter(), []
     for it in items:
-        for w in re.findall(r"\b[a-z][a-z]+\b", f"{it.get('title', '')} {it.get('summary', '')}"):
+        dg = it.get("digest") or {}
+        t = f"{it.get('title', '')} {it.get('summary', '')} " + " ".join(dg.get("key_lines", []))
+        parts.append(t)
+        for w in re.findall(r"\b[a-z][a-z]+\b", t):
             lower[w] += 1
+    corpus = " ".join(parts)
     m_cut = (now - timedelta(days=30)).isoformat()
     for it in items:
-        if (it.get("published") or it.get("first_seen") or "") < m_cut or it.get("group") == "markets":
+        if (it.get("published") or it.get("first_seen") or "") < m_cut or it.get("group") == "markets" \
+                or str(it.get("doc_type", "")).endswith("archival") or (it.get("meta") or {}).get("archival"):
             continue
         text = f"{it.get('title', '')}. {it.get('summary', '')}"
         dg = it.get("digest") or {}
         text += " " + " ".join(dg.get("key_lines", [])) + " " + " ".join(dg.get("orgs", []))
-        for tk, title in names.in_text(text, lower):
+        for tk, title in names.in_text(text, lower, corpus):
             ev[tk]["gov_mention"].append({"text": f"{it.get('org') or it.get('source_id')}: {it['title'][:110]}",
                                           "url": it.get("url"), "date": (it.get("published") or "")[:10]})
 
     # 5–7. sector heat, trend, volume
-    hot = {t["id"]: t for t in signals.get("themes", []) if t.get("flagged") or t.get("momentum", 0) >= 1.3}
+    hot = {t["id"]: t for t in signals.get("themes", []) if t.get("flagged")}
     hot_sectors = defaultdict(list)
     for tid, t in hot.items():
         for s in THEME_SECTORS.get(tid, []):
@@ -462,7 +479,7 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
         if tech and tech["dollar_vol_20d_m"] < cfg.get("min_dollar_volume_m", 2):
             continue                                       # too thinly traded to matter
         fams = [f for f in FAMILY if fam.get(f)]
-        if len(fams) < 2:
+        if len([f for f in fams if f != "sector_heat"]) < 2:      # sector heat is a bonus, never a qualifier
             continue
         info = sics.get(str(names.cik.get(tk)), {})
         board.append({"ticker": tk, "company": info.get("name") or next((v[1] for v in names.by_name.values()
