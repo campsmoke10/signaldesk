@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:30:58+00:00",
+ "generated": "2026-11-29T01:14:12+00:00",
  "tracking_since": "2026-11-29T00:19:09+00:00",
  "tracked_days": 0,
  "provisional": true,
@@ -381,97 +381,6 @@
     6.0,
     10.4,
     3.6,
-    0
-   ]
-  },
-  {
-   "id": "energy_technology",
-   "label": "Energy technology, machinery and processes",
-   "heat": 84.9,
-   "baseline_per_window": 52.36,
-   "momentum": 1.62,
-   "breadth": 5,
-   "convergence": 3,
-   "groups": [
-    "energy",
-    "international",
-    "legislative"
-   ],
-   "items_in_window": 13,
-   "flagged": false,
-   "early_signal": true,
-   "top_phrases": [
-    [
-     "nuclear",
-     5
-    ],
-    [
-     "data center*",
-     2
-    ],
-    [
-     "grid",
-     1
-    ],
-    [
-     "fuel cell*",
-     1
-    ],
-    [
-     "hydrogen",
-     1
-    ],
-    [
-     "isotope*",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 13
-   },
-   "top_items": [
-    "d195b85d5017d3dd",
-    "8c6e44e331076733",
-    "67d17308d9ce1b11",
-    "5fceaba2308d90b4",
-    "252ff3ccc9f4ac8e",
-    "80ded31e4b79c371"
-   ],
-   "daily": [
-    24.3,
-    0,
-    13.0,
-    0,
-    16.9,
-    0,
-    0,
-    14.3,
-    3.5,
-    9.9,
-    0,
-    0,
-    12.35,
-    0,
-    0,
-    0,
-    9.9,
-    0,
-    0,
-    9.75,
-    0,
-    0,
-    18.1,
-    13.0,
-    16.43,
-    48.0,
-    0,
-    0,
-    27.8,
-    38.5,
-    12.6,
-    0,
-    0,
-    6.0,
     0
    ]
   },
@@ -1051,6 +960,97 @@
    ]
   },
   {
+   "id": "energy_technology",
+   "label": "Energy technology, machinery and processes",
+   "heat": 84.9,
+   "baseline_per_window": 59.77,
+   "momentum": 1.42,
+   "breadth": 5,
+   "convergence": 3,
+   "groups": [
+    "energy",
+    "international",
+    "legislative"
+   ],
+   "items_in_window": 13,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "nuclear",
+     5
+    ],
+    [
+     "data center*",
+     2
+    ],
+    [
+     "grid",
+     1
+    ],
+    [
+     "fuel cell*",
+     1
+    ],
+    [
+     "hydrogen",
+     1
+    ],
+    [
+     "isotope*",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 13
+   },
+   "top_items": [
+    "d195b85d5017d3dd",
+    "8c6e44e331076733",
+    "67d17308d9ce1b11",
+    "5fceaba2308d90b4",
+    "252ff3ccc9f4ac8e",
+    "80ded31e4b79c371"
+   ],
+   "daily": [
+    24.3,
+    0,
+    13.0,
+    15.6,
+    16.9,
+    0,
+    0,
+    14.3,
+    3.5,
+    9.9,
+    0,
+    0,
+    12.35,
+    0,
+    0,
+    0,
+    9.9,
+    14.04,
+    0,
+    9.75,
+    0,
+    0,
+    18.1,
+    13.0,
+    16.43,
+    48.0,
+    0,
+    0,
+    27.8,
+    38.5,
+    12.6,
+    0,
+    0,
+    6.0,
+    0
+   ]
+  },
+  {
    "id": "corporate_actions",
    "label": "Corporate actions (deals, earnings, leadership)",
    "heat": 52.95,
@@ -1540,7 +1540,7 @@
    "id": "research_funding",
    "label": "Research grants and funding opportunities",
    "heat": 0,
-   "baseline_per_window": 22.11,
+   "baseline_per_window": 26.01,
    "momentum": 0.0,
    "breadth": 0,
    "convergence": 0,
@@ -1555,7 +1555,7 @@
     14.3,
     0,
     0,
-    10.0,
+    25.6,
     16.9,
     0,
     0,
@@ -1604,8 +1604,8 @@
      "new": true,
      "examples": [
       "7166d8273552594f",
-      "a922205edaf3f94d",
-      "cfa7391426ee68c2"
+      "73b1e4b100d69ef6",
+      "a922205edaf3f94d"
      ]
     },
     {
@@ -1752,19 +1752,6 @@
      ]
     },
     {
-     "term": "nuclear",
-     "recent": 6,
-     "baseline": 0,
-     "lift": 52.0,
-     "score": 70.83,
-     "new": true,
-     "examples": [
-      "d195b85d5017d3dd",
-      "8c6e44e331076733",
-      "0fb72e2b5151f624"
-     ]
-    },
-    {
      "term": "chief",
      "recent": 6,
      "baseline": 0,
@@ -1788,6 +1775,19 @@
       "ec86a7d016192b7d",
       "ca8a42b70f017698",
       "df941b8b964eb6b1"
+     ]
+    },
+    {
+     "term": "artificial intelligence",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 57.94,
+     "new": true,
+     "examples": [
+      "df941b8b964eb6b1",
+      "a375b66d7271cb68",
+      "16d9996b155e82e8"
      ]
     }
    ],
@@ -2181,8 +2181,8 @@
      "new": true,
      "examples": [
       "7166d8273552594f",
-      "a922205edaf3f94d",
-      "cfa7391426ee68c2"
+      "73b1e4b100d69ef6",
+      "a922205edaf3f94d"
      ]
     },
     {
@@ -2435,7 +2435,7 @@
      ]
     },
     {
-     "term": "pursuit justice",
+     "term": "victims heinous",
      "recent": 3,
      "baseline": 0,
      "lift": 28.0,
@@ -2448,7 +2448,7 @@
      ]
     },
     {
-     "term": "victims heinous",
+     "term": "pursuit justice",
      "recent": 3,
      "baseline": 0,
      "lift": 28.0,
@@ -2569,9 +2569,12 @@
  },
  "funding": [
   "5e451cde3ea16a0c",
+  "ba8ddea8877434d7",
   "d6480e4ffed53f61",
   "21a995c9c117962f",
+  "86cc537bd2f6e410",
   "07a0912014a572f2",
+  "25db849b8409e030",
   "08bbc0e9b3626ec1",
   "5f992c71ebff1d88",
   "d2c834ab0cf9ee80"
