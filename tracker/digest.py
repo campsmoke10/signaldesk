@@ -54,8 +54,10 @@ def text_url(item: dict) -> str | None:
 class Scanner:
     def __init__(self, cfg: dict, theme_cfg: dict):
         self.cfg = cfg
-        self.alerts = {k: {"label": v["label"], "rx": [(p, _compile(p)) for p in v["phrases"]]}
+        self.alerts = {k: {"label": v["label"], "rx": [(p, _compile(p)) for p in v["phrases"]],
+                           "ex": [re.compile(e, re.I) for e in v.get("exclude", [])]}
                        for k, v in cfg["alerts"].items()}
+        self.name_words = {w.lower() for w in cfg.get("name_words", [])}
         self.procedural = [p.lower() for p in cfg.get("procedural", [])]
         self.record_skip = {p.lower() for p in cfg.get("record_skip", [])}
         self.themes = {tid: (t["label"], [_compile(p) for p in t["phrases"]]) for tid, t in theme_cfg["themes"].items()}
@@ -74,8 +76,12 @@ class Scanner:
         body = flat[start.start():] if start else flat
         words = WORD.findall(body)
         n_words = max(1, len(words))
+        if n_words < 300:      # the HTML is a cover page; the transcript is only in the PDF so far
+            return {"kind": "stub", "words": n_words}
 
-        terms = self._terms(words)
+        names = {w.lower() for s in speakers for w in s.split()[1:]} | \
+                {w.lower() for x in witnesses for w in x["name"].split()}
+        terms = self._terms(words, names)
         about = self._themes(body, n_words)
         sentences = self._sentences(body)
         key_lines = self._key_lines(sentences, [t for t, _ in terms[:10]], about)
@@ -85,7 +91,7 @@ class Scanner:
                 "terms": [{"term": t, "count": c} for t, c in terms[:8]],
                 "key_lines": key_lines, "side_topics": side["side"], "main_alerts": side["main"]}
 
-    def _terms(self, words: list[str]) -> list[tuple[str, int]]:
+    def _terms(self, words: list[str], names: set = frozenset()) -> list[tuple[str, int]]:
         low = [w.lower() for w in words]
         grams = Counter()
         for n in (2, 3):
@@ -96,7 +102,7 @@ class Scanner:
                 if n == 3 and g[1] in STOP and g[1] not in ("of", "and"):
                     continue
                 phrase = " ".join(g)
-                if any(p in phrase for p in self.procedural):
+                if any(w in self.name_words or w in names for w in g) or any(p in phrase for p in self.procedural):
                     continue
                 grams[phrase] += 1
         # a three-word phrase replaces its two-word parts when it is nearly as common
@@ -158,9 +164,14 @@ class Scanner:
         limit = max(self.cfg.get("side_topic_max", 4), round(n_words / 10000 * 2))
         found = defaultdict(list)
         for s in sentences:
+            if re.search(r"https?://|www\.|Press Release|Retrieved from|Ibid", s):
+                continue          # footnotes and citations are not things anyone said
             for cid, a in self.alerts.items():
+                clean = s
+                for ex in a["ex"]:
+                    clean = ex.sub(" ", clean)
                 for phrase, rx in a["rx"]:
-                    if rx.search(s):
+                    if rx.search(clean):
                         found[cid].append((phrase, s))
                         break
         side, main = [], []
@@ -228,12 +239,17 @@ def run(items: list[dict], fetcher, scanner: Scanner, cache: dict, now: datetime
     """Attach a digest to each Congress item with readable text. Fetches at most max_new_per_run."""
     budget = scanner.cfg.get("max_new_per_run", 25)
     stats = Counter()
-    for it in sorted(items, key=lambda i: i.get("published") or "", reverse=True):
+    order = sorted(items, key=lambda i: i.get("published") or "", reverse=True)
+    order.sort(key=lambda i: i.get("doc_type", "").endswith("archival"))   # current Congress first
+    for it in order:
         url = text_url(it)
         if is_boilerplate(it.get("summary", "")):
             it["summary"] = ""
         if not url:
             continue
+        c = cache.get(it["id"])
+        if c and c["digest"].get("kind") == "stub" and (now - datetime.fromisoformat(c["at"])).days >= 7:
+            del cache[it["id"]]           # check weekly whether the text version has posted
         if it["id"] not in cache:
             if budget <= 0:
                 stats["waiting"] += 1
@@ -248,6 +264,8 @@ def run(items: list[dict], fetcher, scanner: Scanner, cache: dict, now: datetime
                 stats["failed"] += 1
                 log(f"  digest skipped {it['id']}: {str(e)[:90]}")
                 continue
+        if cache[it["id"]]["digest"].get("kind") == "stub":
+            stats["pdf_only"] += 1
         it["digest"] = cache[it["id"]]["digest"]
         it["digest"]["text_url"] = cache[it["id"]]["url"]
         if not it.get("summary"):

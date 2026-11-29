@@ -405,6 +405,7 @@ function itemCard(i){
 }
 function digestHtml(i,open){
   const d=i.digest; if(!d)return "";
+  if(d.kind==="stub")return `<div class="tiny muted" style="margin-top:3px">No text version posted yet (PDF only), so no keyword scan; checked again weekly. <a href="${safeUrl(i.url)}" target="_blank" rel="noopener">Open on GovInfo</a></div>`;
   const li=[];
   if(d.about&&d.about.length)li.push(`<b>About:</b> ${d.about.map(a=>esc(a.label)).join(", ")}`);
   if(d.witnesses&&d.witnesses.length)li.push(`<b>Testified:</b> ${d.witnesses.slice(0,4).map(w=>esc(w.name)+' <span class="muted">('+esc(w.role.slice(0,70))+')</span>').join("; ")}`);
