@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T01:14:12+00:00",
- "count": 1034,
+ "generated": "2026-11-29T01:18:33+00:00",
+ "count": 1064,
  "items": [
   {
    "id": "b309709b94e31714",
@@ -48,7 +48,7 @@
     }
    ],
    "importance": 13.2,
-   "rank_score": 11.207,
+   "rank_score": 11.202,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -57,7 +57,7 @@
     "theme_strength": 10.0,
     "age_days": 1.2,
     "recency": 0.849,
-    "formula": "1.1 x 1.2 x 10.0 = 13.20 importance; x 0.85 recency = 11.21 rank",
+    "formula": "1.1 x 1.2 x 10.0 = 13.20 importance; x 0.85 recency = 11.20 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -70,6 +70,142 @@
     }
    ],
    "quiet": true
+  },
+  {
+   "id": "4663eb6c4356fb5c",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Inlyte Energy, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/salt-and-iron-path-renewables-integration",
+   "summary": "Technical Area: Grid; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Inlyte Energy, Inc.",
+     "Technical Area": "Grid",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 6.0,
+     "hits": [
+      "energy (title, +4.5)",
+      "grid (summary, +1.5)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 2.0,
+     "hits": [
+      "grid (summary, +2)"
+     ]
+    }
+   ],
+   "importance": 10.4,
+   "rank_score": 10.4,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 10.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 10.0 = 10.40 importance; x 1.00 recency = 10.40 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "8f0be97e883b868a",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Renewell Energy, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/repurposing-infrastructure-gravity-storage-using-underground-potential-energy-rigs",
+   "summary": "Technical Area: Grid; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: OPEN 2021",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Renewell Energy, Inc.",
+     "Technical Area": "Grid",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "OPEN 2021",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/open-2021"
+    }
+   },
+   "themes": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 6.0,
+     "hits": [
+      "energy (title, +4.5)",
+      "grid (summary, +1.5)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 2.0,
+     "hits": [
+      "grid (summary, +2)"
+     ]
+    }
+   ],
+   "importance": 10.4,
+   "rank_score": 10.4,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 10.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 10.0 = 10.40 importance; x 1.00 recency = 10.40 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
   },
   {
    "id": "cafb580033841375",
@@ -96,7 +232,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 9.79,
+   "rank_score": 9.786,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -104,7 +240,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 1.5,
-    "recency": 0.816,
+    "recency": 0.815,
     "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.82 recency = 9.79 rank",
     "lean_counts": {
      "tightening": 0,
@@ -209,7 +345,7 @@
     }
    ],
    "importance": 14.3,
-   "rank_score": 8.987,
+   "rank_score": 8.984,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 1.1,
@@ -218,7 +354,7 @@
     "theme_strength": 10.0,
     "age_days": 3.4,
     "recency": 0.628,
-    "formula": "1.1 x 1.3 x 10.0 = 14.30 importance; x 0.63 recency = 8.99 rank",
+    "formula": "1.1 x 1.3 x 10.0 = 14.30 importance; x 0.63 recency = 8.98 rank",
     "lean_counts": {
      "tightening": 2,
      "easing": 0
@@ -252,7 +388,7 @@
     }
    ],
    "importance": 14.0,
-   "rank_score": 8.961,
+   "rank_score": 8.958,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -295,7 +431,7 @@
     }
    ],
    "importance": 14.0,
-   "rank_score": 8.961,
+   "rank_score": 8.958,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.4,
@@ -308,6 +444,192 @@
     "lean_counts": {
      "tightening": 0,
      "easing": 1
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "b3d9d4b3072b9878",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "CarbonBridge, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/microbial-production-methanol-methane-and-distributed-power-sources",
+   "summary": "Technical Area: Power Generation; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: OFF GRID",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "CarbonBridge, Inc.",
+     "Technical Area": "Power Generation",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "OFF GRID",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/grid"
+    }
+   },
+   "themes": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 3.0,
+     "hits": [
+      "grid (summary, +2)",
+      "generation (summary, +1)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 1.5,
+     "hits": [
+      "grid (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 7.8,
+   "rank_score": 7.8,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 7.5,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 7.5 = 7.80 importance; x 1.00 recency = 7.80 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "5c48bd2f05678208",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Project K Energy",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/optimizing-potassium-ion-electrolyte-revolutionary-automotive-batteries",
+   "summary": "Technical Area: Transportation; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: JOULES",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Project K Energy",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "JOULES",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/joules"
+    }
+   },
+   "themes": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 4.5,
+     "hits": [
+      "energy (title, +4.5)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 7.8,
+   "rank_score": 7.8,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 7.5,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 7.5 = 7.80 importance; x 1.00 recency = 7.80 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "8be7364366eda815",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Teragen Energy Corporation",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/metal-supported-sofc-vehicles",
+   "summary": "Technical Area: Transportation; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: IDEAS",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Teragen Energy Corporation",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "IDEAS",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/ideas"
+    }
+   },
+   "themes": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 4.5,
+     "hits": [
+      "energy (title, +4.5)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 7.8,
+   "rank_score": 7.8,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 7.5,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 7.5 = 7.80 importance; x 1.00 recency = 7.80 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
     }
    },
    "quiet_reasons": [],
@@ -338,7 +660,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 7.656,
+   "rank_score": 7.653,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -347,7 +669,7 @@
     "theme_strength": 10.0,
     "age_days": 2.6,
     "recency": 0.696,
-    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.70 recency = 7.66 rank",
+    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.70 recency = 7.65 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -397,7 +719,7 @@
     }
    ],
    "importance": 8.91,
-   "rank_score": 7.481,
+   "rank_score": 7.478,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -405,7 +727,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 9.0,
     "age_days": 1.3,
-    "recency": 0.84,
+    "recency": 0.839,
     "formula": "1.1 x 0.9 x 9.0 = 8.91 importance; x 0.84 recency = 7.48 rank",
     "lean_counts": {
      "tightening": 0,
@@ -441,7 +763,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 7.334,
+   "rank_score": 7.331,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -484,7 +806,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 7.224,
+   "rank_score": 7.221,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -492,7 +814,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 3.0,
-    "recency": 0.657,
+    "recency": 0.656,
     "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.66 recency = 7.22 rank",
     "lean_counts": {
      "tightening": 0,
@@ -526,7 +848,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 6.821,
+   "rank_score": 6.818,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -536,6 +858,207 @@
     "age_days": 2.0,
     "recency": 0.758,
     "formula": "1 x 1 x 9.0 = 9.00 importance; x 0.76 recency = 6.82 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "fd46a5db7729d5e2",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Echogen Power Systems (DE), Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/low-cost-long-duration-electrical-energy-storage-using-co2-based-pumped-thermal-energy-storage-ptes-system",
+   "summary": "Technical Area: Grid; Funding Stage: Late Stage (Series C - F); Associated ARPA-E Program: DAYS",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Echogen Power Systems (DE), Inc.",
+     "Technical Area": "Grid",
+     "Funding Stage": "Late Stage (Series C - F)",
+     "Associated ARPA-E Program": "DAYS",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/days"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series c (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 2.0,
+     "hits": [
+      "grid (summary, +2)"
+     ]
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 1.5,
+     "hits": [
+      "grid (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 6.76,
+   "rank_score": 6.76,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 6.5,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 6.5 = 6.76 importance; x 1.00 recency = 6.76 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f150ac9e5edb19ec",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Emvolon Inc",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/stranded-energy-resources-liquid-hydrocarbon-fuels-using-reciprocating-reactors",
+   "summary": "Technical Area: Transportation; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: OFF GRID",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Emvolon Inc",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "OFF GRID",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/grid"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 2.0,
+     "hits": [
+      "grid (summary, +2)"
+     ]
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 1.5,
+     "hits": [
+      "grid (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 6.76,
+   "rank_score": 6.76,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 6.5,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 6.5 = 6.76 importance; x 1.00 recency = 6.76 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ac1405934059599f",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Virtus Solis Technologies, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/virtus-solis-wireless-power-transfer",
+   "summary": "Technical Area: Grid; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: Vision OPEN 2024",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Virtus Solis Technologies, Inc.",
+     "Technical Area": "Grid",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "Vision OPEN 2024",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/vision-open-2024"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 2.0,
+     "hits": [
+      "grid (summary, +2)"
+     ]
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 1.5,
+     "hits": [
+      "grid (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 6.76,
+   "rank_score": 6.76,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 6.5,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 6.5 = 6.76 importance; x 1.00 recency = 6.76 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -569,7 +1092,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 6.617,
+   "rank_score": 6.614,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -577,8 +1100,8 @@
     "doc_type_boost": 1.0,
     "theme_strength": 9.0,
     "age_days": 3.5,
-    "recency": 0.613,
-    "formula": "1.2 x 1 x 9.0 = 10.80 importance; x 0.61 recency = 6.62 rank",
+    "recency": 0.612,
+    "formula": "1.2 x 1 x 9.0 = 10.80 importance; x 0.61 recency = 6.61 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -627,7 +1150,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 6.589,
+   "rank_score": 6.586,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -679,7 +1202,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 6.385,
+   "rank_score": 6.382,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -730,7 +1253,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 6.314,
+   "rank_score": 6.311,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -772,7 +1295,7 @@
     }
    ],
    "importance": 9.9,
-   "rank_score": 6.261,
+   "rank_score": 6.258,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -822,7 +1345,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 6.237,
+   "rank_score": 6.234,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -831,7 +1354,7 @@
     "theme_strength": 10.0,
     "age_days": 4.1,
     "recency": 0.567,
-    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.57 recency = 6.24 rank",
+    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.57 recency = 6.23 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -880,7 +1403,7 @@
     }
    ],
    "importance": 10.2,
-   "rank_score": 6.234,
+   "rank_score": 6.232,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -932,7 +1455,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 6.212,
+   "rank_score": 6.21,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -990,7 +1513,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 5.999,
+   "rank_score": 5.997,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1053,7 +1576,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 5.995,
+   "rank_score": 5.993,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1062,7 +1585,7 @@
     "theme_strength": 10.0,
     "age_days": 4.4,
     "recency": 0.545,
-    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.55 recency = 6.00 rank",
+    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.54 recency = 5.99 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -1109,7 +1632,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 5.99,
+   "rank_score": 5.987,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1117,7 +1640,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 4.4,
-    "recency": 0.545,
+    "recency": 0.544,
     "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.54 recency = 5.99 rank",
     "lean_counts": {
      "tightening": 0,
@@ -1154,7 +1677,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 5.703,
+   "rank_score": 5.7,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -1204,14 +1727,14 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 5.639,
+   "rank_score": 5.637,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
-    "age_days": 5.4,
+    "age_days": 5.5,
     "recency": 0.47,
     "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.47 recency = 5.64 rank",
     "lean_counts": {
@@ -1255,7 +1778,7 @@
     }
    ],
    "importance": 13.0,
-   "rank_score": 5.618,
+   "rank_score": 5.616,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -1306,7 +1829,7 @@
     }
    ],
    "importance": 13.0,
-   "rank_score": 5.618,
+   "rank_score": 5.616,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -1350,7 +1873,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 5.558,
+   "rank_score": 5.556,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -1394,7 +1917,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 5.501,
+   "rank_score": 5.498,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -1437,7 +1960,7 @@
     }
    ],
    "importance": 7.7,
-   "rank_score": 5.5,
+   "rank_score": 5.498,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1495,7 +2018,7 @@
     }
    ],
    "importance": 9.9,
-   "rank_score": 5.328,
+   "rank_score": 5.326,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1549,7 +2072,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 5.321,
+   "rank_score": 5.318,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -1615,7 +2138,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 5.315,
+   "rank_score": 5.313,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -1623,8 +2146,8 @@
     "doc_type_boost": 0.6,
     "theme_strength": 10.0,
     "age_days": 0.9,
-    "recency": 0.886,
-    "formula": "1 x 0.6 x 10.0 = 6.00 importance; x 0.89 recency = 5.32 rank",
+    "recency": 0.885,
+    "formula": "1 x 0.6 x 10.0 = 6.00 importance; x 0.89 recency = 5.31 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -1657,7 +2180,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 5.283,
+   "rank_score": 5.281,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -1699,7 +2222,7 @@
     }
    ],
    "importance": 8.25,
-   "rank_score": 5.217,
+   "rank_score": 5.215,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1708,7 +2231,7 @@
     "theme_strength": 7.5,
     "age_days": 3.3,
     "recency": 0.632,
-    "formula": "1.1 x 1 x 7.5 = 8.25 importance; x 0.63 recency = 5.22 rank",
+    "formula": "1.1 x 1 x 7.5 = 8.25 importance; x 0.63 recency = 5.21 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -1749,7 +2272,7 @@
     }
    ],
    "importance": 5.94,
-   "rank_score": 5.039,
+   "rank_score": 5.037,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1792,7 +2315,7 @@
     }
    ],
    "importance": 7.7,
-   "rank_score": 4.94,
+   "rank_score": 4.938,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1800,7 +2323,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 7.0,
     "age_days": 3.2,
-    "recency": 0.642,
+    "recency": 0.641,
     "formula": "1.1 x 1 x 7.0 = 7.70 importance; x 0.64 recency = 4.94 rank",
     "lean_counts": {
      "tightening": 0,
@@ -1858,7 +2381,7 @@
     }
    ],
    "importance": 9.9,
-   "rank_score": 4.84,
+   "rank_score": 4.838,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -1909,7 +2432,7 @@
     }
    ],
    "importance": 7.8,
-   "rank_score": 4.768,
+   "rank_score": 4.766,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -1959,7 +2482,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 4.668,
+   "rank_score": 4.666,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -2001,7 +2524,7 @@
     }
    ],
    "importance": 8.4,
-   "rank_score": 4.654,
+   "rank_score": 4.652,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -2071,7 +2594,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 4.632,
+   "rank_score": 4.63,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2124,7 +2647,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 4.632,
+   "rank_score": 4.63,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2166,7 +2689,7 @@
     }
    ],
    "importance": 9.9,
-   "rank_score": 4.533,
+   "rank_score": 4.531,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -2218,7 +2741,7 @@
     }
    ],
    "importance": 8.5,
-   "rank_score": 4.523,
+   "rank_score": 4.521,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2274,7 +2797,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 4.468,
+   "rank_score": 4.466,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 0.9,
@@ -2316,7 +2839,7 @@
     }
    ],
    "importance": 7.2,
-   "rank_score": 4.35,
+   "rank_score": 4.348,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -2359,7 +2882,7 @@
     }
    ],
    "importance": 7.7,
-   "rank_score": 4.32,
+   "rank_score": 4.318,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -2413,7 +2936,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 4.31,
+   "rank_score": 4.308,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2455,7 +2978,7 @@
     }
    ],
    "importance": 7.5,
-   "rank_score": 4.273,
+   "rank_score": 4.271,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2463,7 +2986,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 7.5,
     "age_days": 4.1,
-    "recency": 0.57,
+    "recency": 0.569,
     "formula": "1 x 1 x 7.5 = 7.50 importance; x 0.57 recency = 4.27 rank",
     "lean_counts": {
      "tightening": 0,
@@ -2501,7 +3024,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 4.226,
+   "rank_score": 4.224,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2510,7 +3033,66 @@
     "theme_strength": 7.5,
     "age_days": 3.4,
     "recency": 0.626,
-    "formula": "1 x 0.9 x 7.5 = 6.75 importance; x 0.63 recency = 4.23 rank",
+    "formula": "1 x 0.9 x 7.5 = 6.75 importance; x 0.63 recency = 4.22 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d63a68dd053b22a0",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Enegis, LLC",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/ambient-seismic-imaging-technology-low-cost-and-effective-geothermal-resource-exploration-development-and-management",
+   "summary": "Technical Area: Power Generation; Funding Stage: Late Stage (Series C - F); Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Enegis, LLC",
+     "Technical Area": "Power Generation",
+     "Funding Stage": "Late Stage (Series C - F)",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series c (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 1.0,
+     "hits": [
+      "generation (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 4.16,
+   "rank_score": 4.16,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 4.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 4.0 = 4.16 importance; x 1.00 recency = 4.16 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -2554,7 +3136,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 4.032,
+   "rank_score": 4.031,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2607,7 +3189,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 4.032,
+   "rank_score": 4.031,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2668,7 +3250,7 @@
     }
    ],
    "importance": 7.0,
-   "rank_score": 4.017,
+   "rank_score": 4.015,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2710,7 +3292,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 3.945,
+   "rank_score": 3.943,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2718,8 +3300,8 @@
     "doc_type_boost": 1.0,
     "theme_strength": 6.0,
     "age_days": 3.0,
-    "recency": 0.658,
-    "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.66 recency = 3.95 rank",
+    "recency": 0.657,
+    "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.66 recency = 3.94 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -2761,7 +3343,7 @@
     }
    ],
    "importance": 6.3,
-   "rank_score": 3.928,
+   "rank_score": 3.926,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2807,7 +3389,7 @@
     }
    ],
    "importance": 8.1,
-   "rank_score": 3.857,
+   "rank_score": 3.855,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2857,7 +3439,7 @@
     }
    ],
    "importance": 14.0,
-   "rank_score": 3.812,
+   "rank_score": 3.81,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -2916,7 +3498,7 @@
     }
    ],
    "importance": 7.0,
-   "rank_score": 3.808,
+   "rank_score": 3.807,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -2991,7 +3573,7 @@
     }
    ],
    "importance": 5.94,
-   "rank_score": 3.789,
+   "rank_score": 3.788,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -3048,15 +3630,15 @@
     }
    ],
    "importance": 5.94,
-   "rank_score": 3.787,
+   "rank_score": 3.785,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
     "doc_type": "senate_hearing",
     "doc_type_boost": 0.9,
     "theme_strength": 6.0,
-    "age_days": 3.2,
-    "recency": 0.638,
+    "age_days": 3.3,
+    "recency": 0.637,
     "formula": "1.1 x 0.9 x 6.0 = 5.94 importance; x 0.64 recency = 3.79 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3101,7 +3683,7 @@
     }
    ],
    "importance": 4.46,
-   "rank_score": 3.785,
+   "rank_score": 3.783,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -3109,7 +3691,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 4.5,
     "age_days": 1.2,
-    "recency": 0.85,
+    "recency": 0.849,
     "formula": "1.1 x 0.9 x 4.5 = 4.46 importance; x 0.85 recency = 3.78 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3143,7 +3725,7 @@
     }
    ],
    "importance": 15.21,
-   "rank_score": 3.775,
+   "rank_score": 3.774,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 1.3,
@@ -3152,7 +3734,7 @@
     "theme_strength": 9.0,
     "age_days": 10.1,
     "recency": 0.248,
-    "formula": "1.3 x 1.3 x 9.0 = 15.21 importance; x 0.25 recency = 3.78 rank",
+    "formula": "1.3 x 1.3 x 9.0 = 15.21 importance; x 0.25 recency = 3.77 rank",
     "lean_counts": {
      "tightening": 1,
      "easing": 0
@@ -3189,7 +3771,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 3.756,
+   "rank_score": 3.755,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3198,7 +3780,7 @@
     "theme_strength": 7.5,
     "age_days": 4.2,
     "recency": 0.556,
-    "formula": "1 x 0.9 x 7.5 = 6.75 importance; x 0.56 recency = 3.76 rank",
+    "formula": "1 x 0.9 x 7.5 = 6.75 importance; x 0.56 recency = 3.75 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -3239,7 +3821,7 @@
     }
    ],
    "importance": 13.0,
-   "rank_score": 3.707,
+   "rank_score": 3.705,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -3299,7 +3881,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 3.667,
+   "rank_score": 3.666,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -3307,7 +3889,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 8.6,
-    "recency": 0.306,
+    "recency": 0.305,
     "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.31 recency = 3.67 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3349,7 +3931,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 3.666,
+   "rank_score": 3.664,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3358,7 +3940,7 @@
     "theme_strength": 9.0,
     "age_days": 2.8,
     "recency": 0.679,
-    "formula": "1 x 0.6 x 9.0 = 5.40 importance; x 0.68 recency = 3.67 rank",
+    "formula": "1 x 0.6 x 9.0 = 5.40 importance; x 0.68 recency = 3.66 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -3399,7 +3981,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 3.633,
+   "rank_score": 3.632,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3452,7 +4034,7 @@
     }
    ],
    "importance": 6.3,
-   "rank_score": 3.614,
+   "rank_score": 3.613,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3460,7 +4042,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 9.0,
     "age_days": 4.0,
-    "recency": 0.574,
+    "recency": 0.573,
     "formula": "1 x 0.7 x 9.0 = 6.30 importance; x 0.57 recency = 3.61 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3510,7 +4092,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 3.562,
+   "rank_score": 3.56,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3518,7 +4100,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 10.0,
     "age_days": 3.8,
-    "recency": 0.594,
+    "recency": 0.593,
     "formula": "1 x 0.6 x 10.0 = 6.00 importance; x 0.59 recency = 3.56 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3562,7 +4144,7 @@
     }
    ],
    "importance": 16.9,
-   "rank_score": 3.531,
+   "rank_score": 3.529,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.3,
@@ -3623,7 +4205,7 @@
     }
    ],
    "importance": 7.0,
-   "rank_score": 3.502,
+   "rank_score": 3.5,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3673,7 +4255,7 @@
     }
    ],
    "importance": 14.04,
-   "rank_score": 3.485,
+   "rank_score": 3.484,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -3682,7 +4264,7 @@
     "theme_strength": 9.0,
     "age_days": 10.1,
     "recency": 0.248,
-    "formula": "1.2 x 1.3 x 9.0 = 14.04 importance; x 0.25 recency = 3.49 rank",
+    "formula": "1.2 x 1.3 x 9.0 = 14.04 importance; x 0.25 recency = 3.48 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -3715,7 +4297,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 3.418,
+   "rank_score": 3.417,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3723,7 +4305,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 6.0,
     "age_days": 4.1,
-    "recency": 0.57,
+    "recency": 0.569,
     "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.57 recency = 3.42 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3758,14 +4340,14 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 3.41,
+   "rank_score": 3.409,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.1,
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
-    "age_days": 8.4,
+    "age_days": 8.5,
     "recency": 0.31,
     "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.31 recency = 3.41 rank",
     "lean_counts": {
@@ -3811,7 +4393,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 3.362,
+   "rank_score": 3.36,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -3819,7 +4401,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 8.6,
-    "recency": 0.306,
+    "recency": 0.305,
     "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.31 recency = 3.36 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3857,7 +4439,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 3.356,
+   "rank_score": 3.354,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -3866,7 +4448,7 @@
     "theme_strength": 6.0,
     "age_days": 3.4,
     "recency": 0.621,
-    "formula": "1 x 0.9 x 6.0 = 5.40 importance; x 0.62 recency = 3.36 rank",
+    "formula": "1 x 0.9 x 6.0 = 5.40 importance; x 0.62 recency = 3.35 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -3907,7 +4489,7 @@
     }
    ],
    "importance": 5.94,
-   "rank_score": 3.318,
+   "rank_score": 3.317,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -3915,7 +4497,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 6.0,
     "age_days": 4.2,
-    "recency": 0.559,
+    "recency": 0.558,
     "formula": "1.1 x 0.9 x 6.0 = 5.94 importance; x 0.56 recency = 3.32 rank",
     "lean_counts": {
      "tightening": 0,
@@ -3957,7 +4539,7 @@
     }
    ],
    "importance": 5.94,
-   "rank_score": 3.317,
+   "rank_score": 3.316,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4015,7 +4597,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 3.237,
+   "rank_score": 3.236,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -4025,48 +4607,6 @@
     "age_days": 9.5,
     "recency": 0.27,
     "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.27 recency = 3.24 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "45d8dd9b78eddc20",
-   "source_id": "un-press",
-   "source_name": "UN press releases and meeting coverage",
-   "org": "UN",
-   "group": "international",
-   "title": "Marking Centenary of Slavery Convention, Secretary-General Calls for Renewed Push to End Exploitation",
-   "url": "https://press.un.org/en/2026/sgsm23392.doc.htm",
-   "summary": "Following is UN Secretary-General António Guterres’ message on International Day for the Abolition of Slavery, observed on 2 December:",
-   "published": "2026-11-25T21:42:18+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "release",
-   "meta": {},
-   "themes": [
-    {
-     "id": "global_development",
-     "label": "Global development and the UN agenda",
-     "score": 4.5,
-     "hits": [
-      "secretary-general (title, +4.5)"
-     ]
-    }
-   ],
-   "importance": 4.95,
-   "rank_score": 3.2,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.1,
-    "doc_type": "release",
-    "doc_type_boost": 1.0,
-    "theme_strength": 4.5,
-    "age_days": 3.1,
-    "recency": 0.646,
-    "formula": "1.1 x 1 x 4.5 = 4.95 importance; x 0.65 recency = 3.20 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -4107,7 +4647,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 3.2,
+   "rank_score": 3.199,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -4115,7 +4655,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 9.0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 9.0 = 5.40 importance; x 0.59 recency = 3.20 rank",
     "lean_counts": {
      "tightening": 0,
@@ -4157,7 +4697,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 3.2,
+   "rank_score": 3.199,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -4165,8 +4705,50 @@
     "doc_type_boost": 0.6,
     "theme_strength": 9.0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 9.0 = 5.40 importance; x 0.59 recency = 3.20 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "45d8dd9b78eddc20",
+   "source_id": "un-press",
+   "source_name": "UN press releases and meeting coverage",
+   "org": "UN",
+   "group": "international",
+   "title": "Marking Centenary of Slavery Convention, Secretary-General Calls for Renewed Push to End Exploitation",
+   "url": "https://press.un.org/en/2026/sgsm23392.doc.htm",
+   "summary": "Following is UN Secretary-General António Guterres’ message on International Day for the Abolition of Slavery, observed on 2 December:",
+   "published": "2026-11-25T21:42:18+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "score": 4.5,
+     "hits": [
+      "secretary-general (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.95,
+   "rank_score": 3.198,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.5,
+    "age_days": 3.2,
+    "recency": 0.646,
+    "formula": "1.1 x 1 x 4.5 = 4.95 importance; x 0.65 recency = 3.20 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -4199,7 +4781,7 @@
     }
    ],
    "importance": 4.95,
-   "rank_score": 3.199,
+   "rank_score": 3.197,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4249,7 +4831,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 3.189,
+   "rank_score": 3.188,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -4257,7 +4839,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 6.0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 6.0 = 3.60 importance; x 0.89 recency = 3.19 rank",
     "lean_counts": {
      "tightening": 0,
@@ -4299,7 +4881,7 @@
     }
    ],
    "importance": 9.75,
-   "rank_score": 3.172,
+   "rank_score": 3.17,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -4341,7 +4923,7 @@
     }
    ],
    "importance": 4.95,
-   "rank_score": 3.13,
+   "rank_score": 3.129,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4351,6 +4933,771 @@
     "age_days": 3.3,
     "recency": 0.632,
     "formula": "1.1 x 1 x 4.5 = 4.95 importance; x 0.63 recency = 3.13 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a78eb202a469ddb7",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "AeroShield Materials, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-clarity-monolithic-silica-aerogel-sheets-energy-efficient-insulated-glass-units-and-glazings",
+   "summary": "Technical Area: Buildings; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: SCALEUP 2023",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "AeroShield Materials, Inc.",
+     "Technical Area": "Buildings",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "SCALEUP 2023",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/scaleup-2023"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "ed44522be70cb697",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Ampaire, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/hybrid-electric-aircraft-technology-platform",
+   "summary": "Technical Area: Transportation; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: SCALEUP 2021",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Ampaire, Inc.",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "SCALEUP 2021",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/scaleup-2021"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "26d5f52bddd3ebfd",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Big Blue Technologies LLC",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/carbon-negative-magnesium-metal-production-using-cyclic-batch-high-temperature-condenser",
+   "summary": "Technical Area: Industrial Efficiency; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Big Blue Technologies LLC",
+     "Technical Area": "Industrial Efficiency",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "7d55c41bd9d8c63a",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Copernic Catalysts, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/silico-heterogeneous-catalyst-design-ghg-reduction-bulk-chemicals",
+   "summary": "Technical Area: Transportation; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: OPEN 2021",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Copernic Catalysts, Inc.",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "OPEN 2021",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/open-2021"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "a322cdaeca553615",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Frost Methane Labs",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/design-smart-micro-flare-fleet-mitigate-distributed-methane-emissions",
+   "summary": "Technical Area: Resources; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Frost Methane Labs",
+     "Technical Area": "Resources",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "3a4c43eafc696cdc",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "HighT-Tech",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/scalable-manufacturing-high-entropy-alloy-catalysts-ammonia-oxidation",
+   "summary": "Technical Area: Industrial Efficiency; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: OPEN 2021",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "HighT-Tech",
+     "Technical Area": "Industrial Efficiency",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "OPEN 2021",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/open-2021"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "5e22146957f78912",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Hinetics, LLC",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/cryogen-free-ultra-high-field-superconducting-electric-motor",
+   "summary": "Technical Area: Transportation; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: OPEN 2021",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Hinetics, LLC",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "OPEN 2021",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/open-2021"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "4860dd93a018a436",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Ion Storage Systems, Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/saferbat-solid-state-approach-future-energy-dense-rechargeable-batteries-and-advanced-manufacturing-technologies",
+   "summary": "Technical Area: Transportation; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: SCALEUP 2023",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Ion Storage Systems, Inc.",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "SCALEUP 2023",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/scaleup-2023"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "f43e376b7933b8d6",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Lectrolyst LLC",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/transformation-carbon-emissions-high-value-products-through-two-step-electrochemical-platform",
+   "summary": "Technical Area: Transportation; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Lectrolyst LLC",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "647ea386cb407e0c",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Living Carbon",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/increasing-carbon-drawdown-and-retention-terrestrial-biomass-using-bioengineered-trees",
+   "summary": "Technical Area: Agriculture & Bioenergy; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Living Carbon",
+     "Technical Area": "Agriculture & Bioenergy",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "fc5938c0f1469fe5",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Micro Nano Technologies LLC",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/thermally-driven-industrial-semi-open-absorption-heat-pump-dryer",
+   "summary": "Technical Area: Industrial Efficiency; Funding Stage: Pre-Seed & Seed Stage; Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Micro Nano Technologies LLC",
+     "Technical Area": "Industrial Efficiency",
+     "Funding Stage": "Pre-Seed & Seed Stage",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "seed stage (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "c8a823175376fe8b",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "NONA Desalination",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/scalable-low-power-water-treatment-system",
+   "summary": "Technical Area: Resources; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: OPEN 2012",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "NONA Desalination",
+     "Technical Area": "Resources",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "OPEN 2012",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/open-2012"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d9d50b978e6b2cc5",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "OCO Inc.",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-aspect-ratio-co2-reduction-electrolyzer-novel-gas-diffusion-electrode-design",
+   "summary": "Technical Area: Resources; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "OCO Inc.",
+     "Technical Area": "Resources",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "72ed1777aa2d420f",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Queens Carbon",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/revolutionizing-cement-engineered-scm-production",
+   "summary": "Technical Area: Industrial Efficiency; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: SCALEUP 2023",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Queens Carbon",
+     "Technical Area": "Industrial Efficiency",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "SCALEUP 2023",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/scaleup-2023"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "4d3580f732f9a565",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Sylvatex",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/breakthrough-process-manufacture-very-low-cost-lfp-cathode-li-ion-batteries",
+   "summary": "Technical Area: Transportation; Funding Stage: Early Stage (Series A - B); Associated ARPA-E Program: Exploratory Topics",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Sylvatex",
+     "Technical Area": "Transportation",
+     "Funding Stage": "Early Stage (Series A - B)",
+     "Associated ARPA-E Program": "Exploratory Topics",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/exploratory-topics"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 3.0,
+     "hits": [
+      "series a (summary, +2)",
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 3.12,
+   "rank_score": 3.12,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 3.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 3.0 = 3.12 importance; x 1.00 recency = 3.12 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -4392,7 +5739,7 @@
     }
    ],
    "importance": 13.0,
-   "rank_score": 3.119,
+   "rank_score": 3.118,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -4463,7 +5810,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 3.11,
+   "rank_score": 3.109,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -4521,7 +5868,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 3.09,
+   "rank_score": 3.089,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -4530,7 +5877,7 @@
     "theme_strength": 10.0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 10.0 = 6.00 importance; x 0.52 recency = 3.09 rank",
+    "formula": "1 x 0.6 x 10.0 = 6.00 importance; x 0.51 recency = 3.09 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -4569,7 +5916,7 @@
     }
    ],
    "importance": 4.05,
-   "rank_score": 3.047,
+   "rank_score": 3.046,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 0.9,
@@ -4611,7 +5958,7 @@
     }
    ],
    "importance": 12.6,
-   "rank_score": 3.039,
+   "rank_score": 3.037,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -4661,7 +6008,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 2.972,
+   "rank_score": 2.97,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4703,7 +6050,7 @@
     }
    ],
    "importance": 6.6,
-   "rank_score": 2.936,
+   "rank_score": 2.935,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4712,7 +6059,7 @@
     "theme_strength": 6.0,
     "age_days": 5.8,
     "recency": 0.445,
-    "formula": "1.1 x 1 x 6.0 = 6.60 importance; x 0.44 recency = 2.94 rank",
+    "formula": "1.1 x 1 x 6.0 = 6.60 importance; x 0.44 recency = 2.93 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -4748,7 +6095,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 2.926,
+   "rank_score": 2.925,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4804,7 +6151,7 @@
     }
    ],
    "importance": 8.91,
-   "rank_score": 2.879,
+   "rank_score": 2.877,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4855,7 +6202,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 2.86,
+   "rank_score": 2.858,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -4897,7 +6244,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 2.826,
+   "rank_score": 2.825,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -4906,170 +6253,7 @@
     "theme_strength": 6.0,
     "age_days": 5.4,
     "recency": 0.471,
-    "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.47 recency = 2.83 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "73b1e4b100d69ef6",
-   "source_id": "govinfo-hearings",
-   "source_name": "Committee hearing transcripts (GovInfo)",
-   "org": "GovInfo",
-   "group": "legislative",
-   "title": "S. Hrg. 119-195 - PBM POWER PLAY: EXAMINING COMPETITION ISSUES IN THE PRESCRIPTION DRUG SUPPLY CHAIN",
-   "url": "https://www.govinfo.gov/app/details/CHRG-119shrg61884",
-   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-   "published": "2026-11-20T16:33:00+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "hearing_transcript",
-   "meta": {
-    "govinfo": "CHRG-119shrg61884",
-    "congress": 119,
-    "archival": false
-   },
-   "themes": [
-    {
-     "id": "trade_tariffs",
-     "label": "Trade and tariffs",
-     "score": 6.0,
-     "hits": [
-      "supply chain* (title, +6)"
-     ]
-    },
-    {
-     "id": "research_funding",
-     "label": "Research grants and funding opportunities",
-     "score": 4.5,
-     "hits": [
-      "competition (title, +4.5)"
-     ]
-    }
-   ],
-   "importance": 9.0,
-   "rank_score": 2.824,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.0,
-    "doc_type": "hearing_transcript",
-    "doc_type_boost": 0.9,
-    "theme_strength": 10.0,
-    "age_days": 8.4,
-    "recency": 0.314,
-    "formula": "1 x 0.9 x 10.0 = 9.00 importance; x 0.31 recency = 2.82 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "5d49ffafd0efb69d",
-   "source_id": "govinfo-hearings",
-   "source_name": "Committee hearing transcripts (GovInfo)",
-   "org": "GovInfo",
-   "group": "legislative",
-   "title": "Serial No. 119-45 - SECURING AMERICA'S ENERGY INFRASTRUCTURE: ADDRESSING CYBER AND PHYSICAL THREATS TO THE GRID",
-   "url": "https://www.govinfo.gov/app/details/CHRG-119hhrg62367",
-   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-   "published": "2026-11-20T16:33:00+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "hearing_transcript",
-   "meta": {
-    "govinfo": "CHRG-119hhrg62367",
-    "congress": 119,
-    "archival": false
-   },
-   "themes": [
-    {
-     "id": "energy_commodities",
-     "label": "Energy and commodities",
-     "score": 9.0,
-     "hits": [
-      "energy (title, +4.5)",
-      "grid (title, +4.5)"
-     ]
-    },
-    {
-     "id": "energy_technology",
-     "label": "Energy technology, machinery and processes",
-     "score": 6.0,
-     "hits": [
-      "grid (title, +6)"
-     ]
-    }
-   ],
-   "importance": 9.0,
-   "rank_score": 2.824,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.0,
-    "doc_type": "hearing_transcript",
-    "doc_type_boost": 0.9,
-    "theme_strength": 10.0,
-    "age_days": 8.4,
-    "recency": 0.314,
-    "formula": "1 x 0.9 x 10.0 = 9.00 importance; x 0.31 recency = 2.82 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "d9685b0770a37155",
-   "source_id": "govinfo-hearings",
-   "source_name": "Committee hearing transcripts (GovInfo)",
-   "org": "GovInfo",
-   "group": "legislative",
-   "title": "Serial No. 119-46 - DATA CENTERS, TELECOMMUNICATIONS NETWORKS, AND SPACE-BASED SYSTEMS: MODERNIZING DHS'S SRMA ROLE FOR THE COMMUNICATIONS AND IT SECTORS",
-   "url": "https://www.govinfo.gov/app/details/CHRG-119hhrg64504",
-   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-   "published": "2026-11-20T16:33:02+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "hearing_transcript",
-   "meta": {
-    "govinfo": "CHRG-119hhrg64504",
-    "congress": 119,
-    "archival": false
-   },
-   "themes": [
-    {
-     "id": "tech_ai_semis",
-     "label": "Technology, AI and semiconductors",
-     "score": 7.5,
-     "hits": [
-      "data center* (title, +7.5)"
-     ]
-    },
-    {
-     "id": "energy_technology",
-     "label": "Energy technology, machinery and processes",
-     "score": 6.0,
-     "hits": [
-      "data center* (title, +6)"
-     ]
-    }
-   ],
-   "importance": 9.0,
-   "rank_score": 2.824,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.0,
-    "doc_type": "hearing_transcript",
-    "doc_type_boost": 0.9,
-    "theme_strength": 10.0,
-    "age_days": 8.4,
-    "recency": 0.314,
-    "formula": "1 x 0.9 x 10.0 = 9.00 importance; x 0.31 recency = 2.82 rank",
+    "formula": "1 x 1 x 6.0 = 6.00 importance; x 0.47 recency = 2.82 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -5108,7 +6292,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 2.823,
+   "rank_score": 2.822,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5155,7 +6339,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 2.823,
+   "rank_score": 2.822,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5217,7 +6401,170 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 2.823,
+   "rank_score": 2.822,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript",
+    "doc_type_boost": 0.9,
+    "theme_strength": 10.0,
+    "age_days": 8.4,
+    "recency": 0.314,
+    "formula": "1 x 0.9 x 10.0 = 9.00 importance; x 0.31 recency = 2.82 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "73b1e4b100d69ef6",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "S. Hrg. 119-195 - PBM POWER PLAY: EXAMINING COMPETITION ISSUES IN THE PRESCRIPTION DRUG SUPPLY CHAIN",
+   "url": "https://www.govinfo.gov/app/details/CHRG-119shrg61884",
+   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+   "published": "2026-11-20T16:33:00+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "hearing_transcript",
+   "meta": {
+    "govinfo": "CHRG-119shrg61884",
+    "congress": 119,
+    "archival": false
+   },
+   "themes": [
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "score": 6.0,
+     "hits": [
+      "supply chain* (title, +6)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 4.5,
+     "hits": [
+      "competition (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 9.0,
+   "rank_score": 2.822,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript",
+    "doc_type_boost": 0.9,
+    "theme_strength": 10.0,
+    "age_days": 8.4,
+    "recency": 0.314,
+    "formula": "1 x 0.9 x 10.0 = 9.00 importance; x 0.31 recency = 2.82 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "5d49ffafd0efb69d",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "Serial No. 119-45 - SECURING AMERICA'S ENERGY INFRASTRUCTURE: ADDRESSING CYBER AND PHYSICAL THREATS TO THE GRID",
+   "url": "https://www.govinfo.gov/app/details/CHRG-119hhrg62367",
+   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+   "published": "2026-11-20T16:33:00+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "hearing_transcript",
+   "meta": {
+    "govinfo": "CHRG-119hhrg62367",
+    "congress": 119,
+    "archival": false
+   },
+   "themes": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "score": 9.0,
+     "hits": [
+      "energy (title, +4.5)",
+      "grid (title, +4.5)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 6.0,
+     "hits": [
+      "grid (title, +6)"
+     ]
+    }
+   ],
+   "importance": 9.0,
+   "rank_score": 2.822,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript",
+    "doc_type_boost": 0.9,
+    "theme_strength": 10.0,
+    "age_days": 8.4,
+    "recency": 0.314,
+    "formula": "1 x 0.9 x 10.0 = 9.00 importance; x 0.31 recency = 2.82 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d9685b0770a37155",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "Serial No. 119-46 - DATA CENTERS, TELECOMMUNICATIONS NETWORKS, AND SPACE-BASED SYSTEMS: MODERNIZING DHS'S SRMA ROLE FOR THE COMMUNICATIONS AND IT SECTORS",
+   "url": "https://www.govinfo.gov/app/details/CHRG-119hhrg64504",
+   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+   "published": "2026-11-20T16:33:02+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "hearing_transcript",
+   "meta": {
+    "govinfo": "CHRG-119hhrg64504",
+    "congress": 119,
+    "archival": false
+   },
+   "themes": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "score": 7.5,
+     "hits": [
+      "data center* (title, +7.5)"
+     ]
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 6.0,
+     "hits": [
+      "data center* (title, +6)"
+     ]
+    }
+   ],
+   "importance": 9.0,
+   "rank_score": 2.822,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5267,7 +6614,7 @@
     }
    ],
    "importance": 13.0,
-   "rank_score": 2.809,
+   "rank_score": 2.808,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -5309,7 +6656,7 @@
     }
    ],
    "importance": 4.95,
-   "rank_score": 2.803,
+   "rank_score": 2.802,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -5352,7 +6699,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 2.776,
+   "rank_score": 2.774,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5360,8 +6707,8 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 9.2,
-    "recency": 0.278,
-    "formula": "1 x 1 x 10.0 = 10.00 importance; x 0.28 recency = 2.78 rank",
+    "recency": 0.277,
+    "formula": "1 x 1 x 10.0 = 10.00 importance; x 0.28 recency = 2.77 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -5403,7 +6750,7 @@
     }
    ],
    "importance": 3.15,
-   "rank_score": 2.747,
+   "rank_score": 2.745,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5453,7 +6800,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 2.731,
+   "rank_score": 2.73,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -5503,7 +6850,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 2.691,
+   "rank_score": 2.69,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.0,
@@ -5553,7 +6900,7 @@
     }
    ],
    "importance": 8.4,
-   "rank_score": 2.646,
+   "rank_score": 2.645,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -5562,7 +6909,7 @@
     "theme_strength": 7.0,
     "age_days": 8.3,
     "recency": 0.315,
-    "formula": "1.2 x 1 x 7.0 = 8.40 importance; x 0.32 recency = 2.65 rank",
+    "formula": "1.2 x 1 x 7.0 = 8.40 importance; x 0.31 recency = 2.64 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -5603,7 +6950,7 @@
     }
    ],
    "importance": 14.04,
-   "rank_score": 2.641,
+   "rank_score": 2.64,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -5656,7 +7003,7 @@
     }
    ],
    "importance": 5.25,
-   "rank_score": 2.628,
+   "rank_score": 2.627,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5664,7 +7011,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 7.5,
     "age_days": 5.0,
-    "recency": 0.501,
+    "recency": 0.5,
     "formula": "1 x 0.7 x 7.5 = 5.25 importance; x 0.50 recency = 2.63 rank",
     "lean_counts": {
      "tightening": 0,
@@ -5711,7 +7058,7 @@
     }
    ],
    "importance": 5.25,
-   "rank_score": 2.624,
+   "rank_score": 2.622,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5761,7 +7108,7 @@
     }
    ],
    "importance": 9.1,
-   "rank_score": 2.559,
+   "rank_score": 2.558,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -5806,7 +7153,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 2.548,
+   "rank_score": 2.547,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -5864,7 +7211,7 @@
     }
    ],
    "importance": 2.97,
-   "rank_score": 2.543,
+   "rank_score": 2.542,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -5910,7 +7257,7 @@
     }
    ],
    "importance": 8.1,
-   "rank_score": 2.541,
+   "rank_score": 2.54,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -5956,7 +7303,7 @@
     }
    ],
    "importance": 8.1,
-   "rank_score": 2.541,
+   "rank_score": 2.54,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6002,7 +7349,7 @@
     }
    ],
    "importance": 8.1,
-   "rank_score": 2.541,
+   "rank_score": 2.54,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6048,7 +7395,7 @@
     }
    ],
    "importance": 8.1,
-   "rank_score": 2.541,
+   "rank_score": 2.54,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6094,7 +7441,7 @@
     }
    ],
    "importance": 8.1,
-   "rank_score": 2.541,
+   "rank_score": 2.54,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6136,7 +7483,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 2.458,
+   "rank_score": 2.457,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -6191,7 +7538,7 @@
     }
    ],
    "importance": 9.9,
-   "rank_score": 2.429,
+   "rank_score": 2.428,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -6246,7 +7593,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 2.422,
+   "rank_score": 2.421,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6254,7 +7601,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 6.0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 6.0 = 3.60 importance; x 0.67 recency = 2.42 rank",
     "lean_counts": {
      "tightening": 0,
@@ -6296,7 +7643,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 2.422,
+   "rank_score": 2.421,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6304,7 +7651,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 6.0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 6.0 = 3.60 importance; x 0.67 recency = 2.42 rank",
     "lean_counts": {
      "tightening": 0,
@@ -6346,7 +7693,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 2.422,
+   "rank_score": 2.421,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6354,7 +7701,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 6.0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 6.0 = 3.60 importance; x 0.67 recency = 2.42 rank",
     "lean_counts": {
      "tightening": 0,
@@ -6406,7 +7753,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 2.419,
+   "rank_score": 2.418,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -6450,7 +7797,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 2.419,
+   "rank_score": 2.418,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6500,7 +7847,7 @@
     }
    ],
    "importance": 3.85,
-   "rank_score": 2.383,
+   "rank_score": 2.382,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -6543,7 +7890,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 2.326,
+   "rank_score": 2.325,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6591,7 +7938,7 @@
     }
    ],
    "importance": 4.05,
-   "rank_score": 2.31,
+   "rank_score": 2.309,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 0.9,
@@ -6633,7 +7980,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 2.261,
+   "rank_score": 2.26,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -6706,7 +8053,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 2.234,
+   "rank_score": 2.233,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 0.9,
@@ -6756,7 +8103,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 2.174,
+   "rank_score": 2.173,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6800,7 +8147,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 2.161,
+   "rank_score": 2.16,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6846,7 +8193,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 2.118,
+   "rank_score": 2.117,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6892,7 +8239,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 2.118,
+   "rank_score": 2.117,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6938,7 +8285,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 2.118,
+   "rank_score": 2.117,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -6984,7 +8331,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 2.118,
+   "rank_score": 2.117,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7030,7 +8377,7 @@
     }
    ],
    "importance": 6.75,
-   "rank_score": 2.118,
+   "rank_score": 2.117,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7072,7 +8419,7 @@
     }
    ],
    "importance": 6.6,
-   "rank_score": 2.089,
+   "rank_score": 2.088,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -7082,56 +8429,6 @@
     "age_days": 8.3,
     "recency": 0.316,
     "formula": "1.1 x 1 x 6.0 = 6.60 importance; x 0.32 recency = 2.09 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "3917016f7b1f6ba0",
-   "source_id": "fed-speeches",
-   "source_name": "Federal Reserve speeches",
-   "org": "Federal Reserve",
-   "group": "us_federal",
-   "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
-   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
-   "summary": "Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
-   "published": "2026-11-16T10:00:00+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "release",
-   "meta": {},
-   "themes": [
-    {
-     "id": "banking_financial_stability",
-     "label": "Banking, capital rules and financial stability",
-     "score": 9.0,
-     "hits": [
-      "financial stability (title, +9)"
-     ]
-    },
-    {
-     "id": "tech_ai_semis",
-     "label": "Technology, AI and semiconductors",
-     "score": 9.0,
-     "hits": [
-      "artificial intelligence (title, +9)"
-     ]
-    }
-   ],
-   "importance": 12.0,
-   "rank_score": 2.082,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.2,
-    "doc_type": "release",
-    "doc_type_boost": 1.0,
-    "theme_strength": 10.0,
-    "age_days": 12.6,
-    "recency": 0.174,
-    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.17 recency = 2.08 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -7191,6 +8488,56 @@
    "quiet": false
   },
   {
+   "id": "3917016f7b1f6ba0",
+   "source_id": "fed-speeches",
+   "source_name": "Federal Reserve speeches",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+   "summary": "Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
+   "published": "2026-11-16T10:00:00+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "score": 9.0,
+     "hits": [
+      "financial stability (title, +9)"
+     ]
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "score": 9.0,
+     "hits": [
+      "artificial intelligence (title, +9)"
+     ]
+    }
+   ],
+   "importance": 12.0,
+   "rank_score": 2.081,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 10.0,
+    "age_days": 12.6,
+    "recency": 0.173,
+    "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.17 recency = 2.08 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
    "id": "03f078dc1bc29b11",
    "source_id": "whitehouse-briefings",
    "source_name": "White House briefings and statements",
@@ -7223,7 +8570,7 @@
     }
    ],
    "importance": 4.2,
-   "rank_score": 2.081,
+   "rank_score": 2.08,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -7233,6 +8580,64 @@
     "age_days": 5.1,
     "recency": 0.495,
     "formula": "1.2 x 1 x 3.5 = 4.20 importance; x 0.50 recency = 2.08 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "558e484ddc75c7eb",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "Curio Solutions LLC",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/closing-cycle-nucycle",
+   "summary": "Technical Area: Power Generation; Funding Stage: Hybrid; Associated ARPA-E Program: CURIE",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "Curio Solutions LLC",
+     "Technical Area": "Power Generation",
+     "Funding Stage": "Hybrid",
+     "Associated ARPA-E Program": "CURIE",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/curie"
+    }
+   },
+   "themes": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 1.0,
+     "hits": [
+      "generation (summary, +1)"
+     ]
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 1.0,
+     "hits": [
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 2.08,
+   "rank_score": 2.08,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 2.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 2.0 = 2.08 importance; x 1.00 recency = 2.08 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -7273,7 +8678,7 @@
     }
    ],
    "importance": 7.43,
-   "rank_score": 2.077,
+   "rank_score": 2.076,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -7322,7 +8727,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 2.032,
+   "rank_score": 2.031,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -7366,7 +8771,7 @@
     }
    ],
    "importance": 2.5,
-   "rank_score": 2.016,
+   "rank_score": 2.015,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.0,
@@ -7421,7 +8826,7 @@
     }
    ],
    "importance": 4.2,
-   "rank_score": 1.964,
+   "rank_score": 1.963,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7429,7 +8834,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 6.0,
     "age_days": 5.5,
-    "recency": 0.468,
+    "recency": 0.467,
     "formula": "1 x 0.7 x 6.0 = 4.20 importance; x 0.47 recency = 1.96 rank",
     "lean_counts": {
      "tightening": 0,
@@ -7481,7 +8886,7 @@
     }
    ],
    "importance": 3.15,
-   "rank_score": 1.955,
+   "rank_score": 1.954,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7489,7 +8894,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 4.5,
     "age_days": 3.4,
-    "recency": 0.621,
+    "recency": 0.62,
     "formula": "1 x 0.7 x 4.5 = 3.15 importance; x 0.62 recency = 1.95 rank",
     "lean_counts": {
      "tightening": 0,
@@ -7531,7 +8936,7 @@
     }
    ],
    "importance": 2.75,
-   "rank_score": 1.937,
+   "rank_score": 1.936,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -7586,7 +8991,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 1.931,
+   "rank_score": 1.93,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -7594,7 +8999,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 12.6,
-    "recency": 0.176,
+    "recency": 0.175,
     "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.18 recency = 1.93 rank",
     "lean_counts": {
      "tightening": 0,
@@ -7629,7 +9034,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 1.907,
+   "rank_score": 1.906,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -7637,7 +9042,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 9.0,
     "age_days": 12.5,
-    "recency": 0.177,
+    "recency": 0.176,
     "formula": "1.2 x 1 x 9.0 = 10.80 importance; x 0.18 recency = 1.91 rank",
     "lean_counts": {
      "tightening": 0,
@@ -7679,7 +9084,7 @@
     }
    ],
    "importance": 6.0,
-   "rank_score": 1.873,
+   "rank_score": 1.872,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7731,7 +9136,7 @@
     }
    ],
    "importance": 6.05,
-   "rank_score": 1.849,
+   "rank_score": 1.848,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -7739,7 +9144,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 5.5,
     "age_days": 8.6,
-    "recency": 0.306,
+    "recency": 0.305,
     "formula": "1.1 x 1 x 5.5 = 6.05 importance; x 0.31 recency = 1.85 rank",
     "lean_counts": {
      "tightening": 0,
@@ -7775,7 +9180,7 @@
     }
    ],
    "importance": 3.0,
-   "rank_score": 1.834,
+   "rank_score": 1.833,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.0,
@@ -7825,7 +9230,7 @@
     }
    ],
    "importance": 2.7,
-   "rank_score": 1.833,
+   "rank_score": 1.832,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7875,7 +9280,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 1.828,
+   "rank_score": 1.827,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7925,7 +9330,7 @@
     }
    ],
    "importance": 2.7,
-   "rank_score": 1.817,
+   "rank_score": 1.816,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 1.0,
@@ -7983,7 +9388,7 @@
     }
    ],
    "importance": 3.85,
-   "rank_score": 1.816,
+   "rank_score": 1.815,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -7991,7 +9396,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 5.5,
     "age_days": 5.4,
-    "recency": 0.472,
+    "recency": 0.471,
     "formula": "1 x 0.7 x 5.5 = 3.85 importance; x 0.47 recency = 1.82 rank",
     "lean_counts": {
      "tightening": 0,
@@ -8025,7 +9430,7 @@
     }
    ],
    "importance": 3.0,
-   "rank_score": 1.792,
+   "rank_score": 1.791,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8074,7 +9479,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 1.787,
+   "rank_score": 1.786,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -8124,7 +9529,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 1.769,
+   "rank_score": 1.768,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -8168,7 +9573,7 @@
     }
    ],
    "importance": 2.5,
-   "rank_score": 1.755,
+   "rank_score": 1.754,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8177,7 +9582,7 @@
     "theme_strength": 2.5,
     "age_days": 2.6,
     "recency": 0.702,
-    "formula": "1 x 1 x 2.5 = 2.50 importance; x 0.70 recency = 1.76 rank",
+    "formula": "1 x 1 x 2.5 = 2.50 importance; x 0.70 recency = 1.75 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -8210,7 +9615,7 @@
     }
    ],
    "importance": 2.75,
-   "rank_score": 1.739,
+   "rank_score": 1.738,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -8252,7 +9657,7 @@
     }
    ],
    "importance": 3.0,
-   "rank_score": 1.721,
+   "rank_score": 1.72,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8260,7 +9665,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 3.0,
     "age_days": 4.0,
-    "recency": 0.574,
+    "recency": 0.573,
     "formula": "1 x 1 x 3.0 = 3.00 importance; x 0.57 recency = 1.72 rank",
     "lean_counts": {
      "tightening": 0,
@@ -8328,7 +9733,7 @@
     "theme_strength": 4.5,
     "age_days": 4.4,
     "recency": 0.545,
-    "formula": "1 x 0.7 x 4.5 = 3.15 importance; x 0.55 recency = 1.72 rank",
+    "formula": "1 x 0.7 x 4.5 = 3.15 importance; x 0.54 recency = 1.72 rank",
     "lean_counts": {
      "tightening": 1,
      "easing": 0
@@ -8365,7 +9770,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8411,7 +9816,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8457,7 +9862,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8503,7 +9908,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8549,7 +9954,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8595,7 +10000,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8641,7 +10046,7 @@
     }
    ],
    "importance": 5.4,
-   "rank_score": 1.694,
+   "rank_score": 1.693,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8692,7 +10097,7 @@
     "theme_strength": 6.0,
     "age_days": 11.1,
     "recency": 0.216,
-    "formula": "1.3 x 1 x 6.0 = 7.80 importance; x 0.22 recency = 1.69 rank",
+    "formula": "1.3 x 1 x 6.0 = 7.80 importance; x 0.22 recency = 1.68 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -8791,7 +10196,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 1.676,
+   "rank_score": 1.675,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8833,7 +10238,7 @@
     }
    ],
    "importance": 3.0,
-   "rank_score": 1.646,
+   "rank_score": 1.645,
    "lean": "easing",
    "breakdown": {
     "source_weight": 1.0,
@@ -8841,7 +10246,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 3.0,
     "age_days": 4.3,
-    "recency": 0.549,
+    "recency": 0.548,
     "formula": "1 x 1 x 3.0 = 3.00 importance; x 0.55 recency = 1.65 rank",
     "lean_counts": {
      "tightening": 0,
@@ -8875,7 +10280,7 @@
     }
    ],
    "importance": 5.85,
-   "rank_score": 1.628,
+   "rank_score": 1.627,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -8917,7 +10322,7 @@
     }
    ],
    "importance": 5.85,
-   "rank_score": 1.628,
+   "rank_score": 1.627,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -8959,7 +10364,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 1.598,
+   "rank_score": 1.597,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -8967,7 +10372,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 9.0,
     "age_days": 12.5,
-    "recency": 0.178,
+    "recency": 0.177,
     "formula": "1 x 1 x 9.0 = 9.00 importance; x 0.18 recency = 1.60 rank",
     "lean_counts": {
      "tightening": 0,
@@ -9057,7 +10462,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 1.556,
+   "rank_score": 1.555,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -9107,7 +10512,7 @@
     }
    ],
    "importance": 9.0,
-   "rank_score": 1.544,
+   "rank_score": 1.543,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -9115,7 +10520,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 9.0,
     "age_days": 12.7,
-    "recency": 0.172,
+    "recency": 0.171,
     "formula": "1 x 1 x 9.0 = 9.00 importance; x 0.17 recency = 1.54 rank",
     "lean_counts": {
      "tightening": 0,
@@ -9199,7 +10604,7 @@
     }
    ],
    "importance": 3.0,
-   "rank_score": 1.447,
+   "rank_score": 1.446,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -9310,7 +10715,7 @@
     }
    ],
    "importance": 3.15,
-   "rank_score": 1.43,
+   "rank_score": 1.429,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -9360,14 +10765,14 @@
     }
    ],
    "importance": 4.5,
-   "rank_score": 1.415,
+   "rank_score": 1.414,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 4.5,
-    "age_days": 8.3,
+    "age_days": 8.4,
     "recency": 0.314,
     "formula": "1 x 1 x 4.5 = 4.50 importance; x 0.31 recency = 1.41 rank",
     "lean_counts": {
@@ -9454,7 +10859,7 @@
     }
    ],
    "importance": 2.7,
-   "rank_score": 1.391,
+   "rank_score": 1.39,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -9463,7 +10868,7 @@
     "theme_strength": 4.5,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 4.5 = 2.70 importance; x 0.52 recency = 1.39 rank",
+    "formula": "1 x 0.6 x 4.5 = 2.70 importance; x 0.51 recency = 1.39 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -9504,7 +10909,7 @@
     }
    ],
    "importance": 2.7,
-   "rank_score": 1.391,
+   "rank_score": 1.39,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -9513,7 +10918,7 @@
     "theme_strength": 4.5,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 4.5 = 2.70 importance; x 0.52 recency = 1.39 rank",
+    "formula": "1 x 0.6 x 4.5 = 2.70 importance; x 0.51 recency = 1.39 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -9562,7 +10967,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 1.39,
+   "rank_score": 1.389,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 1.2,
@@ -9606,7 +11011,7 @@
     }
    ],
    "importance": 1.5,
-   "rank_score": 1.39,
+   "rank_score": 1.389,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -9698,7 +11103,7 @@
     }
    ],
    "importance": 14.04,
-   "rank_score": 1.321,
+   "rank_score": 1.32,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -9782,7 +11187,7 @@
     }
    ],
    "importance": 4.2,
-   "rank_score": 1.306,
+   "rank_score": 1.305,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -9931,7 +11336,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 1.274,
+   "rank_score": 1.273,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -9991,7 +11396,7 @@
     }
    ],
    "importance": 11.0,
-   "rank_score": 1.274,
+   "rank_score": 1.273,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -10037,7 +11442,7 @@
     }
    ],
    "importance": 4.05,
-   "rank_score": 1.271,
+   "rank_score": 1.27,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -10083,7 +11488,7 @@
     }
    ],
    "importance": 4.05,
-   "rank_score": 1.271,
+   "rank_score": 1.27,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -10129,7 +11534,7 @@
     }
    ],
    "importance": 4.05,
-   "rank_score": 1.271,
+   "rank_score": 1.27,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -10175,53 +11580,7 @@
     }
    ],
    "importance": 4.05,
-   "rank_score": 1.271,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.0,
-    "doc_type": "hearing_transcript",
-    "doc_type_boost": 0.9,
-    "theme_strength": 4.5,
-    "age_days": 8.4,
-    "recency": 0.314,
-    "formula": "1 x 0.9 x 4.5 = 4.05 importance; x 0.31 recency = 1.27 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "b470fc8291e5a0b7",
-   "source_id": "govinfo-hearings",
-   "source_name": "Committee hearing transcripts (GovInfo)",
-   "org": "GovInfo",
-   "group": "legislative",
-   "title": "S. Hrg. 119-96 - FUELING AMERICA'S MANUFACTURING COMEBACK",
-   "url": "https://www.govinfo.gov/app/details/CHRG-119shrg60614",
-   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-   "published": "2026-11-20T16:33:01+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "hearing_transcript",
-   "meta": {
-    "govinfo": "CHRG-119shrg60614",
-    "congress": 119,
-    "archival": false
-   },
-   "themes": [
-    {
-     "id": "energy_technology",
-     "label": "Energy technology, machinery and processes",
-     "score": 4.5,
-     "hits": [
-      "manufacturing (title, +4.5)"
-     ]
-    }
-   ],
-   "importance": 4.05,
-   "rank_score": 1.271,
+   "rank_score": 1.27,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -10286,6 +11645,52 @@
    "quiet": false
   },
   {
+   "id": "b470fc8291e5a0b7",
+   "source_id": "govinfo-hearings",
+   "source_name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "title": "S. Hrg. 119-96 - FUELING AMERICA'S MANUFACTURING COMEBACK",
+   "url": "https://www.govinfo.gov/app/details/CHRG-119shrg60614",
+   "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+   "published": "2026-11-20T16:33:01+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "hearing_transcript",
+   "meta": {
+    "govinfo": "CHRG-119shrg60614",
+    "congress": 119,
+    "archival": false
+   },
+   "themes": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "score": 4.5,
+     "hits": [
+      "manufacturing (title, +4.5)"
+     ]
+    }
+   ],
+   "importance": 4.05,
+   "rank_score": 1.27,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.0,
+    "doc_type": "hearing_transcript",
+    "doc_type_boost": 0.9,
+    "theme_strength": 4.5,
+    "age_days": 8.4,
+    "recency": 0.314,
+    "formula": "1 x 0.9 x 4.5 = 4.05 importance; x 0.31 recency = 1.27 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
    "id": "83f989c3b99ce7ed",
    "source_id": "house-committees",
    "source_name": "House committee hearings and markups",
@@ -10317,7 +11722,7 @@
     }
    ],
    "importance": 2.2,
-   "rank_score": 1.235,
+   "rank_score": 1.234,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -10427,7 +11832,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 1.21,
+   "rank_score": 1.209,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -10471,7 +11876,7 @@
     }
    ],
    "importance": 1.5,
-   "rank_score": 1.21,
+   "rank_score": 1.209,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -10521,7 +11926,7 @@
     }
    ],
    "importance": 4.4,
-   "rank_score": 1.141,
+   "rank_score": 1.14,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -10564,7 +11969,7 @@
     }
    ],
    "importance": 4.2,
-   "rank_score": 1.13,
+   "rank_score": 1.129,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -10772,6 +12177,106 @@
    "quiet": false
   },
   {
+   "id": "850208583bda726d",
+   "source_id": "arpa-e-investor-hub",
+   "source_name": "ARPA-E Investor Hub (companies raising money)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "title": "The Mackinac Technology Company",
+   "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/single-pane-window-retrofit-system",
+   "summary": "Technical Area: Buildings; Funding Stage: Debt or Other; Associated ARPA-E Program: OPEN 2015",
+   "published": null,
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "investor_listing",
+   "meta": {
+    "table": {
+     "Company Name": "The Mackinac Technology Company",
+     "Technical Area": "Buildings",
+     "Funding Stage": "Debt or Other",
+     "Associated ARPA-E Program": "OPEN 2015",
+     "Associated ARPA-E Program link": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/open-2015"
+    }
+   },
+   "themes": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "score": 1.0,
+     "hits": [
+      "funding stage (summary, +1)"
+     ]
+    }
+   ],
+   "importance": 1.04,
+   "rank_score": 1.04,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.3,
+    "doc_type": "investor_listing",
+    "doc_type_boost": 0.8,
+    "theme_strength": 1.0,
+    "age_days": 0.0,
+    "recency": 1.0,
+    "formula": "1.3 x 0.8 x 1.0 = 1.04 importance; x 1.00 recency = 1.04 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "d8ebc4e8d88f6981",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270158: Curewell Capital I, LP; LongueVue Capital Partners II, L.P.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270158",
+   "summary": "20270158: Curewell Capital I, LP; LongueVue Capital Partners II, L.P. Date November 17, 2026 bjames@ftc.gov November 18, 2026 | 9:46AM Transaction Number 20270158 Acquiring Party Curewell Capital I, LP Acquired Party LongueVue Capital Partners II, L.P. Granting Status Granted Acquired Entities ECA Acquisition Holdings, Inc.",
+   "published": "2026-11-18T14:46:03+00:00",
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 2.5,
+     "hits": [
+      "acquisition (summary, +2.5)"
+     ]
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 1.5,
+     "hits": [
+      "ftc (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 4.4,
+   "rank_score": 1.035,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 4.0,
+    "age_days": 10.4,
+    "recency": 0.235,
+    "formula": "1.1 x 1 x 4.0 = 4.40 importance; x 0.24 recency = 1.04 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
    "id": "30e1525d672c74d1",
    "source_id": "stlfed-fred-blog",
    "source_name": "St. Louis Fed FRED Blog",
@@ -10798,7 +12303,7 @@
     }
    ],
    "importance": 10.0,
-   "rank_score": 1.02,
+   "rank_score": 1.019,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -10848,7 +12353,7 @@
     }
    ],
    "importance": 10.8,
-   "rank_score": 1.016,
+   "rank_score": 1.015,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -10898,7 +12403,7 @@
     }
    ],
    "importance": 4.95,
-   "rank_score": 1.013,
+   "rank_score": 1.012,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -10940,7 +12445,7 @@
     }
    ],
    "importance": 1.65,
-   "rank_score": 0.997,
+   "rank_score": 0.996,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -11101,7 +12606,7 @@
     "theme_strength": 10.0,
     "age_days": 17.6,
     "recency": 0.088,
-    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.09 recency = 0.97 rank",
+    "formula": "1.1 x 1 x 10.0 = 11.00 importance; x 0.09 recency = 0.96 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -11237,7 +12742,7 @@
     }
    ],
    "importance": 11.7,
-   "rank_score": 0.927,
+   "rank_score": 0.926,
    "lean": "tightening",
    "breakdown": {
     "source_weight": 1.3,
@@ -11375,7 +12880,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 0.917,
+   "rank_score": 0.916,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -11443,55 +12948,6 @@
     "age_days": 18.7,
     "recency": 0.075,
     "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.08 recency = 0.90 rank",
-    "lean_counts": {
-     "tightening": 0,
-     "easing": 0
-    }
-   },
-   "quiet_reasons": [],
-   "quiet": false
-  },
-  {
-   "id": "ca661e0991e6afeb",
-   "source_id": "sec-8k-watchlist",
-   "source_name": "SEC 8-K filings, corporate watchlist",
-   "org": "SEC EDGAR",
-   "group": "corporate",
-   "title": "BERKSHIRE HATHAWAY INC (BRK) 8-K: Other events",
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm",
-   "summary": "Filed 2026-11-19. Items: 8.01, 9.01.",
-   "published": "2026-11-19T00:00:00+00:00",
-   "first_seen": "2026-11-29T00:19:09+00:00",
-   "doc_type": "8k:8.01",
-   "meta": {
-    "company": "BERKSHIRE HATHAWAY INC",
-    "ticker": "BRK",
-    "items_8k": [
-     "8.01",
-     "9.01"
-    ]
-   },
-   "themes": [
-    {
-     "id": "corporate_actions",
-     "label": "Corporate actions (deals, earnings, leadership)",
-     "score": 3.0,
-     "hits": [
-      "8-k (title, +3)"
-     ]
-    }
-   ],
-   "importance": 3.6,
-   "rank_score": 0.894,
-   "lean": "neutral",
-   "breakdown": {
-    "source_weight": 1.2,
-    "doc_type": "8k:8.01",
-    "doc_type_boost": 1.0,
-    "theme_strength": 3.0,
-    "age_days": 10.1,
-    "recency": 0.248,
-    "formula": "1.2 x 1 x 3.0 = 3.60 importance; x 0.25 recency = 0.89 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -11580,6 +13036,55 @@
    "quiet": true
   },
   {
+   "id": "ca661e0991e6afeb",
+   "source_id": "sec-8k-watchlist",
+   "source_name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "title": "BERKSHIRE HATHAWAY INC (BRK) 8-K: Other events",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm",
+   "summary": "Filed 2026-11-19. Items: 8.01, 9.01.",
+   "published": "2026-11-19T00:00:00+00:00",
+   "first_seen": "2026-11-29T00:19:09+00:00",
+   "doc_type": "8k:8.01",
+   "meta": {
+    "company": "BERKSHIRE HATHAWAY INC",
+    "ticker": "BRK",
+    "items_8k": [
+     "8.01",
+     "9.01"
+    ]
+   },
+   "themes": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "score": 3.0,
+     "hits": [
+      "8-k (title, +3)"
+     ]
+    }
+   ],
+   "importance": 3.6,
+   "rank_score": 0.893,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.2,
+    "doc_type": "8k:8.01",
+    "doc_type_boost": 1.0,
+    "theme_strength": 3.0,
+    "age_days": 10.1,
+    "recency": 0.248,
+    "formula": "1.2 x 1 x 3.0 = 3.60 importance; x 0.25 recency = 0.89 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
    "id": "d3c8f2026263120d",
    "source_id": "fed-speeches",
    "source_name": "Federal Reserve speeches",
@@ -11603,7 +13108,7 @@
     }
    ],
    "importance": 7.2,
-   "rank_score": 0.894,
+   "rank_score": 0.893,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -11660,7 +13165,7 @@
     "theme_strength": 4.5,
     "age_days": 11.1,
     "recency": 0.216,
-    "formula": "0.9 x 1 x 4.5 = 4.05 importance; x 0.22 recency = 0.88 rank",
+    "formula": "0.9 x 1 x 4.5 = 4.05 importance; x 0.22 recency = 0.87 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -11709,7 +13214,7 @@
     "theme_strength": 9.0,
     "age_days": 16.1,
     "recency": 0.108,
-    "formula": "0.9 x 1 x 9.0 = 8.10 importance; x 0.11 recency = 0.88 rank",
+    "formula": "0.9 x 1 x 9.0 = 8.10 importance; x 0.11 recency = 0.87 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -11758,7 +13263,7 @@
     "theme_strength": 9.0,
     "age_days": 16.1,
     "recency": 0.108,
-    "formula": "0.9 x 1 x 9.0 = 8.10 importance; x 0.11 recency = 0.88 rank",
+    "formula": "0.9 x 1 x 9.0 = 8.10 importance; x 0.11 recency = 0.87 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -12200,7 +13705,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 10.0,
     "age_days": 19.6,
-    "recency": 0.067,
+    "recency": 0.066,
     "formula": "1.2 x 1 x 10.0 = 12.00 importance; x 0.07 recency = 0.80 rank",
     "lean_counts": {
      "tightening": 0,
@@ -12278,7 +13783,7 @@
     }
    ],
    "importance": 6.3,
-   "rank_score": 0.77,
+   "rank_score": 0.769,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -12320,7 +13825,7 @@
     }
    ],
    "importance": 7.2,
-   "rank_score": 0.739,
+   "rank_score": 0.738,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -12413,7 +13918,7 @@
     }
    ],
    "importance": 8.4,
-   "rank_score": 0.677,
+   "rank_score": 0.676,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -12503,7 +14008,7 @@
     }
    ],
    "importance": 2.0,
-   "rank_score": 0.666,
+   "rank_score": 0.665,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -12869,7 +14374,7 @@
     }
    ],
    "importance": 2.5,
-   "rank_score": 0.593,
+   "rank_score": 0.592,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -12911,7 +14416,7 @@
     }
    ],
    "importance": 2.5,
-   "rank_score": 0.592,
+   "rank_score": 0.591,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -12966,7 +14471,7 @@
     "theme_strength": 1.5,
     "age_days": 8.2,
     "recency": 0.319,
-    "formula": "1.2 x 1 x 1.5 = 1.80 importance; x 0.32 recency = 0.58 rank",
+    "formula": "1.2 x 1 x 1.5 = 1.80 importance; x 0.32 recency = 0.57 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -13000,7 +14505,7 @@
     }
    ],
    "importance": 8.4,
-   "rank_score": 0.559,
+   "rank_score": 0.558,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -13008,7 +14513,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 7.0,
     "age_days": 19.6,
-    "recency": 0.067,
+    "recency": 0.066,
     "formula": "1.2 x 1 x 7.0 = 8.40 importance; x 0.07 recency = 0.56 rank",
     "lean_counts": {
      "tightening": 0,
@@ -13155,14 +14660,14 @@
     }
    ],
    "importance": 2.97,
-   "rank_score": 0.544,
+   "rank_score": 0.543,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
     "doc_type": "house_hearing",
     "doc_type_boost": 0.9,
     "theme_strength": 3.0,
-    "age_days": 12.2,
+    "age_days": 12.3,
     "recency": 0.183,
     "formula": "1.1 x 0.9 x 3.0 = 2.97 importance; x 0.18 recency = 0.54 rank",
     "lean_counts": {
@@ -13249,7 +14754,7 @@
     }
    ],
    "importance": 12.0,
-   "rank_score": 0.471,
+   "rank_score": 0.47,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -13295,7 +14800,7 @@
     }
    ],
    "importance": 1.5,
-   "rank_score": 0.471,
+   "rank_score": 0.47,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -13337,7 +14842,7 @@
     }
    ],
    "importance": 4.2,
-   "rank_score": 0.44,
+   "rank_score": 0.439,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -13600,6 +15105,48 @@
    "quiet": false
   },
   {
+   "id": "b4a5502995a79ee1",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270133: Dennis Alexander Dillard; Dillard's, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270133",
+   "summary": "20270133: Dennis Alexander Dillard; Dillard's, Inc. Date November 17, 2026 bjames@ftc.gov November 18, 2026 | 9:46AM Transaction Number 20270133 Acquiring Party Dennis Alexander Dillard Acquired Party Dillard's, Inc. Granting Status Granted Acquired Entities Dillard's, Inc.",
+   "published": "2026-11-18T14:46:03+00:00",
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 1.5,
+     "hits": [
+      "ftc (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 1.65,
+   "rank_score": 0.388,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 1.5,
+    "age_days": 10.4,
+    "recency": 0.235,
+    "formula": "1.1 x 1 x 1.5 = 1.65 importance; x 0.24 recency = 0.39 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
    "id": "c6e94cea5f0b7a9d",
    "source_id": "ftc-hsr",
    "source_name": "FTC merger filings cleared early (HSR early termination)",
@@ -13768,6 +15315,48 @@
    "quiet": false
   },
   {
+   "id": "ec243c2595565de1",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270188: Vy Terra II, L.P.; Elon Musk",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270188",
+   "summary": "20270188: Vy Terra II, L.P.; Elon Musk Date November 17, 2026 bjames@ftc.gov November 18, 2026 | 9:46AM Transaction Number 20270188 Acquiring Party Vy Terra II, L.P. Acquired Party Elon Musk Granting Status Granted Acquired Entities The Boring Company",
+   "published": "2026-11-18T14:46:05+00:00",
+   "first_seen": "2026-11-29T01:18:33+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 1.5,
+     "hits": [
+      "ftc (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 1.65,
+   "rank_score": 0.388,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 1.5,
+    "age_days": 10.4,
+    "recency": 0.235,
+    "formula": "1.1 x 1 x 1.5 = 1.65 importance; x 0.24 recency = 0.39 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
    "id": "caadf9616d99eb65",
    "source_id": "ftc-hsr",
    "source_name": "FTC merger filings cleared early (HSR early termination)",
@@ -13820,6 +15409,48 @@
    "summary": "20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc Date November 17, 2026 bjames@ftc.gov November 18, 2026 | 9:46AM Transaction Number 20270193 Acquiring Party E. Merck KG, Darmstadt, Germany Acquired Party Silence Therapeutics plc Granting Status Granted Acquired Entities Silence Therapeutics plc",
    "published": "2026-11-18T14:46:05+00:00",
    "first_seen": "2026-11-29T00:30:58+00:00",
+   "doc_type": "release",
+   "meta": {},
+   "themes": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "score": 1.5,
+     "hits": [
+      "ftc (summary, +1.5)"
+     ]
+    }
+   ],
+   "importance": 1.65,
+   "rank_score": 0.388,
+   "lean": "neutral",
+   "breakdown": {
+    "source_weight": 1.1,
+    "doc_type": "release",
+    "doc_type_boost": 1.0,
+    "theme_strength": 1.5,
+    "age_days": 10.4,
+    "recency": 0.235,
+    "formula": "1.1 x 1 x 1.5 = 1.65 importance; x 0.24 recency = 0.39 rank",
+    "lean_counts": {
+     "tightening": 0,
+     "easing": 0
+    }
+   },
+   "quiet_reasons": [],
+   "quiet": false
+  },
+  {
+   "id": "7a65c3671ce89509",
+   "source_id": "ftc-hsr",
+   "source_name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "title": "20270197: Mitsui & Co., Ltd.; Roger S. Penske",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270197",
+   "summary": "20270197: Mitsui & Co., Ltd.; Roger S. Penske Date November 17, 2026 bjames@ftc.gov November 18, 2026 | 9:46AM Transaction Number 20270197 Acquiring Party Mitsui & Co., Ltd. Acquired Party Roger S. Penske Granting Status Granted Acquired Entities Penske Automotive Group, Inc.",
+   "published": "2026-11-18T14:46:05+00:00",
+   "first_seen": "2026-11-29T01:18:33+00:00",
    "doc_type": "release",
    "meta": {},
    "themes": [
@@ -13966,7 +15597,7 @@
     }
    ],
    "importance": 3.3,
-   "rank_score": 0.376,
+   "rank_score": 0.375,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.1,
@@ -14162,7 +15793,7 @@
     }
    ],
    "importance": 3.6,
-   "rank_score": 0.339,
+   "rank_score": 0.338,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.2,
@@ -14479,7 +16110,7 @@
     }
    ],
    "importance": 3.0,
-   "rank_score": 0.296,
+   "rank_score": 0.295,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.0,
@@ -14487,7 +16118,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 3.0,
     "age_days": 16.7,
-    "recency": 0.099,
+    "recency": 0.098,
     "formula": "1 x 1 x 3.0 = 3.00 importance; x 0.10 recency = 0.30 rank",
     "lean_counts": {
      "tightening": 0,
@@ -14577,7 +16208,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 1.0,
     "age_days": 10.3,
-    "recency": 0.241,
+    "recency": 0.24,
     "formula": "1.2 x 1 x 1.0 = 1.20 importance; x 0.24 recency = 0.29 rank",
     "lean_counts": {
      "tightening": 0,
@@ -14622,7 +16253,7 @@
     "doc_type": "hearing_transcript_archival",
     "doc_type_boost": 0.2,
     "theme_strength": 4.5,
-    "age_days": 8.2,
+    "age_days": 8.3,
     "recency": 0.319,
     "formula": "1 x 0.2 x 4.5 = 0.90 importance; x 0.32 recency = 0.29 rank",
     "lean_counts": {
@@ -14989,7 +16620,7 @@
     }
    ],
    "importance": 2.8,
-   "rank_score": 0.227,
+   "rank_score": 0.226,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.4,
@@ -15038,7 +16669,7 @@
     }
    ],
    "importance": 3.15,
-   "rank_score": 0.225,
+   "rank_score": 0.224,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 0.9,
@@ -15195,7 +16826,7 @@
     "doc_type_boost": 1.3,
     "theme_strength": 10.0,
     "age_days": 31.1,
-    "recency": 0.014,
+    "recency": 0.013,
     "formula": "1.2 x 1.3 x 10.0 = 15.60 importance; x 0.01 recency = 0.21 rank",
     "lean_counts": {
      "tightening": 0,
@@ -15234,7 +16865,7 @@
     }
    ],
    "importance": 5.85,
-   "rank_score": 0.209,
+   "rank_score": 0.208,
    "lean": "neutral",
    "breakdown": {
     "source_weight": 1.3,
@@ -15523,7 +17154,7 @@
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 1.5,
-    "age_days": 15.2,
+    "age_days": 15.3,
     "recency": 0.121,
     "formula": "1 x 1 x 1.5 = 1.50 importance; x 0.12 recency = 0.18 rank",
     "lean_counts": {
@@ -15951,7 +17582,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 1.5,
     "age_days": 18.2,
-    "recency": 0.081,
+    "recency": 0.08,
     "formula": "1.2 x 1 x 1.5 = 1.80 importance; x 0.08 recency = 0.14 rank",
     "lean_counts": {
      "tightening": 0,
@@ -17600,7 +19231,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 1.5,
     "age_days": 24.3,
-    "recency": 0.035,
+    "recency": 0.034,
     "formula": "1 x 1 x 1.5 = 1.50 importance; x 0.03 recency = 0.05 rank",
     "lean_counts": {
      "tightening": 0,
@@ -18190,7 +19821,7 @@
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 9.0,
-    "age_days": 40.4,
+    "age_days": 40.5,
     "recency": 0.004,
     "formula": "1.1 x 1 x 9.0 = 9.90 importance; x 0.00 recency = 0.04 rank",
     "lean_counts": {
@@ -20288,7 +21919,7 @@
     "doc_type": "house_hearing",
     "doc_type_boost": 0.9,
     "theme_strength": 4.5,
-    "age_days": 53.4,
+    "age_days": 53.5,
     "recency": 0.001,
     "formula": "1.1 x 0.9 x 4.5 = 4.46 importance; x 0.00 recency = 0.00 rank",
     "lean_counts": {
@@ -22157,7 +23788,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 1.8,
-    "recency": 0.775,
+    "recency": 0.774,
     "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.77 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -23065,7 +24696,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 12.7,
-    "recency": 0.172,
+    "recency": 0.171,
     "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.17 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -23216,7 +24847,7 @@
     "theme_strength": 0,
     "age_days": 0.7,
     "recency": 0.905,
-    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.91 recency = 0.00 rank",
+    "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.90 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -24928,7 +26559,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 1.7,
-    "recency": 0.793,
+    "recency": 0.792,
     "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.79 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -25080,7 +26711,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.667,
+    "recency": 0.666,
     "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -25770,7 +27401,7 @@
     "theme_strength": 0,
     "age_days": 5.1,
     "recency": 0.495,
-    "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.50 recency = 0.00 rank",
+    "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.49 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28199,7 +29830,7 @@
     "doc_type": "committee_report",
     "doc_type_boost": 1.2,
     "theme_strength": 0,
-    "age_days": 10.5,
+    "age_days": 10.6,
     "recency": 0.232,
     "formula": "1.1 x 1.2 x 0.0 = 0.00 importance; x 0.23 recency = 0.00 rank",
     "lean_counts": {
@@ -28311,7 +29942,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.89 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28389,7 +30020,7 @@
     "doc_type_boost": 1.1,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.594,
+    "recency": 0.593,
     "formula": "1 x 1.1 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28435,7 +30066,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.594,
+    "recency": 0.593,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28477,7 +30108,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28518,7 +30149,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28559,7 +30190,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28600,7 +30231,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28641,7 +30272,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28682,7 +30313,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28723,7 +30354,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28763,7 +30394,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28804,7 +30435,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28845,7 +30476,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.594,
+    "recency": 0.593,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28886,7 +30517,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.594,
+    "recency": 0.593,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -28928,7 +30559,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -28969,7 +30600,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -29091,7 +30722,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.594,
+    "recency": 0.593,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29132,7 +30763,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29173,7 +30804,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29214,7 +30845,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29337,7 +30968,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29378,7 +31009,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29419,7 +31050,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29460,7 +31091,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29501,7 +31132,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29542,7 +31173,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29583,7 +31214,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.89 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29624,7 +31255,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.89 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29665,7 +31296,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.89 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29706,7 +31337,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.89 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29747,7 +31378,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29789,7 +31420,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -29952,7 +31583,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -29993,7 +31624,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 2.9,
-    "recency": 0.673,
+    "recency": 0.672,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.67 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -30485,7 +32116,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.6,
-    "recency": 0.605,
+    "recency": 0.604,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.60 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -30567,7 +32198,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 0.9,
-    "recency": 0.886,
+    "recency": 0.885,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.89 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -30775,7 +32406,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -32297,7 +33928,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 16.4,
-    "recency": 0.103,
+    "recency": 0.102,
     "formula": "1.1 x 0.9 x 0.0 = 0.00 importance; x 0.10 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 1,
@@ -33366,7 +34997,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 10.4,
-    "recency": 0.236,
+    "recency": 0.235,
     "formula": "1.1 x 0.9 x 0.0 = 0.00 importance; x 0.24 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -33973,7 +35604,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 3.5,
-    "recency": 0.619,
+    "recency": 0.618,
     "formula": "1.1 x 0.9 x 0.0 = 0.00 importance; x 0.62 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -34965,7 +36596,7 @@
     "doc_type": "house_meeting",
     "doc_type_boost": 1.0,
     "theme_strength": 0,
-    "age_days": 18.4,
+    "age_days": 18.5,
     "recency": 0.077,
     "formula": "1.1 x 1 x 0.0 = 0.00 importance; x 0.08 recency = 0.00 rank",
     "lean_counts": {
@@ -35654,7 +37285,7 @@
     "doc_type": "house_hearing",
     "doc_type_boost": 0.9,
     "theme_strength": 0,
-    "age_days": 65.2,
+    "age_days": 65.3,
     "recency": 0.0,
     "formula": "1.1 x 0.9 x 0.0 = 0.00 importance; x 0.00 recency = 0.00 rank",
     "lean_counts": {
@@ -36827,7 +38458,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 5.4,
-    "recency": 0.475,
+    "recency": 0.474,
     "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.47 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -37335,7 +38966,7 @@
     "theme_strength": 0,
     "age_days": 4.5,
     "recency": 0.535,
-    "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.54 recency = 0.00 rank",
+    "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.53 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 1,
      "easing": 0
@@ -38245,7 +39876,7 @@
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 0,
-    "age_days": 19.2,
+    "age_days": 19.3,
     "recency": 0.069,
     "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.07 recency = 0.00 rank",
     "lean_counts": {
@@ -38312,7 +39943,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 16.2,
-    "recency": 0.107,
+    "recency": 0.106,
     "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.11 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -38724,7 +40355,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 11.4,
-    "recency": 0.206,
+    "recency": 0.205,
     "formula": "1.2 x 1 x 0.0 = 0.00 importance; x 0.21 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -39260,7 +40891,7 @@
     "theme_strength": 0,
     "age_days": 4.8,
     "recency": 0.515,
-    "formula": "1 x 1.1 x 0.0 = 0.00 importance; x 0.52 recency = 0.00 rank",
+    "formula": "1 x 1.1 x 0.0 = 0.00 importance; x 0.51 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
      "easing": 0
@@ -39629,7 +41260,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -39752,7 +41383,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -39875,7 +41506,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -39916,7 +41547,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -39957,7 +41588,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -40039,7 +41670,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -40080,7 +41711,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -40121,7 +41752,7 @@
     "doc_type_boost": 0.6,
     "theme_strength": 0,
     "age_days": 3.8,
-    "recency": 0.593,
+    "recency": 0.592,
     "formula": "1 x 0.6 x 0.0 = 0.00 importance; x 0.59 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -42031,7 +43662,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 0,
     "age_days": 5.0,
-    "recency": 0.5,
+    "recency": 0.499,
     "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.50 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -42715,7 +44346,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 5.3,
-    "recency": 0.479,
+    "recency": 0.478,
     "formula": "1 x 0.9 x 0.0 = 0.00 importance; x 0.48 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -43085,7 +44716,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 3.4,
-    "recency": 0.622,
+    "recency": 0.621,
     "formula": "1 x 0.9 x 0.0 = 0.00 importance; x 0.62 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -43233,7 +44864,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 4.5,
-    "recency": 0.535,
+    "recency": 0.534,
     "formula": "1 x 0.9 x 0.0 = 0.00 importance; x 0.53 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -43352,7 +44983,7 @@
     "doc_type_boost": 0.9,
     "theme_strength": 0,
     "age_days": 3.4,
-    "recency": 0.626,
+    "recency": 0.625,
     "formula": "1 x 0.9 x 0.0 = 0.00 importance; x 0.63 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -43886,7 +45517,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 0,
     "age_days": 4.3,
-    "recency": 0.554,
+    "recency": 0.553,
     "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.55 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -43998,7 +45629,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 0,
     "age_days": 4.5,
-    "recency": 0.533,
+    "recency": 0.532,
     "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.53 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -44179,7 +45810,7 @@
     "doc_type": "release",
     "doc_type_boost": 1.0,
     "theme_strength": 0,
-    "age_days": 3.4,
+    "age_days": 3.5,
     "recency": 0.62,
     "formula": "1.4 x 1 x 0.0 = 0.00 importance; x 0.62 recency = 0.00 rank",
     "lean_counts": {
@@ -44306,7 +45937,7 @@
     "doc_type_boost": 0.7,
     "theme_strength": 0,
     "age_days": 5.0,
-    "recency": 0.5,
+    "recency": 0.499,
     "formula": "1 x 0.7 x 0.0 = 0.00 importance; x 0.50 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
@@ -44734,7 +46365,7 @@
     "doc_type_boost": 1.0,
     "theme_strength": 0,
     "age_days": 8.1,
-    "recency": 0.326,
+    "recency": 0.325,
     "formula": "1 x 1 x 0.0 = 0.00 importance; x 0.33 recency = 0.00 rank",
     "lean_counts": {
      "tightening": 0,
