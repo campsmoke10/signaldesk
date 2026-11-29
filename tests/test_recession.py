@@ -32,6 +32,9 @@ SERIES = {
     "SAHMREALTIME": months(48, lambda i: 0.2),
     "ICSA": [(d, 220000 if i < 90 else 300000) for i, (d, _) in enumerate(days(730, lambda i: 0, 7))],
     "A679RC1Q027SBEA": [(d, 1000 * 1.2 ** (i / 4)) for i, (d, _) in enumerate(months(72, lambda i: 0)[::3])],
+    "HOUST": months(48, lambda i: 1500 if i < 36 else 1100),
+    "TEMPHELPS": months(48, lambda i: 2500.0),
+    "DFF": days(450, lambda i: 4.5 if i < 300 else 3.75),
     "SP500": days(1500, lambda i: 4000 + 3 * i),                              # steady climb
     "NASDAQCOM": days(1500, lambda i: 15000 + 5 * i - (0 if i < 1400 else 60 * (i - 1400))),  # late slide
     "DJIA": days(1500, lambda i: 30000 + 50 * math.sin(i / 9)),
@@ -61,8 +64,6 @@ class Resp:
 
 class FakeFetcher:
     def get(self, url, **kw):
-        if "big-mac" in url:
-            return Resp(BIGMAC)
         sid = url.split("id=")[1].split("&")[0]
         return Resp("observation_date," + sid + "\n" + "\n".join(f"{d},{v}" for d, v in SERIES[sid]))
 
@@ -85,7 +86,15 @@ def test_all_indicators_and_rules():
     assert by["datacenters"]["status"] == "watch"       # ~80%/yr
     assert by["tech_sp500"]["status"] == "watch" and by["tech_sp500"]["detail"]["rsi"] > 70
     assert by["tech_nasdaqcom"]["status"] == "warning"
-    assert by["bigmac"]["status"] == "context" and by["bigmac"]["table"][0]["country"] == "Euro area"
+    assert "bigmac" not in by
+    assert by["housing"]["status"] == "warning" and by["temp_help"]["status"] == "clear"
+    assert by["fed"]["m"]["trend"] == "cutting"
+    rules = {r["id"]: r for r in data["inferences"]}
+    assert rules["curve_cuts"]["state"] == "off" and rules["uninversion"]["state"] == "on"
+    assert rules["ai_bust"]["state"] == "off"            # still growing fast
+    assert rules["early_movers"]["state"] == "near"      # housing down, temp jobs fine
+    assert rules["why_cutting"]["state"] == "on"         # claims red + housing red
+    assert data["inferences"][0]["state"] == "on"
     assert data["overall"] == "warning" and health["status"] == "ok"
     assert all(len(i.get("chart", {}).get("points", [])) <= 125 for i in data["indicators"])
 
@@ -107,3 +116,12 @@ def test_failure_keeps_yesterday_marked_stale():
     data, health = R.collect(Broken(), {}, prev, NOW)
     v = next(i for i in data["indicators"] if i["id"] == "vix")
     assert v["stale"] and health["status"] == "degraded"
+
+
+def test_ai_bust_rule_fires_when_spending_shrinks():
+    by = {"ai_capex": {"value": -3.0, "m": {"peak_2y": 25.0}},
+          "datacenters": {"value": 50, "m": {"growth": 10.0, "peak_growth_2y": 90.0}}}
+    r = {x["id"]: x for x in R.inferences(by)}["ai_bust"]
+    assert r["state"] == "on" and "shrinking" in r["if"]
+    by["ai_capex"]["value"] = 12.0
+    assert {x["id"]: x for x in R.inferences(by)}["ai_bust"]["state"] == "near"   # slowing hard from a boom

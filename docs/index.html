@@ -176,6 +176,9 @@ h3{font-size:15px;margin:0 0 8px}
 .dg{margin:4px 0 2px;padding:6px 8px;border-left:3px solid var(--line);background:var(--panel2);border-radius:0 6px 6px 0}
 .dg ul{margin:2px 0;padding-left:18px} .dg li{margin:2px 0}
 .dg .side{color:var(--bad)}
+.rule{padding:9px 0;border-top:1px solid var(--line)} .rule:first-child{border-top:0}
+.rule .if{font-weight:700} .rule .then{margin:3px 0}
+.st-on{color:var(--bad)} .st-near{color:var(--warn)} .st-off{color:var(--muted)}
 .bar-h{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
 .bar-h i{display:block;height:100%;background:var(--accent);border-radius:4px}
 
@@ -759,6 +762,20 @@ function vChart(c,status){
     <div class="tiny muted row" style="justify-content:space-between"><span>${esc(P[0][0])}</span><span>dashed = rule lines${bands.length?" ("+bands.join(", ")+")":""}</span><span>${esc(P[P.length-1][0])}</span></div>`;
 }
 const LIGHT={clear:"Clear",watch:"Watch",warning:"Warning",context:"Context"};
+const RSTATE={on:"Triggered",near:"Close",off:"Not now"};
+function rulesHtml(R){
+  if(!R.length)return "";
+  const row=r=>`<div class="rule"><div class="row" style="gap:8px;align-items:baseline"><span class="light l-${r.state==="on"?"warning":r.state==="near"?"watch":"context"}">${RSTATE[r.state]}</span>
+      <span class="if small">${esc(r.if)}</span></div>
+    <div class="then small">${esc(r.then)}</div>
+    <div class="tiny"><b>Today:</b> ${esc(r.evidence)}</div>
+    <details class="tiny"><summary>History and weak spot</summary><p><b>History:</b> ${esc(r.history)}</p><p><b>Weak spot:</b> ${esc(r.caveat)}</p></details></div>`;
+  const live=R.filter(r=>r.state!=="off"), off=R.filter(r=>r.state==="off");
+  return `<div class="card" style="margin-bottom:12px"><h3 style="margin-top:0">If → then <span class="muted small">basic inferences from the lights below</span></h3>
+    ${live.map(row).join("")||'<div class="small muted">No rule is triggered or close today.</div>'}
+    ${off.length?`<details class="small" style="margin-top:6px"><summary>${off.length} rule${off.length>1?"s":""} not triggered</summary>${off.map(row).join("")}</details>`:""}
+    <div class="tiny muted" style="margin-top:6px">Each rule is a pattern from past cycles, written out in tracker/recession.py with its history and where it has failed. Patterns, not predictions; not financial advice.</div></div>`;
+}
 function healthHtml(){
   const R=S.recession; if(!R)return '<div class="banner small">Economic health lights appear after the next run.</div>';
   const n=R.counts, tot=n.clear+n.watch+n.warning||1;
@@ -767,7 +784,6 @@ function healthHtml(){
     <div class="hd"><h3 style="margin:0;font-size:14px">${esc(i.label)}</h3><span class="light l-${esc(i.status)}">${LIGHT[i.status]}</span></div>
     <div class="small">${i.value!=null&&i.status!=="context"?`<span class="val">${esc(String(i.value))}${i.unit==="%"?"%":""}</span> <span class="muted">${i.unit&&i.unit!=="%"?esc(i.unit):""}</span><br>`:""}${esc(i.reading)}${i.stale?' <span class="pill" title="Today\'s fetch failed; showing the last good reading">stale</span>':""}</div>
     ${i.chart?vChart(i.chart,i.status):""}
-    ${i.table?`<table class="small" style="width:100%">${i.table.map(t=>`<tr><td>${esc(t.country)}</td><td class="num">$${t.dollar_price.toFixed(2)}</td><td class="num ${t.vs_usd_pct<0?"down":"up"}">${t.vs_usd_pct>0?"+":""}${t.vs_usd_pct}% vs $</td></tr>`).join("")}</table>`:""}
     <details class="tiny"><summary>Rule and why it matters</summary><p><b>Rule:</b> ${esc(i.rule)}</p><p>${esc(i.why)}</p>
       <p class="muted">Source: <a href="${safeUrl(i.source_url)}" target="_blank" rel="noopener">${esc(i.source)}</a> · data through ${esc(i.as_of)}</p></details></div>`).join("");
   return `<h2>Economic health check <span class="muted small">vital signs, not a forecast</span></h2>
@@ -777,6 +793,7 @@ function healthHtml(){
       <span class="tiny muted">updated ${esc(fmtDate(new Date(R.updated)))}</span></div>
       <div class="gauge" aria-hidden="true"><i style="width:${n.warning/tot*100}%;background:var(--bad)"></i><i style="width:${n.watch/tot*100}%;background:var(--warn)"></i><i style="width:${n.clear/tot*100}%;background:var(--ok)"></i></div>
       <div class="tiny muted">${esc(R.overall_rule)} Each light means "this measure is in a zone that has come before past downturns, go look", nothing more. Not financial advice.</div></div>
+    ${rulesHtml(R.inferences||[])}
     <div class="grid g3">${cards}</div>`;
 }
 

@@ -9,7 +9,6 @@ Data (all free, official or openly licensed):
                                        S&P 500 / Nasdaq / Dow daily closes (used only to compute
                                        RSI, MACD and Bollinger readings; index levels are not shown)
   US Census Bureau, construction       private data center construction spending (xlsx)
-  The Economist, Big Mac index         currency valuation (CC BY 4.0), shown as context only
 """
 from __future__ import annotations
 
@@ -134,7 +133,7 @@ def curve(f, now, series, label):
                "recessions since 1968, but the lead time has run from months to about two years, so it says "
                "'conditions are ripe', not 'when'.",
                "US Treasury via FRED", f"https://fred.stlouisfed.org/series/{series}", p[-1][0],
-               {"points": spark(p), "bands": [0], "fmt": ".2f"})
+               {"points": spark(p), "bands": [0], "fmt": ".2f"}, {"m": {"inverted_days_2y": inverted_days}})
 
 
 def cpi(f, now):
@@ -193,7 +192,7 @@ def claims(f, now):
                "Added by me: the fastest-moving layoff gauge, weekly. A steady climb off the low tends to show up "
                "before the unemployment rate turns.",
                "Dept. of Labor via FRED", "https://fred.stlouisfed.org/series/ICSA", avg[-1][0],
-               {"points": spark(avg), "fmt": ".0f"})
+               {"points": spark(avg), "fmt": ".0f"}, {"m": {"rise_pct": round(rise, 1)}})
 
 
 def ai_capex(f, now):
@@ -215,7 +214,7 @@ def ai_capex(f, now):
                "equipment, from GDP data, quarterly. A boom is not a warning by itself; the 2001 recession came as the "
                "dot-com era's tech spending boom reversed. So watch both the pace and a sudden slowdown.",
                "BEA via FRED", "https://fred.stlouisfed.org/series/A679RC1Q027SBEA", g[-1][0],
-               {"points": spark(g), "bands": [0, 15], "fmt": ".1f"})
+               {"points": spark(g), "bands": [0, 15], "fmt": ".1f"}, {"m": {"peak_2y": round(prev_peak, 1)}})
 
 
 def datacenters(f, now, url):
@@ -250,7 +249,51 @@ def datacenters(f, now, url):
                "spending this concentrated turns down, the contractors, power and equipment makers that grew with it "
                "feel it first.",
                "US Census Bureau, construction spending", "https://www.census.gov/construction/c30/historical_data.html",
-               pts[-1][0], {"points": spark(pts), "fmt": ".0f", "scale": 0.001})
+               pts[-1][0], {"points": spark(pts), "fmt": ".0f", "scale": 0.001},
+               {"m": {"growth": round(growth, 1), "peak_growth_2y": round(max(x for _, x in g[-24:]), 1)}})
+
+
+def housing(f, now):
+    p = fred(f, "HOUST", now, 4)
+    g = yoy(p)
+    v = g[-1][1]
+    st = WARN if v <= -20 else WATCH if v <= -10 else CLEAR
+    return ind("housing", "Housing starts", st, round(p[-1][1]), "k/yr",
+               f"{p[-1][1]:.0f}k a year, {v:+.0f}% vs. a year ago",
+               "Clear above -10% a year · Watch -10% to -20% · Warning -20% or worse",
+               "Added by me. Housing is the most rate-sensitive part of the economy, so it usually turns down first "
+               "when borrowing gets expensive. Steep drops came before the 1990 and 2008 recessions; a 2022–23 drop "
+               "did not lead to one, so it is an early warning, not proof.",
+               "Census via FRED", "https://fred.stlouisfed.org/series/HOUST", g[-1][0],
+               {"points": spark(g), "bands": [-20, -10], "fmt": ".0f"}, {"m": {"yoy": round(v, 1)}})
+
+
+def temp_help(f, now):
+    p = fred(f, "TEMPHELPS", now, 4)
+    g = yoy(p)
+    v = g[-1][1]
+    st = WARN if v <= -8 else WATCH if v <= -3 else CLEAR
+    return ind("temp_help", "Temp-agency jobs", st, round(p[-1][1] / 1000, 2), "M jobs",
+               f"{p[-1][1] / 1000:.2f}M jobs, {v:+.1f}% vs. a year ago",
+               "Clear above -3% a year · Watch -3% to -8% · Warning -8% or worse",
+               "Added by me. Temp workers are the cheapest to let go, so companies cut them before permanent staff. "
+               "Temp jobs have usually started falling well before recessions. They have also been sliding since 2022 "
+               "partly for structural reasons, which weakens the signal now.",
+               "BLS via FRED", "https://fred.stlouisfed.org/series/TEMPHELPS", g[-1][0],
+               {"points": spark(g), "bands": [-8, -3], "fmt": ".1f"}, {"m": {"yoy": round(v, 1)}})
+
+
+def fed_direction(f, now):
+    p = fred(f, "DFF", now, 1.2)
+    v = p[-1][1]
+    ago = next(x for d, x in reversed(p) if d <= (now - timedelta(days=182)).date().isoformat())
+    chg = v - ago
+    word = "cutting" if chg <= -0.2 else "hiking" if chg >= 0.2 else "on hold"
+    return ind("fed", "Fed funds rate (direction)", CONTEXT, round(v, 2), "%",
+               f"{v:.2f}%, {chg:+.2f} pts in 6 months: {word}", "Context only; feeds the if-then rules",
+               "The Fed's overnight rate, which sets the floor for most borrowing costs.",
+               "Federal Reserve via FRED", "https://fred.stlouisfed.org/series/DFF", p[-1][0],
+               {"points": spark(p), "fmt": ".2f"}, {"m": {"chg_6m": round(chg, 2), "trend": word}})
 
 
 def technicals(f, now, series, label):
@@ -307,29 +350,146 @@ def technicals(f, now, series, label):
                            "percent_b": round(pct_b, 2), "band_width_pct": round(width, 1), "squeeze": squeeze}})
 
 
-def bigmac(f, now, url):
-    rows = list(csv.DictReader(io.StringIO(f.get(url).text)))
-    latest = max(r["date"] for r in rows)
-    cur = {r["iso_a3"]: r for r in rows if r["date"] == latest}
-    picks = [("EUZ", "Euro area"), ("CHN", "China"), ("JPN", "Japan"), ("GBR", "Britain"), ("MEX", "Mexico"),
-             ("CAN", "Canada"), ("IND", "India"), ("BRA", "Brazil")]
+
+# ── if-then inferences ─────────────────────────────────────────────────────
+# Each rule: a plain IF built from the lights above, a THEN, the history it rests on, and its weak spot.
+# "on" = the IF is true today, "near" = one step away, "off" = not true, "no_data" = an input is missing.
+
+def _rule(id_, if_, then, history, caveat, state, evidence):
+    return {"id": id_, "if": if_, "then": then, "history": history, "caveat": caveat, "state": state,
+            "evidence": evidence}
+
+
+def inferences(by: dict) -> list[dict]:
+    def g(i, k=None):
+        x = by.get(i)
+        if not x or x.get("stale"):
+            return None
+        return x["value"] if k is None else x.get("m", {}).get(k)
+
     out = []
-    for iso, name in picks:
-        r = cur.get(iso)
-        if r and r.get("USD_raw"):
-            out.append({"country": name, "dollar_price": round(float(r["dollar_price"]), 2),
-                        "vs_usd_pct": round(float(r["USD_raw"]) * 100)})
-    us = cur.get("USA")
-    return ind("bigmac", "Big Mac index (currency check)", CONTEXT,
-               round(float(us["dollar_price"]), 2) if us else None, "$ US Big Mac",
-               (f"A US Big Mac costs ${float(us['dollar_price']):.2f}; " +
-                f"{sum(1 for o in out if o['vs_usd_pct'] < 0)} of {len(out)} big currencies look undervalued vs. the dollar")
-               if us else "latest survey", "Context only, no light",
-               "Pushback on this one: the Big Mac index measures whether currencies are over- or undervalued "
-               "(burger-priced purchasing power parity), not recession risk. A dollar that buys far more burgers "
-               "abroad than at home is strong, which helps importers and hurts US exporters. Published twice a year.",
-               "The Economist Big Mac index, CC BY 4.0", "https://github.com/TheEconomist/big-mac-data", latest,
-               None, {"table": out})
+    c3m, inv = g("t10y3m"), g("t10y3m", "inverted_days_2y")
+    trend = g("fed", "trend")
+    if c3m is None:
+        out.append(_rule("curve_cuts", "", "", "", "", "no_data", "yield curve missing"))
+    else:
+        state = "on" if c3m < 0 else "near" if c3m < 0.25 else "off"
+        out.append(_rule(
+            "curve_cuts", "IF the 10-year Treasury yields less than the 3-month bill (inverted)",
+            "THEN bond traders are betting on Fed rate cuts ahead, and the Fed has usually started cutting "
+            "within about two years.",
+            "First cut after the 10y–3m curve first inverted: about 6 months (mid-2000 → Jan 2001), "
+            "about 20 months (Jan 2006 → Sep 2007), about 4 months (Mar 2019 → Jul 2019), about 23 months "
+            "(Oct 2022 → Sep 2024).",
+            "The curve shows what traders expect, not what the Fed must do. If inflation stays high the Fed can "
+            "hold rates up anyway, as it did through 2023.",
+            state, f"10y–3m is {c3m:+.2f} pts" + (f"; the Fed is {trend}" if trend else "")))
+        state = "on" if c3m > 0 and (inv or 0) > 40 else "off"
+        out.append(_rule(
+            "uninversion", "IF the curve turns positive again after a long inversion",
+            "THEN the recession-risk window is open: historically the downturn arrived soon after the "
+            "un-inversion, not during the inversion.",
+            "Bianco Research measured an average of 334 days from first inversion to recession, but only about "
+            "66 days from un-inversion to recession (2001, 2007 and 2020 all followed this pattern).",
+            "This cycle the curve first un-inverted in late 2024 and no recession had been declared as of "
+            "mid-2026, so the 66-day average has already failed once this cycle.",
+            state, f"positive at {c3m:+.2f} pts after {inv or 0} trading days inverted in the last 2 years"))
+
+    cap, peak = g("ai_capex"), g("ai_capex", "peak_2y")
+    dc, dcpeak = g("datacenters", "growth"), g("datacenters", "peak_growth_2y")
+    if cap is None and dc is None:
+        out.append(_rule("ai_bust", "", "", "", "", "no_data", "AI investment data missing"))
+    else:
+        falling = (cap is not None and cap < 0) or (dc is not None and dc < 0)
+        slowing = (cap is not None and peak is not None and peak >= 15 and cap < peak - 10) or \
+                  (dc is not None and dcpeak is not None and dcpeak >= 40 and dc < dcpeak / 2)
+        state = "on" if falling else "near" if slowing else "off"
+        out.append(_rule(
+            "ai_bust", "IF AI build-out spending (tech investment or data center construction) stops growing "
+                       "and starts shrinking",
+            "THEN \"party over\" risk: the sectors that grew with it (chips, power, construction, equipment) lose "
+            "their biggest customer, and with consumer sentiment already weak there may be little else carrying "
+            "growth.",
+            "The 2001 recession came as the late-1990s tech and telecom investment boom reversed; business "
+            "investment fell while consumers kept spending.",
+            "A slowdown from +90% to +20% is still growth. The warning is shrinking, not slowing; companies can "
+            "also shift spending to chips and servers, which the construction number does not count.",
+            state, "; ".join(x for x in [f"tech investment {cap:+.1f}%/yr (2-yr peak {peak:+.0f}%)" if cap is not None else "",
+                                         f"data centers {dc:+.0f}%/yr (2-yr peak {dcpeak:+.0f}%)" if dc is not None else ""] if x)))
+
+    sahm_v, claims_r = g("sahm"), g("claims", "rise_pct")
+    if sahm_v is not None:
+        state = "on" if sahm_v >= 0.5 else "near" if sahm_v >= 0.3 or (claims_r or 0) >= 15 else "off"
+        out.append(_rule(
+            "jobs_crack", "IF the Sahm rule hits 0.50 (and layoff claims are climbing)",
+            "THEN a recession has probably already started; this signal confirms, it does not predict far ahead.",
+            "The Sahm rule reached 0.50 early in every US recession since 1970.",
+            "It tripped in August 2024 with no recession following at the time, partly because more people "
+            "were joining the workforce, not because of layoffs.",
+            state, f"Sahm {sahm_v:.2f}" + (f"; claims {claims_r:+.0f}% off their 52-week low" if claims_r is not None else "")))
+
+    infl, sent = g("cpi"), g("sentiment")
+    if infl is not None:
+        hot = infl > 4
+        state = "on" if hot and c3m is not None and c3m < 0.5 and trend != "hiking" else "near" if infl > 3 else "off"
+        out.append(_rule(
+            "fed_boxed", "IF inflation is above 4% while the curve is flat or inverted",
+            "THEN the Fed is boxed in: cutting risks more inflation, holding risks a slowdown. Expect fewer or "
+            "slower cuts than the curve alone suggests.",
+            "1970s stop-go policy, and 2022–23, when the Fed kept hiking despite an inverted curve.",
+            "Core inflation (no food or energy) matters more to the Fed; a spike in energy prices alone often "
+            "fades.",
+            state, f"CPI {infl:.1f}%" + (f", curve {c3m:+.2f} pts" if c3m is not None else "")))
+        if sent is not None:
+            state = "on" if infl > 4 and sent < 60 else "near" if infl > 3 and sent < 70 else "off"
+            out.append(_rule(
+                "stagflation", "IF prices are rising fast (CPI over 4%) AND households feel poor (sentiment under 60)",
+                "THEN stagflation risk: people cut spending because their money buys less, which slows growth "
+                "while prices stay high, the worst mix for stocks and bonds at once.",
+                "1974–75 and 1980 combined high inflation and collapsing sentiment with recessions.",
+                "Sentiment has been very low since 2022 without a recession; people complain about prices but "
+                "keep spending while they have jobs. Watch jobless claims to see if mood becomes behavior.",
+                state, f"CPI {infl:.1f}%, sentiment {sent:.0f}"))
+
+    hs, th = g("housing", "yoy"), g("temp_help", "yoy")
+    if hs is not None and th is not None:
+        n = (hs <= -10) + (th <= -3)
+        out.append(_rule(
+            "early_movers", "IF housing starts AND temp-agency jobs are both falling",
+            "THEN the rate-sensitive and easiest-to-cut corners of the economy are already contracting; the "
+            "broader job market tends to follow within months.",
+            "Both turned down ahead of the 1990, 2001 and 2008 recessions.",
+            "Both also fell in 2022–23 without a recession, and temp jobs have been sliding since 2022 partly "
+            "for structural reasons.",
+            "on" if n == 2 else "near" if n == 1 else "off", f"housing starts {hs:+.0f}%/yr, temp jobs {th:+.1f}%/yr"))
+
+    vx = g("vix")
+    nas = (by.get("tech_nasdaqcom") or {}).get("status")
+    if vx is not None:
+        state = "on" if vx >= 30 and nas == WARN else "near" if vx >= 25 or nas == WARN else "off"
+        out.append(_rule(
+            "fear_trend", "IF the VIX is above 30 AND the index is in a weekly downtrend",
+            "THEN the market is in a stress selloff. Spikes above 30 have usually faded within weeks to months; "
+            "the ones that lasted came with recessions.",
+            "Short spikes: 2011, 2015, 2018, 2022. Long stretches above 30: 2008–09 and 2020.",
+            "Whether it fades depends on the jobs data. Check the Sahm and claims lights before reading a spike "
+            "as the start of something bigger.",
+            state, f"VIX {vx:.1f}; Nasdaq weekly light: {nas or 'n/a'}"))
+
+    if trend == "cutting":
+        weak = sum(1 for i in ("sahm", "claims", "housing", "temp_help") if (by.get(i) or {}).get("status") in (WATCH, WARN))
+        out.append(_rule(
+            "why_cutting", "IF the Fed is cutting rates",
+            "THEN ask why. Cuts into a healthy economy (insurance cuts) have tended to lift stocks; cuts forced "
+            "by a weakening job market have come before the worst of the declines.",
+            "1995, 1998 and 2019 were insurance cuts. In 2001 and 2007 stocks kept falling after the Fed "
+            "started cutting. A CFA Institute study found the Fed started cutting after stocks had already "
+            "peaked in 10 of 12 cycles.",
+            "This rule only sorts the cut by its likely cause; the job lights decide which kind it is.",
+            "on" if weak >= 2 else "near" if weak == 1 else "off",
+            f"Fed cutting; {weak} of 4 job/housing lights are yellow or red"))
+    order = {"on": 0, "near": 1, "off": 2, "no_data": 3}
+    return sorted((r for r in out if r["state"] != "no_data"), key=lambda r: order[r["state"]])
 
 
 def collect(fetcher: Fetcher, cfg: dict, previous: dict, now: datetime) -> tuple[dict, dict]:
@@ -344,11 +504,12 @@ def collect(fetcher: Fetcher, cfg: dict, previous: dict, now: datetime) -> tuple
         ("ai_capex", lambda: ai_capex(fetcher, now)),
         ("datacenters", lambda: datacenters(fetcher, now, cfg.get("census_datacenter_url",
                                             "https://www.census.gov/construction/c30/xlsx/privsatime.xlsx"))),
+        ("housing", lambda: housing(fetcher, now)),
+        ("temp_help", lambda: temp_help(fetcher, now)),
+        ("fed", lambda: fed_direction(fetcher, now)),
         ("tech_sp500", lambda: technicals(fetcher, now, "SP500", "S&P 500")),
         ("tech_nasdaqcom", lambda: technicals(fetcher, now, "NASDAQCOM", "Nasdaq")),
         ("tech_djia", lambda: technicals(fetcher, now, "DJIA", "Dow")),
-        ("bigmac", lambda: bigmac(fetcher, now, cfg.get("bigmac_url",
-                                  "https://raw.githubusercontent.com/TheEconomist/big-mac-data/master/output-data/big-mac-full-index.csv"))),
     ]
     old = {i["id"]: i for i in previous.get("indicators", [])}
     out, errors = [], []
@@ -369,7 +530,7 @@ def collect(fetcher: Fetcher, cfg: dict, previous: dict, now: datetime) -> tuple
     data = {"updated": now.isoformat(timespec="seconds"), "overall": overall, "counts": counts,
             "overall_rule": "Warning when 3+ lights are red · Watch when any light is red or 3+ are yellow · "
                             "otherwise Clear. Counting lights is a rule of thumb, not a model.",
-            "indicators": out, "errors": errors}
+            "indicators": out, "errors": errors, "inferences": inferences({i["id"]: i for i in out})}
     status = "ok" if not errors else ("degraded" if out else "failing")
     health = {"id": "recession", "name": "Economic health indicators", "group": "markets", "status": status,
               "strategy": "fred_csv+census+economist", "items_found": len(out), "new_items": 0,
