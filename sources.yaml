@@ -617,6 +617,7 @@ opportunity:
     HUNTINGTON INGALLS: HII
     L3HARRIS: LHX
     LEIDOS: LDOS
+    STONEX: SNEX
   min_insider_total: 100000   # insider buying counts at $100K+ total, or 2+ different insiders
   min_price: 5                # movers: skip stocks under $5
   min_dollar_volume_m: 2      # skip names trading under $2M a day (movers need 5x this)
