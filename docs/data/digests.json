@@ -15290,5 +15290,186 @@
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-115shrg64492/html/CHRG-115shrg64492.htm"
   },
   "rules": "40cc0502e4"
+ },
+ "4f52cd14d467017d": {
+  "at": "2026-11-29T21:20:33+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 212,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "a0abfb8f3839139c": {
+  "at": "2026-11-29T21:20:33+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg62870/html/CHRG-117shrg62870.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 76327,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 934,
+     "per_10k_words": 122.4
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 228,
+     "per_10k_words": 29.9
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 118,
+     "per_10k_words": 15.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Dr. Hicks",
+     "turns": 240
+    },
+    {
+     "name": "Chairman Inhofe",
+     "turns": 39
+    },
+    {
+     "name": "Senator Manchin",
+     "turns": 12
+    },
+    {
+     "name": "Senator Fischer",
+     "turns": 10
+    },
+    {
+     "name": "Senator Hawley",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "national security",
+     "count": 88
+    },
+    {
+     "term": "national defense",
+     "count": 77
+    },
+    {
+     "term": "department of defense",
+     "count": 76
+    },
+    {
+     "term": "sexual assault",
+     "count": 51
+    },
+    {
+     "term": "industrial base",
+     "count": 46
+    },
+    {
+     "term": "national defense strategy",
+     "count": 41
+    },
+    {
+     "term": "missile defense",
+     "count": 38
+    },
+    {
+     "term": "allies and partners",
+     "count": 35
+    }
+   ],
+   "key_lines": [
+    "I would aid Secretary Austin in his priority to restore healthy civilian oversight to the Pentagon and to model ``what right looks like'' to the next generation of national security leaders. 2018 national defense strategy Question.",
+    "If confirmed, I would focus on the engagement of leaders and fora relevant to U.S. interests, as delineated in the National Defense Strategy and the Guidance on Development of Allies and Partners.",
+    "The 2018 National Defense Strategy was a remarkable reflection of strong bipartisan consensus around the growing challenges presented by China in particular, and also the opportunistic challenges presented by Russia."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "recession",
+     "quote": "Due to the current recession, the Pentagon may need to succeed in a fiscally austere environment."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "conflicts of interest",
+     "quote": "Have you adhered to the applicable laws and regulations governing conflicts of interest?"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 11,
+     "word": "artificial intelligence",
+     "quote": "Modernization was put on hold while our adversaries rapidly jumped out ahead of us in developing technologies like hypersonics and artificial intelligence, to exploit our vulnerabilities.'' I think I may be the only one old enough to remember, but ever …"
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 11,
+     "word": "pandemic",
+     "quote": "The pandemic has tested the U.S. military just as it has tested all Americans."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 31
+    }
+   ],
+   "orgs": [
+    "Department",
+    "Question",
+    "Answer",
+    "DOD",
+    "Defense",
+    "United States",
+    "Secretary",
+    "Thank",
+    "Congress",
+    "Secretary Austin",
+    "What",
+    "China",
+    "Yes",
+    "Deputy Secretary",
+    "Russia",
+    "Committee",
+    "Pentagon",
+    "NDS",
+    "How",
+    "Defense Department",
+    "Navy",
+    "President Biden",
+    "National Defense Strategy",
+    "Office",
+    "NDAA",
+    "You",
+    "Nation",
+    "Please",
+    "Services",
+    "American",
+    "There",
+    "One",
+    "Air Force",
+    "President",
+    "Our",
+    "Fiscal Year",
+    "Space Force",
+    "Well",
+    "CMO",
+    "Policy"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg62870/html/CHRG-117shrg62870.htm"
+  },
+  "rules": "40cc0502e4"
  }
 }
