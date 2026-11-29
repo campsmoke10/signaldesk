@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:26:58+00:00",
+ "generated": "2026-11-29T12:06:07+00:00",
  "watch": [
   {
    "id": "a1590c0d912ba4a9",
@@ -294,6 +294,30 @@
      "company": "CARRIER GLOBAL Corp",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "dc1eb44655c52b70",
+   "title": "20270213: Viking Global Opportunities III LP; Addtronics, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270213",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "VGTK",
+     "company": "Viking Global Technologies, Inc.",
+     "how": "name",
+     "role": "buyer"
+    },
+    {
+     "ticker": "VIK",
+     "company": "Viking Holdings Ltd",
+     "how": "name",
+     "role": null
     }
    ],
    "crypto": false
@@ -842,6 +866,30 @@
      "company": "CARRIER GLOBAL Corp",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "dc1eb44655c52b70",
+   "title": "20270213: Viking Global Opportunities III LP; Addtronics, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270213",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "VGTK",
+     "company": "Viking Global Technologies, Inc.",
+     "how": "name",
+     "role": "buyer"
+    },
+    {
+     "ticker": "VIK",
+     "company": "Viking Holdings Ltd",
+     "how": "name",
+     "role": null
     }
    ],
    "crypto": false
