@@ -21,7 +21,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
 
@@ -35,6 +35,13 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium   # for script-built pages (ARPA-E)
 
+      - name: Restore price and filing cache (kept between runs, not committed)
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: signaldesk-cache-${{ github.run_id }}
+          restore-keys: signaldesk-cache-
+
       - name: Self-tests (stop if the engine itself is broken)
         run: python -m pytest -q
 
@@ -43,6 +50,7 @@ jobs:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}   # optional
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}           # optional backup for prices
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}     # stock prices and volume for the Take page
         run: python -m tracker.run
 
       - name: Commit data

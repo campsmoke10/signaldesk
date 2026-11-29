@@ -176,6 +176,11 @@ h3{font-size:15px;margin:0 0 8px}
 .dg{margin:4px 0 2px;padding:6px 8px;border-left:3px solid var(--line);background:var(--panel2);border-radius:0 6px 6px 0}
 .dg ul{margin:2px 0;padding-left:18px} .dg li{margin:2px 0}
 .dg .side{color:var(--bad)}
+.opp{border-left:4px solid var(--accent)} .opp.s3{border-left-color:var(--warn)} .opp.s4,.opp.s5,.opp.s6,.opp.s7{border-left-color:var(--bad)}
+.fam{display:inline-block;font-size:11px;padding:2px 7px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);margin:2px 3px 2px 0}
+.rng{position:relative;height:8px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);margin:8px 0 2px}
+.rng i{position:absolute;top:-4px;width:3px;height:14px;background:var(--text);border-radius:2px}
+.ev{margin:4px 0 0;padding-left:16px} .ev li{margin:2px 0}
 .rule{padding:9px 0;border-top:1px solid var(--line)} .rule:first-child{border-top:0}
 .rule .if{font-weight:700} .rule .then{margin:3px 0}
 .st-on{color:var(--bad)} .st-near{color:var(--warn)} .st-off{color:var(--muted)}
@@ -281,12 +286,12 @@ function go(v){S.view=v;location.hash=v;renderTabs();TABS.forEach(([k])=>$("view
 
 /* data */
 async function load(){
-  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc,d.recession]}
+  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc,d.recession,d.opportunity]}
   const bust="?t="+Date.now();
   const get=async f=>{const r=await fetch("data/"+f+bust);if(!r.ok)throw new Error(f+" "+r.status);return r.json()};
   const opt=f=>get(f).catch(()=>null);
-  const [bills,mk,tr,fi,ft,rc]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json","recession.json"].map(opt));
-  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft,rc]);
+  const [bills,mk,tr,fi,ft,rc,op]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json","recession.json","opportunity.json"].map(opt));
+  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft,rc,op]);
 }
 
 /* banners */
@@ -649,11 +654,61 @@ const SECTORS={"Energy":["energy_technology","energy_commodities"],"Financials a
 const uniq=a=>[...new Set(a.filter(Boolean))];
 const listJoin=a=>a.length<=1?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
 function takeSection(title,body){return `<div class="card" style="margin-bottom:12px"><h3>${title}</h3>${body}</div>`}
+function oppHtml(){
+  const O=S.opp; if(!O)return takeSection("Where signals converge",'<p class="muted">Appears after the next run.</p>');
+  const F=O.families||{}, pct=x=>x==null?"–":(x>0?"+":"")+x+"%";
+  let h="";
+  // A. convergence board
+  const card=b=>{const t=b.tech;
+    const range=t?`<div class="rng" title="20-day range"><i style="left:calc(${Math.max(0,Math.min(100,(t.close-t.low_20d)/((t.high_20d-t.low_20d)||1)*100)).toFixed(0)}% - 1px)"></i></div>
+      <div class="tiny row" style="justify-content:space-between"><span>20-day low $${t.low_20d}</span><span><b>$${t.close}</b></span><span>20-day high $${t.high_20d}</span></div>
+      <div class="tiny muted">5 days ${pct(t.chg_5d)} · 20 days ${pct(t.chg_20d)} · RSI ${t.rsi??"–"} · typical 10-day move ±${t.typical_10d_move_pct??"–"}%* · volume ${t.vol_ratio??"–"}× normal · $${t.dollar_vol_20d_m}M/day traded</div>`:
+      '<div class="tiny muted">Price levels appear once the free price key is added.</div>';
+    return `<div class="card opp s${b.score}" style="margin-bottom:10px"><div class="row" style="justify-content:space-between;align-items:baseline;gap:8px">
+      <div><b style="font-size:17px">${esc(b.ticker)}</b> <span class="small">${esc(b.company)}</span><div class="tiny muted">${esc(b.sector||"sector pending")}${b.industry?" · "+esc(b.industry):""}</div></div>
+      <span class="light l-${b.score>=4?"warning":b.score>=3?"watch":"context"}" title="Number of separate signal families">${b.score} signals</span></div>
+      <div style="margin-top:4px">${b.families.map(f=>`<span class="fam">${esc(F[f]||f)}</span>`).join("")}</div>
+      <ul class="ev small">${b.families.flatMap(f=>b.evidence[f].slice(0,2).map(e=>`<li><b>${esc(F[f]||f)}:</b> ${e.url?`<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.text)}</a>`:esc(e.text)}</li>`)).join("")}</ul>
+      ${range}</div>`};
+  h+=takeSection(`Where signals converge <span class="muted small">companies with 2+ separate official signals</span>`,
+    (O.board.length?O.board.slice(0,12).map(card).join(""):'<p class="muted">No company has two separate signals right now.</p>')+
+    `<div class="tiny muted">A signal family counts once: federal contract ($25M+, 30 days) · insider open-market buying (30 days) · a member of Congress buying (60 days) · named in a transcript or official release (30 days) · sector heating up in the feed · price uptrend (above 20- and 50-day averages, RSI 50–70) · volume at 1.5× normal. The 20-day high and low are where the price recently turned, not targets. * = computed or inferred by SignalDesk. A count of signals is a reason to research, not to buy.</div>`);
+  // B. sectors
+  if(O.sectors&&O.sectors.length)h+=takeSection(`Sectors with momentum <span class="muted small">market breadth + feed heat + federal money</span>`,
+    `<div><table class="resp"><thead><tr><th>Sector</th><th class="num">Median week</th><th class="num">Above 20-day avg</th><th>Heating up in the feed</th><th class="num">Contracts</th><th>Players on the board</th></tr></thead><tbody>
+    ${O.sectors.map(x=>`<tr><td class="full"><b>${esc(x.sector)}</b> <span class="tiny muted">${x.stocks} stocks</span></td><td data-l="Median week" class="num">${chg(x.median_5d)}</td><td data-l="Above 20-day avg" class="num">${x.breadth_pct}%</td>
+      <td data-l="Feed" class="small">${x.themes.map(esc).join(", ")||"–"}</td><td data-l="Contracts" class="num">${x.gov_money_m?"$"+x.gov_money_m.toLocaleString()+"M":"–"}</td><td data-l="Players">${x.players.map(esc).join(", ")||"–"}</td></tr>`).join("")}</tbody></table></div>
+    <div class="tiny muted" style="margin-top:6px">* Rank is my blend: median 5-day move + (share above the 20-day average − 50%)/10 + 3 per heating theme + up to 5 for federal contract dollars. Covers liquid stocks ($10M+/day, $5+) with a known sector; coverage grows daily.</div>`);
+  // C. movers
+  if(O.movers&&O.movers.length)h+=takeSection(`This week's movers with volume behind them`,
+    `<div><table class="resp"><thead><tr><th>Ticker</th><th>Sector</th><th class="num">5 days</th><th class="num">Volume vs normal</th><th class="num">$/day</th></tr></thead><tbody>
+    ${O.movers.slice(0,15).map(m=>`<tr><td class="full"><b>${esc(m.ticker)}</b>${m.on_board?' <span class="pill" title="Also on the convergence board">board</span>':""}</td><td data-l="Sector" class="small">${esc(m.sector||"pending")}</td>
+      <td data-l="5 days" class="num">${chg(m.chg_5d)}</td><td data-l="Volume" class="num">${m.vol_ratio}×</td><td data-l="$/day" class="num">$${m.dollar_vol_m}M</td></tr>`).join("")}</tbody></table></div>
+    <div class="tiny muted" style="margin-top:6px">Biggest 5-day gains among stocks above $5 trading $10M+ a day, kept only when volume is 1.2× its 20-day average or more (a move on heavy volume is more often real). Big weekly gainers also often give part of it back.</div>`);
+  // D. politician follow-through
+  const P=O.politician_followthrough||{}, T=P.tally||{};
+  if((P.rows||[]).length)h+=takeSection(`Politician buys: how they have done since`,
+    `<p class="small" style="margin:0 0 6px">${["d5","d10","d20"].filter(k=>T[k]).map(k=>`<b>${k.slice(1)} trading days</b> after the trade: median ${pct(T[k].median)}, up ${T[k].pct_up}% of the time (n=${T[k].n})`).join(" · ")}${T.since_filed?` · <b>since the disclosure</b> (when you could have known): median ${pct(T.since_filed.median)} (n=${T.since_filed.n})`:""}</p>
+    <div><table class="resp"><thead><tr><th>Member</th><th>Ticker</th><th>Traded</th><th class="num">+10 days</th><th class="num">+20 days</th><th class="num">Since filed</th></tr></thead><tbody>
+    ${[...P.rows].reverse().slice(0,10).map(r=>`<tr><td class="full small">${esc(r.member)}${r.overlap?' <span class="pill" title="Sits on a committee with oversight of this industry">committee</span>':""}</td><td data-l="Ticker"><b>${esc(r.ticker)}</b></td><td data-l="Traded" class="tiny">${esc(r.date)} (filed ${esc(r.filed||"?")})</td>
+      <td data-l="+10" class="num">${chg(r.d10)}</td><td data-l="+20" class="num">${chg(r.d20)}</td><td data-l="Since filed" class="num">${chg(r.since_filed)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="tiny muted" style="margin-top:6px">* My running tally from SignalDesk's own price history (about 4 months), not a study. The "since filed" column matters most: members can report up to 45 days late, so the move before filing was never available to you. Research on post-2012 congressional portfolios finds they roughly match the market on average.</div>`);
+  // E. cash parking
+  const C=O.cash||{};
+  if((C.rows||[]).length)h+=takeSection(`Parking cash <span class="muted small">what safe money earns, by horizon</span>`,
+    `<div><table class="resp"><thead><tr><th>Where</th><th>Horizon</th><th class="num">Yield</th><th class="num">After inflation*</th></tr></thead><tbody>
+    ${C.rows.map(r=>`<tr><td class="full"><a href="${safeUrl(r.source_url)}" target="_blank" rel="noopener">${esc(r.label)}</a></td><td data-l="Horizon">${esc(r.horizon)}</td><td data-l="Yield" class="num">${r.yield.toFixed(2)}%</td><td data-l="After inflation" class="num">${r.after_inflation==null?"–":(r.after_inflation>0?'<span class="up">':'<span class="down">')+(r.after_inflation>0?"+":"")+r.after_inflation.toFixed(2)+"%</span>"}</td></tr>`).join("")}
+    <tr><td class="full">Under the mattress</td><td data-l="Horizon">any</td><td data-l="Yield" class="num">0.00%</td><td data-l="After inflation" class="num"><span class="down">${C.cpi!=null?"−"+C.cpi.toFixed(2)+"%":"–"}</span></td></tr></tbody></table></div>
+    <div class="tiny muted" style="margin-top:6px">${esc(C.note||"")} I-bond rates: <a href="${safeUrl(C.ibond_url)}" target="_blank" rel="noopener">TreasuryDirect</a>.</div>`);
+  const notes=O.notes||{};
+  h+=`<div class="tiny muted" style="margin:-4px 0 14px">Radar data: ${esc([notes.contracts,notes.insiders,notes.sector_coverage,O.price_through?"prices through "+O.price_through:"no price data yet"].filter(Boolean).join(" · "))}${(O.errors||[]).length?" · issues: "+esc(O.errors.join("; ")):""}</div>`;
+  return h;
+}
 function renderTake(){
   const v=$("view-take"), sig=S.signals, wk=Date.now()-7*864e5;
   const recent=S.items.filter(i=>itemDate(i)>wk);
   const byId=Object.fromEntries(S.items.map(i=>[i.id,i]));
-  let html=`<h2>The take <span class="muted small">written by rules from everything SignalDesk collected; not advice</span></h2>`;
+  let html=`<h2>The take <span class="muted small">written by rules from everything SignalDesk collected; not advice</span></h2>`+oppHtml();
   // 1. research next
   const ranked=sig.themes.filter(t=>t.heat>0).map(t=>({...t,score:(t.flagged?2:0)+(t.early_signal?1:0)+t.heat/100})).sort((a,b)=>b.score-a.score).slice(0,3);
   html+=takeSection("What I would research next",ranked.length?ranked.map((t,k)=>{
@@ -984,8 +1039,8 @@ window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==
   const h=location.hash.slice(1); if(TABS.some(t=>t[0]===h)) S.view=h;
   renderTabs(); TABS.forEach(([k])=>$("view-"+k).classList.toggle("hidden",k!==S.view));
   try{
-    const [items,signals,health,bills,mk,tr,fi,ft,rc]=await load();
-    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft; S.recession=rc;
+    const [items,signals,health,bills,mk,tr,fi,ft,rc,op]=await load();
+    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft; S.recession=rc; S.opp=op;
     S.itemsDoc=items; S.items=items.items||[]; S.signals=signals; S.health=health; S.bills=bills;
     renderHeader(); renderBanners(); render();
   }catch(e){

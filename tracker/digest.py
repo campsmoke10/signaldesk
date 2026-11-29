@@ -87,6 +87,10 @@ class Scanner:
         names = {w.lower() for s in speakers for w in s.split()[1:]} | \
                 {w.lower() for x in witnesses for w in x["name"].split()}
         terms = self._terms(words, names)
+        caps = Counter(m for m in re.findall(r"\b([A-Z][A-Za-z&\-]{2,}(?: [A-Z][A-Za-z&\-]+){0,3})", body)
+                       if m.split()[0] not in ("The", "This", "That", "And", "But", "Mr", "Ms", "Senator", "Chairman")
+                       and m.lower() not in names)
+        orgs = [m for m, c in caps.most_common(80) if c >= 2][:40]
         about = self._themes(body, n_words)
         sentences = self._sentences(body)
         key_lines = self._key_lines(sentences, [t for t, _ in terms[:10]], about)
@@ -94,7 +98,7 @@ class Scanner:
         return {"kind": "transcript", "words": n_words, "about": about, "witnesses": witnesses,
                 "speakers": [{"name": k, "turns": v} for k, v in speakers.most_common(5)],
                 "terms": [{"term": t, "count": c} for t, c in terms[:8]],
-                "key_lines": key_lines, "side_topics": side["side"], "main_alerts": side["main"]}
+                "key_lines": key_lines, "side_topics": side["side"], "main_alerts": side["main"], "orgs": orgs}
 
     def _terms(self, words: list[str], names: set = frozenset()) -> list[tuple[str, int]]:
         low = [w.lower() for w in words]
