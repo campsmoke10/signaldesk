@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:35:08+00:00",
+ "updated": "2026-11-29T21:45:22+00:00",
  "board": [
   {
    "ticker": "T",
@@ -55,6 +55,281 @@
  ],
  "sectors": [],
  "movers": [],
+ "contracts": [
+  {
+   "recipient": "CSI AVIATION, INC",
+   "ticker": null,
+   "amount": 277971276.0,
+   "agency": "U.S. Immigration and Customs Enforcement",
+   "start": "2026-11-01",
+   "naics": {
+    "code": "561599",
+    "description": "ALL OTHER TRAVEL ARRANGEMENT AND RESERVATION SERVICES"
+   },
+   "description": "This call order obtains dedicated and on-demand chartered flight services for enforcement and removal operations under the ice air program. ice air facilitates",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR27FC0000001_7012_70CDCR24A00000001_7012"
+  },
+  {
+   "recipient": "WHITING-TURNER CONTRACTING COMPANY, THE",
+   "ticker": null,
+   "amount": 155000000.0,
+   "agency": "U.S. Coast Guard",
+   "start": "2026-11-16",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Uscga stem building design build",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70ZS0727FPCNI0002_7008_70Z04723DPCNI0006_7008"
+  },
+  {
+   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
+   "ticker": null,
+   "amount": 111000000.0,
+   "agency": "U.S. Customs and Border Protection",
+   "start": "2026-11-19",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Design-build a border patrol checkpoint located in kingsville, tx",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000007_7014_70B01C26D00000025_7014"
+  },
+  {
+   "recipient": "MEDLINE INDUSTRIES, LP",
+   "ticker": null,
+   "amount": 87139505.65,
+   "agency": "Department of Veterans Affairs",
+   "start": "2026-10-01",
+   "naics": {
+    "code": "423450",
+    "description": "MEDICAL, DENTAL, AND HOSPITAL EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS"
+   },
+   "description": "Express report: medical surgical prime vendor expenditures for the month of oct 2026",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10X27K0129_3600_36C10X23D0032_3600"
+  },
+  {
+   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
+   "ticker": null,
+   "amount": 68000000.0,
+   "agency": "U.S. Customs and Border Protection",
+   "start": "2026-11-19",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Design-build a border patrol checkpoint located in indio california state route 86 (sr86)",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000010_7014_70B01C26D00000025_7014"
+  },
+  {
+   "recipient": "RICHARD GROUP LLC",
+   "ticker": null,
+   "amount": 64910819.0,
+   "agency": "Department of Veterans Affairs",
+   "start": "2026-10-30",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Ehrm pittsburg ud",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0021_3600_-NONE-_-NONE-"
+  },
+  {
+   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
+   "ticker": null,
+   "amount": 56000000.0,
+   "agency": "U.S. Customs and Border Protection",
+   "start": "2026-11-19",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Design-build a border patrol checkpoint located in eagle pass, tx.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000008_7014_70B01C26D00000025_7014"
+  },
+  {
+   "recipient": "NW CONSTRUCTION, INC",
+   "ticker": null,
+   "amount": 49123167.0,
+   "agency": "Departmental Offices",
+   "start": "2026-11-23",
+   "naics": {
+    "code": "237990",
+    "description": "OTHER HEAVY AND CIVIL ENGINEERING CONSTRUCTION"
+   },
+   "description": "Dk heart butte dam safety modification",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140RR027C0003_1406_-NONE-_-NONE-"
+  },
+  {
+   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
+   "ticker": null,
+   "amount": 48000000.0,
+   "agency": "U.S. Customs and Border Protection",
+   "start": "2026-11-19",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Design build border patrol checkpoint in carrizo springs, tx",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000009_7014_70B01C26D00000025_7014"
+  },
+  {
+   "recipient": "MINBURN TECHNOLOGY GROUP, LLC",
+   "ticker": null,
+   "amount": 46166400.0,
+   "agency": "Federal Acquisition Service",
+   "start": "2026-11-22",
+   "naics": {
+    "code": "511210",
+    "description": "SOFTWARE PUBLISHERS"
+   },
+   "description": "47qfsa25f0005  army x3 subscription licenses for dod365sec",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA27F0016_4732_47QTCA21A0003_4732"
+  },
+  {
+   "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+   "ticker": null,
+   "amount": 39254898.92,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2026-11-05",
+   "naics": {
+    "code": "541715",
+    "description": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)"
+   },
+   "description": "Space reactor-1 freedom heat rejection system",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC27F7003_8000_80MSFC20D0004_8000"
+  },
+  {
+   "recipient": "C&T TECHNOLOGIES LLC",
+   "ticker": null,
+   "amount": 38648020.9,
+   "agency": "Centers for Medicare and Medicaid Services",
+   "start": "2026-11-15",
+   "naics": {
+    "code": "541512",
+    "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+   },
+   "description": "See the statement of objectives (soo), including all exhibits/appendices",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC27F0004_7530_HHSM500201700012I_7530"
+  },
+  {
+   "recipient": "STONEX FINANCIAL LTD",
+   "ticker": null,
+   "amount": 34457385.24,
+   "agency": "United States Mint",
+   "start": "2026-11-18",
+   "naics": {
+    "code": "331410",
+    "description": "NONFERROUS METAL (EXCEPT ALUMINUM) SMELTING AND REFINING"
+   },
+   "description": "Silver raw material mint mac silver bullion",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044"
+  },
+  {
+   "recipient": "NATIONAL OPINION RESEARCH CENTER",
+   "ticker": null,
+   "amount": 32559906.0,
+   "agency": "Centers for Disease Control and Prevention",
+   "start": "2026-12-01",
+   "naics": {
+    "code": "541910",
+    "description": "MARKETING RESEARCH AND PUBLIC OPINION POLLING"
+   },
+   "description": "Nis-child eo 14398",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75D30127F00019_7523_75D30123D17068_7523"
+  },
+  {
+   "recipient": "SK2 LLC",
+   "ticker": null,
+   "amount": 31777231.0,
+   "agency": "U.S. Immigration and Customs Enforcement",
+   "start": "2026-11-05",
+   "naics": {
+    "code": "541614",
+    "description": "PROCESS, PHYSICAL DISTRIBUTION, AND LOGISTICS CONSULTING SERVICES"
+   },
+   "description": "This task order is to procure maintenance, and develop a design for renovation of the existing ice-owned permanent structure in roxbury, nj to serve as a proces",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR27FR0000002_7012_N0002325D0139_9700"
+  },
+  {
+   "recipient": "CAPE-APTIM JV1, LLC",
+   "ticker": null,
+   "amount": 30000000.0,
+   "agency": "Department of the Army",
+   "start": "2026-11-05",
+   "naics": {
+    "code": "562910",
+    "description": "REMEDIATION SERVICES"
+   },
+   "description": "Roebling ra ou4/ou5",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W912DQ27CA002_9700_-NONE-_-NONE-"
+  },
+  {
+   "recipient": "STONEX FINANCIAL LTD",
+   "ticker": null,
+   "amount": 28127882.58,
+   "agency": "United States Mint",
+   "start": "2026-11-12",
+   "naics": {
+    "code": "331410",
+    "description": "NONFERROUS METAL (EXCEPT ALUMINUM) SMELTING AND REFINING"
+   },
+   "description": "Silver raw material mint mac silver bullion",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56096_2044_2031JG21D00023_2044"
+  },
+  {
+   "recipient": "SEMPER TEK CMS JV LLC",
+   "ticker": null,
+   "amount": 26705489.0,
+   "agency": "Department of Veterans Affairs",
+   "start": "2026-11-26",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Construction to provide infrastructure upgrades to support ehrm at asheville vamc campus.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0017_3600_-NONE-_-NONE-"
+  },
+  {
+   "recipient": "IRON SWORD ENTERPRISES, LLC",
+   "ticker": null,
+   "amount": 26245200.0,
+   "agency": "Department of Veterans Affairs",
+   "start": "2026-12-01",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Renovate b 14 ab/cd",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C24227C0008_3600_-NONE-_-NONE-"
+  },
+  {
+   "recipient": "SERVIAM CONSTRUCTION LLC",
+   "ticker": null,
+   "amount": 26009451.0,
+   "agency": "Department of Veterans Affairs",
+   "start": "2026-11-02",
+   "naics": {
+    "code": "236220",
+    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+   },
+   "description": "Ud chiller capacity and controls upgrade",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C24427C0002_3600_-NONE-_-NONE-"
+  },
+  {
+   "recipient": "BLUE ORIGIN, LLC",
+   "ticker": null,
+   "amount": 25380000.0,
+   "agency": "National Aeronautics and Space Administration",
+   "start": "2026-11-02",
+   "naics": {
+    "code": "481212",
+    "description": "NONSCHEDULED CHARTERED FREIGHT AIR TRANSPORTATION"
+   },
+   "description": "Commercial lunar payload services (clps) contract task order cx-2c",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_80JSC027F7004_8000_80JSC020D0010_8000"
+  }
+ ],
  "politician_followthrough": {
   "rows": [],
   "tally": {}
