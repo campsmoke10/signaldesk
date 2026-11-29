@@ -12,6 +12,8 @@ For the daily Congressional Record the index (MODS) is read instead: the debated
 """
 from __future__ import annotations
 
+import hashlib
+import json
 import re
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -54,6 +56,9 @@ def text_url(item: dict) -> str | None:
 class Scanner:
     def __init__(self, cfg: dict, theme_cfg: dict):
         self.cfg = cfg
+        # any edit to digest.yaml or themes.yaml changes this, so saved digests are rebuilt
+        self.version = hashlib.sha1((json.dumps(cfg, sort_keys=True) + json.dumps(theme_cfg, sort_keys=True))
+                                    .encode()).hexdigest()[:10]
         self.alerts = {k: {"label": v["label"], "rx": [(p, _compile(p)) for p in v["phrases"]],
                            "ex": [re.compile(e, re.I) for e in v.get("exclude", [])]}
                        for k, v in cfg["alerts"].items()}
@@ -248,8 +253,9 @@ def run(items: list[dict], fetcher, scanner: Scanner, cache: dict, now: datetime
         if not url:
             continue
         c = cache.get(it["id"])
-        if c and c["digest"].get("kind") == "stub" and (now - datetime.fromisoformat(c["at"])).days >= 7:
-            del cache[it["id"]]           # check weekly whether the text version has posted
+        if c and ((c["digest"].get("kind") == "stub" and (now - datetime.fromisoformat(c["at"])).days >= 7)
+                  or c.get("rules") != scanner.version):
+            del cache[it["id"]]           # stub: check weekly for the text version; rules changed: rebuild
         if it["id"] not in cache:
             if budget <= 0:
                 stats["waiting"] += 1
@@ -258,7 +264,8 @@ def run(items: list[dict], fetcher, scanner: Scanner, cache: dict, now: datetime
             try:
                 resp = fetcher.get(url)
                 d = scanner.record(resp.text) if "mods.xml" in url else scanner.transcript(resp.text, it["title"])
-                cache[it["id"]] = {"at": now.isoformat(timespec="seconds"), "url": url, "digest": d}
+                cache[it["id"]] = {"at": now.isoformat(timespec="seconds"), "url": url, "digest": d,
+                                  "rules": scanner.version}
                 stats["read"] += 1
             except Exception as e:   # not published yet, too big, blocked: try again tomorrow
                 stats["failed"] += 1
