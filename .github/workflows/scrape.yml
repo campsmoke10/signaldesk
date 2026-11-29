@@ -6,6 +6,9 @@ on:
     # GitHub may start scheduled runs several minutes late at busy times.
     - cron: "17 11 * * *"
   workflow_dispatch: {}        # adds a "Run workflow" button for on-demand runs
+  push:                        # also run right after the code or source list changes
+    branches: [main]
+    paths: ["sources.yaml", "themes.yaml", "jurisdiction.yaml", "tracker/**", "requirements.txt", ".github/workflows/**"]
 
 permissions:
   contents: write              # commit the refreshed data files
