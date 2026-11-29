@@ -69,6 +69,7 @@ h3{font-size:15px;margin:0 0 8px}
 .grid{display:grid;gap:12px}
 .g2{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 .g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);min-width:0}
 .kpi .v{font-size:26px;font-weight:700;letter-spacing:-.02em}
 .kpi .l{color:var(--ink3);font-size:13px}
@@ -162,6 +163,19 @@ h3{font-size:15px;margin:0 0 8px}
 .flag{background:var(--bad);color:#fff;border-color:transparent}
 .early{color:var(--warn);border-color:var(--warn);background:transparent}
 .spark{width:100%;height:42px;display:block}
+.vit{display:flex;flex-direction:column;gap:6px}
+.vit .hd{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.vit .val{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.light{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;border:1px solid currentColor;white-space:nowrap}
+.light::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+.l-clear{color:var(--ok)} .l-watch{color:var(--warn)} .l-warning{color:var(--bad)} .l-context{color:var(--muted)}
+.vit.s-warning{border-color:color-mix(in srgb,var(--bad) 45%,var(--line))} .vit.s-watch{border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
+.vchart{width:100%;height:70px;display:block}
+.gauge{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:6px 0}
+.gauge i{display:block;height:100%}
+.dg{margin:4px 0 2px;padding:6px 8px;border-left:3px solid var(--line);background:var(--panel2);border-radius:0 6px 6px 0}
+.dg ul{margin:2px 0;padding-left:18px} .dg li{margin:2px 0}
+.dg .side{color:var(--bad)}
 .bar-h{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}
 .bar-h i{display:block;height:100%;background:var(--accent);border-radius:4px}
 
@@ -264,12 +278,12 @@ function go(v){S.view=v;location.hash=v;renderTabs();TABS.forEach(([k])=>$("view
 
 /* data */
 async function load(){
-  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc]}
+  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc,d.recession]}
   const bust="?t="+Date.now();
   const get=async f=>{const r=await fetch("data/"+f+bust);if(!r.ok)throw new Error(f+" "+r.status);return r.json()};
   const opt=f=>get(f).catch(()=>null);
-  const [bills,mk,tr,fi,ft]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json"].map(opt));
-  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft]);
+  const [bills,mk,tr,fi,ft,rc]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json","recession.json"].map(opt));
+  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft,rc]);
 }
 
 /* banners */
@@ -379,6 +393,7 @@ function itemCard(i){
       <a class="ttl" href="${safeUrl(i.url)}" target="_blank" rel="noopener" data-read="${esc(i.id)}">${esc(i.title)}</a>
       ${i.summary?`<div class="sum">${esc(i.summary)}</div>`:""}
       ${quietLine(i)}
+      ${digestHtml(i,false)}
       <div class="tags">
         ${i.themes.map(t=>`<span class="tag" data-theme="${esc(t.id)}" title="score ${t.score}">${esc(t.label)}</span>`).join("")||'<span class="tiny muted">untagged</span>'}
         ${i.lean!=="neutral"?`<span class="lean ${esc(i.lean)}">${i.lean==="tightening"?"▲ tightening language":"▼ easing language"}</span>`:""}
@@ -387,6 +402,23 @@ function itemCard(i){
       </div>
       <div class="why hidden" id="why-${esc(i.id)}"></div>
     </div></article>`;
+}
+function digestHtml(i,open){
+  const d=i.digest; if(!d)return "";
+  const li=[];
+  if(d.about&&d.about.length)li.push(`<b>About:</b> ${d.about.map(a=>esc(a.label)).join(", ")}`);
+  if(d.witnesses&&d.witnesses.length)li.push(`<b>Testified:</b> ${d.witnesses.slice(0,4).map(w=>esc(w.name)+' <span class="muted">('+esc(w.role.slice(0,70))+')</span>').join("; ")}`);
+  if(d.speakers&&d.speakers.length)li.push(`<b>${d.kind==="record"?"Spoke most":"Most active"}:</b> ${d.speakers.slice(0,4).map(s=>esc(s.name)+" ("+s.turns+")").join(", ")}`);
+  if(d.terms&&d.terms.length)li.push(`<b>Key terms:</b> ${d.terms.slice(0,6).map(t=>esc(t.term)+" ×"+t.count).join(", ")}`);
+  if(d.topics&&d.topics.length)li.push(`<b>On the floor:</b> ${d.topics.slice(0,6).map(esc).join("; ")}`);
+  (d.key_lines||[]).forEach(s=>li.push(`“${esc(s)}”`));
+  (d.side_topics||[]).forEach(s=>li.push(`<span class="side"><b>⚑ Side topic, ${esc(s.label)} (${s.mentions}×):</b></span> “${esc(s.quote)}”`));
+  (d.flags||[]).forEach(s=>li.push(`<span class="side"><b>⚑ ${esc(s.label)}:</b></span> ${esc(s.quote)}${s.mentions>1?" (+"+(s.mentions-1)+" more)":""}`));
+  const main=(d.main_alerts||[]).map(m=>esc(m.label)+" ×"+m.mentions).join(", ");
+  return `<details class="dg small" ${open?"open":""}><summary><b>What was said</b>${d.about&&d.about.length?": "+esc(d.about.slice(0,2).map(x=>x.label).join(" · ")):""} <span class="muted tiny">keyword scan${d.words?", "+d.words.toLocaleString()+" words":""}${(d.side_topics||[]).length?' · <span class="side">'+d.side_topics.length+" side topic"+(d.side_topics.length>1?"s":"")+"</span>":""}</span></summary>
+    <ul>${li.map(x=>"<li>"+x+"</li>").join("")}</ul>
+    ${main?`<div class="tiny muted">Discussed at length: ${main}</div>`:""}
+    <div class="tiny muted">Rule-based scan, no AI: counts words and phrases, picks dense sentences, and flags alert words that came up only briefly. <a href="${safeUrl(d.text_url)}" target="_blank" rel="noopener">Read the full text</a>.</div></details>`;
 }
 function quietLine(i){
   if(!i.quiet)return "";
@@ -450,7 +482,7 @@ function renderCongress(){
     v.innerHTML=`<div class="grid g4" style="margin-bottom:12px" id="cKpi"></div>
       <div class="grid g2">
         <div class="card"><h3>Upcoming committee meetings</h3><div id="cUp"></div></div>
-        <div class="card"><h3>Transcripts and official record</h3><div class="tiny muted" style="margin-bottom:6px">Floor transcripts (Congressional Record), hearing transcripts, committee reports and new laws, as GovInfo posts them.</div>
+        <div class="card"><h3>Transcripts and official record</h3><div class="tiny muted" style="margin-bottom:6px">Floor transcripts (Congressional Record), hearing transcripts, committee reports and new laws, as GovInfo posts them. Each one gets a keyword scan: what it was about, who testified, key lines, and ⚑ side topics (alert words that came up only briefly). Hearing transcripts usually post weeks to months after the hearing.</div>
           <div id="cRec"></div><label class="tiny muted"><input type="checkbox" id="arch"> include archival hearings (older Congresses being digitized)</label></div>
       </div>
       <h2 style="margin-top:18px">Bill tracker <span class="muted small" id="bCount"></span></h2>
@@ -469,7 +501,7 @@ function renderCongress(){
   $("cUp").innerHTML=upcoming.length?upcoming.slice(0,10).map(meetRow).join(""):'<div class="muted small">None scheduled in the latest feeds.</div>';
   $("cPast").innerHTML=recent.length?recent.map(meetRow).join(""):'<div class="muted small">None yet.</div>';
   $("cRec").innerHTML=record.length?record.map(i=>`<div class="small" style="margin:7px 0"><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-    <div class="tiny muted">${esc(i.org)} · posted ${ago(itemDate(i))}${i.meta.pub_lag_days!=null?` · ${i.meta.pub_lag_days} days after the date it covers`:""}${i.meta.archival?" · archival":""}</div>${quietLine(i)}</div>`).join(""):'<div class="muted small">Nothing yet.</div>';
+    <div class="tiny muted">${esc(i.org)} · posted ${ago(itemDate(i))}${i.meta.pub_lag_days!=null?` · ${i.meta.pub_lag_days} days after the date it covers`:""}${i.meta.archival?" · archival":""}</div>${quietLine(i)}${digestHtml(i,false)}</div>`).join(""):'<div class="muted small">Nothing yet.</div>';
   drawBills();
 }
 function billLabel(k){const[c,t,n]=k.split("-");return ({hr:"H.R.",s:"S.",hres:"H.Res.",sres:"S.Res.",hjres:"H.J.Res.",sjres:"S.J.Res.",hconres:"H.Con.Res.",sconres:"S.Con.Res."}[t]||t.toUpperCase())+" "+n}
@@ -681,10 +713,10 @@ function bars(rows,key){
 }
 function renderNation(){
   const v=$("view-nation"), f=S.fiscal;
-  if(!f){v.innerHTML='<div class="banner">Fiscal data appears after the first run.</div>';return}
+  if(!f){v.innerHTML=healthHtml()+'<div class="banner" style="margin-top:12px">Fiscal data appears after the first run.</div>';return}
   const d=f.debt, m=f.mts, t=m&&m.totals, ag=f.agencies;
   const pct=(a,b)=>b?((a/b-1)*100).toFixed(1):null;
-  v.innerHTML=`<h2>The nation's books <span class="muted small">Treasury and USAspending.gov, official figures</span></h2>
+  v.innerHTML=healthHtml()+`<h2 style="margin-top:22px">The nation's books <span class="muted small">Treasury and USAspending.gov, official figures</span></h2>
     <div class="grid g4">
       ${d?`<div class="card kpi"><div class="v">${fmtBig(d.total)}</div><div class="l">total public debt, ${esc(d.as_of)}</div>
         <div class="tiny" style="margin-top:4px">${d.change_30d!=null?`${d.change_30d>=0?"+":""}${fmtBig(d.change_30d)} in 30 days`:"30-day change after more history"}</div>
@@ -710,6 +742,41 @@ function renderNation(){
         <div class="num small"><b>${fmtBig(a.budget_authority)}</b> <span class="muted">${a.share!=null?(a.share*100).toFixed(1)+"%":""}</span></div></div>`).join("")}
       <div class="tiny muted" style="margin-top:6px">Budget authority is what Congress allowed the agency to commit; obligations are what it has committed so far. Source: <a href="${safeUrl(ag.source_url)}" target="_blank" rel="noopener">USAspending.gov</a>.</div></div>`:""}`;
   v.querySelectorAll("[data-ftheme]").forEach(b=>b.onclick=()=>{S.theme=b.dataset.ftheme;S.group="all";go("feed")});
+}
+
+/* ── ECONOMIC HEALTH ─────────────────────────────────── */
+function vChart(c,status){
+  const P=c.points||[]; if(P.length<3)return "";
+  const sc=c.scale||1, vals=P.map(p=>p[1]*sc), bands=(c.bands||[]);
+  const lo=Math.min(...vals,...bands), hi=Math.max(...vals,...bands), pad=(hi-lo)*0.08||1, a=lo-pad, b=hi+pad;
+  const w=300,h=70,y=v=>(h-4-(v-a)/(b-a)*(h-8)).toFixed(1), x=i=>(i/(P.length-1)*w).toFixed(1);
+  const col={clear:"var(--ok)",watch:"var(--warn)",warning:"var(--bad)",context:"var(--muted)"}[status];
+  return `<svg class="vchart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="History ${esc(P[0][0])} to ${esc(P[P.length-1][0])}">
+    ${bands.map(v=>`<line x1="0" x2="${w}" y1="${y(v)}" y2="${y(v)}" stroke="var(--muted)" stroke-dasharray="3 3" stroke-width="1" vector-effect="non-scaling-stroke"/>`).join("")}
+    <polyline points="${vals.map((v,i)=>x(i)+","+y(v)).join(" ")}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke"/>
+    <circle cx="${x(P.length-1)}" cy="${y(vals[vals.length-1])}" r="3.5" fill="${col}"/></svg>
+    <div class="tiny muted row" style="justify-content:space-between"><span>${esc(P[0][0])}</span><span>dashed = rule lines${bands.length?" ("+bands.join(", ")+")":""}</span><span>${esc(P[P.length-1][0])}</span></div>`;
+}
+const LIGHT={clear:"Clear",watch:"Watch",warning:"Warning",context:"Context"};
+function healthHtml(){
+  const R=S.recession; if(!R)return '<div class="banner small">Economic health lights appear after the next run.</div>';
+  const n=R.counts, tot=n.clear+n.watch+n.warning||1;
+  const order={warning:0,watch:1,clear:2,context:3};
+  const cards=[...R.indicators].sort((a,b)=>order[a.status]-order[b.status]).map(i=>`<div class="card vit s-${esc(i.status)}">
+    <div class="hd"><h3 style="margin:0;font-size:14px">${esc(i.label)}</h3><span class="light l-${esc(i.status)}">${LIGHT[i.status]}</span></div>
+    <div class="small">${i.value!=null&&i.status!=="context"?`<span class="val">${esc(String(i.value))}${i.unit==="%"?"%":""}</span> <span class="muted">${i.unit&&i.unit!=="%"?esc(i.unit):""}</span><br>`:""}${esc(i.reading)}${i.stale?' <span class="pill" title="Today\'s fetch failed; showing the last good reading">stale</span>':""}</div>
+    ${i.chart?vChart(i.chart,i.status):""}
+    ${i.table?`<table class="small" style="width:100%">${i.table.map(t=>`<tr><td>${esc(t.country)}</td><td class="num">$${t.dollar_price.toFixed(2)}</td><td class="num ${t.vs_usd_pct<0?"down":"up"}">${t.vs_usd_pct>0?"+":""}${t.vs_usd_pct}% vs $</td></tr>`).join("")}</table>`:""}
+    <details class="tiny"><summary>Rule and why it matters</summary><p><b>Rule:</b> ${esc(i.rule)}</p><p>${esc(i.why)}</p>
+      <p class="muted">Source: <a href="${safeUrl(i.source_url)}" target="_blank" rel="noopener">${esc(i.source)}</a> · data through ${esc(i.as_of)}</p></details></div>`).join("");
+  return `<h2>Economic health check <span class="muted small">vital signs, not a forecast</span></h2>
+    <div class="card" style="margin-bottom:12px"><div class="row" style="justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <div><span class="light l-${esc(R.overall)}" style="font-size:14px">Overall: ${LIGHT[R.overall]}</span>
+        <span class="small" style="margin-left:8px"><b class="st-failing">${n.warning}</b> warning · <b class="st-degraded">${n.watch}</b> watch · <b class="st-ok">${n.clear}</b> clear</span></div>
+      <span class="tiny muted">updated ${esc(fmtDate(new Date(R.updated)))}</span></div>
+      <div class="gauge" aria-hidden="true"><i style="width:${n.warning/tot*100}%;background:var(--bad)"></i><i style="width:${n.watch/tot*100}%;background:var(--warn)"></i><i style="width:${n.clear/tot*100}%;background:var(--ok)"></i></div>
+      <div class="tiny muted">${esc(R.overall_rule)} Each light means "this measure is in a zone that has come before past downturns, go look", nothing more. Not financial advice.</div></div>
+    <div class="grid g3">${cards}</div>`;
 }
 
 /* ── SIGNALS ──────────────────────────────────────────── */
@@ -899,8 +966,8 @@ window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==
   const h=location.hash.slice(1); if(TABS.some(t=>t[0]===h)) S.view=h;
   renderTabs(); TABS.forEach(([k])=>$("view-"+k).classList.toggle("hidden",k!==S.view));
   try{
-    const [items,signals,health,bills,mk,tr,fi,ft]=await load();
-    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft;
+    const [items,signals,health,bills,mk,tr,fi,ft,rc]=await load();
+    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft; S.recession=rc;
     S.itemsDoc=items; S.items=items.items||[]; S.signals=signals; S.health=health; S.bills=bills;
     renderHeader(); renderBanners(); render();
   }catch(e){

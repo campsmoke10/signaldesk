@@ -1,0 +1,57 @@
+# Congress digest rules: plain lists, no AI model. Edit freely.
+#
+# The scanner reads each hearing transcript, committee report and daily Congressional Record
+# index and writes bullets: what it was about, who testified, most-used terms, key lines,
+# and "side topics": alert words that came up only briefly in a document about something else
+# (the "they were talking about puppies, then someone said strike China" case).
+
+max_new_per_run: 25          # transcripts fetched per morning (the rest wait for the next run)
+max_chars: 600000            # read at most this much of one document
+
+# A category is a SIDE TOPIC when it is mentioned at most `side_topic_max` times and none of its
+# words appear in the title. Mentioned more often = it was a real subject of the session.
+side_topic_max: 4
+
+alerts:
+  military_force:
+    label: Military force / war
+    phrases: [military strike*, airstrike*, air strike*, nuclear strike*, nuclear weapon*, nuke, nukes,
+              use of force, declare war, declaration of war, go to war, war with, invade, invasion,
+              boots on the ground, bombing, bombed, blockade]
+  emergency_powers:
+    label: Emergency powers
+    phrases: [national emergency, emergency powers, martial law, insurrection act, state of emergency,
+              suspend habeas]
+  markets_money:
+    label: Markets / money
+    phrases: [debt ceiling, government shutdown, shutdown, rate cut*, rate hike*, interest rate*,
+              bank failure*, bailout*, recession, stock market, crypto*, bitcoin, stablecoin*, default on]
+  trade_sanctions:
+    label: Trade / tariffs / sanctions
+    phrases: [tariff*, trade war, embargo*, sanction*, export control*, entity list]
+  ethics_legal:
+    label: Ethics / legal jeopardy
+    phrases: [quid pro quo, brib*, insider trading, conflict of interest, conflicts of interest,
+              impeach*, subpoena*, indict*, illegal, unconstitutional, criminal referral]
+  public_health:
+    label: Public health emergency
+    phrases: [pandemic, outbreak, epidemic, bioweapon*]
+  ai_tech:
+    label: AI / chips / data centers
+    phrases: [artificial intelligence, AI chip*, data center*, semiconductor*, nvidia, chipmak*]
+
+# Procedural phrases that are never "key terms" or "key lines"
+procedural: [gentleman yields, gentlelady yields, gentlewoman yields, yield back, yields back, ranking member,
+             time has expired, time expired, unanimous consent, without objection, recognized for, recognize,
+             5 minutes, five minutes, thank you, opening statement, prepared statement, for the record,
+             questions for the record, the chair, the chairman, the committee, the subcommittee, the hearing,
+             distinguished, member of the committee, members of the committee, graphic not available,
+             tiff format, government publishing office, house of representatives, washington dc]
+
+# Congressional Record sections that are housekeeping, not substance
+record_skip: [prayer, pledge of allegiance, adjournment, executive communications, petitions and memorials,
+              additional sponsors, journal, daily digest, house of representatives, senate, morning business,
+              communications, message from the house, message from the senate, enrolled bills,
+              reports of committees, introduction of bills, submitted resolutions, amendments submitted,
+              notices of hearings, authority for committees to meet, privileges of the floor, leave of absence,
+              recess, order for adjournment, program, extensions of remarks, measures referred, senate resolutions]

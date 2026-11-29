@@ -16,7 +16,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 import yaml
 
-from . import fiscal, ftc, heal, legis, markets, trades
+from . import digest, fiscal, ftc, heal, legis, markets, recession, trades
 from .fetch import Fetcher, build_user_agent
 from .infer import Engine, emerging_terms, item_date
 
@@ -76,6 +76,12 @@ def track_changes(old: dict, new: dict, pub: str | None, now: datetime) -> None:
         old.setdefault("revisions", []).append({"at": stamp, "changes": changes})
         old["title"], old["summary"] = new["title"], new["summary"] or old.get("summary", "")
         om.update({k: v for k, v in nm.items() if v is not None})
+
+
+class _NoFetch:
+    """Offline runs never fetch transcripts."""
+    def get(self, url, **kw):
+        raise RuntimeError("offline")
 
 
 def main(argv=None) -> int:
@@ -166,12 +172,27 @@ def main(argv=None) -> int:
     # sources that were not run this time keep their previous health row
     old_rows = {r["id"]: r for r in load_json(data / "health.json", {"sources": []})["sources"]}
     ran = {r["id"] for r in health_rows}
-    active_ids = {s["id"] for s in cfg["sources"] if s.get("enabled", True)} | {"markets", "trades", "fiscal", "crypto"}
+    active_ids = {s["id"] for s in cfg["sources"] if s.get("enabled", True)} | {"markets", "trades", "fiscal", "crypto", "recession"}
     health_rows += [r for sid, r in old_rows.items() if sid not in ran and sid in active_ids]
+
+    if not args.only and cfg.get("recession", {}).get("enabled"):
+        rd, rh = recession.collect(fetcher, cfg["recession"], load_json(data / "recession.json", {}), now)
+        write_json(data / "recession.json", rd)
+        health_rows.append(rh)
+        print(f"→ {'recession':<22} {rh['status']:<9} {rh['message']}")
 
     # retention and re-scoring
     cutoff = now - timedelta(days=settings.get("retention_days", 120))
     items = [i for i in archive.values() if item_date(i) >= cutoff and i["source_id"] in weights]
+    dg_path = ROOT / "digest.yaml"
+    if dg_path.exists():
+        scanner = digest.Scanner(yaml.safe_load(dg_path.read_text()), yaml.safe_load(args.themes.read_text())
+                                 if getattr(args, "themes", None) else yaml.safe_load((ROOT / "themes.yaml").read_text()))
+        dcache = load_json(data / "digests.json", {})
+        congress = [i for i in items if i["group"] == "legislative"]
+        dstats = digest.run(congress, fetcher if not args.fixtures else _NoFetch(), scanner, dcache, now)
+        write_json(data / "digests.json", dcache)
+        print(f"→ {'congress digests':<22} {dstats}")
     for it in items:
         engine.score_item(it, weights.get(it["source_id"], 1.0), now)
     items.sort(key=lambda i: (-i["rank_score"], i["title"]))

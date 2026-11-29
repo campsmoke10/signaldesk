@@ -592,3 +592,8 @@ watchlist:
   - {name: Berkshire Hathaway, ticker: BRK, cik: 1067983}
   - {name: Walmart, ticker: WMT, cik: 104169}
   - {name: Tesla, ticker: TSLA, cik: 1318605}
+
+# Economic health check on the Nation tab (tracker/recession.py has every rule).
+recession:
+  enabled: true
+  disable: []          # list indicator ids here to switch any off, e.g. [bigmac]
