@@ -1,0 +1,2424 @@
+{
+ "generated": "2026-11-29T00:19:09+00:00",
+ "tracking_since": "2026-11-29T00:19:09+00:00",
+ "tracked_days": 0,
+ "provisional": true,
+ "version": 1,
+ "params": {
+  "title_multiplier": 3.0,
+  "summary_multiplier": 1.0,
+  "min_theme_score": 1.0,
+  "recency_half_life_days": 5,
+  "window_days": 7,
+  "baseline_days": 28,
+  "momentum_alert": 1.5,
+  "breadth_alert": 3
+ },
+ "themes": [
+  {
+   "id": "global_development",
+   "label": "Global development and the UN agenda",
+   "heat": 178.15,
+   "baseline_per_window": 19.96,
+   "momentum": 8.92,
+   "breadth": 4,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 25,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "secretary-general",
+     12
+    ],
+    [
+     "security council",
+     5
+    ],
+    [
+     "resolution*",
+     5
+    ],
+    [
+     "humanitarian",
+     3
+    ],
+    [
+     "food security",
+     3
+    ],
+    [
+     "peacekeep*",
+     2
+    ]
+   ],
+   "lean": {
+    "tightening": 1,
+    "neutral": 22,
+    "easing": 2
+   },
+   "top_items": [
+    "ec86a7d016192b7d",
+    "d0818a5db96000e0",
+    "08855b638be52660",
+    "ca8a42b70f017698",
+    "df941b8b964eb6b1",
+    "ef4727089511248c"
+   ],
+   "daily": [
+    0,
+    9.9,
+    4.4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2.75,
+    0,
+    22.0,
+    0,
+    0,
+    0,
+    4.95,
+    9.9,
+    0,
+    25.96,
+    0,
+    20.0,
+    20.0,
+    56.15,
+    59.1,
+    18.9,
+    4.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "banking_financial_stability",
+   "label": "Banking, capital rules and financial stability",
+   "heat": 123.1,
+   "baseline_per_window": 68.53,
+   "momentum": 1.8,
+   "breadth": 8,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 15,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "bank*",
+     13
+    ],
+    [
+     "financial stability",
+     2
+    ],
+    [
+     "financial policy committee",
+     2
+    ],
+    [
+     "supervision",
+     1
+    ],
+    [
+     "basel",
+     1
+    ],
+    [
+     "systemically important",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 15
+   },
+   "top_items": [
+    "b309709b94e31714",
+    "4fc117019bfe72da",
+    "f8e3d423507afea6",
+    "ab7997f9952e4a31",
+    "de644119380240ec",
+    "ab6f331aa4cd9839"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    21.45,
+    0,
+    0,
+    0,
+    0,
+    0,
+    18.0,
+    25.0,
+    0,
+    0,
+    9.0,
+    0,
+    17.5,
+    0,
+    24.2,
+    3.3,
+    0,
+    0,
+    26.4,
+    25.2,
+    34.0,
+    30.4,
+    39.65,
+    0,
+    0,
+    45.8,
+    11.0,
+    31.65,
+    21.45,
+    13.2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "sanctions_geopolitics",
+   "label": "Sanctions, security and geopolitics",
+   "heat": 122.93,
+   "baseline_per_window": 68.89,
+   "momentum": 1.78,
+   "breadth": 10,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 16,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "ukrain*",
+     6
+    ],
+    [
+     "defense",
+     3
+    ],
+    [
+     "iran*",
+     3
+    ],
+    [
+     "shadow banking",
+     2
+    ],
+    [
+     "russia*",
+     2
+    ],
+    [
+     "critical infrastructure",
+     2
+    ]
+   ],
+   "lean": {
+    "tightening": 1,
+    "neutral": 15
+   },
+   "top_items": [
+    "ec86a7d016192b7d",
+    "4fc117019bfe72da",
+    "f8e3d423507afea6",
+    "0910f6ede3af46c4",
+    "67d17308d9ce1b11",
+    "2ad3b6fa20d4a18f"
+   ],
+   "daily": [
+    0,
+    0,
+    35.5,
+    0,
+    0,
+    0,
+    0,
+    5.85,
+    12.0,
+    0,
+    25.65,
+    0,
+    0,
+    0,
+    0,
+    3.15,
+    11.4,
+    0,
+    51.05,
+    0,
+    0,
+    0,
+    0,
+    30.26,
+    47.51,
+    53.2,
+    0,
+    6.0,
+    36.0,
+    20.38,
+    40.55,
+    6.0,
+    10.4,
+    3.6,
+    0
+   ]
+  },
+  {
+   "id": "tech_ai_semis",
+   "label": "Technology, AI and semiconductors",
+   "heat": 112.98,
+   "baseline_per_window": 41.53,
+   "momentum": 2.72,
+   "breadth": 6,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 15,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "artificial intelligence",
+     7
+    ],
+    [
+     "cybersecurity",
+     4
+    ],
+    [
+     "ai",
+     3
+    ],
+    [
+     "data center*",
+     2
+    ],
+    [
+     "semiconductor*",
+     1
+    ],
+    [
+     "chip*",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 15
+   },
+   "top_items": [
+    "08855b638be52660",
+    "ca8a42b70f017698",
+    "df941b8b964eb6b1",
+    "ef4727089511248c",
+    "b6f8417c285eca3f",
+    "3b14f99caa1ea5b0"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    0,
+    0,
+    0,
+    2.97,
+    0,
+    9.9,
+    7.2,
+    0,
+    0,
+    0,
+    25.97,
+    0,
+    30.94,
+    25.94,
+    43.4,
+    0,
+    0,
+    19.0,
+    50.1,
+    32.3,
+    3.6,
+    1.98,
+    6.0,
+    0
+   ]
+  },
+  {
+   "id": "housing_credit",
+   "label": "Housing and consumer credit",
+   "heat": 79.9,
+   "baseline_per_window": 2.92,
+   "momentum": 27.32,
+   "breadth": 5,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 8,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "housing",
+     5
+    ],
+    [
+     "truth in lending",
+     2
+    ],
+    [
+     "mortgage*",
+     2
+    ],
+    [
+     "appraisal",
+     2
+    ],
+    [
+     "consumer credit",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 6,
+    "easing": 2
+   },
+   "top_items": [
+    "a3e03f41060839c8",
+    "c1ddcc13fe2b37ca",
+    "b309709b94e31714",
+    "f7c217163b9f05d7",
+    "de206bad7d5048b3",
+    "bc5965accaea7a69"
+   ],
+   "daily": [
+    0,
+    0,
+    11.7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    42.4,
+    5.4,
+    13.2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "climate_environment",
+   "label": "Climate and environment",
+   "heat": 47.45,
+   "baseline_per_window": 23.36,
+   "momentum": 2.03,
+   "breadth": 4,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 6,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "climate",
+     4
+    ],
+    [
+     "cop3*",
+     2
+    ],
+    [
+     "ocean*",
+     2
+    ]
+   ],
+   "lean": {
+    "neutral": 6
+   },
+   "top_items": [
+    "1be2723bd8d76536",
+    "0e71b2d3ffbf414e",
+    "6e4fb4168ed0de04",
+    "db97d027b1c3c94f",
+    "a9ac24ee4d0c2193",
+    "66683e41449f7a20"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4.46,
+    0,
+    0,
+    0,
+    19.4,
+    11.0,
+    0,
+    11.0,
+    0,
+    0,
+    18.8,
+    0,
+    15.05,
+    11.0,
+    0,
+    0,
+    20.0,
+    12.0,
+    9.9,
+    4.05,
+    0,
+    0,
+    1.5,
+    0
+   ]
+  },
+  {
+   "id": "fiscal_budget",
+   "label": "Fiscal policy, budget and debt",
+   "heat": 41.46,
+   "baseline_per_window": 23.36,
+   "momentum": 1.78,
+   "breadth": 5,
+   "convergence": 2,
+   "groups": [
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 8,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "tax",
+     3
+    ],
+    [
+     "appropriation*",
+     2
+    ],
+    [
+     "spending",
+     2
+    ],
+    [
+     "shutdown",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 7,
+    "tightening": 1
+   },
+   "top_items": [
+    "e3de6d75b1a861f7",
+    "332da9b5baf24beb",
+    "7166d8273552594f",
+    "219854e5badcb01c",
+    "b89afccaf6cae128",
+    "9d63cf9f4987dd01"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    4.95,
+    2.2,
+    0,
+    0,
+    1.35,
+    8.94,
+    1.5,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    0,
+    11.0,
+    0,
+    6.0,
+    0,
+    0,
+    15.94,
+    0,
+    0,
+    0,
+    32.55,
+    0,
+    0,
+    8.1,
+    9.45,
+    8.25,
+    2.7,
+    12.96,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "trade_tariffs",
+   "label": "Trade and tariffs",
+   "heat": 38.4,
+   "baseline_per_window": 23.79,
+   "momentum": 1.61,
+   "breadth": 5,
+   "convergence": 2,
+   "groups": [
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 6,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "export control*",
+     2
+    ],
+    [
+     "exports",
+     2
+    ],
+    [
+     "supply chain*",
+     1
+    ],
+    [
+     "imports",
+     1
+    ],
+    [
+     "customs",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 6
+   },
+   "top_items": [
+    "e3df3f4a4476f095",
+    "f7c217163b9f05d7",
+    "c2380619f38d31a8",
+    "03f078dc1bc29b11",
+    "7aefd389272a5218",
+    "0b36e99506abf562"
+   ],
+   "daily": [
+    0,
+    0,
+    35.5,
+    0,
+    16.9,
+    0,
+    0,
+    10.35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    18.0,
+    14.4,
+    0,
+    0,
+    23.1,
+    12.0,
+    3.3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "labor_market",
+   "label": "Labor market",
+   "heat": 21.12,
+   "baseline_per_window": 8.7,
+   "momentum": 2.43,
+   "breadth": 4,
+   "convergence": 2,
+   "groups": [
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 5,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "employment",
+     5
+    ]
+   ],
+   "lean": {
+    "neutral": 5
+   },
+   "top_items": [
+    "4058665767a544fd",
+    "5245e9940b9b9b3a",
+    "584bbbfce880d395",
+    "540f9edd979c98ff",
+    "3e5b1c68507451db"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1.8,
+    0,
+    0,
+    0,
+    0,
+    1.98,
+    12.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    0,
+    0,
+    0,
+    10.0,
+    0,
+    0,
+    6.0,
+    0,
+    7.92,
+    7.2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "digital_money",
+   "label": "Digital money, payments and crypto",
+   "heat": 20.05,
+   "baseline_per_window": 10.32,
+   "momentum": 1.94,
+   "breadth": 3,
+   "convergence": 2,
+   "groups": [
+    "international",
+    "us_federal"
+   ],
+   "items_in_window": 3,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "digital money",
+     1
+    ],
+    [
+     "card payment*",
+     1
+    ],
+    [
+     "tokeniz*",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 3
+   },
+   "top_items": [
+    "ae1611a573b8de4c",
+    "07cce1e3a84d7bdc",
+    "215ccb5ef6a3f238"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10.2,
+    0,
+    13.97,
+    17.1,
+    0,
+    0,
+    0,
+    0,
+    11.05,
+    0,
+    9.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "energy_commodities",
+   "label": "Energy and commodities",
+   "heat": 73.51,
+   "baseline_per_window": 74.8,
+   "momentum": 0.98,
+   "breadth": 7,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 10,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "energy",
+     8
+    ],
+    [
+     "oil",
+     2
+    ],
+    [
+     "crude",
+     1
+    ],
+    [
+     "petroleum",
+     1
+    ],
+    [
+     "grid",
+     1
+    ]
+   ],
+   "lean": {
+    "tightening": 1,
+    "neutral": 9
+   },
+   "top_items": [
+    "ec86a7d016192b7d",
+    "d195b85d5017d3dd",
+    "8c6e44e331076733",
+    "67d17308d9ce1b11",
+    "0717633d8f4b62a5",
+    "1cef3414ba700331"
+   ],
+   "daily": [
+    24.3,
+    0,
+    22.9,
+    10.0,
+    16.9,
+    0,
+    0,
+    14.3,
+    3.0,
+    36.66,
+    0,
+    0,
+    12.35,
+    0,
+    5.94,
+    22.7,
+    9.9,
+    0,
+    11.0,
+    9.75,
+    0,
+    0,
+    16.9,
+    14.5,
+    32.3,
+    35.8,
+    0,
+    0,
+    10.0,
+    23.35,
+    25.19,
+    0,
+    2.97,
+    12.0,
+    0
+   ]
+  },
+  {
+   "id": "corporate_actions",
+   "label": "Corporate actions (deals, earnings, leadership)",
+   "heat": 52.95,
+   "baseline_per_window": 46.16,
+   "momentum": 1.15,
+   "breadth": 4,
+   "convergence": 3,
+   "groups": [
+    "corporate",
+    "international",
+    "us_federal"
+   ],
+   "items_in_window": 8,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "acquisition",
+     3
+    ],
+    [
+     "8-k",
+     3
+    ],
+    [
+     "appoint*",
+     2
+    ],
+    [
+     "guidance",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 8
+   },
+   "top_items": [
+    "de644119380240ec",
+    "755bbc8226d7f1c9",
+    "0910f6ede3af46c4",
+    "c3e4a113a4c3b5cc",
+    "3f9dfa5576268bf6",
+    "81778504e6fcd222"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    4.95,
+    0,
+    0,
+    0,
+    14.04,
+    0,
+    3.6,
+    18.0,
+    0,
+    0,
+    0,
+    17.64,
+    7.3,
+    0,
+    14.4,
+    18.3,
+    0,
+    0,
+    10.8,
+    24.84,
+    1.35,
+    28.64,
+    20.8,
+    0,
+    0,
+    14.4,
+    14.6,
+    21.2,
+    2.75,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "energy_technology",
+   "label": "Energy technology, machinery and processes",
+   "heat": 50.6,
+   "baseline_per_window": 52.36,
+   "momentum": 0.97,
+   "breadth": 4,
+   "convergence": 3,
+   "groups": [
+    "energy",
+    "international",
+    "legislative"
+   ],
+   "items_in_window": 6,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "nuclear",
+     2
+    ],
+    [
+     "data center*",
+     2
+    ],
+    [
+     "grid",
+     1
+    ],
+    [
+     "isotope*",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 6
+   },
+   "top_items": [
+    "d195b85d5017d3dd",
+    "8c6e44e331076733",
+    "67d17308d9ce1b11",
+    "5fceaba2308d90b4",
+    "1cef3414ba700331",
+    "7f50ee3db0cadc3f"
+   ],
+   "daily": [
+    24.3,
+    0,
+    13.0,
+    0,
+    16.9,
+    0,
+    0,
+    14.3,
+    3.5,
+    9.9,
+    0,
+    0,
+    12.35,
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    0,
+    9.75,
+    0,
+    0,
+    18.1,
+    13.0,
+    16.43,
+    48.0,
+    0,
+    0,
+    16.6,
+    28.0,
+    0,
+    0,
+    0,
+    6.0,
+    0
+   ]
+  },
+  {
+   "id": "monetary_policy",
+   "label": "Monetary policy and rates",
+   "heat": 48.4,
+   "baseline_per_window": 33.37,
+   "momentum": 1.45,
+   "breadth": 3,
+   "convergence": 2,
+   "groups": [
+    "international",
+    "us_federal"
+   ],
+   "items_in_window": 5,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "interest rate*",
+     2
+    ],
+    [
+     "monetary policy",
+     2
+    ],
+    [
+     "governing council",
+     1
+    ],
+    [
+     "discount rate",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 5
+   },
+   "top_items": [
+    "cafb580033841375",
+    "1be2723bd8d76536",
+    "8d943872aaa7a804",
+    "a22a480c189f7b85",
+    "22293f293de5883e"
+   ],
+   "daily": [
+    0,
+    0,
+    30.06,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    11.0,
+    0,
+    0,
+    0,
+    9.0,
+    12.0,
+    0,
+    12.6,
+    0,
+    0,
+    0,
+    10.0,
+    10.8,
+    12.6,
+    16.4,
+    0,
+    0,
+    0,
+    12.0,
+    14.4,
+    0,
+    10.0,
+    12.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "inflation_prices",
+   "label": "Inflation and prices",
+   "heat": 41.5,
+   "baseline_per_window": 34.83,
+   "momentum": 1.19,
+   "breadth": 4,
+   "convergence": 2,
+   "groups": [
+    "international",
+    "us_federal"
+   ],
+   "items_in_window": 6,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "prices",
+     3
+    ],
+    [
+     "cpi",
+     1
+    ],
+    [
+     "inflation",
+     1
+    ],
+    [
+     "producer price*",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 4,
+    "tightening": 1,
+    "easing": 1
+   },
+   "top_items": [
+    "8d943872aaa7a804",
+    "3ef775ec92a3e483",
+    "5aaf6e1a7df780d5",
+    "efeeaca768a31dfd",
+    "e4597ccd5fe15679",
+    "41ce420938700983"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    9.0,
+    0,
+    0,
+    0,
+    9.0,
+    0,
+    12.3,
+    0,
+    0,
+    0,
+    0,
+    12.0,
+    0,
+    0,
+    22.0,
+    12.0,
+    0,
+    0,
+    19.0,
+    0,
+    0,
+    22.0,
+    22.0,
+    0,
+    0,
+    3.0,
+    19.5,
+    9.0,
+    10.0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "competition_consumer",
+   "label": "Competition and consumer protection",
+   "heat": 34.2,
+   "baseline_per_window": 21.75,
+   "momentum": 1.57,
+   "breadth": 1,
+   "convergence": 1,
+   "groups": [
+    "us_federal"
+   ],
+   "items_in_window": 3,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "ftc",
+     3
+    ],
+    [
+     "antitrust",
+     1
+    ],
+    [
+     "anticompetitive",
+     1
+    ],
+    [
+     "deceptive",
+     1
+    ],
+    [
+     "unfair",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 3
+   },
+   "top_items": [
+    "a1590c0d912ba4a9",
+    "e3df3f4a4476f095",
+    "0910f6ede3af46c4"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20.4,
+    12.0,
+    0,
+    12.0,
+    12.0,
+    0,
+    0,
+    0,
+    12.0,
+    6.6,
+    0,
+    12.0,
+    0,
+    0,
+    0,
+    12.0,
+    22.2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "macro_outlook",
+   "label": "Growth and economic outlook",
+   "heat": 30.93,
+   "baseline_per_window": 28.15,
+   "momentum": 1.1,
+   "breadth": 5,
+   "convergence": 2,
+   "groups": [
+    "international",
+    "legislative"
+   ],
+   "items_in_window": 7,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "growth",
+     5
+    ],
+    [
+     "economy",
+     2
+    ],
+    [
+     "economic activity",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 7
+   },
+   "top_items": [
+    "8d943872aaa7a804",
+    "e3de6d75b1a861f7",
+    "777682189fa6f92e",
+    "75a6985ac9a76129",
+    "184e888caef65445",
+    "b3393ebcc0c24bf8"
+   ],
+   "daily": [
+    3.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    4.95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24.0,
+    11.4,
+    0,
+    0,
+    7.2,
+    0,
+    22.6,
+    0,
+    0,
+    0,
+    28.45,
+    2.0,
+    0,
+    0,
+    2.7,
+    1.65,
+    14.7,
+    11.88,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "enforcement_legal",
+   "label": "Enforcement and legal actions",
+   "heat": 14.6,
+   "baseline_per_window": 50.08,
+   "momentum": 0.29,
+   "breadth": 3,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 3,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "penalt*",
+     1
+    ],
+    [
+     "charges",
+     1
+    ],
+    [
+     "investigation",
+     1
+    ]
+   ],
+   "lean": {
+    "tightening": 1,
+    "neutral": 2
+   },
+   "top_items": [
+    "5aaf6e1a7df780d5",
+    "4daff48c342e8ab1",
+    "786ea160562174cc"
+   ],
+   "daily": [
+    0,
+    0,
+    12.6,
+    11.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14.0,
+    0,
+    0,
+    0,
+    12.0,
+    14.8,
+    0,
+    26.0,
+    6.6,
+    0,
+    0,
+    10.0,
+    12.0,
+    0,
+    25.0,
+    56.3,
+    0,
+    0,
+    2.0,
+    9.0,
+    3.6,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "research_funding",
+   "label": "Research grants and funding opportunities",
+   "heat": 0,
+   "baseline_per_window": 22.11,
+   "momentum": 0.0,
+   "breadth": 0,
+   "convergence": 0,
+   "groups": [],
+   "items_in_window": 0,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [],
+   "lean": {},
+   "top_items": [],
+   "daily": [
+    14.3,
+    0,
+    0,
+    10.0,
+    16.9,
+    0,
+    0,
+    14.3,
+    0,
+    10.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13.05,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "radar": {
+  "recent_days": 14,
+  "baseline_days": 56,
+  "lenses": {
+   "all": [
+    {
+     "term": "hrg",
+     "recent": 58,
+     "baseline": 0,
+     "lift": 468.0,
+     "score": 1335.8,
+     "new": true,
+     "examples": [
+      "7166d8273552594f",
+      "73b1e4b100d69ef6",
+      "a922205edaf3f94d"
+     ]
+    },
+    {
+     "term": "serial",
+     "recent": 32,
+     "baseline": 0,
+     "lift": 260.0,
+     "score": 636.36,
+     "new": true,
+     "examples": [
+      "c2380619f38d31a8",
+      "332da9b5baf24beb",
+      "f04e22e478cec54d"
+     ]
+    },
+    {
+     "term": "capital",
+     "recent": 10,
+     "baseline": 0,
+     "lift": 84.0,
+     "score": 141.0,
+     "new": true,
+     "examples": [
+      "d35878d4928ffd7d",
+      "6643ce7d417cd21b",
+      "7aefd389272a5218"
+     ]
+    },
+    {
+     "term": "cyber",
+     "recent": 8,
+     "baseline": 0,
+     "lift": 68.0,
+     "score": 104.59,
+     "new": true,
+     "examples": [
+      "ae7e0e34d0007deb",
+      "4b30217b04814dc5",
+      "5d49ffafd0efb69d"
+     ]
+    },
+    {
+     "term": "hearings examine",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 101.19,
+     "new": true,
+     "examples": [
+      "f7c217163b9f05d7",
+      "5245e9940b9b9b3a",
+      "a4d0a0c9cd235b1a"
+     ]
+    },
+    {
+     "term": "briefing",
+     "recent": 7,
+     "baseline": 0,
+     "lift": 60.0,
+     "score": 87.34,
+     "new": true,
+     "examples": [
+      "23c095c55c9e668a",
+      "3661c75f4cff5228",
+      "d9c2c1225caba5b4"
+     ]
+    },
+    {
+     "term": "hearings",
+     "recent": 7,
+     "baseline": 0,
+     "lift": 60.0,
+     "score": 87.34,
+     "new": true,
+     "examples": [
+      "f7c217163b9f05d7",
+      "5245e9940b9b9b3a",
+      "a4d0a0c9cd235b1a"
+     ]
+    },
+    {
+     "term": "homeland security",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 78.84,
+     "new": true,
+     "examples": [
+      "44b43bf0bc9098ca",
+      "9f6542cf0d4d920c",
+      "086a9ce0e0351861"
+     ]
+    },
+    {
+     "term": "other purposes",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 78.84,
+     "new": true,
+     "examples": [
+      "1cef3414ba700331",
+      "b6db7ea2c0ad2a03",
+      "35c22a578f6490dc"
+     ]
+    },
+    {
+     "term": "appropriations",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "7166d8273552594f",
+      "219854e5badcb01c",
+      "a6e97c08150f2317"
+     ]
+    },
+    {
+     "term": "building",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "0e338f2c0974c102",
+      "68f7568364b43958",
+      "074458545eea88d2"
+     ]
+    },
+    {
+     "term": "banking",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "b309709b94e31714",
+      "ab6f331aa4cd9839",
+      "4fc117019bfe72da"
+     ]
+    },
+    {
+     "term": "chief",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "b6f8417c285eca3f",
+      "0e71b2d3ffbf414e",
+      "e1f25122459ac1e1"
+     ]
+    },
+    {
+     "term": "artificial intelligence",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 57.94,
+     "new": true,
+     "examples": [
+      "df941b8b964eb6b1",
+      "a375b66d7271cb68",
+      "16d9996b155e82e8"
+     ]
+    },
+    {
+     "term": "boris vuj",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 57.94,
+     "new": true,
+     "examples": [
+      "17153b2f94661254",
+      "187457c925c6dda0",
+      "e761572b8212c00f"
+     ]
+    }
+   ],
+   "energy": [
+    {
+     "term": "joint",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "356907a02998b458",
+      "e48229c67c129257",
+      "1a855ddbf341e825"
+     ]
+    },
+    {
+     "term": "mid-atlantic",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "32b3c106caa48f9b",
+      "7b97ac22d1db0f2b"
+     ]
+    },
+    {
+     "term": "countries",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "e48229c67c129257",
+      "1a855ddbf341e825"
+     ]
+    },
+    {
+     "term": "grid",
+     "recent": 2,
+     "baseline": 1,
+     "lift": 6.7,
+     "score": 5.13,
+     "new": false,
+     "examples": [
+      "5e451cde3ea16a0c",
+      "7b97ac22d1db0f2b"
+     ]
+    }
+   ],
+   "un": [
+    {
+     "term": "women",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "d0818a5db96000e0",
+      "63770ee44daa01e7",
+      "732902948ae858c3"
+     ]
+    },
+    {
+     "term": "chief",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 55.19,
+     "new": true,
+     "examples": [
+      "b6f8417c285eca3f",
+      "0e71b2d3ffbf414e",
+      "c1c9d14ac2b91a7a"
+     ]
+    },
+    {
+     "term": "war",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 55.19,
+     "new": true,
+     "examples": [
+      "ca8a42b70f017698",
+      "ef4727089511248c",
+      "66683e41449f7a20"
+     ]
+    },
+    {
+     "term": "attacks",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 40.56,
+     "new": true,
+     "examples": [
+      "67d17308d9ce1b11",
+      "c8aa98c984c06ac0",
+      "c1c9d14ac2b91a7a"
+     ]
+    },
+    {
+     "term": "but",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 40.56,
+     "new": true,
+     "examples": [
+      "df941b8b964eb6b1",
+      "5a0050dcd41da65e",
+      "b15305e65488679d"
+     ]
+    },
+    {
+     "term": "peace",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "ca8a42b70f017698",
+      "df941b8b964eb6b1",
+      "071a95eb87ef1958"
+     ]
+    },
+    {
+     "term": "congo",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "271723a138c7a687",
+      "f00997e2ed727110",
+      "963c8811d214ca68"
+     ]
+    },
+    {
+     "term": "security council",
+     "recent": 5,
+     "baseline": 1,
+     "lift": 14.7,
+     "score": 26.28,
+     "new": false,
+     "examples": [
+      "ec86a7d016192b7d",
+      "ca8a42b70f017698",
+      "df941b8b964eb6b1"
+     ]
+    },
+    {
+     "term": "warns",
+     "recent": 6,
+     "baseline": 1,
+     "lift": 17.3,
+     "score": 23.61,
+     "new": false,
+     "examples": [
+      "ca8a42b70f017698",
+      "b6f8417c285eca3f",
+      "0e71b2d3ffbf414e"
+     ]
+    },
+    {
+     "term": "violence against",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "732902948ae858c3",
+      "f00997e2ed727110"
+     ]
+    },
+    {
+     "term": "fighting ituri",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "271723a138c7a687",
+      "963c8811d214ca68"
+     ]
+    },
+    {
+     "term": "peace efforts",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "ca8a42b70f017698",
+      "df941b8b964eb6b1"
+     ]
+    },
+    {
+     "term": "against women",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "732902948ae858c3",
+      "f00997e2ed727110"
+     ]
+    },
+    {
+     "term": "urges",
+     "recent": 5,
+     "baseline": 1,
+     "lift": 14.7,
+     "score": 18.4,
+     "new": false,
+     "examples": [
+      "b6f8417c285eca3f",
+      "6e4fb4168ed0de04",
+      "c8aa98c984c06ac0"
+     ]
+    },
+    {
+     "term": "spokesperson",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 15.38,
+     "new": true,
+     "examples": [
+      "23c095c55c9e668a",
+      "3661c75f4cff5228"
+     ]
+    }
+   ],
+   "congress": [
+    {
+     "term": "hrg",
+     "recent": 58,
+     "baseline": 0,
+     "lift": 468.0,
+     "score": 1335.8,
+     "new": true,
+     "examples": [
+      "7166d8273552594f",
+      "73b1e4b100d69ef6",
+      "a922205edaf3f94d"
+     ]
+    },
+    {
+     "term": "serial",
+     "recent": 32,
+     "baseline": 0,
+     "lift": 260.0,
+     "score": 636.36,
+     "new": true,
+     "examples": [
+      "c2380619f38d31a8",
+      "332da9b5baf24beb",
+      "f04e22e478cec54d"
+     ]
+    },
+    {
+     "term": "security",
+     "recent": 15,
+     "baseline": 0,
+     "lift": 124.0,
+     "score": 240.66,
+     "new": true,
+     "examples": [
+      "332da9b5baf24beb",
+      "70edbb473a9ed7b7",
+      "7d4050dae9547dec"
+     ]
+    },
+    {
+     "term": "nominations",
+     "recent": 11,
+     "baseline": 0,
+     "lift": 92.0,
+     "score": 160.03,
+     "new": true,
+     "examples": [
+      "b309709b94e31714",
+      "a4d0a0c9cd235b1a",
+      "fc45adc52a141b46"
+     ]
+    },
+    {
+     "term": "hearings examine",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 101.19,
+     "new": true,
+     "examples": [
+      "f7c217163b9f05d7",
+      "5245e9940b9b9b3a",
+      "a4d0a0c9cd235b1a"
+     ]
+    },
+    {
+     "term": "hearings",
+     "recent": 7,
+     "baseline": 0,
+     "lift": 60.0,
+     "score": 87.34,
+     "new": true,
+     "examples": [
+      "f7c217163b9f05d7",
+      "5245e9940b9b9b3a",
+      "a4d0a0c9cd235b1a"
+     ]
+    },
+    {
+     "term": "homeland security",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 78.84,
+     "new": true,
+     "examples": [
+      "44b43bf0bc9098ca",
+      "9f6542cf0d4d920c",
+      "086a9ce0e0351861"
+     ]
+    },
+    {
+     "term": "appropriations",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "7166d8273552594f",
+      "219854e5badcb01c",
+      "a6e97c08150f2317"
+     ]
+    },
+    {
+     "term": "military",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "7d4050dae9547dec",
+      "efc4921920bc01af",
+      "540f9edd979c98ff"
+     ]
+    },
+    {
+     "term": "building",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "0e338f2c0974c102",
+      "68f7568364b43958",
+      "074458545eea88d2"
+     ]
+    },
+    {
+     "term": "threats",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "a677066baede6f95",
+      "f04e22e478cec54d",
+      "5d49ffafd0efb69d"
+     ]
+    },
+    {
+     "term": "service",
+     "recent": 6,
+     "baseline": 0,
+     "lift": 52.0,
+     "score": 70.83,
+     "new": true,
+     "examples": [
+      "40a38c622490a9f2",
+      "35c22a578f6490dc",
+      "043dff06d4e55101"
+     ]
+    },
+    {
+     "term": "facilities",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 55.19,
+     "new": true,
+     "examples": [
+      "cf46aa6807dfae63",
+      "a96b4e08b7bbcfbc",
+      "b4452f630a04fa7a"
+     ]
+    },
+    {
+     "term": "ukraine",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 55.19,
+     "new": true,
+     "examples": [
+      "a677066baede6f95",
+      "d9c2c1225caba5b4",
+      "7d4050dae9547dec"
+     ]
+    },
+    {
+     "term": "science",
+     "recent": 5,
+     "baseline": 0,
+     "lift": 44.0,
+     "score": 55.19,
+     "new": true,
+     "examples": [
+      "7166d8273552594f",
+      "45026050c0dd7128",
+      "9e0df8d56bc00812"
+     ]
+    }
+   ],
+   "us_federal": [
+    {
+     "term": "capital",
+     "recent": 8,
+     "baseline": 0,
+     "lift": 68.0,
+     "score": 104.59,
+     "new": true,
+     "examples": [
+      "d35878d4928ffd7d",
+      "7aefd389272a5218",
+      "0b36e99506abf562"
+     ]
+    },
+    {
+     "term": "thanksgiving",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 40.56,
+     "new": true,
+     "examples": [
+      "e4597ccd5fe15679",
+      "b1c40e2558cb7289",
+      "bfeb75c3b6c2afb3"
+     ]
+    },
+    {
+     "term": "victims",
+     "recent": 4,
+     "baseline": 0,
+     "lift": 36.0,
+     "score": 40.56,
+     "new": true,
+     "examples": [
+      "57fb4aa92142cc4a",
+      "f14ae96a7f0d71a9",
+      "b2f12c72f4277f82"
+     ]
+    },
+    {
+     "term": "executive privileges",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 38.82,
+     "new": true,
+     "examples": [
+      "efc11db8925ade52",
+      "5508298fc20c2129",
+      "448283f08270856b"
+     ]
+    },
+    {
+     "term": "capital sentences",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 38.82,
+     "new": true,
+     "examples": [
+      "57fb4aa92142cc4a",
+      "f14ae96a7f0d71a9",
+      "b2f12c72f4277f82"
+     ]
+    },
+    {
+     "term": "victims heinous",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 38.82,
+     "new": true,
+     "examples": [
+      "57fb4aa92142cc4a",
+      "f14ae96a7f0d71a9",
+      "b2f12c72f4277f82"
+     ]
+    },
+    {
+     "term": "pursuit justice",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 38.82,
+     "new": true,
+     "examples": [
+      "57fb4aa92142cc4a",
+      "f14ae96a7f0d71a9",
+      "b2f12c72f4277f82"
+     ]
+    },
+    {
+     "term": "heinous crimes",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 38.82,
+     "new": true,
+     "examples": [
+      "57fb4aa92142cc4a",
+      "f14ae96a7f0d71a9",
+      "b2f12c72f4277f82"
+     ]
+    },
+    {
+     "term": "efficiencies",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "efc11db8925ade52",
+      "5508298fc20c2129",
+      "448283f08270856b"
+     ]
+    },
+    {
+     "term": "contracting",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "efc11db8925ade52",
+      "5508298fc20c2129",
+      "448283f08270856b"
+     ]
+    },
+    {
+     "term": "expeditious",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "57fb4aa92142cc4a",
+      "f14ae96a7f0d71a9",
+      "b2f12c72f4277f82"
+     ]
+    },
+    {
+     "term": "industries",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "3b14f99caa1ea5b0",
+      "2489de6e122b85c7",
+      "7c67c043cc6bbdde"
+     ]
+    },
+    {
+     "term": "protecting",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "bfb18c9a9ba5a157",
+      "5508298fc20c2129",
+      "448283f08270856b"
+     ]
+    },
+    {
+     "term": "americans",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "4574bbc9e903b110",
+      "bfb18c9a9ba5a157",
+      "5b1ada3023494b75"
+     ]
+    },
+    {
+     "term": "banking",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 27.17,
+     "new": true,
+     "examples": [
+      "ab6f331aa4cd9839",
+      "4fc117019bfe72da",
+      "f8e3d423507afea6"
+     ]
+    }
+   ]
+  }
+ },
+ "funding": [
+  "5e451cde3ea16a0c",
+  "d6480e4ffed53f61",
+  "21a995c9c117962f",
+  "07a0912014a572f2",
+  "08bbc0e9b3626ec1",
+  "5f992c71ebff1d88",
+  "d2c834ab0cf9ee80"
+ ]
+}

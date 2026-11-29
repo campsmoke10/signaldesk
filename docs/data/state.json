@@ -1,0 +1,343 @@
+{
+ "tracking_since": "2026-11-29T00:19:09+00:00",
+ "learned": {},
+ "health": {
+  "fed-press": {
+   "history": [
+    20
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "fed-speeches": {
+   "history": [
+    15
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "treasury-press": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "whitehouse-actions": {
+   "history": [
+    30
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "whitehouse-briefings": {
+   "history": [
+    30
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "whitehouse-news": {
+   "history": [
+    30
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "fedreg-presidential": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "fedreg-rules": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "ftc-press": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "ftc-hsr": {
+   "history": [
+    20
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "ftc-business-blog": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "stlfed-fred-blog": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "stlfed-research-news": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "sec-press": {
+   "history": [
+    25
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "cbo-pubs": {
+   "history": [
+    30
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "bls-latest": {
+   "history": [
+    1
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "govinfo-bills": {
+   "history": [
+    100
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "govinfo-enrolled": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "govinfo-laws": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "govinfo-record": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "govinfo-hearings": {
+   "history": [
+    100
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "govinfo-reports": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "senate-committees": {
+   "history": [
+    17
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "house-committees": {
+   "history": [
+    285
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "house-floor-week": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "congress-bills": {
+   "history": [],
+   "consecutive_failures": 0,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "doe-newsroom": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "doe-science": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "doe-eere": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "doe-hgeo": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "doe-infrastructure": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "arpa-e": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "osti-research": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "grants-doe": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "sec-8k-watchlist": {
+   "history": [
+    17
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "ecb-press": {
+   "history": [
+    15
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "boe-news": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "bis-press": {
+   "history": [
+    3
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "boj-whatsnew": {
+   "history": [
+    40
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "un-press": {
+   "history": [
+    10
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "un-news": {
+   "history": [
+    30
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "un-news-economy": {
+   "history": [
+    30
+   ],
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00"
+  },
+  "un-ilibrary": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  },
+  "imf-news": {
+   "history": [],
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null
+  }
+ },
+ "partial": {}
+}

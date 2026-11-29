@@ -1,0 +1,2090 @@
+{
+ "generated": "2026-11-29T00:19:09+00:00",
+ "counts": {
+  "ok": 40,
+  "needs_key": 1,
+  "failing": 7
+ },
+ "sources": [
+  {
+   "id": "sec-8k-watchlist",
+   "name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "type": "sec_8k",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "sec_api",
+   "url_used": "11/11 companies",
+   "items_found": 17,
+   "new_items": 17,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+     "result": "ok",
+     "detail": "Apple: 2 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+     "result": "ok",
+     "detail": "Microsoft: 2 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+     "result": "ok",
+     "detail": "NVIDIA: 3 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+     "result": "ok",
+     "detail": "Amazon: 0 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+     "result": "ok",
+     "detail": "Alphabet: 2 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0001326801.json",
+     "result": "ok",
+     "detail": "Meta Platforms: 3 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+     "result": "ok",
+     "detail": "JPMorgan Chase: 1 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0000034088.json",
+     "result": "ok",
+     "detail": "Exxon Mobil: 0 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+     "result": "ok",
+     "detail": "Berkshire Hathaway: 2 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+     "result": "ok",
+     "detail": "Walmart: 2 8-Ks"
+    },
+    {
+     "strategy": "sec_api",
+     "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+     "result": "ok",
+     "detail": "Tesla: 0 8-Ks"
+    }
+   ]
+  },
+  {
+   "id": "arpa-e",
+   "name": "ARPA-E news (experimental)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "type": "feed",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "discover",
+     "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights",
+     "result": "candidates",
+     "detail": "6 feed candidates"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://arpa-e.energy.gov/feed/",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://arpa-e.energy.gov/feed/"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://arpa-e.energy.gov/rss",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://arpa-e.energy.gov/rss"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://arpa-e.energy.gov/rss.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://arpa-e.energy.gov/rss.xml"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://arpa-e.energy.gov/feed.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://arpa-e.energy.gov/feed.xml"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://arpa-e.energy.gov/atom.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://arpa-e.energy.gov/atom.xml"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://arpa-e.energy.gov/index.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://arpa-e.energy.gov/index.xml"
+    },
+    {
+     "strategy": "heuristic",
+     "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights",
+     "result": "no_items",
+     "detail": "no repeated link list found",
+     "candidates": []
+    }
+   ]
+  },
+  {
+   "id": "doe-science",
+   "name": "DOE Office of Science news",
+   "org": "DOE Office of Science",
+   "group": "energy",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.energy.gov/rss/science/3662436",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.energy.gov/rss/science/3662436",
+     "result": "ok",
+     "detail": "10 items"
+    }
+   ]
+  },
+  {
+   "id": "doe-eere",
+   "name": "DOE energy efficiency and renewable energy news",
+   "org": "DOE EERE",
+   "group": "energy",
+   "type": "feed",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "discover",
+     "url": "https://www.energy.gov/eere/listings/eere-news",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.energy.gov/eere/listings/eere-news"
+    },
+    {
+     "strategy": "heuristic",
+     "url": "https://www.energy.gov/eere/listings/eere-news",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.energy.gov/eere/listings/eere-news"
+    }
+   ]
+  },
+  {
+   "id": "doe-hgeo",
+   "name": "DOE hydrocarbons and geothermal office releases",
+   "org": "DOE HGEO",
+   "group": "energy",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.energy.gov/rss/hgeo/2282977",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "discover",
+     "url": "https://www.energy.gov/hgeo/listings/hgeo-press-releases-and-techlines",
+     "result": "candidates",
+     "detail": "7 feed candidates"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.energy.gov/rss/hgeo/2282977",
+     "result": "ok",
+     "detail": "10 items"
+    }
+   ]
+  },
+  {
+   "id": "doe-infrastructure",
+   "name": "DOE infrastructure program news",
+   "org": "Dept. of Energy",
+   "group": "energy",
+   "type": "feed",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "discover",
+     "url": "https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news"
+    },
+    {
+     "strategy": "heuristic",
+     "url": "https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news"
+    }
+   ]
+  },
+  {
+   "id": "doe-newsroom",
+   "name": "DOE press releases",
+   "org": "Dept. of Energy",
+   "group": "energy",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.energy.gov/feed/",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "discover",
+     "url": "https://www.energy.gov/newsroom",
+     "result": "candidates",
+     "detail": "6 feed candidates"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.energy.gov/feed/",
+     "result": "ok",
+     "detail": "10 items"
+    }
+   ]
+  },
+  {
+   "id": "osti-research",
+   "name": "DOE-funded research output (OSTI.gov)",
+   "org": "OSTI",
+   "group": "energy",
+   "type": "osti_api",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "osti_api",
+     "url": "https://www.osti.gov/api/v1/records?entry_date_start=11/22/2026&sort=entry_date&order=desc&rows=100",
+     "result": "parse_error",
+     "detail": "Expecting value: line 1 column 1 (char 0)"
+    }
+   ]
+  },
+  {
+   "id": "grants-doe",
+   "name": "New DOE grant opportunities (Grants.gov, experimental)",
+   "org": "Grants.gov",
+   "group": "energy",
+   "type": "feed",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.grants.gov/rss/GG_NewOppByAgency.xml",
+     "result": "network",
+     "detail": "HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: /rss/GG_NewOppByAgency.xml (Caused by SSLError(SSLCertVerificationError(1, "
+    },
+    {
+     "strategy": "discover",
+     "url": "https://www.grants.gov/",
+     "result": "network",
+     "detail": "HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY"
+    },
+    {
+     "strategy": "heuristic",
+     "url": "https://www.grants.gov/",
+     "result": "network",
+     "detail": "HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY"
+    },
+    {
+     "strategy": "filter",
+     "url": "",
+     "result": "ok",
+     "detail": "kept 0 of 0 matching Department of Energy|\\bDOE\\b|ARPA-E|NNSA"
+    }
+   ]
+  },
+  {
+   "id": "bis-press",
+   "name": "BIS and Basel Committee press releases",
+   "org": "BIS",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.bis.org/doclist/all_pressrels.rss",
+   "items_found": 3,
+   "new_items": 3,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.bis.org/doclist/all_pressrels.rss",
+     "result": "ok",
+     "detail": "3 items"
+    }
+   ]
+  },
+  {
+   "id": "boe-news",
+   "name": "Bank of England news",
+   "org": "Bank of England",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.bankofengland.co.uk/rss/news",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.bankofengland.co.uk/rss/news",
+     "result": "ok",
+     "detail": "50 items"
+    }
+   ]
+  },
+  {
+   "id": "boj-whatsnew",
+   "name": "Bank of Japan what's new",
+   "org": "Bank of Japan",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+     "result": "ok",
+     "detail": "47 items"
+    }
+   ]
+  },
+  {
+   "id": "ecb-press",
+   "name": "European Central Bank press",
+   "org": "ECB",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.ecb.europa.eu/rss/press.html",
+   "items_found": 15,
+   "new_items": 15,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.ecb.europa.eu/rss/press.html",
+     "result": "ok",
+     "detail": "15 items"
+    }
+   ]
+  },
+  {
+   "id": "imf-news",
+   "name": "IMF news (experimental)",
+   "org": "IMF",
+   "group": "international",
+   "type": "html",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "heuristic",
+     "url": "https://www.imf.org/en/News",
+     "result": "no_items",
+     "detail": "no repeated link list found",
+     "candidates": []
+    },
+    {
+     "strategy": "discover",
+     "url": "https://www.imf.org/en/News",
+     "result": "candidates",
+     "detail": "6 feed candidates"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.imf.org/feed/",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.imf.org/feed/"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.imf.org/rss",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.imf.org/rss"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.imf.org/rss.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.imf.org/rss.xml"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.imf.org/feed.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.imf.org/feed.xml"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.imf.org/atom.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.imf.org/atom.xml"
+    },
+    {
+     "strategy": "feed",
+     "url": "https://www.imf.org/index.xml",
+     "result": "http_error",
+     "detail": "HTTP 404 for https://www.imf.org/index.xml"
+    }
+   ]
+  },
+  {
+   "id": "un-news",
+   "name": "UN News, all stories (experimental)",
+   "org": "UN News",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+   "items_found": 30,
+   "new_items": 30,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+     "result": "ok",
+     "detail": "30 items"
+    }
+   ]
+  },
+  {
+   "id": "un-news-economy",
+   "name": "UN News, economic development (experimental)",
+   "org": "UN News",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml",
+   "items_found": 30,
+   "new_items": 27,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml",
+     "result": "ok",
+     "detail": "30 items"
+    }
+   ]
+  },
+  {
+   "id": "un-ilibrary",
+   "name": "UN iLibrary new publications",
+   "org": "UN iLibrary",
+   "group": "international",
+   "type": "feed",
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 1,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "discover",
+     "url": "https://www.un-ilibrary.org/",
+     "result": "http_error",
+     "detail": "HTTP 403 for https://www.un-ilibrary.org/"
+    },
+    {
+     "strategy": "heuristic",
+     "url": "https://www.un-ilibrary.org/",
+     "result": "http_error",
+     "detail": "HTTP 403 for https://www.un-ilibrary.org/"
+    }
+   ]
+  },
+  {
+   "id": "un-press",
+   "name": "UN press releases and meeting coverage",
+   "org": "UN",
+   "group": "international",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://press.un.org/en/rss.xml",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://press.un.org/en/rss.xml",
+     "result": "ok",
+     "detail": "10 items"
+    }
+   ]
+  },
+  {
+   "id": "congress-bills",
+   "name": "Bill status updates (Congress.gov API)",
+   "org": "Congress.gov",
+   "group": "legislative",
+   "type": "congress_api",
+   "status": "needs_key",
+   "message": "Set the CONGRESS_API_KEY secret to enable (optional; everything else works without it).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
+   "new_items": 0,
+   "consecutive_failures": 0,
+   "last_success": null,
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "congress_api",
+     "url": "https://api.congress.gov/v3/bill",
+     "result": "needs_key",
+     "detail": "Set the CONGRESS_API_KEY secret to enable"
+    }
+   ]
+  },
+  {
+   "id": "govinfo-bills",
+   "name": "Bill text versions (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.govinfo.gov/rss/bills.xml",
+   "items_found": 100,
+   "new_items": 100,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.govinfo.gov/rss/bills.xml",
+     "result": "ok",
+     "detail": "100 items"
+    }
+   ]
+  },
+  {
+   "id": "house-floor-week",
+   "name": "Bills on the House floor this week",
+   "org": "US House",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://docs.house.gov/BillsThisWeek-RSS.xml",
+   "items_found": 40,
+   "new_items": 5,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://docs.house.gov/BillsThisWeek-RSS.xml",
+     "result": "ok",
+     "detail": "2248 items"
+    }
+   ]
+  },
+  {
+   "id": "govinfo-hearings",
+   "name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.govinfo.gov/rss/chrg.xml",
+   "items_found": 100,
+   "new_items": 100,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.govinfo.gov/rss/chrg.xml",
+     "result": "ok",
+     "detail": "100 items"
+    }
+   ]
+  },
+  {
+   "id": "govinfo-reports",
+   "name": "Committee reports (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.govinfo.gov/rss/crpt.xml",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.govinfo.gov/rss/crpt.xml",
+     "result": "ok",
+     "detail": "100 items"
+    }
+   ]
+  },
+  {
+   "id": "govinfo-record",
+   "name": "Congressional Record, House and Senate floor (GovInfo)",
+   "org": "Congressional Record",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.govinfo.gov/rss/crec.xml",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.govinfo.gov/rss/crec.xml",
+     "result": "ok",
+     "detail": "100 items"
+    }
+   ]
+  },
+  {
+   "id": "govinfo-enrolled",
+   "name": "Enrolled bills, passed both chambers (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.govinfo.gov/rss/bills-enr.xml",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.govinfo.gov/rss/bills-enr.xml",
+     "result": "ok",
+     "detail": "100 items"
+    }
+   ]
+  },
+  {
+   "id": "house-committees",
+   "name": "House committee hearings and markups",
+   "org": "US House",
+   "group": "legislative",
+   "type": "house_committees",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "house_rss",
+   "url_used": "19/19 committees",
+   "items_found": 285,
+   "new_items": 285,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=FA00",
+     "result": "ok",
+     "detail": "Foreign Affairs: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=HM00",
+     "result": "ok",
+     "detail": "Homeland Security: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=JU00",
+     "result": "ok",
+     "detail": "Judiciary: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=II00",
+     "result": "ok",
+     "detail": "Natural Resources: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=GO00",
+     "result": "ok",
+     "detail": "Oversight: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=RU00",
+     "result": "ok",
+     "detail": "Rules: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=SY00",
+     "result": "ok",
+     "detail": "Science, Space, and Technology: 24 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=SM00",
+     "result": "ok",
+     "detail": "Small Business: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=PW00",
+     "result": "ok",
+     "detail": "Transportation and Infrastructure: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=VR00",
+     "result": "ok",
+     "detail": "Veterans' Affairs: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=WM00",
+     "result": "ok",
+     "detail": "Ways and Means: 26 meetings"
+    },
+    {
+     "strategy": "house_rss",
+     "url": "https://docs.house.gov/Committee/RSS.ashx?Code=IG00",
+     "result": "ok",
+     "detail": "Intelligence: 26 meetings"
+    }
+   ]
+  },
+  {
+   "id": "govinfo-laws",
+   "name": "Public laws (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.govinfo.gov/rss/plaw.xml",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.govinfo.gov/rss/plaw.xml",
+     "result": "ok",
+     "detail": "99 items"
+    }
+   ]
+  },
+  {
+   "id": "senate-committees",
+   "name": "Senate committee hearings and meetings",
+   "org": "US Senate",
+   "group": "legislative",
+   "type": "senate_hearings",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "senate_xml",
+   "url_used": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+   "items_found": 17,
+   "new_items": 17,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "senate_xml",
+     "url": "https://www.senate.gov/general/committee_schedules/hearings.xml",
+     "result": "ok",
+     "detail": "17 items"
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "name": "Crypto prices (top 10 projects)",
+   "org": "CoinPaprika",
+   "group": "markets",
+   "type": "crypto",
+   "status": "ok",
+   "message": "Updated.",
+   "strategy": "coinpaprika",
+   "url_used": "https://api.coinpaprika.com/v1/tickers?limit=40",
+   "items_found": 10,
+   "new_items": 0,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "coinpaprika",
+     "url": "https://api.coinpaprika.com/v1/tickers?limit=40",
+     "result": "ok",
+     "detail": "10 coins; excluded derivatives: Lido Staked Ether"
+    }
+   ]
+  },
+  {
+   "id": "trades",
+   "name": "Insider and congressional trades",
+   "org": "SEC EDGAR / House Clerk",
+   "group": "markets",
+   "type": "trades",
+   "status": "ok",
+   "message": "221 insider transactions, 117 House transaction rows.",
+   "strategy": "official filings",
+   "url_used": null,
+   "items_found": 338,
+   "new_items": 0,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+     "result": "ok",
+     "detail": "Apple: 10 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+     "result": "ok",
+     "detail": "Microsoft: 5 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+     "result": "ok",
+     "detail": "NVIDIA: 2 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+     "result": "ok",
+     "detail": "Amazon: 10 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+     "result": "ok",
+     "detail": "Alphabet: 10 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0001326801.json",
+     "result": "ok",
+     "detail": "Meta Platforms: 10 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+     "result": "ok",
+     "detail": "JPMorgan Chase: 2 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0000034088.json",
+     "result": "ok",
+     "detail": "Exxon Mobil: 0 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+     "result": "ok",
+     "detail": "Berkshire Hathaway: 7 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+     "result": "ok",
+     "detail": "Walmart: 10 Form 4 filings"
+    },
+    {
+     "strategy": "form4",
+     "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+     "result": "ok",
+     "detail": "Tesla: 0 Form 4 filings"
+    },
+    {
+     "strategy": "house_fd_index",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.zip",
+     "result": "ok",
+     "detail": "1880 filings in index, 115 transaction reports in window"
+    },
+    {
+     "strategy": "house_ptr_pdf",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{year}/{docid}.pdf",
+     "result": "ok",
+     "detail": "60 new reports read, 115 in window"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "name": "Market prices (metals, oil, rates)",
+   "org": "gold-api.com / FRED",
+   "group": "markets",
+   "type": "markets",
+   "status": "ok",
+   "message": "All instruments updated.",
+   "strategy": "providers",
+   "url_used": null,
+   "items_found": 12,
+   "new_items": 0,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "gold_api",
+     "url": "https://api.gold-api.com/price/XAU",
+     "result": "ok",
+     "detail": "gold: 3650.0"
+    },
+    {
+     "strategy": "gold_api",
+     "url": "https://api.gold-api.com/price/XAG",
+     "result": "ok",
+     "detail": "silver: 43.23"
+    },
+    {
+     "strategy": "gold_api",
+     "url": "https://api.gold-api.com/price/XPT",
+     "result": "ok",
+     "detail": "platinum: 1316.2"
+    },
+    {
+     "strategy": "gold_api",
+     "url": "https://api.gold-api.com/price/XPD",
+     "result": "ok",
+     "detail": "palladium: 879.0"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+     "result": "ok",
+     "detail": "wti: 82.24"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+     "result": "ok",
+     "detail": "brent: 91.8"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/DHHNGSP",
+     "result": "ok",
+     "detail": "henryhub: 3.3"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/DFF",
+     "result": "ok",
+     "detail": "fedfunds: 3.88"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/DGS10",
+     "result": "ok",
+     "detail": "ust10: 4.85"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/SP500",
+     "result": "ok",
+     "detail": "sp500: 7182.78"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/DJIA",
+     "result": "ok",
+     "detail": "dow: 50774.94"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+     "result": "ok",
+     "detail": "nasdaq: 24129.5"
+    }
+   ]
+  },
+  {
+   "id": "bls-latest",
+   "name": "Bureau of Labor Statistics latest numbers",
+   "org": "BLS",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.bls.gov/feed/bls_latest.rss",
+   "items_found": 1,
+   "new_items": 1,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.bls.gov/feed/bls_latest.rss",
+     "result": "ok",
+     "detail": "1 items"
+    }
+   ]
+  },
+  {
+   "id": "cbo-pubs",
+   "name": "Congressional Budget Office publications",
+   "org": "CBO",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.cbo.gov/publications/all/rss.xml",
+   "items_found": 30,
+   "new_items": 30,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.cbo.gov/publications/all/rss.xml",
+     "result": "ok",
+     "detail": "30 items"
+    }
+   ]
+  },
+  {
+   "id": "ftc-business-blog",
+   "name": "FTC business guidance blog",
+   "org": "FTC",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.ftc.gov/feeds/blog-business.xml",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.ftc.gov/feeds/blog-business.xml",
+     "result": "ok",
+     "detail": "10 items"
+    }
+   ]
+  },
+  {
+   "id": "ftc-hsr",
+   "name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.ftc.gov/feeds/hsr-early-termination-notices.xml",
+   "items_found": 20,
+   "new_items": 20,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.ftc.gov/feeds/hsr-early-termination-notices.xml",
+     "result": "ok",
+     "detail": "20 items"
+    }
+   ]
+  },
+  {
+   "id": "ftc-press",
+   "name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.ftc.gov/feeds/press-release.xml",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.ftc.gov/feeds/press-release.xml",
+     "result": "ok",
+     "detail": "10 items"
+    }
+   ]
+  },
+  {
+   "id": "fedreg-rules",
+   "name": "Federal Register final rules (Treasury, Commerce, Energy)",
+   "org": "Federal Register",
+   "group": "us_federal",
+   "type": "federal_register",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "fr_api",
+   "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "fr_api",
+     "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department",
+     "result": "ok",
+     "detail": "40 items"
+    }
+   ]
+  },
+  {
+   "id": "fedreg-presidential",
+   "name": "Federal Register presidential documents",
+   "org": "Federal Register",
+   "group": "us_federal",
+   "type": "federal_register",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "fr_api",
+   "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "fr_api",
+     "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU",
+     "result": "ok",
+     "detail": "40 items"
+    }
+   ]
+  },
+  {
+   "id": "fed-press",
+   "name": "Federal Reserve press releases",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "items_found": 20,
+   "new_items": 20,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+     "result": "ok",
+     "detail": "20 items"
+    }
+   ]
+  },
+  {
+   "id": "fed-speeches",
+   "name": "Federal Reserve speeches",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.federalreserve.gov/feeds/speeches.xml",
+   "items_found": 15,
+   "new_items": 15,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.federalreserve.gov/feeds/speeches.xml",
+     "result": "ok",
+     "detail": "15 items"
+    }
+   ]
+  },
+  {
+   "id": "sec-press",
+   "name": "SEC press releases",
+   "org": "SEC",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.sec.gov/news/pressreleases.rss",
+   "items_found": 25,
+   "new_items": 25,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.sec.gov/news/pressreleases.rss",
+     "result": "ok",
+     "detail": "25 items"
+    }
+   ]
+  },
+  {
+   "id": "stlfed-fred-blog",
+   "name": "St. Louis Fed FRED Blog",
+   "org": "St. Louis Fed",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://fredblog.stlouisfed.org/feed/",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://fredblog.stlouisfed.org/feed/",
+     "result": "ok",
+     "detail": "50 items"
+    }
+   ]
+  },
+  {
+   "id": "stlfed-research-news",
+   "name": "St. Louis Fed research and FRED announcements",
+   "org": "St. Louis Fed",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://news.research.stlouisfed.org/feed/",
+   "items_found": 40,
+   "new_items": 40,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://news.research.stlouisfed.org/feed/",
+     "result": "ok",
+     "detail": "50 items"
+    }
+   ]
+  },
+  {
+   "id": "treasury-press",
+   "name": "US Treasury press releases",
+   "org": "US Treasury",
+   "group": "us_federal",
+   "type": "html",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "heuristic",
+   "url_used": "https://home.treasury.gov/news/press-releases",
+   "items_found": 10,
+   "new_items": 10,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "heuristic",
+     "url": "https://home.treasury.gov/news/press-releases",
+     "result": "ok",
+     "detail": "div.content--2col.featured-stories > div.content--2col__body > div. > h3.featured-stories__headline",
+     "candidates": [
+      {
+       "signature": "div.content--2col.featured-stories > div.content--2col__body > div. > h3.featured-stories__headline",
+       "links": 10,
+       "dated": 10,
+       "score": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiscal",
+   "name": "US fiscal data (Treasury, USAspending)",
+   "org": "Treasury / USAspending",
+   "group": "us_federal",
+   "type": "fiscal",
+   "status": "ok",
+   "message": "All fiscal datasets updated.",
+   "strategy": "official APIs",
+   "url_used": null,
+   "items_found": 4,
+   "new_items": 0,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": null,
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "debt",
+     "url": "",
+     "result": "ok",
+     "detail": "updated"
+    },
+    {
+     "strategy": "mts",
+     "url": "",
+     "result": "ok",
+     "detail": "updated"
+    },
+    {
+     "strategy": "interest",
+     "url": "",
+     "result": "ok",
+     "detail": "updated"
+    },
+    {
+     "strategy": "agencies",
+     "url": "",
+     "result": "ok",
+     "detail": "updated"
+    }
+   ]
+  },
+  {
+   "id": "whitehouse-briefings",
+   "name": "White House briefings and statements",
+   "org": "White House",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.whitehouse.gov/briefings-statements/feed/",
+   "items_found": 30,
+   "new_items": 30,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.whitehouse.gov/briefings-statements/feed/",
+     "result": "ok",
+     "detail": "30 items"
+    }
+   ]
+  },
+  {
+   "id": "whitehouse-news",
+   "name": "White House news (everything else)",
+   "org": "White House",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.whitehouse.gov/news/feed/",
+   "items_found": 30,
+   "new_items": 16,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.whitehouse.gov/news/feed/",
+     "result": "ok",
+     "detail": "30 items"
+    }
+   ]
+  },
+  {
+   "id": "whitehouse-actions",
+   "name": "White House presidential actions",
+   "org": "White House",
+   "group": "us_federal",
+   "type": "feed",
+   "status": "ok",
+   "message": "Primary method working.",
+   "strategy": "feed",
+   "url_used": "https://www.whitehouse.gov/presidential-actions/feed/",
+   "items_found": 30,
+   "new_items": 30,
+   "consecutive_failures": 0,
+   "last_success": "2026-11-29T00:19:09+00:00",
+   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "usual_items": null,
+   "attempts": [
+    {
+     "strategy": "feed",
+     "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+     "result": "ok",
+     "detail": "30 items"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Apple",
+   "ticker": "AAPL",
+   "cik": 320193
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "cik": 789019
+  },
+  {
+   "name": "NVIDIA",
+   "ticker": "NVDA",
+   "cik": 1045810
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "cik": 1018724
+  },
+  {
+   "name": "Alphabet",
+   "ticker": "GOOGL",
+   "cik": 1652044
+  },
+  {
+   "name": "Meta Platforms",
+   "ticker": "META",
+   "cik": 1326801
+  },
+  {
+   "name": "JPMorgan Chase",
+   "ticker": "JPM",
+   "cik": 19617
+  },
+  {
+   "name": "Exxon Mobil",
+   "ticker": "XOM",
+   "cik": 34088
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "ticker": "BRK",
+   "cik": 1067983
+  },
+  {
+   "name": "Walmart",
+   "ticker": "WMT",
+   "cik": 104169
+  },
+  {
+   "name": "Tesla",
+   "ticker": "TSLA",
+   "cik": 1318605
+  }
+ ],
+ "registry": [
+  {
+   "id": "fed-press",
+   "name": "Federal Reserve press releases",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.4,
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+   "id": "fed-speeches",
+   "name": "Federal Reserve speeches",
+   "org": "Federal Reserve",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://www.federalreserve.gov/feeds/speeches.xml"
+  },
+  {
+   "id": "treasury-press",
+   "name": "US Treasury press releases",
+   "org": "US Treasury",
+   "group": "us_federal",
+   "type": "html",
+   "weight": 1.3,
+   "url": "https://home.treasury.gov/news/press-releases"
+  },
+  {
+   "id": "whitehouse-actions",
+   "name": "White House presidential actions",
+   "org": "White House",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.4,
+   "url": "https://www.whitehouse.gov/presidential-actions/feed/"
+  },
+  {
+   "id": "whitehouse-briefings",
+   "name": "White House briefings and statements",
+   "org": "White House",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://www.whitehouse.gov/briefings-statements/feed/"
+  },
+  {
+   "id": "whitehouse-news",
+   "name": "White House news (everything else)",
+   "org": "White House",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.whitehouse.gov/news/feed/"
+  },
+  {
+   "id": "fedreg-presidential",
+   "name": "Federal Register presidential documents",
+   "org": "Federal Register",
+   "group": "us_federal",
+   "type": "federal_register",
+   "weight": 1.3,
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU"
+  },
+  {
+   "id": "fedreg-rules",
+   "name": "Federal Register final rules (Treasury, Commerce, Energy)",
+   "org": "Federal Register",
+   "group": "us_federal",
+   "type": "federal_register",
+   "weight": 0.9,
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department"
+  },
+  {
+   "id": "ftc-press",
+   "name": "FTC press releases",
+   "org": "FTC",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://www.ftc.gov/feeds/press-release.xml"
+  },
+  {
+   "id": "ftc-hsr",
+   "name": "FTC merger filings cleared early (HSR early termination)",
+   "org": "FTC",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://www.ftc.gov/feeds/hsr-early-termination-notices.xml"
+  },
+  {
+   "id": "ftc-business-blog",
+   "name": "FTC business guidance blog",
+   "org": "FTC",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 0.8,
+   "url": "https://www.ftc.gov/feeds/blog-business.xml"
+  },
+  {
+   "id": "stlfed-fred-blog",
+   "name": "St. Louis Fed FRED Blog",
+   "org": "St. Louis Fed",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://fredblog.stlouisfed.org/feed/"
+  },
+  {
+   "id": "stlfed-research-news",
+   "name": "St. Louis Fed research and FRED announcements",
+   "org": "St. Louis Fed",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 0.9,
+   "url": "https://news.research.stlouisfed.org/feed/"
+  },
+  {
+   "id": "sec-press",
+   "name": "SEC press releases",
+   "org": "SEC",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://www.sec.gov/news/pressreleases.rss"
+  },
+  {
+   "id": "cbo-pubs",
+   "name": "Congressional Budget Office publications",
+   "org": "CBO",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.cbo.gov/publications/all/rss.xml"
+  },
+  {
+   "id": "bls-latest",
+   "name": "Bureau of Labor Statistics latest numbers",
+   "org": "BLS",
+   "group": "us_federal",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.bls.gov/feed/bls_latest.rss"
+  },
+  {
+   "id": "govinfo-bills",
+   "name": "Bill text versions (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.govinfo.gov/rss/bills.xml"
+  },
+  {
+   "id": "govinfo-enrolled",
+   "name": "Enrolled bills, passed both chambers (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.4,
+   "url": "https://www.govinfo.gov/rss/bills-enr.xml"
+  },
+  {
+   "id": "govinfo-laws",
+   "name": "Public laws (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.4,
+   "url": "https://www.govinfo.gov/rss/plaw.xml"
+  },
+  {
+   "id": "govinfo-record",
+   "name": "Congressional Record, House and Senate floor (GovInfo)",
+   "org": "Congressional Record",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.govinfo.gov/rss/crec.xml"
+  },
+  {
+   "id": "govinfo-hearings",
+   "name": "Committee hearing transcripts (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.govinfo.gov/rss/chrg.xml"
+  },
+  {
+   "id": "govinfo-reports",
+   "name": "Committee reports (GovInfo)",
+   "org": "GovInfo",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://www.govinfo.gov/rss/crpt.xml"
+  },
+  {
+   "id": "senate-committees",
+   "name": "Senate committee hearings and meetings",
+   "org": "US Senate",
+   "group": "legislative",
+   "type": "senate_hearings",
+   "weight": 1.1,
+   "url": "https://www.senate.gov/general/committee_schedules/hearings.xml"
+  },
+  {
+   "id": "house-committees",
+   "name": "House committee hearings and markups",
+   "org": "US House",
+   "group": "legislative",
+   "type": "house_committees",
+   "weight": 1.1,
+   "url": "https://docs.house.gov/Committee/RSS.ashx?Code={code}"
+  },
+  {
+   "id": "house-floor-week",
+   "name": "Bills on the House floor this week",
+   "org": "US House",
+   "group": "legislative",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://docs.house.gov/BillsThisWeek-RSS.xml"
+  },
+  {
+   "id": "congress-bills",
+   "name": "Bill status updates (Congress.gov API)",
+   "org": "Congress.gov",
+   "group": "legislative",
+   "type": "congress_api",
+   "weight": 1.0,
+   "url": "https://api.congress.gov/v3/bill"
+  },
+  {
+   "id": "doe-newsroom",
+   "name": "DOE press releases",
+   "org": "Dept. of Energy",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.3,
+   "url": "https://www.energy.gov/newsroom"
+  },
+  {
+   "id": "doe-science",
+   "name": "DOE Office of Science news",
+   "org": "DOE Office of Science",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://www.energy.gov/rss/science/3662436"
+  },
+  {
+   "id": "doe-eere",
+   "name": "DOE energy efficiency and renewable energy news",
+   "org": "DOE EERE",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.energy.gov/eere/listings/eere-news"
+  },
+  {
+   "id": "doe-hgeo",
+   "name": "DOE hydrocarbons and geothermal office releases",
+   "org": "DOE HGEO",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.energy.gov/hgeo/listings/hgeo-press-releases-and-techlines"
+  },
+  {
+   "id": "doe-infrastructure",
+   "name": "DOE infrastructure program news",
+   "org": "Dept. of Energy",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news"
+  },
+  {
+   "id": "arpa-e",
+   "name": "ARPA-E news (experimental)",
+   "org": "ARPA-E",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights"
+  },
+  {
+   "id": "osti-research",
+   "name": "DOE-funded research output (OSTI.gov)",
+   "org": "OSTI",
+   "group": "energy",
+   "type": "osti_api",
+   "weight": 1.0,
+   "url": "https://www.osti.gov/api/v1/records?entry_date_start={since}&sort=entry_date&order=desc&rows=100"
+  },
+  {
+   "id": "grants-doe",
+   "name": "New DOE grant opportunities (Grants.gov, experimental)",
+   "org": "Grants.gov",
+   "group": "energy",
+   "type": "feed",
+   "weight": 1.3,
+   "url": "https://www.grants.gov/rss/GG_NewOppByAgency.xml"
+  },
+  {
+   "id": "sec-8k-watchlist",
+   "name": "SEC 8-K filings, corporate watchlist",
+   "org": "SEC EDGAR",
+   "group": "corporate",
+   "type": "sec_8k",
+   "weight": 1.2,
+   "url": "https://data.sec.gov/submissions/CIK{cik}.json"
+  },
+  {
+   "id": "ecb-press",
+   "name": "European Central Bank press",
+   "org": "ECB",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://www.ecb.europa.eu/rss/press.html"
+  },
+  {
+   "id": "boe-news",
+   "name": "Bank of England news",
+   "org": "Bank of England",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://www.bankofengland.co.uk/rss/news"
+  },
+  {
+   "id": "bis-press",
+   "name": "BIS and Basel Committee press releases",
+   "org": "BIS",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.bis.org/doclist/all_pressrels.rss"
+  },
+  {
+   "id": "boj-whatsnew",
+   "name": "Bank of Japan what's new",
+   "org": "Bank of Japan",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://www.boj.or.jp/en/rss/whatsnew.xml"
+  },
+  {
+   "id": "un-press",
+   "name": "UN press releases and meeting coverage",
+   "org": "UN",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://press.un.org/en/rss.xml"
+  },
+  {
+   "id": "un-news",
+   "name": "UN News, all stories (experimental)",
+   "org": "UN News",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.0,
+   "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+  },
+  {
+   "id": "un-news-economy",
+   "name": "UN News, economic development (experimental)",
+   "org": "UN News",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.1,
+   "url": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml"
+  },
+  {
+   "id": "un-ilibrary",
+   "name": "UN iLibrary new publications",
+   "org": "UN iLibrary",
+   "group": "international",
+   "type": "feed",
+   "weight": 1.2,
+   "url": "https://www.un-ilibrary.org/"
+  },
+  {
+   "id": "imf-news",
+   "name": "IMF news (experimental)",
+   "org": "IMF",
+   "group": "international",
+   "type": "html",
+   "weight": 1.1,
+   "url": "https://www.imf.org/en/News"
+  }
+ ],
+ "learned_fixes": {}
+}
