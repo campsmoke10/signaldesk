@@ -293,10 +293,14 @@ def contracts(fetcher: Fetcher, now: datetime, min_amount: float) -> list[dict]:
                        "Start Date", "Description", "NAICS", "PSC"],
             "sort": "Award Amount", "order": "desc", "limit": 100, "page": 1}
     out = []
+    body["filters"]["time_period"][0]["date_type"] = "new_awards_only"     # skip changes to old contracts
     for page in (1, 2, 3):
         body["page"] = page
         r = fetcher.session.post("https://api.usaspending.gov/api/v2/search/spending_by_award/", json=body,
                                  timeout=fetcher.timeout)
+        if r.status_code == 400 and body["filters"]["time_period"][0].pop("date_type", None):
+            r = fetcher.session.post("https://api.usaspending.gov/api/v2/search/spending_by_award/", json=body,
+                                     timeout=fetcher.timeout)   # older API: filter on start date afterwards
         if r.status_code >= 400:
             raise FetchError("http_error", f"USAspending HTTP {r.status_code}: {r.text[:120]}")
         d = r.json()
