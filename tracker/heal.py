@@ -37,7 +37,10 @@ def build_ladder(src: dict) -> list[tuple[str, str]]:
     t = src["type"]
     url = src.get("url", "")
     home = src.get("home") or _root(url)
-    if t == "feed" and src.get("discover"):
+    if src.get("render"):
+        # page content is built by script: load it in a browser first
+        ladder = [("rendered", url)]
+    elif t == "feed" and src.get("discover"):
         # The URL is a listing page that advertises its own feed: find the feed each run,
         # read the page directly if no feed is found.
         ladder = [("discover", url), ("heuristic", url)] + [("feed", u) for u in src.get("alt_urls", [])]
@@ -64,7 +67,10 @@ def _run_strategy(name: str, url: str, src: dict, fetcher: Fetcher, attempts: li
     """Returns (items, strategy_label, url_that_worked). Empty items = failed."""
     now = now or datetime.now(timezone.utc)
     try:
-        resp = fetcher.get(url, accept=src.get("accept")) if src.get("accept") else fetcher.get(url)
+        if name == "rendered":
+            resp = fetcher.render(url, src.get("wait_for"))
+        else:
+            resp = fetcher.get(url, accept=src.get("accept")) if src.get("accept") else fetcher.get(url)
     except FetchError as e:
         attempts.append({"strategy": name, "url": url, "result": e.kind, "detail": e.detail[:160]})
         return [], name, url
@@ -73,6 +79,16 @@ def _run_strategy(name: str, url: str, src: dict, fetcher: Fetcher, attempts: li
             items = adapters.parse_feed(resp.text, resp.url)
         elif name == "fr_api":
             items = adapters.parse_federal_register(resp.text, resp.url)
+        elif name == "rendered":
+            if src.get("type") == "table":
+                items = adapters.parse_table(resp.text, resp.url, src.get("table_selector"),
+                                             tuple(src.get("drop_columns", [])))
+            else:
+                items, diag = adapters.heuristic_extract(resp.text, resp.url, src.get("link_pattern"))
+                attempts.append({"strategy": "rendered", "url": url, "result": "ok" if items else "no_items",
+                                 "detail": diag.get("chosen_signature", "no repeated link list found"),
+                                 "candidates": diag.get("candidate_groups", [])})
+                return items, name, url
         elif name == "osti_api":
             items = adapters.parse_osti(resp.text, resp.url)
         elif name == "senate_xml":

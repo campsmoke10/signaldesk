@@ -122,6 +122,40 @@ class Fetcher:
             raise FetchError("http_error", f"HTTP {r.status_code} for {url}")
         return r.content
 
+    def render(self, url: str, wait_for: str | None = None, timeout_ms: int = 30000) -> Response:
+        """Load a page in headless Chromium so script-built content (tables, lists) exists.
+
+        Used only by sources marked render: true. Needs `pip install playwright` and
+        `python -m playwright install chromium` (the workflow does both)."""
+        if self.fixtures is not None:
+            return self._from_fixture(url)
+        if not self.allowed(url):
+            raise FetchError("blocked_by_robots", url)
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            raise FetchError("render_unavailable", "playwright not installed")
+        host = urlparse(url).netloc
+        wait = self.delay - (time.time() - self._last_hit.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            with sync_playwright() as p:
+                browser = p.chromium.launch()
+                page = browser.new_page(user_agent=self.user_agent)
+                page.goto(url, timeout=timeout_ms, wait_until="domcontentloaded")
+                if wait_for:
+                    page.wait_for_selector(wait_for, timeout=timeout_ms)
+                else:
+                    page.wait_for_load_state("networkidle", timeout=timeout_ms)
+                html, final = page.content(), page.url
+                browser.close()
+        except Exception as e:   # timeouts, crashes: report, never stop the run
+            raise FetchError("render_error", str(e)[:200])
+        finally:
+            self._last_hit[host] = time.time()
+        return Response(final, 200, html, "text/html")
+
     def _from_fixture(self, url: str) -> Response:
         name = self._fixture_map.get(url)
         if name and name.startswith("HTTP"):           # e.g. "HTTP 404" simulates a dead URL

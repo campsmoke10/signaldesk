@@ -45,6 +45,7 @@ doc_type_boost:
   floor_record: 0.8
   hearing_transcript: 0.9
   hearing_transcript_archival: 0.2   # decades-old hearings being digitized
+  investor_listing: 0.8       # ARPA-E-funded company seeking investment
   "8k:2.02": 1.3     # results of operations (earnings)
   "8k:1.01": 1.3     # material definitive agreement
   "8k:2.01": 1.4     # completed acquisition or disposition
@@ -267,6 +268,10 @@ themes:
   research_funding:
     label: Research grants and funding opportunities
     phrases:
+      series a: 2
+      series c: 2
+      seed stage: 2
+      funding stage: 1
       funding opportunity: 3
       funding opportunities: 3
       notice of intent: 3

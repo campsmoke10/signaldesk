@@ -359,3 +359,40 @@ def parse_osti(text: str, base_url: str) -> list[dict]:
                              "research_orgs": (r.get("research_orgs") or [])[:3],
                              "sponsor_orgs": (r.get("sponsor_orgs") or [])[:3]}})
     return out
+
+
+# ── strategy: data table (for listing pages such as ARPA-E's Investor Hub) ─
+
+def parse_table(text: str, base_url: str, table_selector: str | None = None,
+                drop_columns: tuple = ()) -> list[dict]:
+    """Each table row becomes an item: first column = title, first non-mail link = URL,
+    other columns = summary and meta. Email addresses are never kept."""
+    soup = BeautifulSoup(text, "lxml")
+    table = soup.select_one(table_selector) if table_selector else soup.find("table")
+    if table is None:
+        return []
+    heads = [clean_text(th.get_text(" "), 80) for th in table.select("thead th")] or \
+            [clean_text(td.get_text(" "), 80) for td in table.find("tr").find_all(["th", "td"])]
+    body_rows = table.select("tbody tr") or table.find_all("tr")[1:]
+    out = []
+    for tr in body_rows:
+        cells = tr.find_all(["td", "th"])
+        if len(cells) < 2:
+            continue
+        vals = {}
+        for h, c in zip(heads, cells):
+            if h in drop_columns:
+                continue
+            links = [a for a in c.find_all("a", href=True) if not a["href"].startswith("mailto:")]
+            vals[h] = clean_text(c.get_text(" "), 160)
+            if links and h != heads[0]:
+                vals[h + " link"] = urljoin(base_url, links[0]["href"])
+        title = clean_text(cells[0].get_text(" "), 200)
+        first = next((a for a in cells[0].find_all("a", href=True) if not a["href"].startswith("mailto:")), None)
+        if not title:
+            continue
+        summary = "; ".join(f"{h}: {v}" for h, v in vals.items() if h != heads[0] and not h.endswith(" link") and v)
+        out.append({"uid": f"{base_url.rstrip('/')}/row/{re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')}", "title": title,
+                    "url": urljoin(base_url, first["href"]) if first else base_url, "summary": summary,
+                    "published": None, "doc_type": "investor_listing", "meta": {"table": vals}})
+    return out

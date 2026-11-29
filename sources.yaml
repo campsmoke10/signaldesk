@@ -338,14 +338,25 @@ sources:
     url: https://www.energy.gov/infrastructure/listings/bipartisan-infrastructure-law-news
 
   - id: arpa-e
-    enabled: false   # 2026-11-29: no feed and the page loads by script; nothing readable
-    name: ARPA-E news (experimental)
+    name: ARPA-E news
     org: ARPA-E
     group: energy
     weight: 1.2
-    type: feed
-    discover: true
-    url: https://arpa-e.energy.gov/news-and-events/news-and-insights  # page body loads by script; may fail
+    type: html
+    render: true                     # page body is built by script: read it in a headless browser
+    url: https://arpa-e.energy.gov/news-and-events/news-and-insights
+
+  - id: arpa-e-investor-hub
+    name: ARPA-E Investor Hub (companies raising money)
+    org: ARPA-E
+    group: energy
+    weight: 1.3
+    type: table
+    render: true
+    wait_for: "table tbody tr"
+    url: https://arpa-e.energy.gov/investor-hub                     # (verified 2026-11-29: 26 companies)
+    drop_columns: ["Company Website/Contact"]   # contact emails are not stored
+    max_items: 200
 
   - id: osti-research
     name: DOE-funded research output (OSTI.gov)
