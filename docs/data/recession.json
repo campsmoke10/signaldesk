@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T02:02:07+00:00",
+ "updated": "2026-11-29T02:22:19+00:00",
  "overall": "warning",
  "counts": {
-  "clear": 5,
+  "clear": 7,
   "watch": 4,
   "warning": 3
  },
@@ -897,6 +897,9 @@
      0
     ],
     "fmt": ".2f"
+   },
+   "m": {
+    "inverted_days_2y": 96
    }
   },
   {
@@ -1350,6 +1353,9 @@
      0
     ],
     "fmt": ".2f"
+   },
+   "m": {
+    "inverted_days_2y": 0
    }
   },
   {
@@ -2455,6 +2461,9 @@
      ]
     ],
     "fmt": ".0f"
+   },
+   "m": {
+    "rise_pct": 0.4
    }
   },
   {
@@ -2557,6 +2566,9 @@
      15
     ],
     "fmt": ".1f"
+   },
+   "m": {
+    "peak_2y": 24.5
    }
   },
   {
@@ -2884,6 +2896,810 @@
     ],
     "fmt": ".0f",
     "scale": 0.001
+   },
+   "m": {
+    "growth": 90.3,
+    "peak_growth_2y": 90.3
+   }
+  },
+  {
+   "id": "housing",
+   "label": "Housing starts",
+   "status": "clear",
+   "value": 1309,
+   "unit": "k/yr",
+   "reading": "1309k a year, +3% vs. a year ago",
+   "rule": "Clear above -10% a year · Watch -10% to -20% · Warning -20% or worse",
+   "why": "Added by me. Housing is the most rate-sensitive part of the economy, so it usually turns down first when borrowing gets expensive. Steep drops came before the 1990 and 2008 recessions; a 2022–23 drop did not lead to one, so it is an early warning, not proof.",
+   "source": "Census via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/HOUST",
+   "as_of": "2026-10-01",
+   "chart": {
+    "points": [
+     [
+      "2023-11-01",
+      6.137
+     ],
+     [
+      "2023-12-01",
+      16.049
+     ],
+     [
+      "2024-01-01",
+      1.473
+     ],
+     [
+      "2024-02-01",
+      11.47
+     ],
+     [
+      "2024-03-01",
+      -5.051
+     ],
+     [
+      "2024-04-01",
+      2.681
+     ],
+     [
+      "2024-05-01",
+      -17.402
+     ],
+     [
+      "2024-06-01",
+      -7.183
+     ],
+     [
+      "2024-07-01",
+      -13.32
+     ],
+     [
+      "2024-08-01",
+      5.526
+     ],
+     [
+      "2024-09-01",
+      -0.877
+     ],
+     [
+      "2024-10-01",
+      -0.725
+     ],
+     [
+      "2024-11-01",
+      -14.586
+     ],
+     [
+      "2024-12-01",
+      -0.665
+     ],
+     [
+      "2025-01-01",
+      -1.814
+     ],
+     [
+      "2025-02-01",
+      -4.116
+     ],
+     [
+      "2025-03-01",
+      3.778
+     ],
+     [
+      "2025-04-01",
+      1.523
+     ],
+     [
+      "2025-05-01",
+      -3.01
+     ],
+     [
+      "2025-06-01",
+      4.628
+     ],
+     [
+      "2025-07-01",
+      12.845
+     ],
+     [
+      "2025-08-01",
+      -7.389
+     ],
+     [
+      "2025-09-01",
+      -2.8
+     ],
+     [
+      "2025-10-01",
+      -7.08
+     ],
+     [
+      "2025-11-01",
+      1.462
+     ],
+     [
+      "2025-12-01",
+      -7.764
+     ],
+     [
+      "2026-01-01",
+      2.365
+     ],
+     [
+      "2026-02-01",
+      -9.725
+     ],
+     [
+      "2026-03-01",
+      13.076
+     ],
+     [
+      "2026-04-01",
+      1.0
+     ],
+     [
+      "2026-05-01",
+      -8.301
+     ],
+     [
+      "2026-06-01",
+      4.351
+     ],
+     [
+      "2026-07-01",
+      -4.399
+     ],
+     [
+      "2026-08-01",
+      -0.852
+     ],
+     [
+      "2026-09-01",
+      -9.704
+     ],
+     [
+      "2026-10-01",
+      2.828
+     ]
+    ],
+    "bands": [
+     -20,
+     -10
+    ],
+    "fmt": ".0f"
+   },
+   "m": {
+    "yoy": 2.8
+   }
+  },
+  {
+   "id": "temp_help",
+   "label": "Temp-agency jobs",
+   "status": "clear",
+   "value": 2.53,
+   "unit": "M jobs",
+   "reading": "2.53M jobs, +3.0% vs. a year ago",
+   "rule": "Clear above -3% a year · Watch -3% to -8% · Warning -8% or worse",
+   "why": "Added by me. Temp workers are the cheapest to let go, so companies cut them before permanent staff. Temp jobs have usually started falling well before recessions. They have also been sliding since 2022 partly for structural reasons, which weakens the signal now.",
+   "source": "BLS via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/TEMPHELPS",
+   "as_of": "2026-10-01",
+   "chart": {
+    "points": [
+     [
+      "2023-11-01",
+      -9.945
+     ],
+     [
+      "2023-12-01",
+      -9.526
+     ],
+     [
+      "2024-01-01",
+      -9.197
+     ],
+     [
+      "2024-02-01",
+      -9.256
+     ],
+     [
+      "2024-03-01",
+      -8.583
+     ],
+     [
+      "2024-04-01",
+      -8.659
+     ],
+     [
+      "2024-05-01",
+      -8.876
+     ],
+     [
+      "2024-06-01",
+      -8.794
+     ],
+     [
+      "2024-07-01",
+      -8.314
+     ],
+     [
+      "2024-08-01",
+      -8.082
+     ],
+     [
+      "2024-09-01",
+      -8.021
+     ],
+     [
+      "2024-10-01",
+      -8.121
+     ],
+     [
+      "2024-11-01",
+      -6.754
+     ],
+     [
+      "2024-12-01",
+      -5.358
+     ],
+     [
+      "2025-01-01",
+      -5.756
+     ],
+     [
+      "2025-02-01",
+      -5.354
+     ],
+     [
+      "2025-03-01",
+      -5.318
+     ],
+     [
+      "2025-04-01",
+      -4.806
+     ],
+     [
+      "2025-05-01",
+      -4.861
+     ],
+     [
+      "2025-06-01",
+      -4.244
+     ],
+     [
+      "2025-07-01",
+      -4.006
+     ],
+     [
+      "2025-08-01",
+      -3.849
+     ],
+     [
+      "2025-09-01",
+      -3.604
+     ],
+     [
+      "2025-10-01",
+      -3.768
+     ],
+     [
+      "2025-11-01",
+      -3.314
+     ],
+     [
+      "2025-12-01",
+      -3.56
+     ],
+     [
+      "2026-01-01",
+      -2.721
+     ],
+     [
+      "2026-02-01",
+      -2.412
+     ],
+     [
+      "2026-03-01",
+      -1.914
+     ],
+     [
+      "2026-04-01",
+      -1.468
+     ],
+     [
+      "2026-05-01",
+      -0.895
+     ],
+     [
+      "2026-06-01",
+      0.116
+     ],
+     [
+      "2026-07-01",
+      0.132
+     ],
+     [
+      "2026-08-01",
+      1.196
+     ],
+     [
+      "2026-09-01",
+      1.448
+     ],
+     [
+      "2026-10-01",
+      3.026
+     ]
+    ],
+    "bands": [
+     -8,
+     -3
+    ],
+    "fmt": ".1f"
+   },
+   "m": {
+    "yoy": 3.0
+   }
+  },
+  {
+   "id": "fed",
+   "label": "Fed funds rate (direction)",
+   "status": "context",
+   "value": 3.88,
+   "unit": "%",
+   "reading": "3.88%, +0.26 pts in 6 months: hiking",
+   "rule": "Context only; feeds the if-then rules",
+   "why": "The Fed's overnight rate, which sets the floor for most borrowing costs.",
+   "source": "Federal Reserve via FRED",
+   "source_url": "https://fred.stlouisfed.org/series/DFF",
+   "as_of": "2026-11-26",
+   "chart": {
+    "points": [
+     [
+      "2025-09-17",
+      4.33
+     ],
+     [
+      "2025-09-21",
+      4.08
+     ],
+     [
+      "2025-09-25",
+      4.09
+     ],
+     [
+      "2025-09-29",
+      4.09
+     ],
+     [
+      "2025-10-03",
+      4.09
+     ],
+     [
+      "2025-10-07",
+      4.09
+     ],
+     [
+      "2025-10-11",
+      4.1
+     ],
+     [
+      "2025-10-15",
+      4.1
+     ],
+     [
+      "2025-10-19",
+      4.11
+     ],
+     [
+      "2025-10-23",
+      4.11
+     ],
+     [
+      "2025-10-27",
+      4.12
+     ],
+     [
+      "2025-10-31",
+      3.86
+     ],
+     [
+      "2025-11-04",
+      3.87
+     ],
+     [
+      "2025-11-08",
+      3.87
+     ],
+     [
+      "2025-11-12",
+      3.87
+     ],
+     [
+      "2025-11-16",
+      3.88
+     ],
+     [
+      "2025-11-20",
+      3.88
+     ],
+     [
+      "2025-11-24",
+      3.88
+     ],
+     [
+      "2025-11-28",
+      3.89
+     ],
+     [
+      "2025-12-02",
+      3.89
+     ],
+     [
+      "2025-12-06",
+      3.89
+     ],
+     [
+      "2025-12-10",
+      3.89
+     ],
+     [
+      "2025-12-14",
+      3.64
+     ],
+     [
+      "2025-12-18",
+      3.64
+     ],
+     [
+      "2025-12-22",
+      3.64
+     ],
+     [
+      "2025-12-26",
+      3.64
+     ],
+     [
+      "2025-12-30",
+      3.64
+     ],
+     [
+      "2026-01-03",
+      3.64
+     ],
+     [
+      "2026-01-07",
+      3.64
+     ],
+     [
+      "2026-01-11",
+      3.64
+     ],
+     [
+      "2026-01-15",
+      3.64
+     ],
+     [
+      "2026-01-19",
+      3.64
+     ],
+     [
+      "2026-01-23",
+      3.64
+     ],
+     [
+      "2026-01-27",
+      3.64
+     ],
+     [
+      "2026-01-31",
+      3.64
+     ],
+     [
+      "2026-02-04",
+      3.64
+     ],
+     [
+      "2026-02-08",
+      3.64
+     ],
+     [
+      "2026-02-12",
+      3.64
+     ],
+     [
+      "2026-02-16",
+      3.64
+     ],
+     [
+      "2026-02-20",
+      3.64
+     ],
+     [
+      "2026-02-24",
+      3.64
+     ],
+     [
+      "2026-02-28",
+      3.64
+     ],
+     [
+      "2026-03-04",
+      3.64
+     ],
+     [
+      "2026-03-08",
+      3.64
+     ],
+     [
+      "2026-03-12",
+      3.64
+     ],
+     [
+      "2026-03-16",
+      3.64
+     ],
+     [
+      "2026-03-20",
+      3.64
+     ],
+     [
+      "2026-03-24",
+      3.64
+     ],
+     [
+      "2026-03-28",
+      3.64
+     ],
+     [
+      "2026-04-01",
+      3.64
+     ],
+     [
+      "2026-04-05",
+      3.64
+     ],
+     [
+      "2026-04-09",
+      3.64
+     ],
+     [
+      "2026-04-13",
+      3.64
+     ],
+     [
+      "2026-04-17",
+      3.64
+     ],
+     [
+      "2026-04-21",
+      3.64
+     ],
+     [
+      "2026-04-25",
+      3.64
+     ],
+     [
+      "2026-04-29",
+      3.64
+     ],
+     [
+      "2026-05-03",
+      3.64
+     ],
+     [
+      "2026-05-07",
+      3.63
+     ],
+     [
+      "2026-05-11",
+      3.63
+     ],
+     [
+      "2026-05-15",
+      3.63
+     ],
+     [
+      "2026-05-19",
+      3.62
+     ],
+     [
+      "2026-05-23",
+      3.62
+     ],
+     [
+      "2026-05-27",
+      3.62
+     ],
+     [
+      "2026-05-31",
+      3.62
+     ],
+     [
+      "2026-06-04",
+      3.62
+     ],
+     [
+      "2026-06-08",
+      3.62
+     ],
+     [
+      "2026-06-12",
+      3.62
+     ],
+     [
+      "2026-06-16",
+      3.63
+     ],
+     [
+      "2026-06-20",
+      3.63
+     ],
+     [
+      "2026-06-24",
+      3.63
+     ],
+     [
+      "2026-06-28",
+      3.63
+     ],
+     [
+      "2026-07-02",
+      3.63
+     ],
+     [
+      "2026-07-06",
+      3.63
+     ],
+     [
+      "2026-07-10",
+      3.62
+     ],
+     [
+      "2026-07-14",
+      3.63
+     ],
+     [
+      "2026-07-18",
+      3.63
+     ],
+     [
+      "2026-07-22",
+      3.63
+     ],
+     [
+      "2026-07-26",
+      3.63
+     ],
+     [
+      "2026-07-30",
+      3.63
+     ],
+     [
+      "2026-08-03",
+      3.63
+     ],
+     [
+      "2026-08-07",
+      3.63
+     ],
+     [
+      "2026-08-11",
+      3.63
+     ],
+     [
+      "2026-08-15",
+      3.63
+     ],
+     [
+      "2026-08-19",
+      3.63
+     ],
+     [
+      "2026-08-23",
+      3.63
+     ],
+     [
+      "2026-08-27",
+      3.63
+     ],
+     [
+      "2026-08-31",
+      3.63
+     ],
+     [
+      "2026-09-04",
+      3.63
+     ],
+     [
+      "2026-09-08",
+      3.63
+     ],
+     [
+      "2026-09-12",
+      3.63
+     ],
+     [
+      "2026-09-16",
+      3.63
+     ],
+     [
+      "2026-09-20",
+      3.88
+     ],
+     [
+      "2026-09-24",
+      3.88
+     ],
+     [
+      "2026-09-28",
+      3.88
+     ],
+     [
+      "2026-10-02",
+      3.88
+     ],
+     [
+      "2026-10-06",
+      3.88
+     ],
+     [
+      "2026-10-10",
+      3.88
+     ],
+     [
+      "2026-10-14",
+      3.88
+     ],
+     [
+      "2026-10-18",
+      3.88
+     ],
+     [
+      "2026-10-22",
+      3.88
+     ],
+     [
+      "2026-10-26",
+      3.88
+     ],
+     [
+      "2026-10-30",
+      3.88
+     ],
+     [
+      "2026-11-03",
+      3.88
+     ],
+     [
+      "2026-11-07",
+      3.88
+     ],
+     [
+      "2026-11-11",
+      3.88
+     ],
+     [
+      "2026-11-15",
+      3.88
+     ],
+     [
+      "2026-11-19",
+      3.88
+     ],
+     [
+      "2026-11-23",
+      3.88
+     ],
+     [
+      "2026-11-26",
+      3.88
+     ]
+    ],
+    "fmt": ".2f"
+   },
+   "m": {
+    "chg_6m": 0.26,
+    "trend": "hiking"
    }
   },
   {
@@ -4223,62 +5039,81 @@
     "band_width_pct": 9.6,
     "squeeze": false
    }
-  },
-  {
-   "id": "bigmac",
-   "label": "Big Mac index (currency check)",
-   "status": "context",
-   "value": 6.22,
-   "unit": "$ US Big Mac",
-   "reading": "A US Big Mac costs $6.22; 5 of 8 big currencies look undervalued vs. the dollar",
-   "rule": "Context only, no light",
-   "why": "Pushback on this one: the Big Mac index measures whether currencies are over- or undervalued (burger-priced purchasing power parity), not recession risk. A dollar that buys far more burgers abroad than at home is strong, which helps importers and hurts US exporters. Published twice a year.",
-   "source": "The Economist Big Mac index, CC BY 4.0",
-   "source_url": "https://github.com/TheEconomist/big-mac-data",
-   "as_of": "2026-07-01",
-   "table": [
-    {
-     "country": "Euro area",
-     "dollar_price": 7.08,
-     "vs_usd_pct": 14
-    },
-    {
-     "country": "China",
-     "dollar_price": 3.91,
-     "vs_usd_pct": -37
-    },
-    {
-     "country": "Japan",
-     "dollar_price": 3.08,
-     "vs_usd_pct": -50
-    },
-    {
-     "country": "Britain",
-     "dollar_price": 7.4,
-     "vs_usd_pct": 19
-    },
-    {
-     "country": "Mexico",
-     "dollar_price": 6.27,
-     "vs_usd_pct": 1
-    },
-    {
-     "country": "Canada",
-     "dollar_price": 5.81,
-     "vs_usd_pct": -7
-    },
-    {
-     "country": "India",
-     "dollar_price": 2.45,
-     "vs_usd_pct": -61
-    },
-    {
-     "country": "Brazil",
-     "dollar_price": 4.71,
-     "vs_usd_pct": -24
-    }
-   ]
   }
  ],
- "errors": []
+ "errors": [],
+ "inferences": [
+  {
+   "id": "uninversion",
+   "if": "IF the curve turns positive again after a long inversion",
+   "then": "THEN the recession-risk window is open: historically the downturn arrived soon after the un-inversion, not during the inversion.",
+   "history": "Bianco Research measured an average of 334 days from first inversion to recession, but only about 66 days from un-inversion to recession (2001, 2007 and 2020 all followed this pattern).",
+   "caveat": "This cycle the curve first un-inverted in late 2024 and no recession had been declared as of mid-2026, so the 66-day average has already failed once this cycle.",
+   "state": "on",
+   "evidence": "positive at +0.59 pts after 96 trading days inverted in the last 2 years"
+  },
+  {
+   "id": "stagflation",
+   "if": "IF prices are rising fast (CPI over 4%) AND households feel poor (sentiment under 60)",
+   "then": "THEN stagflation risk: people cut spending because their money buys less, which slows growth while prices stay high, the worst mix for stocks and bonds at once.",
+   "history": "1974–75 and 1980 combined high inflation and collapsing sentiment with recessions.",
+   "caveat": "Sentiment has been very low since 2022 without a recession; people complain about prices but keep spending while they have jobs. Watch jobless claims to see if mood becomes behavior.",
+   "state": "on",
+   "evidence": "CPI 4.1%, sentiment 48"
+  },
+  {
+   "id": "fed_boxed",
+   "if": "IF inflation is above 4% while the curve is flat or inverted",
+   "then": "THEN the Fed is boxed in: cutting risks more inflation, holding risks a slowdown. Expect fewer or slower cuts than the curve alone suggests.",
+   "history": "1970s stop-go policy, and 2022–23, when the Fed kept hiking despite an inverted curve.",
+   "caveat": "Core inflation (no food or energy) matters more to the Fed; a spike in energy prices alone often fades.",
+   "state": "near",
+   "evidence": "CPI 4.1%, curve +0.59 pts"
+  },
+  {
+   "id": "fear_trend",
+   "if": "IF the VIX is above 30 AND the index is in a weekly downtrend",
+   "then": "THEN the market is in a stress selloff. Spikes above 30 have usually faded within weeks to months; the ones that lasted came with recessions.",
+   "history": "Short spikes: 2011, 2015, 2018, 2022. Long stretches above 30: 2008–09 and 2020.",
+   "caveat": "Whether it fades depends on the jobs data. Check the Sahm and claims lights before reading a spike as the start of something bigger.",
+   "state": "near",
+   "evidence": "VIX 26.8; Nasdaq weekly light: warning"
+  },
+  {
+   "id": "curve_cuts",
+   "if": "IF the 10-year Treasury yields less than the 3-month bill (inverted)",
+   "then": "THEN bond traders are betting on Fed rate cuts ahead, and the Fed has usually started cutting within about two years.",
+   "history": "First cut after the 10y–3m curve first inverted: about 6 months (mid-2000 → Jan 2001), about 20 months (Jan 2006 → Sep 2007), about 4 months (Mar 2019 → Jul 2019), about 23 months (Oct 2022 → Sep 2024).",
+   "caveat": "The curve shows what traders expect, not what the Fed must do. If inflation stays high the Fed can hold rates up anyway, as it did through 2023.",
+   "state": "off",
+   "evidence": "10y–3m is +0.59 pts; the Fed is hiking"
+  },
+  {
+   "id": "ai_bust",
+   "if": "IF AI build-out spending (tech investment or data center construction) stops growing and starts shrinking",
+   "then": "THEN \"party over\" risk: the sectors that grew with it (chips, power, construction, equipment) lose their biggest customer, and with consumer sentiment already weak there may be little else carrying growth.",
+   "history": "The 2001 recession came as the late-1990s tech and telecom investment boom reversed; business investment fell while consumers kept spending.",
+   "caveat": "A slowdown from +90% to +20% is still growth. The warning is shrinking, not slowing; companies can also shift spending to chips and servers, which the construction number does not count.",
+   "state": "off",
+   "evidence": "tech investment +24.5%/yr (2-yr peak +24%); data centers +90%/yr (2-yr peak +90%)"
+  },
+  {
+   "id": "jobs_crack",
+   "if": "IF the Sahm rule hits 0.50 (and layoff claims are climbing)",
+   "then": "THEN a recession has probably already started; this signal confirms, it does not predict far ahead.",
+   "history": "The Sahm rule reached 0.50 early in every US recession since 1970.",
+   "caveat": "It tripped in August 2024 with no recession following at the time, partly because more people were joining the workforce, not because of layoffs.",
+   "state": "off",
+   "evidence": "Sahm 0.00; claims +0% off their 52-week low"
+  },
+  {
+   "id": "early_movers",
+   "if": "IF housing starts AND temp-agency jobs are both falling",
+   "then": "THEN the rate-sensitive and easiest-to-cut corners of the economy are already contracting; the broader job market tends to follow within months.",
+   "history": "Both turned down ahead of the 1990, 2001 and 2008 recessions.",
+   "caveat": "Both also fell in 2022–23 without a recession, and temp jobs have been sliding since 2022 partly for structural reasons.",
+   "state": "off",
+   "evidence": "housing starts +3%/yr, temp jobs +3.0%/yr"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:02:07+00:00",
+ "generated": "2026-11-29T02:22:19+00:00",
  "counts": {
   "ok": 45,
   "needs_key": 1
@@ -18,9 +18,9 @@
    "items_found": 17,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 17.0,
+   "usual_items": 17,
    "attempts": [
     {
      "strategy": "sec_api",
@@ -103,9 +103,9 @@
    "items_found": 26,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T01:18:33+00:00",
-   "usual_items": 26,
+   "usual_items": 26.0,
    "attempts": [
     {
      "strategy": "rendered",
@@ -128,9 +128,9 @@
    "items_found": 15,
    "new_items": 12,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 15.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 15,
    "attempts": [
     {
      "strategy": "rendered",
@@ -161,9 +161,9 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 10.0,
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "feed",
@@ -186,9 +186,9 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 10.0,
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "discover",
@@ -217,9 +217,9 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 10.0,
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "discover",
@@ -248,9 +248,9 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:30:58+00:00",
-   "usual_items": 40,
+   "usual_items": 40.0,
    "attempts": [
     {
      "strategy": "osti_api",
@@ -273,9 +273,9 @@
    "items_found": 3,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 3.0,
+   "usual_items": 3,
    "attempts": [
     {
      "strategy": "feed",
@@ -298,9 +298,9 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 40.0,
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -323,22 +323,10 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 40.0,
+   "usual_items": 40,
    "attempts": [
-    {
-     "strategy": "feed",
-     "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
-     "result": "no_items",
-     "detail": "0 items"
-    },
-    {
-     "strategy": "discover",
-     "url": "https://www.boj.or.jp/en/",
-     "result": "candidates",
-     "detail": "7 feed candidates"
-    },
     {
      "strategy": "feed",
      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
@@ -360,9 +348,9 @@
    "items_found": 15,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 15.0,
+   "usual_items": 15,
    "attempts": [
     {
      "strategy": "feed",
@@ -385,9 +373,9 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 30.0,
+   "usual_items": 30,
    "attempts": [
     {
      "strategy": "feed",
@@ -410,9 +398,9 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 30.0,
+   "usual_items": 30,
    "attempts": [
     {
      "strategy": "feed",
@@ -435,9 +423,9 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 10.0,
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "feed",
@@ -485,9 +473,9 @@
    "items_found": 100,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 100.0,
+   "usual_items": 100,
    "attempts": [
     {
      "strategy": "feed",
@@ -510,9 +498,9 @@
    "items_found": 40,
    "new_items": 5,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 40.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -535,9 +523,9 @@
    "items_found": 100,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 100.0,
+   "usual_items": 100,
    "attempts": [
     {
      "strategy": "feed",
@@ -560,9 +548,9 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 40.0,
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -585,9 +573,9 @@
    "items_found": 40,
    "new_items": 18,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 40.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -610,9 +598,9 @@
    "items_found": 40,
    "new_items": 40,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 40.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -635,9 +623,9 @@
    "items_found": 285,
    "new_items": 121,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 285.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 285,
    "attempts": [
     {
      "strategy": "house_rss",
@@ -726,9 +714,9 @@
    "items_found": 40,
    "new_items": 37,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 40.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -751,9 +739,9 @@
    "items_found": 17,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 17.0,
+   "usual_items": 17,
    "attempts": [
     {
      "strategy": "senate_xml",
@@ -776,7 +764,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -797,7 +785,7 @@
    "items_found": 13,
    "new_items": 0,
    "message": "13 indicators, 3 red / 4 yellow",
-   "last_checked": "2026-11-29T01:55:05+00:00"
+   "last_checked": "2026-11-29T02:02:07+00:00"
   },
   {
    "id": "recession",
@@ -805,10 +793,10 @@
    "group": "markets",
    "status": "ok",
    "strategy": "fred_csv+census+economist",
-   "items_found": 13,
+   "items_found": 15,
    "new_items": 0,
-   "message": "13 indicators, 3 red / 4 yellow",
-   "last_checked": "2026-11-29T02:02:07+00:00"
+   "message": "15 indicators, 3 red / 4 yellow",
+   "last_checked": "2026-11-29T02:22:19+00:00"
   },
   {
    "id": "trades",
@@ -823,7 +811,7 @@
    "items_found": 451,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -920,7 +908,7 @@
    "items_found": 12,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1011,9 +999,9 @@
    "items_found": 1,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 1.0,
+   "usual_items": 1,
    "attempts": [
     {
      "strategy": "feed",
@@ -1036,9 +1024,9 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 30.0,
+   "usual_items": 30,
    "attempts": [
     {
      "strategy": "feed",
@@ -1061,9 +1049,9 @@
    "items_found": 10,
    "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 10.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "feed",
@@ -1086,9 +1074,9 @@
    "items_found": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T01:18:33+00:00",
-   "usual_items": 20.0,
+   "usual_items": 20,
    "attempts": [
     {
      "strategy": "feed",
@@ -1111,9 +1099,9 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 10.0,
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "feed",
@@ -1136,9 +1124,9 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 40.0,
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "fr_api",
@@ -1161,9 +1149,9 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 40.0,
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "fr_api",
@@ -1186,9 +1174,9 @@
    "items_found": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 20.0,
+   "usual_items": 20,
    "attempts": [
     {
      "strategy": "feed",
@@ -1211,9 +1199,9 @@
    "items_found": 15,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 15.0,
+   "usual_items": 15,
    "attempts": [
     {
      "strategy": "feed",
@@ -1236,9 +1224,9 @@
    "items_found": 25,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 25.0,
+   "usual_items": 25,
    "attempts": [
     {
      "strategy": "feed",
@@ -1261,9 +1249,9 @@
    "items_found": 40,
    "new_items": 9,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 40.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -1286,9 +1274,9 @@
    "items_found": 40,
    "new_items": 29,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
-   "last_new_item": "2026-11-29T02:02:07+00:00",
-   "usual_items": 40.0,
+   "last_success": "2026-11-29T02:22:19+00:00",
+   "last_new_item": "2026-11-29T02:22:19+00:00",
+   "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
@@ -1311,9 +1299,9 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 10.0,
+   "usual_items": 10,
    "attempts": [
     {
      "strategy": "heuristic",
@@ -1344,7 +1332,7 @@
    "items_found": 4,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1387,9 +1375,9 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 30.0,
+   "usual_items": 30,
    "attempts": [
     {
      "strategy": "feed",
@@ -1412,9 +1400,9 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 30.0,
+   "usual_items": 30,
    "attempts": [
     {
      "strategy": "feed",
@@ -1437,9 +1425,9 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-29T02:02:07+00:00",
+   "last_success": "2026-11-29T02:22:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
-   "usual_items": 30.0,
+   "usual_items": 30,
    "attempts": [
     {
      "strategy": "feed",
