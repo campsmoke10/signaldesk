@@ -368,7 +368,9 @@ def parse_table(text: str, base_url: str, table_selector: str | None = None,
     """Each table row becomes an item: first column = title, first non-mail link = URL,
     other columns = summary and meta. Email addresses are never kept."""
     soup = BeautifulSoup(text, "lxml")
-    table = soup.select_one(table_selector) if table_selector else soup.find("table")
+    tables = soup.select(table_selector) if table_selector else soup.find_all("table")
+    # the biggest table wins (pages often hold a placeholder or layout table too)
+    table = max(tables, key=lambda t: len(t.find_all("tr")), default=None)
     if table is None:
         return []
     heads = [clean_text(th.get_text(" "), 80) for th in table.select("thead th")] or \

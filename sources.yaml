@@ -353,7 +353,7 @@ sources:
     weight: 1.3
     type: table
     render: true
-    wait_for: "table tbody tr"
+    wait_for: "table tbody tr td a[href*='search-all-projects']"   # real rows, not the loading spinner
     url: https://arpa-e.energy.gov/investor-hub                     # (verified 2026-11-29: 26 companies)
     drop_columns: ["Company Website/Contact"]   # contact emails are not stored
     max_items: 200
