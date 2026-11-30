@@ -212,7 +212,8 @@ other-purposes related-agencies fiscal-year
 defend detect disclose protect prevent respond address examine strengthen improve advance promote combat counter
 expand reduce increase boost secure build modernize restore deliver discuss explore assess consider establish
 maintain enhance enable implement require requires reform reforms broken lessons learned oversight hold holds
-returns return keep keeps seek seeks seeking target targets join joins mark visit visits meet meets""".split())
+returns return keep keeps seek seeks seeking target targets join joins mark visit visits meet meets
+live livestream webcast watch video photos photo""".split())
 # capitalized single words that are not names
 GENERIC_CAPS = set("""security appropriations council commission policy committee department office agency bureau
 board administration program fund foreign domestic national federal state public financial energy economic
