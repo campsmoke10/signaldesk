@@ -174,40 +174,136 @@ import math as _math
 import re as _re
 
 RECENT, BASE = 14, 56
-STOP = set("""a an and are as at be by for from has have in into is it its of on or that the this to was were will with
-new news update updates announces announced announce statement remarks release releases press today week weekly
-department dept office secretary deputy assistant administrator director u.s us united states america american
-federal government national committee senate house hearing meeting business congress bill act h.r. s. hr res
-report reports fact sheet first second third more than over about after before during under across says said
-day days year years month 2024 2025 2026 2027 2028 nov november dec december jan january feb february mar march
-apr april may jun june jul july aug august sep sept september oct october mr ms dr un nations general
-president presidential white trump vote votes secretary-general sec international global economic agencies agency
-program programs issues issued issue conference opening held calls call says honouring honoring marking marks
-dollar dollars million billion percent public official officials work works new-york washington""".split())
+# Words that never make a topic: English function words (conjunctions, prepositions, pronouns,
+# helper verbs), vague verbs and adverbs, and government-document filler.
+STOP = set("""a about above across after again against all almost along already also although always am among
+an and another any anyone anything are around as at away back be became because become been before being below
+beneath beside besides between beyond both but by can cannot could did do does doing done down during each
+either else enough even ever every few for from further get gets getting give given gives go goes going got had
+has have having he her here hers herself him himself his how however i if in including inside instead into is
+it its itself just least less let like made make makes making many may me might more most much must my myself
+near need needs neither never next no nor not now of off often on once one only onto or other others otherwise
+our ours ourselves out over own per perhaps put rather really same see seen several shall she should since so
+some still such than that the their theirs them themselves then there therefore these they this those though
+through throughout thus to together too toward towards under unless until up upon us use used uses using very
+via was way ways we well were what whatever when whenever where whereas wherever whether which while who whoever
+whom whose why will with within without would yet you your yours yourself
+new news update updates announces announced announce announcing statement statements remarks release releases
+press today week weekly daily monthly annual department dept office secretary deputy assistant administrator
+director u.s united states america american federal government national committee subcommittee senate house
+hearing hearings meeting meetings business congress bill bills act acts h.r. hr res report reports fact sheet
+first second third last latest more than about says said say saying day days year years month months quarter
+2023 2024 2025 2026 2027 2028 nov november dec december jan january feb february mar march apr april may jun
+june jul july aug august sep sept september oct october mr ms mrs dr un nations general president presidential
+white vote votes voted secretary-general international global economic agencies agency program programs issue
+issues issued conference opening held calls call honouring honoring marking marks dollar dollars million
+billion trillion percent public official officials work works working new-york washington hrg serial examine
+examines examining purposes purpose inc llc corp corporation ltd plc co company companies joint related chief
+building briefing briefings nominations nomination warns urges urge urged spokesperson protecting protect
+opportunities opportunity efficiencies efficiency expeditious characterization systems system technologies
+technology services service solutions efforts effort support supports supporting plan plans planning
+part parts based level levels key important major minor amid among available continue continues continued
+including include includes provide provides provided providing ensure ensuring help helps helping take takes
+taking state states statewide nationwide local regional area areas group groups team teams member members
+people person thing things time times number numbers total amount status information data review reviews
+rule rules final proposed notice notices order orders docket comment comments request requests section page
+pages volume vol no. number item items document documents letter letters regarding concerning pursuant
+other-purposes related-agencies fiscal-year
+defend detect disclose protect prevent respond address examine strengthen improve advance promote combat counter
+expand reduce increase boost secure build modernize restore deliver discuss explore assess consider establish
+maintain enhance enable implement require requires reform reforms broken lessons learned oversight hold holds
+returns return keep keeps seek seeks seeking target targets join joins mark visit visits meet meets""".split())
+# capitalized single words that are not names
+GENERIC_CAPS = set("""security appropriations council commission policy committee department office agency bureau
+board administration program fund foreign domestic national federal state public financial energy economic
+defense justice health labor treasury commerce interior education agriculture transportation housing peace
+women children human rights resolution resolutions brief report statement update""".split())
+# Event words: a phrase holding one of these is labelled an event
+EVENT = set("""tariff tariffs sanction sanctions merger mergers acquisition acquisitions lawsuit settlement
+strike strikes shutdown default auction auctions launch launches approval approves ban bans recall recalls
+outage outages bankruptcy ipo offering investigation probe indictment ceasefire invasion attack attacks
+deal deals agreement accord summit election elections cut cuts hike hikes spill explosion breach award awards
+grant grants contract contracts loan loans subsidy subsidies""".split())
 WORD = _re.compile(r"[a-z][a-z0-9\-]{2,}")
+NAME = _re.compile(r"(?<![.:!?] )(?<!^)\b([A-Z][a-zA-Z\-]+(?: (?:of |de |la )?[A-Z][a-zA-Z\-]+){0,3})")
+
+
+def _econ_words() -> set[str]:
+    """Single words worth showing on their own: the vocabulary of themes.yaml."""
+    global _ECON
+    if _ECON is None:
+        try:
+            import yaml
+            from pathlib import Path
+            cfg = yaml.safe_load((Path(__file__).resolve().parent.parent / "themes.yaml").read_text())
+            _ECON = {w.strip("*").lower() for t in cfg["themes"].values() for ph in t["phrases"]
+                     for w in str(ph).split() if len(w.strip("*")) >= 4}
+        except Exception:
+            _ECON = set()
+    return _ECON
+
+
+_ECON = None
+VERBISH = _re.compile(r"(ing|ed|ly)$")
 
 
 def _terms(title: str) -> set[str]:
     raw = [w.strip("-") for w in WORD.findall(title.lower())]
-    keep = [bool(w) and w not in STOP and not w.isdigit() for w in raw]
-    out = {w for w, k in zip(raw, keep) if k}
-    # phrases only from words that were actually adjacent in the title
-    out.update(f"{a} {b}" for (a, ka), (b, kb) in zip(zip(raw, keep), zip(raw[1:], keep[1:])) if ka and kb)
+    keep = [bool(w) and w not in STOP and not any(c.isdigit() for c in w) for w in raw]
+    econ = _econ_words()
+    # single words only when they are economic vocabulary (vague words alone are noise)
+    def verbish(w):
+        return "-" not in w and VERBISH.search(w) and w not in econ
+    out = {w for w, k in zip(raw, keep) if k and len(w) >= 4 and not verbish(w)
+           and any(w == e or (w.startswith(e) and len(w) - len(e) <= 3) for e in econ)}
+    # phrases only from words that were next to each other in the title, never verb pairs or doubles
+    out.update(f"{a} {b}" for (a, ka), (b, kb) in zip(zip(raw, keep), zip(raw[1:], keep[1:]))
+               if ka and kb and a != b and not verbish(a) and not verbish(b))
     return out
+
+
+def _names(title: str) -> dict[str, str]:
+    """People, organizations and places: capitalized runs inside a normally cased title (lowercase key -> as written)."""
+    letters = [c for c in title if c.isalpha()]
+    if not letters or sum(c.isupper() for c in letters) / len(letters) > 0.5:
+        return {}                      # ALL-CAPS titles (GovInfo) carry no name information
+    long_words = [w for w in title.split() if len(w) > 3 and w[0].isalpha()]
+    if long_words and sum(w[0].isupper() for w in long_words) / len(long_words) > 0.6:
+        return {}                      # Title Case headlines capitalize everything: no name information
+    out = {}
+    for m in NAME.finditer(title):
+        words = [w for w in m.group(1).split() if w.lower() not in STOP]
+        if not words or (len(words) == 1 and len(words[0]) < 4):
+            continue
+        name = " ".join(words)
+        if len(words) == 1 and (len(name) < 5 or name.lower() in GENERIC_CAPS or name.lower() in _econ_words()):
+            continue                   # a capitalized common word, not a name
+        out[name.lower()] = name
+    return out
+
+
+def _kind(term: str, names: dict) -> str:
+    if term in names:
+        return "name"
+    return "event" if any(w in EVENT for w in term.split()) else "topic"
 
 
 def emerging_terms(items: list[dict], now: datetime, lenses: dict, top: int = 15) -> dict:
     r_start, b_start = now - timedelta(days=RECENT), now - timedelta(days=RECENT + BASE)
     out = {}
     for lens, test in lenses.items():
-        rec, base, examples = Counter(), Counter(), defaultdict(list)
+        rec, base, examples, display = Counter(), Counter(), defaultdict(list), {}
         for it in items:
             if not test(it):
                 continue
             d = item_date(it)
             if d < b_start:
                 continue
-            terms = _terms(it["title"])
+            if not it.get("themes"):
+                continue                     # no economic theme: not relevant to the radar
+            nm = _names(it["title"])
+            display.update(nm)
+            terms = _terms(it["title"]) | set(nm)
             if d >= r_start:
                 rec.update(terms)
                 for t in terms:
@@ -222,15 +318,17 @@ def emerging_terms(items: list[dict], now: datetime, lenses: dict, top: int = 15
             lift = ((n + 0.5) / RECENT) / ((base.get(t, 0) + 0.5) / BASE)
             if lift < 1.5:
                 continue
-            phrase_weight = 1.0 if " " in t else 0.7    # phrases name specific things; single words are vaguer
-            rows.append({"term": t, "recent": n, "baseline": base.get(t, 0), "lift": round(lift, 1),
+            kind = _kind(t, display)
+            phrase_weight = 1.0 if (" " in t or kind == "name") else 0.6   # specific beats vague
+            rows.append({"term": display.get(t, t), "kind": kind, "recent": n, "baseline": base.get(t, 0), "lift": round(lift, 1),
                          "score": round(lift * _math.log1p(n) * phrase_weight, 2), "new": base.get(t, 0) == 0,
                          "examples": examples[t]})
         rows.sort(key=lambda r: (-r["score"], -len(r["term"])))
         # drop a single word when a phrase containing it ranks with the same count
         kept = []
         for r in rows:
-            if " " not in r["term"] and any(r["term"] in k["term"].split() and k["recent"] == r["recent"] for k in kept):
+            if " " not in r["term"] and any(r["term"].lower() in k["term"].lower().split() and k["recent"] == r["recent"]
+                                            for k in kept):
                 continue
             kept.append(r)
         out[lens] = kept[:top]

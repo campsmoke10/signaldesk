@@ -286,12 +286,12 @@ function go(v){S.view=v;location.hash=v;renderTabs();TABS.forEach(([k])=>$("view
 
 /* data */
 async function load(){
-  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc,d.recession,d.opportunity]}
+  if(window.__SIGNALDESK__){const d=window.__SIGNALDESK__;return [d.items,d.signals,d.health,d.bills,d.markets,d.trades,d.fiscal,d.ftc,d.recession,d.opportunity,d.calendar]}
   const bust="?t="+Date.now();
   const get=async f=>{const r=await fetch("data/"+f+bust);if(!r.ok)throw new Error(f+" "+r.status);return r.json()};
   const opt=f=>get(f).catch(()=>null);
-  const [bills,mk,tr,fi,ft,rc,op]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json","recession.json","opportunity.json"].map(opt));
-  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft,rc,op]);
+  const [bills,mk,tr,fi,ft,rc,op,cal]=await Promise.all(["bills.json","markets.json","trades.json","fiscal.json","ftc.json","recession.json","opportunity.json","calendar.json"].map(opt));
+  return Promise.all([get("items.json"),get("signals.json"),get("health.json")]).then(r=>[...r,bills,mk,tr,fi,ft,rc,op,cal]);
 }
 
 /* banners */
@@ -310,7 +310,7 @@ function renderBrief(){
   const issues=h.sources.filter(r=>!OK_STATES.includes(r.status));
   const topThemes=sig.themes.filter(t=>t.heat>0).slice(0,5);
   const maxHeat=Math.max(1,...topThemes.map(t=>t.heat));
-  $("view-brief").innerHTML=priceStrip()+`
+  $("view-brief").innerHTML=priceStrip()+comingUpHtml()+`
     <div class="grid g4" style="margin-bottom:12px">
       ${kpi(S.items.length,"items in archive")}
       ${kpi(last24,"new since last run")}
@@ -654,6 +654,18 @@ const SECTORS={"Energy":["energy_technology","energy_commodities"],"Financials a
 const uniq=a=>[...new Set(a.filter(Boolean))];
 const listJoin=a=>a.length<=1?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
 function takeSection(title,body){return `<div class="card" style="margin-bottom:12px"><h3>${title}</h3>${body}</div>`}
+function comingUpHtml(){
+  const C=S.cal; if(!C)return "";
+  const X=C.fed_expectation, N=C.next_fed, today=new Date(new Date().toDateString());
+  const dd=d=>{const x=new Date(d+"T12:00:00");return x.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})};
+  const fed=N?`<div class="rule" style="padding-top:0"><div class="small"><b>Next Fed decision: ${esc(dd(N.date))}</b>${N.projections?" · with the Fed's own rate projections":""}</div>
+    ${X?`<div class="small">Fed rate now <b>${X.fed_rate.toFixed(2)}%</b> (${X.change_90d>0?"+":""}${X.change_90d.toFixed(2)} pts in 90 days). Treasury bills lean toward <b class="${X.lean==="a hike"?"down":X.lean==="a cut"?"up":""}">${esc(X.lean)}</b>*: 3-month bill ${X.bill_3m.toFixed(2)}% vs. Fed rate, gap ${X.gap>0?"+":""}${X.gap.toFixed(2)}.</div>
+    <details class="tiny"><summary>How this is read</summary><p>${esc(X.rule)}</p><p><a href="${safeUrl(X.fedwatch_url)}" target="_blank" rel="noopener">Market odds at CME FedWatch</a></p></details>`:""}</div>`:"";
+  const ev=(C.events||[]).filter(e=>e.kind!=="fed"||!N||e.date!==N.date).slice(0,6);
+  return `<div class="card" style="margin-bottom:12px;border-left:4px solid var(--accent)"><h3 style="margin-top:0">Coming up <span class="muted small">official calendars</span></h3>${fed}
+    ${ev.map(e=>`<div class="row small" style="gap:8px;padding:3px 0"><span style="min-width:92px"><b>${esc(dd(e.date))}</b></span><span><a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>${e.time?' <span class="tiny muted">'+esc(e.time)+"</span>":""}<br><span class="tiny muted">${esc(e.why)}</span></span></div>`).join("")}
+    <div class="tiny muted" style="margin-top:4px">${esc(C.not_covered||"")}</div></div>`;
+}
 function oppHtml(){
   const O=S.opp; if(!O)return takeSection("Where signals converge",'<p class="muted">Appears after the next run.</p>');
   const F=O.families||{}, pct=x=>x==null?"–":(x>0?"+":"")+x+"%";
@@ -700,13 +712,17 @@ function oppHtml(){
     ${[...P.rows].reverse().slice(0,10).map(r=>`<tr><td class="full small">${esc(r.member)}${r.overlap?' <span class="pill" title="Sits on a committee with oversight of this industry">committee</span>':""}</td><td data-l="Ticker"><b>${esc(r.ticker)}</b></td><td data-l="Traded" class="tiny">${esc(r.date)} (filed ${esc(r.filed||"?")})</td>
       <td data-l="+10" class="num">${chg(r.d10)}</td><td data-l="+20" class="num">${chg(r.d20)}</td><td data-l="Since filed" class="num">${chg(r.since_filed)}</td></tr>`).join("")}</tbody></table></div>
     <div class="tiny muted" style="margin-top:6px">* My running tally from SignalDesk's own price history (about 4 months), not a study. The "since filed" column matters most: members can report up to 45 days late, so the move before filing was never available to you. Research on post-2012 congressional portfolios finds they roughly match the market on average.</div>`);
-  // E. cash parking
-  const C=O.cash||{};
-  if((C.rows||[]).length)h+=takeSection(`Parking cash <span class="muted small">what safe money earns, by horizon</span>`,
-    `<div><table class="resp"><thead><tr><th>Where</th><th>Horizon</th><th class="num">Yield</th><th class="num">After inflation*</th></tr></thead><tbody>
-    ${C.rows.map(r=>`<tr><td class="full"><a href="${safeUrl(r.source_url)}" target="_blank" rel="noopener">${esc(r.label)}</a></td><td data-l="Horizon">${esc(r.horizon)}</td><td data-l="Yield" class="num">${r.yield.toFixed(2)}%</td><td data-l="After inflation" class="num">${r.after_inflation==null?"–":(r.after_inflation>0?'<span class="up">':'<span class="down">')+(r.after_inflation>0?"+":"")+r.after_inflation.toFixed(2)+"%</span>"}</td></tr>`).join("")}
-    <tr><td class="full">Under the mattress</td><td data-l="Horizon">any</td><td data-l="Yield" class="num">0.00%</td><td data-l="After inflation" class="num"><span class="down">${C.cpi!=null?"−"+C.cpi.toFixed(2)+"%":"–"}</span></td></tr></tbody></table></div>
-    <div class="tiny muted" style="margin-top:6px">${esc(C.note||"")} I-bond rates: <a href="${safeUrl(C.ibond_url)}" target="_blank" rel="noopener">TreasuryDirect</a>.</div>`);
+  // E. where a lump sum can go
+  const L=O.lanes||{};
+  if((L.rows||[]).length)h+=takeSection(`Where a lump sum can go <span class="muted small">every lane on the same yardsticks</span>`,
+    `<div><table class="resp"><thead><tr><th>Lane</th><th class="num">1 month</th><th class="num">3 months</th><th class="num">1 year</th><th class="num">Swings*</th><th class="num">Worst drop*</th><th>Trend*</th></tr></thead><tbody>
+    ${L.rows.map(r=>`<tr><td class="full"><b>${esc(r.label)}</b><details class="tiny muted"><summary>How it pays, main risk</summary>Makes money: ${esc(r.how)}. Risk: ${esc(r.risk)}.</details></td>
+      ${r.yield!=null?`<td data-l="Yield" class="num" colspan="3"><b>${r.yield.toFixed(2)}%</b> a year${r.after_inflation!=null?` <span class="tiny ${r.after_inflation>=0?"up":"down"}">(${r.after_inflation>=0?"+":""}${r.after_inflation.toFixed(2)} after inflation*)</span>`:""}</td><td data-l="Swings" class="num">–</td><td data-l="Worst drop" class="num">–</td><td data-l="Trend">–</td>`:
+       r.missing?`<td class="full tiny muted" colspan="6">${esc(r.missing)}</td>`:
+       `<td data-l="1 month" class="num">${chg(r.m1)}</td><td data-l="3 months" class="num">${chg(r.m3)}</td><td data-l="1 year" class="num">${chg(r.y1)}</td>
+        <td data-l="Swings" class="num">${r.vol!=null?"±"+r.vol+"%/yr":"–"}</td><td data-l="Worst drop" class="num">${r.worst_drop!=null?'<span class="down">'+r.worst_drop+"%</span>":"–"}</td>
+        <td data-l="Trend">${r.trend==="up"?'<span class="up">above 50-day</span>':r.trend==="down"?'<span class="down">below 50-day</span>':"–"}</td>`}</tr>`).join("")}</tbody></table></div>
+    <div class="tiny muted" style="margin-top:6px">${esc(L.note||"")} Facts to compare, not a recommendation of any lane.</div>`);
   const notes=O.notes||{};
   h+=`<div class="tiny muted" style="margin:-4px 0 14px">Radar data: ${esc([notes.contracts,notes.insiders,notes.sector_coverage,O.price_through?"prices through "+O.price_through:"no price data yet"].filter(Boolean).join(" · "))}${(O.errors||[]).length?" · issues: "+esc(O.errors.join("; ")):""}</div>`;
   return h;
@@ -715,7 +731,7 @@ function renderTake(){
   const v=$("view-take"), sig=S.signals, wk=Date.now()-7*864e5;
   const recent=S.items.filter(i=>itemDate(i)>wk);
   const byId=Object.fromEntries(S.items.map(i=>[i.id,i]));
-  let html=`<h2>The take <span class="muted small">written by rules from everything SignalDesk collected; not advice</span></h2>`+oppHtml();
+  let html=`<h2>The take <span class="muted small">written by rules from everything SignalDesk collected; not advice</span></h2>`+comingUpHtml()+oppHtml();
   // 1. research next
   const ranked=sig.themes.filter(t=>t.heat>0).map(t=>({...t,score:(t.flagged?2:0)+(t.early_signal?1:0)+t.heat/100})).sort((a,b)=>b.score-a.score).slice(0,3);
   html+=takeSection("What I would research next",ranked.length?ranked.map((t,k)=>{
@@ -727,7 +743,7 @@ function renderTake(){
   // 2. signals talked about
   const r=sig.radar&&sig.radar.lenses||{};
   const lensRows=Object.entries({"Everything":r.all,"Energy":r.energy,"Congress":r.congress,"United Nations":r.un}).filter(([,x])=>x&&x.length);
-  html+=takeSection("Signals I see being talked about",lensRows.length?lensRows.map(([l,x])=>`<p style="margin:0 0 8px"><b>${esc(l)}:</b> ${x.slice(0,5).map(t=>`<b>${esc(t.term)}</b> <span class="tiny muted">(${t.recent}${t.new?", new":`, ${t.lift}×`})</span>`).join(", ")}.</p>`).join("")+
+  html+=takeSection("Signals I see being talked about",lensRows.length?lensRows.map(([l,x])=>`<p style="margin:0 0 8px"><b>${esc(l)}:</b> ${x.slice(0,5).map(t=>`<b>${esc(t.term)}</b> <span class="tiny muted">(${t.kind==="name"?"name, ":t.kind==="event"?"event, ":""}${t.recent}${t.new?", new":`, ${t.lift}×`})</span>`).join(", ")}.</p>`).join("")+
     `<div class="tiny muted">Terms rising in titles over the last 14 days vs. the 56 before. Early in the tracker's life, almost everything looks new.</div>`:'<p class="muted">The radar needs a few weeks of history.</p>');
   // 3. sector activity
   const sect=Object.entries(SECTORS).map(([name,ths])=>{const its=recent.filter(i=>i.themes.some(t=>ths.includes(t.id)));
@@ -907,11 +923,11 @@ function radarHtml(byId){
     <div class="card">
       <div class="chips" style="margin-bottom:10px">${Object.entries(LENSES).map(([k,l])=>`<button class="chip" data-lens="${k}" aria-pressed="${S.lens===k}">${l}</button>`).join("")}</div>
       ${rows.length?`<div>${rows.map(x=>`<button class="term ${x.new?"new":""}" data-term="${esc(x.term)}" aria-pressed="${S.term===x.term}" title="${x.recent} recent vs ${x.baseline} before">
-        <b>${esc(x.term)}</b><span class="lift">${x.new?"new":x.lift+"×"} · ${x.recent}</span></button>`).join("")}</div>`
+        <b>${esc(x.term)}</b>${x.kind&&x.kind!=="topic"?`<span class="lift">${x.kind==="name"?"name":"event"}</span>`:""}<span class="lift">${x.new?"new":x.lift+"×"} · ${x.recent}</span></button>`).join("")}</div>`
         :'<div class="muted small">Nothing rising yet. The radar needs a few weeks of history to compare against.</div>'}
       ${term?`<div class="why" style="margin-top:4px"><b>${esc(term.term)}</b>: ${term.recent} mention${term.recent>1?"s":""} in the last ${r.recent_days} days, ${term.baseline} in the ${r.baseline_days} before${term.new?" (never seen before)":` (${term.lift}× the usual rate)`}.
         ${term.examples.map(id=>byId[id]).filter(Boolean).map(i=>`<div style="margin-top:5px"><span class="grp-${esc(i.group)}" style="font-weight:600">${esc(i.org)}:</span> <a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>`).join("")}</div>`:""}
-      <div class="tiny muted" style="margin-top:8px">Orange outline = a term never seen before in this lens. Tap a term to see where it came from.${S.signals.provisional?" Provisional until the baseline fills in: early on, almost everything looks new.":""}</div>
+      <div class="tiny muted" style="margin-top:8px">Orange outline = a term never seen before in this lens. Tap a term to see where it came from. Only items tied to an economic theme count; filler words, verbs and Title Case capitals are filtered out.${S.signals.provisional?" Provisional until the baseline fills in: early on, almost everything looks new.":""}</div>
     </div>
     <div class="card"><h3>Grants and funding</h3>
       <div class="tiny muted" style="margin-bottom:4px">Funding opportunities (money on offer) and awards (money given), detected from titles across all sources.</div>
@@ -1046,8 +1062,8 @@ window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==
   const h=location.hash.slice(1); if(TABS.some(t=>t[0]===h)) S.view=h;
   renderTabs(); TABS.forEach(([k])=>$("view-"+k).classList.toggle("hidden",k!==S.view));
   try{
-    const [items,signals,health,bills,mk,tr,fi,ft,rc,op]=await load();
-    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft; S.recession=rc; S.opp=op;
+    const [items,signals,health,bills,mk,tr,fi,ft,rc,op,cal]=await load();
+    S.markets=mk; S.trades=tr; S.fiscal=fi; S.ftc=ft; S.recession=rc; S.opp=op; S.cal=cal;
     S.itemsDoc=items; S.items=items.items||[]; S.signals=signals; S.health=health; S.bills=bills;
     renderHeader(); renderBanners(); render();
   }catch(e){

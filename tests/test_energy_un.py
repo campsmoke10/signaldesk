@@ -64,7 +64,7 @@ def test_funding_detection():
 
 def _it(i, title, days_ago, group="energy"):
     d = (NOW - timedelta(days=days_ago)).isoformat()
-    return {"id": str(i), "title": title, "group": group, "org": "DOE", "published": d, "first_seen": NOW.isoformat()}
+    return {"themes": [{"id": "energy_technology"}], "id": str(i), "title": title, "group": group, "org": "DOE", "published": d, "first_seen": NOW.isoformat()}
 
 
 def test_emerging_terms_finds_new_phrase_and_ignores_steady_ones():
@@ -83,3 +83,13 @@ def test_phrases_only_from_adjacent_words():
     from tracker.infer import _terms
     t = _terms("Operation Economic Outcast Disrupts Shadow Banking")
     assert "operation outcast" not in t and "shadow banking" in t
+
+
+def test_radar_drops_filler_and_title_case_names():
+    from tracker.infer import _names, _terms
+    assert _names("Treasury Sanctions Network Funding Cyber Attacks") == {}          # Title Case: no names
+    assert "jerome powell" in _names("Fed chair Jerome Powell speaks on rates")
+    t = _terms("Responding to AI-Enabled Cyber Incidents: detect and disclose")
+    assert not any(x in t for x in ("detect disclose", "responding ai-enabled", "and", "detect"))
+    assert "ai-enabled cyber" in t
+    assert "dillard dillard" not in _terms("Dillard Dillard settlement")

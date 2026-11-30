@@ -16,7 +16,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 import yaml
 
-from . import digest, fiscal, ftc, heal, legis, markets, opportunity, recession, trades
+from . import digest, fedcal, fiscal, ftc, heal, legis, markets, opportunity, recession, trades
 from .fetch import Fetcher, build_user_agent
 from .infer import Engine, emerging_terms, item_date
 
@@ -172,7 +172,7 @@ def main(argv=None) -> int:
     # sources that were not run this time keep their previous health row
     old_rows = {r["id"]: r for r in load_json(data / "health.json", {"sources": []})["sources"]}
     ran = {r["id"] for r in health_rows}
-    active_ids = {s["id"] for s in cfg["sources"] if s.get("enabled", True)} | {"markets", "trades", "fiscal", "crypto", "recession", "opportunity"}
+    active_ids = {s["id"] for s in cfg["sources"] if s.get("enabled", True)} | {"markets", "trades", "fiscal", "crypto", "recession", "opportunity", "calendar"}
     health_rows += [r for sid, r in old_rows.items() if sid not in ran and sid in active_ids]
 
     if not args.only and cfg.get("recession", {}).get("enabled"):
@@ -219,11 +219,18 @@ def main(argv=None) -> int:
             print(f"  FTC company matching unavailable: {str(e)[:100]}")
         write_json(data / "ftc.json", ftc.build(items, matcher, item_date))
 
+    if not args.only and not args.fixtures:
+        cd, ch = fedcal.collect(fetcher, now)
+        write_json(data / "calendar.json", cd)
+        health_rows.append(ch)
+        print(f"→ {'calendar':<22} {ch['status']:<9} {ch['message']}")
+
     if not args.only and cfg.get("opportunity", {}).get("enabled") and not args.fixtures:
         sec = Fetcher(fetcher.session.headers["User-Agent"], delay=cfg["opportunity"].get("sec_delay", 0.15))
         tcache = load_json(data / "trades_cache.json", {})
         od, oh = opportunity.build(cfg["opportunity"], data, ROOT / "cache", fetcher, sec, now, items, signals,
-                                   load_json(data / "trades.json", {}), load_json(data / "recession.json", {}), tcache)
+                                   load_json(data / "trades.json", {}), load_json(data / "recession.json", {}), tcache,
+                                   markets=load_json(data / "markets.json", {}))
         write_json(data / "opportunity.json", od)
         write_json(data / "trades_cache.json", tcache)
         health_rows.append(oh)

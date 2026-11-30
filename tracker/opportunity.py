@@ -17,7 +17,7 @@ Also built here:
   sector board     sectors ranked by theme heat, market breadth and federal money, with their top players
   weekly movers    the week's biggest liquid gainers with rising volume, by sector
   politician buys  how each disclosed purchase has done since the trade date (a running tally)
-  cash parking     Treasury yields by horizon next to inflation
+  lanes            where a lump sum can go (stocks, sectors, metals, crypto, Treasuries) on equal yardsticks
 """
 from __future__ import annotations
 
@@ -311,28 +311,89 @@ def contracts(fetcher: Fetcher, now: datetime, min_amount: float) -> list[dict]:
     return out
 
 
-# ── cash parking (Treasury yields by horizon) ──────────────────────────────────
+# ── where a lump sum can go: lanes compared on the same yardsticks ──────────────
+LANES = [
+    # id, label, source, symbol, how it makes money, main risk
+    ("sp500", "US large companies (S&P 500)", "fred", "SP500", "Company profits grow, plus dividends",
+     "Can fall 20–50% in a recession and take years to recover"),
+    ("nasdaq", "Tech-heavy stocks (Nasdaq)", "fred", "NASDAQCOM", "Faster profit growth in tech",
+     "Swings harder than the S&P both ways; fell about 78% in 2000–02"),
+    ("dow", "Blue chips (Dow)", "fred", "DJIA", "Mature companies, steadier dividends", "Slower growth; 30 stocks only"),
+    ("smallcap", "Small companies (IWM fund)", "price", "IWM", "More room to grow; first to rebound after cuts",
+     "Hit hardest by high rates and recessions"),
+    ("semis", "Chipmakers (SMH fund)", "price", "SMH", "AI and data center spending", "Boom-and-bust industry"),
+    ("energy", "Oil & gas (XLE fund)", "price", "XLE", "Oil prices and dividends", "Swings with oil; OPEC and recessions"),
+    ("defense", "Aerospace & defense (ITA fund)", "price", "ITA", "Federal contracts", "Budget fights, program cuts"),
+    ("gold", "Gold (GLD fund)", "price", "GLD", "Price only, no income; tends to rise in fear and inflation",
+     "Can go nowhere for years"),
+    ("silver", "Silver (SLV fund)", "price", "SLV", "Price only; part precious metal, part industrial",
+     "About twice as jumpy as gold"),
+    ("bitcoin", "Bitcoin", "crypto", "BTC", "Price only, no income; adoption and scarcity",
+     "Has dropped 70–80% several times; trades around the clock"),
+    ("ether", "Ether", "crypto", "ETH", "Price only; demand for the Ethereum network",
+     "Falls further than bitcoin in selloffs"),
+    ("tbills", "Treasury bills (1–12 months)", "yield", "DGS3MO",
+     "Interest: buy below face value, get the full amount back at maturity (TreasuryDirect or any brokerage)",
+     "Almost none; can trail inflation"),
+    ("tnotes", "10-year Treasury notes", "yield", "DGS10",
+     "Interest every 6 months; price rises if rates fall, so a note bought now gains if rates drop",
+     "Price falls if rates rise (2022: long bonds fell about 30%)"),
+]
 
-def cash_parking(fetcher: Fetcher, now: datetime, cpi: float | None) -> dict:
+
+def _stats(closes: list[float]) -> dict:
+    def back(n):
+        return round((closes[-1] / closes[-1 - n] - 1) * 100, 1) if len(closes) > n else None
+    rets = [b / a - 1 for a, b in zip(closes, closes[1:])][-252:]
+    vol = round(st.pstdev(rets) * (252 ** 0.5) * 100) if len(rets) > 20 else None
+    peak, dd = closes[-min(len(closes), 253)], 0.0
+    for c in closes[-min(len(closes), 253):]:
+        peak = max(peak, c)
+        dd = min(dd, c / peak - 1)
+    s50 = sum(closes[-50:]) / 50 if len(closes) >= 50 else None
+    return {"m1": back(21), "m3": back(63), "y1": back(252), "vol": vol, "worst_drop": round(dd * 100),
+            "trend": None if s50 is None else ("up" if closes[-1] > s50 else "down"),
+            "window_days": len(closes)}
+
+
+def lanes(fetcher: Fetcher, prices: "Prices", markets: dict, now: datetime, cpi: float | None) -> dict:
     from .recession import fred
+    coins = {c["symbol"]: c for c in (markets.get("crypto") or {}).get("coins", [])}
     rows = []
-    for sid, label, horizon in [("DGS1MO", "1-month T-bill", "short"), ("DGS3MO", "3-month T-bill", "short"),
-                                ("DGS6MO", "6-month T-bill", "short"), ("DGS1", "1-year Treasury", "intermediate"),
-                                ("DGS2", "2-year Treasury", "intermediate"), ("DGS10", "10-year Treasury", "long"),
-                                ("DFII10", "10-year TIPS (inflation-protected), real yield", "long")]:
+    for lid, label, kind, sym, how, risk in LANES:
+        row = {"id": lid, "label": label, "how": how, "risk": risk}
         try:
-            p = fred(fetcher, sid, now, 0.2)
-            y = p[-1][1]
-            real = (y if sid == "DFII10" else (round(y - cpi, 2) if cpi is not None else None))
-            rows.append({"id": sid, "label": label, "horizon": horizon, "yield": y, "as_of": p[-1][0],
-                         "after_inflation": real, "source_url": f"https://fred.stlouisfed.org/series/{sid}"})
-        except Exception:
-            continue
+            if kind == "fred":
+                row.update(_stats([v for _, v in fred(fetcher, sym, now, 1.3)]))
+                row["source"] = "FRED (computed here)"
+            elif kind == "price":
+                s = [v[3] for _, v in prices.series(sym)]
+                if len(s) < 25:
+                    row["missing"] = "needs the price key"
+                else:
+                    row.update(_stats(s))
+                    row["source"] = "Massive end-of-day prices (computed here)"
+            elif kind == "crypto":
+                c = coins.get(sym)
+                if not c:
+                    row["missing"] = "not in today's crypto data"
+                else:
+                    row.update({"d7": round(c["chg_7d"], 1) if c.get("chg_7d") is not None else None,
+                                "m1": round(c["chg_30d"], 1) if c.get("chg_30d") is not None else None,
+                                "y1": round(c["chg_1y"], 1) if c.get("chg_1y") is not None else None,
+                                "source": "CoinPaprika"})
+            elif kind == "yield":
+                y = fred(fetcher, sym, now, 0.1)[-1][1]
+                row.update({"yield": y, "after_inflation": round(y - cpi, 2) if cpi is not None else None,
+                            "source": "US Treasury via FRED"})
+        except Exception as e:
+            row["missing"] = f"unavailable today ({str(e)[:40]})"
+        rows.append(row)
     return {"rows": rows, "cpi": cpi,
-            "note": "* 'After inflation' is my simple subtraction: yield minus the latest year-over-year CPI. "
-                    "It is a rough gauge, not a forecast; TIPS already report a real yield. Cash under a mattress "
-                    "earns 0%, so it loses about the full inflation rate each year.",
-            "ibond_url": "https://www.treasurydirect.gov/savings-bonds/i-bonds/i-bonds-interest-rates/"}
+            "note": "Same yardsticks for every lane: 1, 3 and 12-month change, volatility (how much it swings "
+                    "in a typical year*), the worst drop from a high in the last year*, and whether it is above its "
+                    "50-day average*. * = computed here from daily closes. Past moves describe the ride, not the "
+                    "next move. For bonds, 'after inflation' is my simple subtraction: yield minus the latest CPI."}
 
 
 # ── the board ─────────────────────────────────────────────────────────────────
@@ -343,7 +404,8 @@ FAMILY = {"gov_money": "Federal contract", "insiders": "Insider buying", "politi
 
 
 def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fetcher, now: datetime,
-          items: list, signals: dict, trades: dict, recession: dict, trades_cache: dict, log=print) -> tuple[dict, dict]:
+          items: list, signals: dict, trades: dict, recession: dict, trades_cache: dict, log=print,
+          markets: dict | None = None) -> tuple[dict, dict]:
     errors, notes = [], {}
     ocache_path = cache_dir / "opportunity_cache.json"
     ocache = json.loads(ocache_path.read_text()) if ocache_path.exists() else {}
@@ -584,13 +646,13 @@ def build(cfg: dict, data_dir: Path, cache_dir: Path, fetcher: Fetcher, sec: Fet
             tally[k] = {"n": len(xs), "median": round(st.median(xs), 1), "pct_up": round(sum(x > 0 for x in xs) / len(xs) * 100)}
 
     rc = {i["id"]: i for i in recession.get("indicators", [])}
-    cash = cash_parking(fetcher, now, (rc.get("cpi") or {}).get("value"))
+    lane = lanes(fetcher, prices, markets or {}, now, (rc.get("cpi") or {}).get("value"))
 
     ocache_path.parent.mkdir(parents=True, exist_ok=True)
     ocache_path.write_text(json.dumps(ocache))
     out = {"updated": now.isoformat(timespec="seconds"), "board": board[:40], "sectors": sectors[:12],
            "movers": movers[:25], "contracts": sorted(new_contracts, key=lambda c: -(c["amount"] or 0))[:40], "politician_followthrough": {"rows": follow[-60:], "tally": tally},
-           "cash": cash, "families": FAMILY, "notes": notes, "errors": errors,
+           "lanes": lane, "families": FAMILY, "notes": notes, "errors": errors,
            "price_data": bool(prices.trading_days()), "price_through": (prices.trading_days() or [None])[-1]}
     status = "needs_key" if not key else ("ok" if not errors else "degraded")
     return out, _health(status, f"{len(board)} converging names, {len(sectors)} sectors, {len(movers)} movers" +

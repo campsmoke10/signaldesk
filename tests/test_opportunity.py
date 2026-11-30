@@ -111,7 +111,10 @@ def test_board_end_to_end(tmp_path, monkeypatch):
     assert "NVDA" not in b          # a sale, a downtrend, and only a modification of a 2019 contract: nothing
     f = out["politician_followthrough"]
     assert f["rows"][0]["ticker"] == "OKLO" and f["rows"][0]["d20"] > 0 and f["tally"]["d10"]["n"] == 1
-    assert out["cash"]["rows"][0]["after_inflation"] == 1.0
+    lanes = {r["id"]: r for r in out["lanes"]["rows"]}
+    assert lanes["tbills"]["yield"] == 4.0 and lanes["tbills"]["after_inflation"] == 1.0
+    assert lanes["gold"]["missing"] == "needs the price key"          # GLD not in the test price cache
+    assert "cash" not in out
     assert health["status"] == "needs_key"
     assert any(s["sector"] == "Utilities & power" for s in out["sectors"]) is False   # under 5 stocks: no sector row
 
