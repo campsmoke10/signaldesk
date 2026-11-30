@@ -1,15 +1,16 @@
 {
- "updated": "2026-11-30T00:43:01+00:00",
+ "updated": "2026-11-30T01:02:38+00:00",
  "board": [
   {
    "ticker": "SNEX",
    "company": "StoneX Group Inc.",
    "sector": "Financial services & fintech",
    "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
-   "score": 2,
+   "score": 3,
    "families": [
     "gov_money",
-    "insiders"
+    "insiders",
+    "volume"
    ],
    "evidence": {
     "gov_money": [
@@ -57,9 +58,74 @@
       "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/913760/0001620576-26-000010.txt"
      }
+    ],
+    "volume": [
+     {
+      "text": "volume 1.56x its 20-day average"
+     }
     ]
    },
-   "tech": null
+   "tech": {
+    "close": 38.05,
+    "chg_5d": -3.5,
+    "chg_20d": -30.7,
+    "rsi": 28,
+    "above_sma20": false,
+    "above_sma50": null,
+    "sma20_over_sma50": null,
+    "low_20d": 35.03,
+    "high_20d": 58.94,
+    "atr_pct": 8.2,
+    "typical_10d_move_pct": 5.3,
+    "vol_ratio": 1.56,
+    "dollar_vol_20d_m": 66.4,
+    "days": 29,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "BILL",
+   "company": "BILL Holdings, Inc.",
+   "sector": "Software & IT services",
+   "industry": "Services-Prepackaged Software",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "volume"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "GovInfo: S. Rept. 119-163",
+      "url": "https://www.govinfo.gov/app/details/CRPT-119srpt163",
+      "date": "2026-11-20"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 2.47x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 61.73,
+    "chg_5d": -3.7,
+    "chg_20d": 27.4,
+    "rsi": 70,
+    "above_sma20": true,
+    "above_sma50": null,
+    "sma20_over_sma50": null,
+    "low_20d": 47.41,
+    "high_20d": 66.58,
+    "atr_pct": 3.6,
+    "typical_10d_move_pct": 13.1,
+    "vol_ratio": 2.47,
+    "dollar_vol_20d_m": 293.1,
+    "days": 29,
+    "uptrend": false,
+    "volume_surge": true
+   }
   },
   {
    "ticker": "T",
@@ -110,11 +176,389 @@
      }
     ]
    },
-   "tech": null
+   "tech": {
+    "close": 23.21,
+    "chg_5d": 6.2,
+    "chg_20d": 10.9,
+    "rsi": 57,
+    "above_sma20": true,
+    "above_sma50": null,
+    "sma20_over_sma50": null,
+    "low_20d": 21.1,
+    "high_20d": 23.36,
+    "atr_pct": 2.0,
+    "typical_10d_move_pct": 4.2,
+    "vol_ratio": 0.94,
+    "dollar_vol_20d_m": 947.9,
+    "days": 29,
+    "uptrend": false,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "SLN",
+   "company": "Silence Therapeutics plc",
+   "sector": "Pharma & biotech",
+   "industry": "Pharmaceutical Preparations",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "volume"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270193",
+      "date": "2026-11-18"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 1.88x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 20.02,
+    "chg_5d": 1.1,
+    "chg_20d": 1.1,
+    "rsi": 78,
+    "above_sma20": true,
+    "above_sma50": null,
+    "sma20_over_sma50": null,
+    "low_20d": 19.7,
+    "high_20d": 20.16,
+    "atr_pct": 0.4,
+    "typical_10d_move_pct": 0.3,
+    "vol_ratio": 1.88,
+    "dollar_vol_20d_m": 24.0,
+    "days": 29,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "WRD",
+   "company": "WeRide Inc.",
+   "sector": "Software & IT services",
+   "industry": "Services-Computer Integrated Systems Design",
+   "score": 2,
+   "families": [
+    "insiders",
+    "volume"
+   ],
+   "evidence": {
+    "insiders": [
+     {
+      "text": "Han Tony Xu (Director, Chairman and CEO) bought $593,912 on 2026-11-24",
+      "value": 593911.95,
+      "who": "Han Tony Xu",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1867729/0001104659-26-132349.txt"
+     },
+     {
+      "text": "Han Tony Xu (Director, Chairman and CEO) bought $593,912 on 2026-11-24",
+      "value": 593911.95,
+      "who": "Han Tony Xu",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/2056390/0001104659-26-132349.txt"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 1.63x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 3.16,
+    "chg_5d": -3.2,
+    "chg_20d": -27.5,
+    "rsi": 36,
+    "above_sma20": false,
+    "above_sma50": null,
+    "sma20_over_sma50": null,
+    "low_20d": 2.7,
+    "high_20d": 4.53,
+    "atr_pct": 9.4,
+    "typical_10d_move_pct": 7.0,
+    "vol_ratio": 1.63,
+    "dollar_vol_20d_m": 10.7,
+    "days": 29,
+    "uptrend": false,
+    "volume_surge": true
+   }
   }
  ],
- "sectors": [],
- "movers": [],
+ "sectors": [
+  {
+   "sector": "Business services",
+   "stocks": 5,
+   "median_5d": 21.3,
+   "breadth_pct": 100,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 26.3
+  },
+  {
+   "sector": "Pharma & biotech",
+   "stocks": 23,
+   "median_5d": 21.6,
+   "breadth_pct": 91,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "SLN"
+   ],
+   "rank_score": 25.7
+  },
+  {
+   "sector": "Insurance",
+   "stocks": 6,
+   "median_5d": 3.8,
+   "breadth_pct": 100,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 8.8
+  },
+  {
+   "sector": "Mining & metals",
+   "stocks": 5,
+   "median_5d": 11.2,
+   "breadth_pct": 20,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 8.2
+  },
+  {
+   "sector": "Transportation & logistics",
+   "stocks": 5,
+   "median_5d": 4.8,
+   "breadth_pct": 80,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 7.8
+  },
+  {
+   "sector": "Retail & consumer",
+   "stocks": 20,
+   "median_5d": 5.2,
+   "breadth_pct": 75,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 7.7
+  },
+  {
+   "sector": "Financial services & fintech",
+   "stocks": 7,
+   "median_5d": 6.6,
+   "breadth_pct": 57,
+   "themes": [],
+   "gov_money_m": 63,
+   "players": [
+    "SNEX"
+   ],
+   "rank_score": 7.6
+  },
+  {
+   "sector": "Telecom",
+   "stocks": 5,
+   "median_5d": 6.2,
+   "breadth_pct": 60,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "T"
+   ],
+   "rank_score": 7.2
+  },
+  {
+   "sector": "Chemicals & materials",
+   "stocks": 5,
+   "median_5d": 4.2,
+   "breadth_pct": 60,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 5.2
+  },
+  {
+   "sector": "Software & IT services",
+   "stocks": 27,
+   "median_5d": 4.5,
+   "breadth_pct": 56,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "BILL",
+    "WRD"
+   ],
+   "rank_score": 5.0
+  },
+  {
+   "sector": "Industrial machinery",
+   "stocks": 7,
+   "median_5d": 3.3,
+   "breadth_pct": 57,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 4.0
+  },
+  {
+   "sector": "Aerospace & defense",
+   "stocks": 5,
+   "median_5d": 4.2,
+   "breadth_pct": 40,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 3.2
+  }
+ ],
+ "movers": [
+  {
+   "ticker": "BNAI",
+   "sector": "Software & IT services",
+   "chg_5d": 265.0,
+   "vol_ratio": 3.87,
+   "close": 9.38,
+   "dollar_vol_m": 32.5,
+   "on_board": false
+  },
+  {
+   "ticker": "CUE",
+   "sector": "Pharma & biotech",
+   "chg_5d": 111.1,
+   "vol_ratio": 1.63,
+   "close": 9.5,
+   "dollar_vol_m": 10.6,
+   "on_board": false
+  },
+  {
+   "ticker": "OTLY",
+   "sector": "Retail & consumer",
+   "chg_5d": 93.7,
+   "vol_ratio": 3.64,
+   "close": 13.89,
+   "dollar_vol_m": 11.9,
+   "on_board": false
+  },
+  {
+   "ticker": "AKAN",
+   "sector": "Telecom",
+   "chg_5d": 51.0,
+   "vol_ratio": 1.24,
+   "close": 5.18,
+   "dollar_vol_m": 77.7,
+   "on_board": false
+  },
+  {
+   "ticker": "KYMR",
+   "sector": "Pharma & biotech",
+   "chg_5d": 47.0,
+   "vol_ratio": 2.28,
+   "close": 175.53,
+   "dollar_vol_m": 276.9,
+   "on_board": false
+  },
+  {
+   "ticker": "FLNC",
+   "sector": "Electrical equipment & batteries",
+   "chg_5d": 35.5,
+   "vol_ratio": 1.84,
+   "close": 5.19,
+   "dollar_vol_m": 48.6,
+   "on_board": false
+  },
+  {
+   "ticker": "ANF",
+   "sector": "Retail & consumer",
+   "chg_5d": 34.0,
+   "vol_ratio": 1.78,
+   "close": 184.43,
+   "dollar_vol_m": 207.7,
+   "on_board": false
+  },
+  {
+   "ticker": "TGLS",
+   "sector": null,
+   "chg_5d": 29.2,
+   "vol_ratio": 1.56,
+   "close": 59.35,
+   "dollar_vol_m": 27.1,
+   "on_board": false
+  },
+  {
+   "ticker": "GLOB",
+   "sector": "Software & IT services",
+   "chg_5d": 28.6,
+   "vol_ratio": 1.54,
+   "close": 51.4,
+   "dollar_vol_m": 64.3,
+   "on_board": false
+  },
+  {
+   "ticker": "COGT",
+   "sector": "Pharma & biotech",
+   "chg_5d": 28.5,
+   "vol_ratio": 1.41,
+   "close": 35.64,
+   "dollar_vol_m": 81.4,
+   "on_board": false
+  },
+  {
+   "ticker": "GAP",
+   "sector": "Retail & consumer",
+   "chg_5d": 26.0,
+   "vol_ratio": 1.45,
+   "close": 23.68,
+   "dollar_vol_m": 187.1,
+   "on_board": false
+  },
+  {
+   "ticker": "AYA",
+   "sector": "Mining & metals",
+   "chg_5d": 20.8,
+   "vol_ratio": 1.27,
+   "close": 22.84,
+   "dollar_vol_m": 20.8,
+   "on_board": false
+  },
+  {
+   "ticker": "KSS",
+   "sector": "Retail & consumer",
+   "chg_5d": 20.8,
+   "vol_ratio": 1.6,
+   "close": 27.77,
+   "dollar_vol_m": 110.0,
+   "on_board": false
+  },
+  {
+   "ticker": "DKS",
+   "sector": "Retail & consumer",
+   "chg_5d": 20.8,
+   "vol_ratio": 1.6,
+   "close": 164.41,
+   "dollar_vol_m": 305.7,
+   "on_board": false
+  },
+  {
+   "ticker": "SA",
+   "sector": "Mining & metals",
+   "chg_5d": 19.2,
+   "vol_ratio": 1.48,
+   "close": 21.52,
+   "dollar_vol_m": 32.1,
+   "on_board": false
+  }
+ ],
  "contracts": [
   {
    "recipient": "CSI AVIATION, INC",
@@ -378,8 +822,424 @@
   }
  ],
  "politician_followthrough": {
-  "rows": [],
-  "tally": {}
+  "rows": [
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "MRSH",
+    "date": "2026-08-27",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.3,
+    "d10": 9.0,
+    "d20": 11.3,
+    "since_filed": 5.3
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "MRSH",
+    "date": "2026-08-26",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.3,
+    "d10": 9.0,
+    "d20": 11.3,
+    "since_filed": 5.3
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "AME",
+    "date": "2026-06-01",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -1.8,
+    "d10": -2.1,
+    "d20": -4.6,
+    "since_filed": -0.4
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "T",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -10.1,
+    "d10": -7.6,
+    "d20": -3.6,
+    "since_filed": 4.1
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "HD",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.1,
+    "d10": 10.1,
+    "d20": 12.1,
+    "since_filed": 4.6
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "NKE",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.9,
+    "d10": 5.1,
+    "d20": 2.8,
+    "since_filed": 10.5
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "PEP",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 5.1,
+    "d20": 9.6,
+    "since_filed": 3.1
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "PFE",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.2,
+    "d10": 4.2,
+    "d20": -2.0,
+    "since_filed": 4.1
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "PG",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 3.7,
+    "d20": 9.7,
+    "since_filed": 1.9
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "SO",
+    "date": "2026-04-29",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.7,
+    "d10": 6.0,
+    "d20": 6.0,
+    "since_filed": 2.1
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "PG",
+    "date": "2026-02-17",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 3.7,
+    "d20": 9.7,
+    "since_filed": 1.9
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "PG",
+    "date": "2026-02-17",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 3.7,
+    "d20": 9.7,
+    "since_filed": 1.9
+   },
+   {
+    "member": "Harriet M. Hageman",
+    "ticker": "PG",
+    "date": "2026-02-13",
+    "filed": "2026-11-23",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 3.7,
+    "d20": 9.7,
+    "since_filed": 1.9
+   },
+   {
+    "member": "David J. Taylor",
+    "ticker": "T",
+    "date": "2026-11-03",
+    "filed": "2026-11-12",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 2.6,
+    "d10": 4.2,
+    "since_filed": 4.6
+   },
+   {
+    "member": "David J. Taylor",
+    "ticker": "T",
+    "date": "2026-11-03",
+    "filed": "2026-11-12",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 2.6,
+    "d10": 4.2,
+    "since_filed": 4.6
+   },
+   {
+    "member": "Lloyd Doggett",
+    "ticker": "KO",
+    "date": "2026-10-01",
+    "filed": "2026-11-11",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -0.8,
+    "d10": 2.6,
+    "d20": 6.5,
+    "since_filed": -0.2
+   },
+   {
+    "member": "Maria Elvira Salazar",
+    "ticker": "PG",
+    "date": "2026-10-23",
+    "filed": "2026-11-05",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 0.3,
+    "d10": 2.7,
+    "d20": 5.2,
+    "since_filed": 3.4
+   },
+   {
+    "member": "Maria Elvira Salazar",
+    "ticker": "PG",
+    "date": "2026-10-23",
+    "filed": "2026-11-05",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 0.3,
+    "d10": 2.7,
+    "d20": 5.2,
+    "since_filed": 3.4
+   },
+   {
+    "member": "David J. Taylor",
+    "ticker": "T",
+    "date": "2026-10-15",
+    "filed": "2026-10-29",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -10.1,
+    "d10": -7.6,
+    "d20": -3.6,
+    "since_filed": 10.9
+   },
+   {
+    "member": "David J. Taylor",
+    "ticker": "T",
+    "date": "2026-10-09",
+    "filed": "2026-10-15",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -10.1,
+    "d10": -7.6,
+    "d20": -3.6,
+    "since_filed": 0.0
+   },
+   {
+    "member": "Lisa C. McClain",
+    "ticker": "NG",
+    "date": "2026-09-14",
+    "filed": "2026-10-12",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -8.3,
+    "d10": -9.8,
+    "d20": -14.9,
+    "since_filed": -17.9
+   },
+   {
+    "member": "Lisa C. McClain",
+    "ticker": "RIG",
+    "date": "2026-09-14",
+    "filed": "2026-10-12",
+    "amount": "$15,001 - $50,000",
+    "overlap": 0,
+    "d5": 10.9,
+    "d10": 5.8,
+    "d20": -11.4,
+    "since_filed": -12.1
+   },
+   {
+    "member": "Lloyd Doggett",
+    "ticker": "HD",
+    "date": "2026-09-17",
+    "filed": "2026-10-05",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.1,
+    "d10": 10.1,
+    "d20": 12.1,
+    "since_filed": 16.9
+   },
+   {
+    "member": "Michael A. Rulli",
+    "ticker": "GS",
+    "date": "2026-09-03",
+    "filed": "2026-10-02",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 2.0,
+    "d10": 2.6,
+    "d20": 1.8,
+    "since_filed": -7.2
+   },
+   {
+    "member": "David J. Taylor",
+    "ticker": "HD",
+    "date": "2026-09-22",
+    "filed": "2026-10-01",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.1,
+    "d10": 10.1,
+    "d20": 12.1,
+    "since_filed": 16.9
+   },
+   {
+    "member": "David J. Taylor",
+    "ticker": "HD",
+    "date": "2026-09-22",
+    "filed": "2026-10-01",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 3.1,
+    "d10": 10.1,
+    "d20": 12.1,
+    "since_filed": 16.9
+   },
+   {
+    "member": "Kevin Hern",
+    "ticker": "KO",
+    "date": "2026-08-31",
+    "filed": "2026-09-25",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": -0.8,
+    "d10": 2.6,
+    "d20": 6.5,
+    "since_filed": 4.3
+   },
+   {
+    "member": "Scott Franklin",
+    "ticker": "PEP",
+    "date": "2026-08-26",
+    "filed": "2026-09-17",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 5.1,
+    "d20": 9.6,
+    "since_filed": 8.3
+   },
+   {
+    "member": "Scott Franklin",
+    "ticker": "PEP",
+    "date": "2026-08-26",
+    "filed": "2026-09-17",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 5.1,
+    "d20": 9.6,
+    "since_filed": 8.3
+   },
+   {
+    "member": "Gilbert Ray Cisneros, Jr.",
+    "ticker": "GS",
+    "date": "2026-08-26",
+    "filed": "2026-09-10",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 2.0,
+    "d10": 2.6,
+    "d20": 1.8,
+    "since_filed": -7.2
+   },
+   {
+    "member": "Gilbert Ray Cisneros, Jr.",
+    "ticker": "KMX",
+    "date": "2026-08-19",
+    "filed": "2026-09-10",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.9,
+    "d10": 9.2,
+    "d20": 0.0,
+    "since_filed": 1.5
+   },
+   {
+    "member": "Lloyd Doggett",
+    "ticker": "PG",
+    "date": "2026-08-17",
+    "filed": "2026-09-08",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 1.4,
+    "d10": 3.7,
+    "d20": 9.7,
+    "since_filed": 9.6
+   },
+   {
+    "member": "Gilbert Ray Cisneros, Jr.",
+    "ticker": "GBCI",
+    "date": "2026-07-21",
+    "filed": "2026-09-04",
+    "amount": "$1,001 - $15,000",
+    "overlap": 0,
+    "d5": 12.4,
+    "d10": 14.6,
+    "d20": 9.4,
+    "since_filed": 6.1
+   }
+  ],
+  "tally": {
+   "d5": {
+    "n": 33,
+    "median": 1.4,
+    "pct_up": 79
+   },
+   "d10": {
+    "n": 33,
+    "median": 4.2,
+    "pct_up": 85
+   },
+   "d20": {
+    "n": 31,
+    "median": 6.5,
+    "pct_up": 74
+   },
+   "since_filed": {
+    "n": 33,
+    "median": 4.1,
+    "pct_up": 79
+   }
+  }
  },
  "lanes": {
   "rows": [
@@ -430,51 +1290,93 @@
     "label": "Small companies (IWM fund)",
     "how": "More room to grow; first to rebound after cuts",
     "risk": "Hit hardest by high rates and recessions",
-    "missing": "needs the price key"
+    "m1": -2.7,
+    "m3": null,
+    "y1": null,
+    "vol": 27,
+    "worst_drop": -10,
+    "trend": null,
+    "window_days": 29,
+    "source": "Massive end-of-day prices (computed here)"
    },
    {
     "id": "semis",
     "label": "Chipmakers (SMH fund)",
     "how": "AI and data center spending",
     "risk": "Boom-and-bust industry",
-    "missing": "needs the price key"
+    "m1": -22.5,
+    "m3": null,
+    "y1": null,
+    "vol": 83,
+    "worst_drop": -30,
+    "trend": null,
+    "window_days": 29,
+    "source": "Massive end-of-day prices (computed here)"
    },
    {
     "id": "energy",
     "label": "Oil & gas (XLE fund)",
     "how": "Oil prices and dividends",
     "risk": "Swings with oil; OPEC and recessions",
-    "missing": "needs the price key"
+    "m1": -9.9,
+    "m3": null,
+    "y1": null,
+    "vol": 28,
+    "worst_drop": -14,
+    "trend": null,
+    "window_days": 29,
+    "source": "Massive end-of-day prices (computed here)"
    },
    {
     "id": "defense",
     "label": "Aerospace & defense (ITA fund)",
     "how": "Federal contracts",
     "risk": "Budget fights, program cuts",
-    "missing": "needs the price key"
+    "m1": 1.6,
+    "m3": null,
+    "y1": null,
+    "vol": 31,
+    "worst_drop": -10,
+    "trend": null,
+    "window_days": 29,
+    "source": "Massive end-of-day prices (computed here)"
    },
    {
     "id": "gold",
     "label": "Gold (GLD fund)",
     "how": "Price only, no income; tends to rise in fear and inflation",
     "risk": "Can go nowhere for years",
-    "missing": "needs the price key"
+    "m1": -10.5,
+    "m3": null,
+    "y1": null,
+    "vol": 30,
+    "worst_drop": -15,
+    "trend": null,
+    "window_days": 29,
+    "source": "Massive end-of-day prices (computed here)"
    },
    {
     "id": "silver",
     "label": "Silver (SLV fund)",
     "how": "Price only; part precious metal, part industrial",
     "risk": "About twice as jumpy as gold",
-    "missing": "needs the price key"
+    "m1": -19.7,
+    "m3": null,
+    "y1": null,
+    "vol": 53,
+    "worst_drop": -30,
+    "trend": null,
+    "window_days": 29,
+    "source": "Massive end-of-day prices (computed here)"
    },
    {
     "id": "bitcoin",
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": -1.7,
-    "m1": -22.6,
-    "y1": -33.7,
+    "d7": -1.3,
+    "m1": -22.5,
+    "y1": -31.0,
     "source": "CoinPaprika"
    },
    {
@@ -482,9 +1384,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": -3.3,
-    "m1": -26.6,
-    "y1": -44.7,
+    "d7": -2.9,
+    "m1": -26.5,
+    "y1": -41.6,
     "source": "CoinPaprika"
    },
    {
@@ -519,11 +1421,16 @@
   "volume": "Volume surge"
  },
  "notes": {
-  "prices": "needs MASSIVE_API_KEY",
+  "prices": {
+   "calls": 30,
+   "days_added": 30,
+   "days_held": 29
+  },
   "contracts": "20 new awards (started in 90 days) of $25M+, 2 matched to listed companies",
-  "insiders": "1486 open-market purchases in 60 days, all companies"
+  "insiders": "1486 open-market purchases in 60 days, all companies",
+  "sector_coverage": "179 of 3519 liquid stocks have a sector code so far"
  },
  "errors": [],
- "price_data": false,
- "price_through": null
+ "price_data": true,
+ "price_through": "2026-11-27"
 }

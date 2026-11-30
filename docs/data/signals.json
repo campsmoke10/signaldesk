@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:43:01+00:00",
+ "generated": "2026-11-30T01:02:38+00:00",
  "tracking_since": "2026-11-29T00:19:09+00:00",
  "tracked_days": 1,
  "provisional": true,
@@ -382,6 +382,88 @@
    ]
   },
   {
+   "id": "monetary_policy",
+   "label": "Monetary policy and rates",
+   "heat": 58.4,
+   "baseline_per_window": 37.87,
+   "momentum": 1.54,
+   "breadth": 3,
+   "convergence": 2,
+   "groups": [
+    "international",
+    "us_federal"
+   ],
+   "items_in_window": 6,
+   "flagged": false,
+   "early_signal": true,
+   "top_phrases": [
+    [
+     "monetary policy",
+     3
+    ],
+    [
+     "interest rate*",
+     2
+    ],
+    [
+     "governing council",
+     1
+    ],
+    [
+     "discount rate",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 6
+   },
+   "top_items": [
+    "cafb580033841375",
+    "1be2723bd8d76536",
+    "b3363414496b82ad",
+    "8d943872aaa7a804",
+    "a22a480c189f7b85",
+    "22293f293de5883e"
+   ],
+   "daily": [
+    0,
+    30.06,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    11.0,
+    0,
+    0,
+    0,
+    9.0,
+    12.0,
+    0,
+    12.6,
+    0,
+    0,
+    0,
+    10.0,
+    10.8,
+    12.6,
+    16.4,
+    18.0,
+    0,
+    0,
+    12.0,
+    14.4,
+    0,
+    10.0,
+    12.0,
+    0,
+    0,
+    10.0
+   ]
+  },
+  {
    "id": "energy_commodities",
    "label": "Energy and commodities",
    "heat": 176.29,
@@ -746,6 +828,89 @@
    ]
   },
   {
+   "id": "macro_outlook",
+   "label": "Growth and economic outlook",
+   "heat": 63.13,
+   "baseline_per_window": 47.17,
+   "momentum": 1.34,
+   "breadth": 7,
+   "convergence": 3,
+   "groups": [
+    "energy",
+    "international",
+    "legislative"
+   ],
+   "items_in_window": 12,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "growth",
+     9
+    ],
+    [
+     "economy",
+     3
+    ],
+    [
+     "economic outlook",
+     2
+    ],
+    [
+     "economic activity",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 12
+   },
+   "top_items": [
+    "b3363414496b82ad",
+    "8d943872aaa7a804",
+    "e9bb1c5b38553783",
+    "043dff06d4e55101",
+    "e3de6d75b1a861f7",
+    "e85e012450095b04"
+   ],
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    4.95,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24.0,
+    11.4,
+    0,
+    0,
+    7.2,
+    0,
+    22.6,
+    0,
+    8.58,
+    0,
+    95.95,
+    2.0,
+    0,
+    9.0,
+    3.75,
+    10.65,
+    14.7,
+    11.88,
+    3.15,
+    0,
+    10.0
+   ]
+  },
+  {
    "id": "trade_tariffs",
    "label": "Trade and tariffs",
    "heat": 54.8,
@@ -918,170 +1083,6 @@
     10.5,
     2.7,
     12.96,
-    0,
-    0,
-    0
-   ]
-  },
-  {
-   "id": "macro_outlook",
-   "label": "Growth and economic outlook",
-   "heat": 53.13,
-   "baseline_per_window": 47.17,
-   "momentum": 1.13,
-   "breadth": 7,
-   "convergence": 3,
-   "groups": [
-    "energy",
-    "international",
-    "legislative"
-   ],
-   "items_in_window": 11,
-   "flagged": false,
-   "early_signal": false,
-   "top_phrases": [
-    [
-     "growth",
-     9
-    ],
-    [
-     "economy",
-     2
-    ],
-    [
-     "economic outlook",
-     2
-    ],
-    [
-     "economic activity",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 11
-   },
-   "top_items": [
-    "8d943872aaa7a804",
-    "e9bb1c5b38553783",
-    "043dff06d4e55101",
-    "e3de6d75b1a861f7",
-    "e85e012450095b04",
-    "777682189fa6f92e"
-   ],
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    9.0,
-    4.95,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    24.0,
-    11.4,
-    0,
-    0,
-    7.2,
-    0,
-    22.6,
-    0,
-    8.58,
-    0,
-    95.95,
-    2.0,
-    0,
-    9.0,
-    3.75,
-    10.65,
-    14.7,
-    11.88,
-    3.15,
-    0,
-    0
-   ]
-  },
-  {
-   "id": "monetary_policy",
-   "label": "Monetary policy and rates",
-   "heat": 48.4,
-   "baseline_per_window": 37.87,
-   "momentum": 1.28,
-   "breadth": 3,
-   "convergence": 2,
-   "groups": [
-    "international",
-    "us_federal"
-   ],
-   "items_in_window": 5,
-   "flagged": false,
-   "early_signal": false,
-   "top_phrases": [
-    [
-     "interest rate*",
-     2
-    ],
-    [
-     "monetary policy",
-     2
-    ],
-    [
-     "governing council",
-     1
-    ],
-    [
-     "discount rate",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 5
-   },
-   "top_items": [
-    "cafb580033841375",
-    "1be2723bd8d76536",
-    "8d943872aaa7a804",
-    "a22a480c189f7b85",
-    "22293f293de5883e"
-   ],
-   "daily": [
-    0,
-    30.06,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    9.0,
-    11.0,
-    0,
-    0,
-    0,
-    9.0,
-    12.0,
-    0,
-    12.6,
-    0,
-    0,
-    0,
-    10.0,
-    10.8,
-    12.6,
-    16.4,
-    18.0,
-    0,
-    0,
-    12.0,
-    14.4,
-    0,
-    10.0,
-    12.0,
     0,
     0,
     0
@@ -2117,8 +2118,8 @@
      "new": true,
      "examples": [
       "a677066baede6f95",
-      "7d4050dae9547dec",
-      "d9c2c1225caba5b4"
+      "d9c2c1225caba5b4",
+      "7d4050dae9547dec"
      ]
     },
     {
@@ -2276,20 +2277,6 @@
      ]
     },
     {
-     "term": "russia",
-     "kind": "topic",
-     "recent": 3,
-     "baseline": 0,
-     "lift": 28.0,
-     "score": 23.29,
-     "new": true,
-     "examples": [
-      "9eec5e42ccf917b1",
-      "a922205edaf3f94d",
-      "589060d1f1e1b39e"
-     ]
-    },
-    {
      "term": "growth",
      "kind": "topic",
      "recent": 3,
@@ -2301,6 +2288,20 @@
       "5df0bf799511e821",
       "75a6985ac9a76129",
       "184e888caef65445"
+     ]
+    },
+    {
+     "term": "russia",
+     "kind": "topic",
+     "recent": 3,
+     "baseline": 0,
+     "lift": 28.0,
+     "score": 23.29,
+     "new": true,
+     "examples": [
+      "9eec5e42ccf917b1",
+      "a922205edaf3f94d",
+      "589060d1f1e1b39e"
      ]
     }
    ],
