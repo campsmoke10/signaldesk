@@ -622,6 +622,6 @@ opportunity:
   min_price: 5                # movers: skip stocks under $5
   min_dollar_volume_m: 2      # skip names trading under $2M a day (movers need 5x this)
   max_form4: 2500             # SEC insider filings read per run (all companies)
-  max_sic_lookups: 300        # new company sector lookups per run (cached forever)
+  max_sic_lookups: 1200       # new company sector lookups per run (cached forever; about 3 minutes)
   max_price_calls: 30         # Massive calls per run; free plan is 5 a minute
   sec_delay: 0.15             # seconds between SEC requests (SEC asks for 10 a second at most)
