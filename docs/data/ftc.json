@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T01:18:34+00:00",
+ "generated": "2026-11-30T12:26:36+00:00",
  "watch": [
   {
    "id": "a1590c0d912ba4a9",
@@ -294,6 +294,24 @@
      "company": "CARRIER GLOBAL Corp",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "ecb5a9cc1af2b827",
+   "title": "20270212: Roche Holding Ltd; Zymeworks Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270212",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "ZYME",
+     "company": "Zymeworks Inc.",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -866,6 +884,24 @@
      "company": "CARRIER GLOBAL Corp",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "ecb5a9cc1af2b827",
+   "title": "20270212: Roche Holding Ltd; Zymeworks Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270212",
+   "date": "2026-11-18",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "ZYME",
+     "company": "Zymeworks Inc.",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false

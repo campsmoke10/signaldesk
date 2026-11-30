@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T01:15:06+00:00",
+ "generated": "2026-11-30T12:22:49+00:00",
  "counts": {
   "ok": 49,
   "needs_key": 1
@@ -18,7 +18,7 @@
    "items_found": 17,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 17,
    "attempts": [
@@ -103,7 +103,7 @@
    "items_found": 26,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T01:18:33+00:00",
    "usual_items": 26,
    "attempts": [
@@ -128,8 +128,8 @@
    "items_found": 15,
    "new_items": 12,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 15,
    "attempts": [
     {
@@ -161,7 +161,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -186,7 +186,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -217,7 +217,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -248,7 +248,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:30:58+00:00",
    "usual_items": 40,
    "attempts": [
@@ -273,7 +273,7 @@
    "items_found": 3,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 3,
    "attempts": [
@@ -296,10 +296,10 @@
    "strategy": "feed",
    "url_used": "https://www.bankofengland.co.uk/rss/news",
    "items_found": 40,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -321,17 +321,17 @@
    "strategy": "feed",
    "url_used": "https://www.boj.or.jp/en/rss/whatsnew.xml",
    "items_found": 40,
-   "new_items": 0,
+   "new_items": 2,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:02:38+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
      "result": "ok",
-     "detail": "48 items"
+     "detail": "50 items"
     }
    ]
   },
@@ -346,10 +346,10 @@
    "strategy": "feed",
    "url_used": "https://www.ecb.europa.eu/rss/press.html",
    "items_found": 15,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 15,
    "attempts": [
     {
@@ -373,7 +373,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T21:00:13+00:00",
    "usual_items": 30,
    "attempts": [
@@ -398,7 +398,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
@@ -421,10 +421,10 @@
    "strategy": "feed",
    "url_used": "https://press.un.org/en/rss.xml",
    "items_found": 10,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-29T00:19:09+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -473,7 +473,7 @@
    "items_found": 100,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 100,
    "attempts": [
@@ -498,8 +498,8 @@
    "items_found": 40,
    "new_items": 5,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -523,7 +523,7 @@
    "items_found": 100,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 100,
    "attempts": [
@@ -548,7 +548,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 40,
    "attempts": [
@@ -573,8 +573,8 @@
    "items_found": 40,
    "new_items": 18,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -598,8 +598,8 @@
    "items_found": 40,
    "new_items": 40,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -623,8 +623,8 @@
    "items_found": 285,
    "new_items": 121,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 285,
    "attempts": [
     {
@@ -714,8 +714,8 @@
    "items_found": 40,
    "new_items": 37,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -739,7 +739,7 @@
    "items_found": 17,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 17,
    "attempts": [
@@ -760,7 +760,7 @@
    "items_found": 5,
    "new_items": 0,
    "message": "5 events in 45 days",
-   "last_checked": "2026-11-30T01:02:38+00:00"
+   "last_checked": "2026-11-30T01:15:06+00:00"
   },
   {
    "id": "calendar",
@@ -771,7 +771,7 @@
    "items_found": 5,
    "new_items": 0,
    "message": "5 events in 45 days",
-   "last_checked": "2026-11-30T01:15:06+00:00"
+   "last_checked": "2026-11-30T12:22:49+00:00"
   },
   {
    "id": "crypto",
@@ -786,7 +786,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -807,7 +807,7 @@
    "items_found": 15,
    "new_items": 0,
    "message": "15 indicators, 3 red / 4 yellow",
-   "last_checked": "2026-11-30T01:02:38+00:00"
+   "last_checked": "2026-11-30T01:15:06+00:00"
   },
   {
    "id": "recession",
@@ -818,7 +818,7 @@
    "items_found": 15,
    "new_items": 0,
    "message": "15 indicators, 3 red / 4 yellow",
-   "last_checked": "2026-11-30T01:15:06+00:00"
+   "last_checked": "2026-11-30T12:22:49+00:00"
   },
   {
    "id": "trades",
@@ -833,7 +833,7 @@
    "items_found": 448,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -930,7 +930,7 @@
    "items_found": 12,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -938,25 +938,25 @@
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XAU",
      "result": "ok",
-     "detail": "gold: 3707.8"
+     "detail": "gold: 3669.27"
     },
     {
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XAG",
      "result": "ok",
-     "detail": "silver: 44.62"
+     "detail": "silver: 44.0"
     },
     {
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XPT",
      "result": "ok",
-     "detail": "platinum: 1329.65"
+     "detail": "platinum: 1310.8"
     },
     {
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XPD",
      "result": "ok",
-     "detail": "palladium: 901.25"
+     "detail": "palladium: 892.5"
     },
     {
      "strategy": "fred_csv",
@@ -1014,10 +1014,10 @@
    "group": "markets",
    "status": "ok",
    "strategy": "usaspending+sec_form4+massive",
-   "items_found": 5,
+   "items_found": 30,
    "new_items": 0,
-   "message": "5 converging names, 18 sectors, 15 movers",
-   "last_checked": "2026-11-30T01:02:38+00:00"
+   "message": "30 converging names, 18 sectors, 15 movers",
+   "last_checked": "2026-11-30T01:15:06+00:00"
   },
   {
    "id": "opportunity",
@@ -1025,10 +1025,10 @@
    "group": "markets",
    "status": "ok",
    "strategy": "usaspending+sec_form4+massive",
-   "items_found": 30,
+   "items_found": 31,
    "new_items": 0,
-   "message": "30 converging names, 18 sectors, 15 movers",
-   "last_checked": "2026-11-30T01:15:06+00:00"
+   "message": "31 converging names, 18 sectors, 15 movers",
+   "last_checked": "2026-11-30T12:22:49+00:00"
   },
   {
    "id": "bls-latest",
@@ -1043,7 +1043,7 @@
    "items_found": 1,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 1,
    "attempts": [
@@ -1068,7 +1068,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
@@ -1093,8 +1093,8 @@
    "items_found": 10,
    "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -1116,10 +1116,10 @@
    "strategy": "feed",
    "url_used": "https://www.ftc.gov/feeds/hsr-early-termination-notices.xml",
    "items_found": 20,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-29T12:01:04+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 20,
    "attempts": [
     {
@@ -1143,7 +1143,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -1168,7 +1168,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 40,
    "attempts": [
@@ -1193,7 +1193,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 40,
    "attempts": [
@@ -1218,7 +1218,7 @@
    "items_found": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 20,
    "attempts": [
@@ -1243,7 +1243,7 @@
    "items_found": 15,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 15,
    "attempts": [
@@ -1268,7 +1268,7 @@
    "items_found": 25,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 25,
    "attempts": [
@@ -1293,8 +1293,8 @@
    "items_found": 40,
    "new_items": 9,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1318,8 +1318,8 @@
    "items_found": 40,
    "new_items": 29,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
-   "last_new_item": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
+   "last_new_item": "2026-11-30T12:22:49+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1343,7 +1343,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -1376,7 +1376,7 @@
    "items_found": 4,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1419,7 +1419,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
@@ -1444,7 +1444,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
@@ -1469,7 +1469,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-11-30T01:15:06+00:00",
+   "last_success": "2026-11-30T12:22:49+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
