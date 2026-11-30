@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:50:19+00:00",
+ "updated": "2026-11-30T00:35:52+00:00",
  "board": [
   {
    "ticker": "SNEX",
@@ -180,19 +180,6 @@
    },
    "description": "Design-build a border patrol checkpoint located in indio california state route 86 (sr86)",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000010_7014_70B01C26D00000025_7014"
-  },
-  {
-   "recipient": "RICHARD GROUP LLC",
-   "ticker": null,
-   "amount": 64910819.0,
-   "agency": "Department of Veterans Affairs",
-   "start": "2026-10-30",
-   "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
-   },
-   "description": "Ehrm pittsburg ud",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0021_3600_-NONE-_-NONE-"
   },
   {
    "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
@@ -394,75 +381,133 @@
   "rows": [],
   "tally": {}
  },
- "cash": {
+ "lanes": {
   "rows": [
    {
-    "id": "DGS1MO",
-    "label": "1-month T-bill",
-    "horizon": "short",
-    "yield": 4.27,
-    "as_of": "2026-11-25",
-    "after_inflation": 0.17,
-    "source_url": "https://fred.stlouisfed.org/series/DGS1MO"
+    "id": "sp500",
+    "label": "US large companies (S&P 500)",
+    "how": "Company profits grow, plus dividends",
+    "risk": "Can fall 20–50% in a recession and take years to recover",
+    "m1": -7.0,
+    "m3": -7.1,
+    "y1": 7.1,
+    "vol": 15,
+    "worst_drop": -12,
+    "trend": "down",
+    "window_days": 325,
+    "source": "FRED (computed here)"
    },
    {
-    "id": "DGS3MO",
-    "label": "3-month T-bill",
-    "horizon": "short",
+    "id": "nasdaq",
+    "label": "Tech-heavy stocks (Nasdaq)",
+    "how": "Faster profit growth in tech",
+    "risk": "Swings harder than the S&P both ways; fell about 78% in 2000–02",
+    "m1": -9.1,
+    "m3": -8.6,
+    "y1": 4.8,
+    "vol": 21,
+    "worst_drop": -18,
+    "trend": "down",
+    "window_days": 326,
+    "source": "FRED (computed here)"
+   },
+   {
+    "id": "dow",
+    "label": "Blue chips (Dow)",
+    "how": "Mature companies, steadier dividends",
+    "risk": "Slower growth; 30 stocks only",
+    "m1": -3.2,
+    "m3": -5.2,
+    "y1": 7.8,
+    "vol": 14,
+    "worst_drop": -11,
+    "trend": "down",
+    "window_days": 326,
+    "source": "FRED (computed here)"
+   },
+   {
+    "id": "smallcap",
+    "label": "Small companies (IWM fund)",
+    "how": "More room to grow; first to rebound after cuts",
+    "risk": "Hit hardest by high rates and recessions",
+    "missing": "needs the price key"
+   },
+   {
+    "id": "semis",
+    "label": "Chipmakers (SMH fund)",
+    "how": "AI and data center spending",
+    "risk": "Boom-and-bust industry",
+    "missing": "needs the price key"
+   },
+   {
+    "id": "energy",
+    "label": "Oil & gas (XLE fund)",
+    "how": "Oil prices and dividends",
+    "risk": "Swings with oil; OPEC and recessions",
+    "missing": "needs the price key"
+   },
+   {
+    "id": "defense",
+    "label": "Aerospace & defense (ITA fund)",
+    "how": "Federal contracts",
+    "risk": "Budget fights, program cuts",
+    "missing": "needs the price key"
+   },
+   {
+    "id": "gold",
+    "label": "Gold (GLD fund)",
+    "how": "Price only, no income; tends to rise in fear and inflation",
+    "risk": "Can go nowhere for years",
+    "missing": "needs the price key"
+   },
+   {
+    "id": "silver",
+    "label": "Silver (SLV fund)",
+    "how": "Price only; part precious metal, part industrial",
+    "risk": "About twice as jumpy as gold",
+    "missing": "needs the price key"
+   },
+   {
+    "id": "bitcoin",
+    "label": "Bitcoin",
+    "how": "Price only, no income; adoption and scarcity",
+    "risk": "Has dropped 70–80% several times; trades around the clock",
+    "d7": -1.8,
+    "m1": -22.6,
+    "y1": -33.7,
+    "source": "CoinPaprika"
+   },
+   {
+    "id": "ether",
+    "label": "Ether",
+    "how": "Price only; demand for the Ethereum network",
+    "risk": "Falls further than bitcoin in selloffs",
+    "d7": -3.4,
+    "m1": -26.6,
+    "y1": -44.7,
+    "source": "CoinPaprika"
+   },
+   {
+    "id": "tbills",
+    "label": "Treasury bills (1–12 months)",
+    "how": "Interest: buy below face value, get the full amount back at maturity (TreasuryDirect or any brokerage)",
+    "risk": "Almost none; can trail inflation",
     "yield": 4.34,
-    "as_of": "2026-11-25",
     "after_inflation": 0.24,
-    "source_url": "https://fred.stlouisfed.org/series/DGS3MO"
+    "source": "US Treasury via FRED"
    },
    {
-    "id": "DGS6MO",
-    "label": "6-month T-bill",
-    "horizon": "short",
-    "yield": 4.44,
-    "as_of": "2026-11-25",
-    "after_inflation": 0.34,
-    "source_url": "https://fred.stlouisfed.org/series/DGS6MO"
-   },
-   {
-    "id": "DGS1",
-    "label": "1-year Treasury",
-    "horizon": "intermediate",
-    "yield": 4.56,
-    "as_of": "2026-11-25",
-    "after_inflation": 0.46,
-    "source_url": "https://fred.stlouisfed.org/series/DGS1"
-   },
-   {
-    "id": "DGS2",
-    "label": "2-year Treasury",
-    "horizon": "intermediate",
-    "yield": 4.61,
-    "as_of": "2026-11-25",
-    "after_inflation": 0.51,
-    "source_url": "https://fred.stlouisfed.org/series/DGS2"
-   },
-   {
-    "id": "DGS10",
-    "label": "10-year Treasury",
-    "horizon": "long",
+    "id": "tnotes",
+    "label": "10-year Treasury notes",
+    "how": "Interest every 6 months; price rises if rates fall, so a note bought now gains if rates drop",
+    "risk": "Price falls if rates rise (2022: long bonds fell about 30%)",
     "yield": 4.85,
-    "as_of": "2026-11-25",
     "after_inflation": 0.75,
-    "source_url": "https://fred.stlouisfed.org/series/DGS10"
-   },
-   {
-    "id": "DFII10",
-    "label": "10-year TIPS (inflation-protected), real yield",
-    "horizon": "long",
-    "yield": 2.73,
-    "as_of": "2026-11-25",
-    "after_inflation": 2.73,
-    "source_url": "https://fred.stlouisfed.org/series/DFII10"
+    "source": "US Treasury via FRED"
    }
   ],
   "cpi": 4.1,
-  "note": "* 'After inflation' is my simple subtraction: yield minus the latest year-over-year CPI. It is a rough gauge, not a forecast; TIPS already report a real yield. Cash under a mattress earns 0%, so it loses about the full inflation rate each year.",
-  "ibond_url": "https://www.treasurydirect.gov/savings-bonds/i-bonds/i-bonds-interest-rates/"
+  "note": "Same yardsticks for every lane: 1, 3 and 12-month change, volatility (how much it swings in a typical year*), the worst drop from a high in the last year*, and whether it is above its 50-day average*. * = computed here from daily closes. Past moves describe the ride, not the next move. For bonds, 'after inflation' is my simple subtraction: yield minus the latest CPI."
  },
  "families": {
   "gov_money": "Federal contract",
@@ -475,8 +520,8 @@
  },
  "notes": {
   "prices": "needs MASSIVE_API_KEY",
-  "contracts": "21 new awards (started in 90 days) of $25M+, 2 matched to listed companies",
-  "insiders": "1488 open-market purchases in 60 days, all companies"
+  "contracts": "20 new awards (started in 90 days) of $25M+, 2 matched to listed companies",
+  "insiders": "1486 open-market purchases in 60 days, all companies"
  },
  "errors": [],
  "price_data": false,
