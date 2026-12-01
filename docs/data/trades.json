@@ -1,6 +1,652 @@
 {
- "generated": "2026-11-30T12:22:49+00:00",
+ "generated": "2026-12-01T13:22:37+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Khan Sabih",
+   "role": "COO",
+   "date": "2026-11-27",
+   "filed": "2026-11-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 55000.0,
+   "price": 356.26,
+   "value": 19594300.0,
+   "direction": "sell",
+   "owned_after": 1010919.0,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Khan Sabih",
+   "role": "COO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 55000.0,
+   "price": 349.38,
+   "value": 19215900.0,
+   "direction": "sell",
+   "owned_after": 1065919.0,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Schindler Philipp",
+   "role": "SVP, Chief Business Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1997.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 64272.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Schindler Philipp",
+   "role": "SVP, Chief Business Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 2016.0,
+   "price": 276.58,
+   "value": 557585.28,
+   "direction": "sell",
+   "owned_after": 62256.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Schindler Philipp",
+   "role": "SVP, Chief Business Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1998.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 942462.0,
+   "plan_10b5_1": false,
+   "security": "Class C Capital Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Pichai Sundar",
+   "role": "Director, Chief Executive Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 3671.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 188088.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Pichai Sundar",
+   "role": "Director, Chief Executive Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 3705.0,
+   "price": 278.58,
+   "value": 1032138.9,
+   "direction": "sell",
+   "owned_after": 184384.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Pichai Sundar",
+   "role": "Director, Chief Executive Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 3671.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 1682408.0,
+   "plan_10b5_1": false,
+   "security": "Class C Capital Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "WALKER JOHN KENT",
+   "role": "President, Global Affairs, CLO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1626.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 49709.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "WALKER JOHN KENT",
+   "role": "President, Global Affairs, CLO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 1641.0,
+   "price": 276.58,
+   "value": 453867.78,
+   "direction": "sell",
+   "owned_after": 48068.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "WALKER JOHN KENT",
+   "role": "President, Global Affairs, CLO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1626.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 25275.0,
+   "plan_10b5_1": false,
+   "security": "Class C Capital Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Porat Ruth",
+   "role": "President and CIO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1626.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 49709.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Porat Ruth",
+   "role": "President and CIO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 1641.0,
+   "price": 276.58,
+   "value": 453867.78,
+   "direction": "sell",
+   "owned_after": 48068.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Porat Ruth",
+   "role": "President and CIO",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1626.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 930321.0,
+   "plan_10b5_1": false,
+   "security": "Class C Capital Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 121.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 853.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 122.0,
+   "price": 276.58,
+   "value": 33742.76,
+   "direction": "sell",
+   "owned_after": 731.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 101.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 3142.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 102.0,
+   "price": 276.58,
+   "value": 28211.16,
+   "direction": "sell",
+   "owned_after": 3041.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 69.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 3804.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 70.0,
+   "price": 276.58,
+   "value": 19360.6,
+   "direction": "sell",
+   "owned_after": 3734.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 105.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 742.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 106.0,
+   "price": 276.58,
+   "value": 29317.48,
+   "direction": "sell",
+   "owned_after": 636.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 26.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 1479.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 27.0,
+   "price": 276.58,
+   "value": 7467.66,
+   "direction": "sell",
+   "owned_after": 1453.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 26.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 828.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 27.0,
+   "price": 276.58,
+   "value": 7467.66,
+   "direction": "sell",
+   "owned_after": 801.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 19.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 1060.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 19.0,
+   "price": 317.28,
+   "value": 6028.32,
+   "direction": "sell",
+   "owned_after": 1041.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 20.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 608.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 20.0,
+   "price": 276.58,
+   "value": 5531.6,
+   "direction": "sell",
+   "owned_after": 588.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Saraci Marsida",
+   "role": "VP, Chief Accounting Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 487.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 29339.0,
+   "plan_10b5_1": false,
+   "security": "Class C Capital Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Ashkenazi Anat",
+   "role": "SVP, Chief Financial Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1765.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 50130.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Ashkenazi Anat",
+   "role": "SVP, Chief Financial Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 1781.0,
+   "price": 276.58,
+   "value": 492588.98,
+   "direction": "sell",
+   "owned_after": 48349.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Ashkenazi Anat",
+   "role": "SVP, Chief Financial Officer",
+   "date": "2026-11-25",
+   "filed": "2026-11-30",
+   "code": "C",
+   "code_label": "Conversion",
+   "shares": 1765.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 154192.0,
+   "plan_10b5_1": false,
+   "security": "Class C Capital Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/ownership.xml"
+  },
   {
    "kind": "insider",
    "ticker": "AAPL",
@@ -3233,595 +3879,6 @@
   },
   {
    "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 121.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 1096.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 122.0,
-   "price": 317.28,
-   "value": 38708.16,
-   "direction": "sell",
-   "owned_after": 974.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 101.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 3345.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 102.0,
-   "price": 317.28,
-   "value": 32362.56,
-   "direction": "sell",
-   "owned_after": 3243.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 69.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 3942.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 69.0,
-   "price": 317.28,
-   "value": 21892.32,
-   "direction": "sell",
-   "owned_after": 3872.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 106.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 954.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 107.0,
-   "price": 317.28,
-   "value": 33948.96,
-   "direction": "sell",
-   "owned_after": 847.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 27.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 1533.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 27.0,
-   "price": 317.28,
-   "value": 8566.56,
-   "direction": "sell",
-   "owned_after": 1506.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 26.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 881.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 27.0,
-   "price": 317.28,
-   "value": 8566.56,
-   "direction": "sell",
-   "owned_after": 854.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 20.0,
-   "price": 317.28,
-   "value": 6345.6,
-   "direction": "sell",
-   "owned_after": 1079.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 19.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 648.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 20.0,
-   "price": 339.01,
-   "value": 6780.2,
-   "direction": "sell",
-   "owned_after": 628.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 489.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 28851.0,
-   "plan_10b5_1": false,
-   "security": "Class C Capital Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "WALKER JOHN KENT",
-   "role": "President, Global Affairs, CLO",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1626.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 52976.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434841/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "WALKER JOHN KENT",
-   "role": "President, Global Affairs, CLO",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 1641.0,
-   "price": 317.28,
-   "value": 520656.48,
-   "direction": "sell",
-   "owned_after": 51335.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434841/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "WALKER JOHN KENT",
-   "role": "President, Global Affairs, CLO",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1626.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 23649.0,
-   "plan_10b5_1": false,
-   "security": "Class C Capital Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434841/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Schindler Philipp",
-   "role": "SVP, Chief Business Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1998.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 68285.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434840/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Schindler Philipp",
-   "role": "SVP, Chief Business Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 2016.0,
-   "price": 317.28,
-   "value": 639636.48,
-   "direction": "sell",
-   "owned_after": 66269.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434840/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Schindler Philipp",
-   "role": "SVP, Chief Business Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1998.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 940464.0,
-   "plan_10b5_1": false,
-   "security": "Class C Capital Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434840/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Porat Ruth",
-   "role": "President and CIO",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1626.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 52976.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434839/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Porat Ruth",
-   "role": "President and CIO",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 1641.0,
-   "price": 317.28,
-   "value": 520656.48,
-   "direction": "sell",
-   "owned_after": 51335.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434839/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Porat Ruth",
-   "role": "President and CIO",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1626.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 928695.0,
-   "plan_10b5_1": false,
-   "security": "Class C Capital Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434839/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Ashkenazi Anat",
-   "role": "SVP, Chief Financial Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1766.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 53677.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434837/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Ashkenazi Anat",
-   "role": "SVP, Chief Financial Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 1782.0,
-   "price": 317.28,
-   "value": 565392.96,
-   "direction": "sell",
-   "owned_after": 51895.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434837/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Ashkenazi Anat",
-   "role": "SVP, Chief Financial Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 1766.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 152427.0,
-   "plan_10b5_1": false,
-   "security": "Class C Capital Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434837/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Pichai Sundar",
-   "role": "Director, Chief Executive Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 3671.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 195463.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434831/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Pichai Sundar",
-   "role": "Director, Chief Executive Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 3705.0,
-   "price": 317.28,
-   "value": 1175522.4,
-   "direction": "sell",
-   "owned_after": 191759.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434831/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Pichai Sundar",
-   "role": "Director, Chief Executive Officer",
-   "date": "2026-10-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 3671.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 1678737.0,
-   "plan_10b5_1": false,
-   "security": "Class C Capital Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434831/ownership.xml"
-  },
-  {
-   "kind": "insider",
    "ticker": "BRK.A",
    "company": "BERKSHIRE HATHAWAY INC",
    "insider": "Jain Ajit",
@@ -4123,25 +4180,6 @@
    "plan_10b5_1": true,
    "security": "Common Stock",
    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040126/form4.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Saraci Marsida",
-   "role": "VP, Chief Accounting Officer",
-   "date": "2026-09-25",
-   "filed": "2026-10-27",
-   "code": "C",
-   "code_label": "Conversion",
-   "shares": 19.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 1098.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/ownership.xml"
   }
  ],
  "clusters": {},
@@ -4149,16 +4187,120 @@
   {
    "kind": "congress",
    "chamber": "House",
-   "member": "Kevin Hern",
+   "member": "David J. Taylor",
    "matched": true,
    "party": "Republican",
-   "state_dst": "OK01",
+   "state_dst": "OH02",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-11-29",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Home Depot, Inc. (HD)",
+   "ticker": "HD",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-11-24",
+   "amount": "$1,001 - $15,000",
+   "company": "HOME DEPOT, INC.",
+   "sic": "5211",
+   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
+   "days_to_file": 5,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "David J. Taylor",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH02",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    }
+   ],
+   "filed": "2026-11-29",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave Procter & Gamble Company (PG)",
+   "ticker": "PG",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-11-24",
+   "amount": "$1,001 - $15,000",
+   "company": "PROCTER & GAMBLE Co",
+   "sic": "2840",
+   "sic_desc": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "days_to_file": 5,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Other chemicals",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Suzan K. DelBene",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "WA01",
    "committees": [
     {
      "id": "HSWM",
      "name": "House Committee on Ways and Means"
     }
    ],
+   "filed": "2026-11-27",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Kevin Hern",
+   "matched": false,
+   "party": "",
+   "state_dst": "OK01",
+   "committees": [],
    "filed": "2026-11-24",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
    "report_status": "parsed",
@@ -4178,9 +4320,7 @@
     "level": 0,
     "industry": "Petroleum refining",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -7491,15 +7631,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-10-28",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035710.pdf",
    "report_status": "unparsed",
@@ -8743,15 +8878,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-10-13",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
    "report_status": "parsed",
@@ -8771,9 +8901,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -8781,15 +8909,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-10-13",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
    "report_status": "parsed",
@@ -8809,9 +8932,7 @@
     "level": 0,
     "industry": "Insurance",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -8819,15 +8940,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-10-13",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
    "report_status": "parsed",
@@ -8847,9 +8963,7 @@
     "level": 0,
     "industry": "Insurance",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -9812,15 +9926,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -9840,9 +9949,7 @@
     "level": 0,
     "industry": "Electric, gas and water utilities",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -9850,15 +9957,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -9878,9 +9980,7 @@
     "level": 0,
     "industry": "Medical devices and instruments",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -9888,15 +9988,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -9916,9 +10011,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -9926,15 +10019,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -9954,9 +10042,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -9964,15 +10050,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -9992,9 +10073,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10002,15 +10081,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10030,9 +10104,7 @@
     "level": 0,
     "industry": "Insurance",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10040,15 +10112,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10068,9 +10135,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10078,15 +10143,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10106,9 +10166,7 @@
     "level": 0,
     "industry": "Insurance",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10116,15 +10174,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10144,9 +10197,7 @@
     "level": 0,
     "industry": "Software, data processing, IT services",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10154,15 +10205,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10182,9 +10228,7 @@
     "level": 0,
     "industry": "Electrical equipment and communications gear",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10192,15 +10236,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10220,9 +10259,7 @@
     "level": 0,
     "industry": "Electrical equipment and communications gear",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10230,15 +10267,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10258,9 +10290,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10268,15 +10298,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10296,9 +10321,7 @@
     "level": 0,
     "industry": "Insurance",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10306,15 +10329,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10334,9 +10352,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10344,15 +10360,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10372,9 +10383,7 @@
     "level": 0,
     "industry": "Food products",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10382,15 +10391,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10410,9 +10414,7 @@
     "level": 0,
     "industry": "Railroads",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10420,15 +10422,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10448,9 +10445,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10458,15 +10453,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10486,9 +10476,7 @@
     "level": 0,
     "industry": "Software, data processing, IT services",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10496,15 +10484,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10524,9 +10507,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10534,15 +10515,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10562,9 +10538,7 @@
     "level": 0,
     "industry": "Railroads",
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10572,15 +10546,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10600,9 +10569,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -10610,15 +10577,10 @@
    "kind": "congress",
    "chamber": "House",
    "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
+   "matched": false,
+   "party": "",
    "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
+   "committees": [],
    "filed": "2026-09-25",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "report_status": "parsed",
@@ -10638,9 +10600,7 @@
     "level": 0,
     "industry": null,
     "committees": [],
-    "broad": [
-     "HSWM"
-    ],
+    "broad": [],
     "meetings": []
    }
   },
@@ -12591,391 +12551,6 @@
    "filed": "2026-09-02",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116326.pdf",
    "report_status": "scanned",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA JT Home Depot, Inc. (HD)",
-   "ticker": "HD",
-   "asset_type": "ST",
-   "type": "Partial sale",
-   "date": "2026-08-24",
-   "amount": "$50,001 - $100,000",
-   "company": "HOME DEPOT, INC.",
-   "sic": "5211",
-   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
-   "days_to_file": 8,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Marsh Common Stock (MRSH)",
-   "ticker": "MRSH",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-24",
-   "amount": "$1,001 - $15,000",
-   "company": "MARSH & MCLENNAN COMPANIES, INC.",
-   "sic": "6411",
-   "sic_desc": "Insurance Agents, Brokers & Service",
-   "days_to_file": 8,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": "Insurance",
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA JT Boeing Company (BA)",
-   "ticker": "BA",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-13",
-   "amount": "$1,001 - $15,000",
-   "company": "BOEING CO",
-   "sic": "3721",
-   "sic_desc": "Aircraft",
-   "days_to_file": 19,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": "Aircraft and parts",
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Boeing Company (BA)",
-   "ticker": "BA",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-13",
-   "amount": "$15,001 - $50,000",
-   "company": "BOEING CO",
-   "sic": "3721",
-   "sic_desc": "Aircraft",
-   "days_to_file": 19,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": "Aircraft and parts",
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation Gap, Inc. (GAP)",
-   "ticker": "GAP",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-13",
-   "amount": "$1,001 - $15,000",
-   "company": "GAP INC",
-   "sic": "5651",
-   "sic_desc": "Retail-Family Clothing Stores",
-   "days_to_file": 19,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation Nike, Inc. Common Stock (NKE)",
-   "ticker": "NKE",
-   "asset_type": "ST",
-   "type": "Partial sale",
-   "date": "2026-08-13",
-   "amount": "$1,001 - $15,000",
-   "company": "NIKE, Inc.",
-   "sic": "3021",
-   "sic_desc": "Rubber & Plastics Footwear",
-   "days_to_file": 19,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Kevin Hern",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OK01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust JT Walt Disney Company (DIS)",
-   "ticker": "DIS",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-10",
-   "amount": "$15,001 - $50,000",
-   "company": "Walt Disney Co",
-   "sic": "7990",
-   "sic_desc": "Services-Miscellaneous Amusement & Recreation",
-   "days_to_file": 22,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Donald S. Beyer, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "VA08",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    },
-    {
-     "id": "JSEC",
-     "name": "Joint Economic Committee"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
-   "report_status": "parsed",
-   "owner": "Joint",
-   "asset": "Long Is Pwr Auth Var 9/01/55",
-   "ticker": null,
-   "asset_type": "GS",
-   "type": "Purchase",
-   "date": "2026-08-05",
-   "amount": "$15,001 - $50,000",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": 27,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM",
-     "JSEC"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Donald S. Beyer, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "VA08",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    },
-    {
-     "id": "JSEC",
-     "name": "Joint Economic Committee"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
-   "report_status": "parsed",
-   "owner": "Joint",
-   "asset": "California St 4.00% 8/01/36",
-   "ticker": null,
-   "asset_type": "GS",
-   "type": "Exchange",
-   "date": "2026-08-03",
-   "amount": "$15,001 - $50,000",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": 29,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM",
-     "JSEC"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Steve Cohen",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "TN09",
-   "committees": [
-    {
-     "id": "HLIG",
-     "name": "House Permanent Select Committee on Intelligence"
-    },
-    {
-     "id": "HSJU",
-     "name": "House Committee on the Judiciary"
-    }
-   ],
-   "filed": "2026-09-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035350.pdf",
-   "report_status": "unparsed",
    "company": null,
    "sic": null,
    "sic_desc": null,

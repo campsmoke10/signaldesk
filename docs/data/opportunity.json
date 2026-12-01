@@ -1,136 +1,142 @@
 {
- "updated": "2026-11-30T12:22:49+00:00",
+ "updated": "2026-12-01T13:22:37+00:00",
  "board": [
   {
-   "ticker": "BILL",
-   "company": "BILL Holdings, Inc.",
-   "sector": "Software & IT services",
-   "industry": "Services-Prepackaged Software",
+   "ticker": "PLBY",
+   "company": "Playboy, Inc.",
+   "sector": "Retail & consumer",
+   "industry": "Retail-Miscellaneous Retail",
    "score": 3,
    "families": [
-    "gov_mention",
+    "insiders",
     "trend",
     "volume"
    ],
    "evidence": {
-    "gov_mention": [
+    "insiders": [
      {
-      "text": "GovInfo: S. Rept. 119-163",
-      "url": "https://www.govinfo.gov/app/details/CRPT-119srpt163",
-      "date": "2026-11-20"
+      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $340,912 on 2026-11-23",
+      "value": 340912.0,
+      "who": "Docler Holding S.a r.l.",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803914/0001012975-26-001116.txt"
+     },
+     {
+      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $342,611 on 2026-11-24",
+      "value": 342610.6,
+      "who": "Docler Holding S.a r.l.",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803914/0001012975-26-001116.txt"
+     },
+     {
+      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $1,018,634 on 2026-11-25",
+      "value": 1018634.2,
+      "who": "Docler Holding S.a r.l.",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803914/0001012975-26-001116.txt"
+     },
+     {
+      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $340,912 on 2026-11-23",
+      "value": 340912.0,
+      "who": "Docler Holding S.a r.l.",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044274/0001012975-26-001116.txt"
      }
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 68"
+      "text": "above 20- and 50-day averages, RSI 64"
      }
     ],
     "volume": [
      {
-      "text": "volume 2.47x its 20-day average"
+      "text": "volume 1.57x its 20-day average"
      }
     ]
    },
    "tech": {
-    "close": 61.73,
-    "chg_5d": -3.7,
-    "chg_20d": 27.4,
-    "rsi": 68,
+    "close": 1.42,
+    "chg_5d": 25.7,
+    "chg_20d": 20.3,
+    "rsi": 64,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 47.41,
-    "high_20d": 66.58,
-    "atr_pct": 3.6,
-    "typical_10d_move_pct": 5.7,
-    "vol_ratio": 2.47,
-    "dollar_vol_20d_m": 293.1,
+    "low_20d": 1.1,
+    "high_20d": 1.46,
+    "atr_pct": 8.6,
+    "typical_10d_move_pct": 6.8,
+    "vol_ratio": 1.57,
+    "dollar_vol_20d_m": 2.2,
     "days": 78,
     "uptrend": true,
     "volume_surge": true
    }
   },
   {
-   "ticker": "SNEX",
-   "company": "StoneX Group Inc.",
-   "sector": "Financial services & fintech",
-   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
-   "score": 3,
+   "ticker": "SLSN",
+   "company": "SOLESENCE, INC.",
+   "sector": "Chemicals & materials",
+   "industry": "Perfumes, Cosmetics & Other Toilet Preparations",
+   "score": 2,
    "families": [
-    "gov_money",
     "insiders",
-    "volume"
+    "trend"
    ],
    "evidence": {
-    "gov_money": [
-     {
-      "text": "$34M from United States Mint: Silver raw material mint mac silver bullion",
-      "amount": 34457385.24,
-      "date": "2026-11-18",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044",
-      "recipient": "STONEX FINANCIAL LTD"
-     },
-     {
-      "text": "$28M from United States Mint: Silver raw material mint mac silver bullion",
-      "amount": 28127882.58,
-      "date": "2026-11-12",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56096_2044_2031JG21D00023_2044",
-      "recipient": "STONEX FINANCIAL LTD"
-     }
-    ],
     "insiders": [
      {
-      "text": "Thamodaran Dhamu R. (Director) bought $95,750 on 2026-11-24",
-      "value": 95750.0,
-      "who": "Thamodaran Dhamu R.",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/1531352/0001531352-26-000016.txt"
+      "text": "WHITMORE R JANET (Director) bought $1,291 on 2026-11-18",
+      "value": 1290.96,
+      "who": "WHITMORE R JANET",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173970/0001193125-26-471554.txt"
      },
      {
-      "text": "Lyon Charles M (President) bought $401,718 on 2026-11-23",
-      "value": 401718.08,
-      "who": "Lyon Charles M",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1620576/0001620576-26-000010.txt"
+      "text": "WHITMORE R JANET (Director) bought $9,960 on 2026-11-18",
+      "value": 9960.0,
+      "who": "WHITMORE R JANET",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173970/0001193125-26-471554.txt"
      },
      {
-      "text": "Thamodaran Dhamu R. (Director) bought $95,750 on 2026-11-24",
-      "value": 95750.0,
-      "who": "Thamodaran Dhamu R.",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/913760/0001531352-26-000016.txt"
+      "text": "WHITMORE R JANET (Director) bought $8,450 on 2026-11-18",
+      "value": 8450.0,
+      "who": "WHITMORE R JANET",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173970/0001193125-26-471554.txt"
      },
      {
-      "text": "Lyon Charles M (President) bought $401,718 on 2026-11-23",
-      "value": 401718.08,
-      "who": "Lyon Charles M",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/913760/0001620576-26-000010.txt"
+      "text": "WHITMORE R JANET (Director) bought $366 on 2026-11-18",
+      "value": 366.3,
+      "who": "WHITMORE R JANET",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173970/0001193125-26-471554.txt"
      }
     ],
-    "volume": [
+    "trend": [
      {
-      "text": "volume 1.56x its 20-day average"
+      "text": "above 20- and 50-day averages, RSI 65"
      }
     ]
    },
    "tech": {
-    "close": 38.05,
-    "chg_5d": -3.5,
-    "chg_20d": -30.7,
-    "rsi": 27,
-    "above_sma20": false,
-    "above_sma50": false,
-    "sma20_over_sma50": false,
-    "low_20d": 35.03,
-    "high_20d": 58.94,
-    "atr_pct": 8.2,
-    "typical_10d_move_pct": 4.3,
-    "vol_ratio": 1.56,
-    "dollar_vol_20d_m": 66.4,
+    "close": 2.15,
+    "chg_5d": 52.5,
+    "chg_20d": 152.9,
+    "rsi": 65,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 0.85,
+    "high_20d": 2.84,
+    "atr_pct": 16.9,
+    "typical_10d_move_pct": 8.6,
+    "vol_ratio": 0.71,
+    "dollar_vol_20d_m": 2.4,
     "days": 78,
-    "uptrend": false,
-    "volume_surge": true
+    "uptrend": true,
+    "volume_surge": false
    }
   },
   {
@@ -176,24 +182,24 @@
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 57"
+      "text": "above 20- and 50-day averages, RSI 59"
      }
     ]
    },
    "tech": {
-    "close": 11.28,
-    "chg_5d": -5.1,
-    "chg_20d": 46.9,
-    "rsi": 57,
+    "close": 11.51,
+    "chg_5d": 4.1,
+    "chg_20d": 53.9,
+    "rsi": 59,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 7.31,
+    "low_20d": 7.35,
     "high_20d": 12.31,
-    "atr_pct": 7.2,
+    "atr_pct": 6.7,
     "typical_10d_move_pct": 13.1,
-    "vol_ratio": 0.41,
-    "dollar_vol_20d_m": 51.7,
+    "vol_ratio": 0.44,
+    "dollar_vol_20d_m": 52.2,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -228,24 +234,242 @@
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 67"
+      "text": "above 20- and 50-day averages, RSI 60"
      }
     ]
    },
    "tech": {
-    "close": 29.39,
-    "chg_5d": 12.0,
-    "chg_20d": 28.8,
-    "rsi": 67,
+    "close": 27.98,
+    "chg_5d": 9.9,
+    "chg_20d": 40.5,
+    "rsi": 60,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 19.83,
+    "low_20d": 20.34,
     "high_20d": 29.89,
-    "atr_pct": 4.5,
+    "atr_pct": 4.6,
     "typical_10d_move_pct": 7.6,
-    "vol_ratio": 0.61,
-    "dollar_vol_20d_m": 45.0,
+    "vol_ratio": 0.7,
+    "dollar_vol_20d_m": 45.1,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "MOBI",
+   "company": "Mobia Medical, Inc.",
+   "sector": "Medical devices",
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "score": 2,
+   "families": [
+    "insiders",
+    "trend"
+   ],
+   "evidence": {
+    "insiders": [
+     {
+      "text": "Foust Richard J. (Director, President & CEO) bought $43,401 on 2026-11-20",
+      "value": 43400.7,
+      "who": "Foust Richard J.",
+      "date": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489993/0001193125-26-475636.txt"
+     },
+     {
+      "text": "Foust Richard J. (Director, President & CEO) bought $43,401 on 2026-11-20",
+      "value": 43400.7,
+      "who": "Foust Richard J.",
+      "date": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2124463/0001193125-26-475636.txt"
+     },
+     {
+      "text": "Ellison Douglas T (Chief Commercial Officer) bought $39,990 on 2026-11-25",
+      "value": 39990.0,
+      "who": "Ellison Douglas T",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1349479/0001193125-26-482442.txt"
+     },
+     {
+      "text": "Ellison Douglas T (Chief Commercial Officer) bought $28,100 on 2026-11-27",
+      "value": 28100.0,
+      "who": "Ellison Douglas T",
+      "date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1349479/0001193125-26-482442.txt"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 69"
+     }
+    ]
+   },
+   "tech": {
+    "close": 14.47,
+    "chg_5d": 22.1,
+    "chg_20d": 36.8,
+    "rsi": 69,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 9.94,
+    "high_20d": 14.73,
+    "atr_pct": 7.4,
+    "typical_10d_move_pct": 9.7,
+    "vol_ratio": 0.8,
+    "dollar_vol_20d_m": 2.4,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "KYMR",
+   "company": "Kymera Therapeutics, Inc.",
+   "sector": "Pharma & biotech",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "score": 2,
+   "families": [
+    "insiders",
+    "volume"
+   ],
+   "evidence": {
+    "insiders": [
+     {
+      "text": "BAKER BROS. ADVISORS LP (Director, 10% owner) bought $24,399,036 on 2026-11-25",
+      "value": 24399036.2,
+      "who": "BAKER BROS. ADVISORS LP",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1087939/0001193125-26-482201.txt"
+     },
+     {
+      "text": "BAKER BROS. ADVISORS LP (Director, 10% owner) bought $425,601,083 on 2026-11-25",
+      "value": 425601082.83,
+      "who": "BAKER BROS. ADVISORS LP",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1087939/0001193125-26-482201.txt"
+     },
+     {
+      "text": "BAKER BROS. ADVISORS LP (Director, 10% owner) bought $49,999,980 on 2026-11-25",
+      "value": 49999979.81,
+      "who": "BAKER BROS. ADVISORS LP",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1087939/0001193125-26-482201.txt"
+     },
+     {
+      "text": "BAKER BROS. ADVISORS LP (Director, 10% owner) bought $124,999,874 on 2026-11-25",
+      "value": 124999874.34,
+      "who": "BAKER BROS. ADVISORS LP",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1087939/0001193125-26-482201.txt"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 2.38x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 173,
+    "chg_5d": 50.0,
+    "chg_20d": 36.6,
+    "rsi": 75,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 114.39,
+    "high_20d": 180,
+    "atr_pct": 6.7,
+    "typical_10d_move_pct": 4.8,
+    "vol_ratio": 2.38,
+    "dollar_vol_20d_m": 294.1,
+    "days": 78,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "BILL",
+   "company": "BILL Holdings, Inc.",
+   "sector": "Software & IT services",
+   "industry": "Services-Prepackaged Software",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "GovInfo: S. Rept. 119-163",
+      "url": "https://www.govinfo.gov/app/details/CRPT-119srpt163",
+      "date": "2026-11-20"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 69"
+     }
+    ]
+   },
+   "tech": {
+    "close": 62.05,
+    "chg_5d": 1.0,
+    "chg_20d": 28.4,
+    "rsi": 69,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 48.12,
+    "high_20d": 66.58,
+    "atr_pct": 3.4,
+    "typical_10d_move_pct": 5.9,
+    "vol_ratio": 1.4,
+    "dollar_vol_20d_m": 304.5,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "VIK",
+   "company": "Viking Holdings Ltd",
+   "sector": "Transportation & logistics",
+   "industry": "Water Transportation",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270213: Viking Global Opportunities III LP; Addtronics, LLC",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270213",
+      "date": "2026-11-18"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 64"
+     }
+    ]
+   },
+   "tech": {
+    "close": 99.57,
+    "chg_5d": 5.9,
+    "chg_20d": 13.8,
+    "rsi": 64,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 84.34,
+    "high_20d": 101.6,
+    "atr_pct": 4.1,
+    "typical_10d_move_pct": 5.4,
+    "vol_ratio": 0.82,
+    "dollar_vol_20d_m": 475.2,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -294,77 +518,34 @@
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 67"
+      "text": "above 20- and 50-day averages, RSI 63"
      }
     ]
    },
    "tech": {
-    "close": 86.77,
-    "chg_5d": 6.9,
-    "chg_20d": 15.4,
-    "rsi": 67,
+    "close": 85.53,
+    "chg_5d": 6.2,
+    "chg_20d": 10.1,
+    "rsi": 63,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 74.24,
+    "low_20d": 77.21,
     "high_20d": 87.07,
-    "atr_pct": 3.3,
+    "atr_pct": 3.2,
     "typical_10d_move_pct": 6.4,
-    "vol_ratio": 0.73,
-    "dollar_vol_20d_m": 49.6,
+    "vol_ratio": 0.74,
+    "dollar_vol_20d_m": 47.3,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
    }
   },
   {
-   "ticker": "VIK",
-   "company": "Viking Holdings Ltd",
-   "sector": "Transportation & logistics",
-   "industry": "Water Transportation",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "FTC: 20270213: Viking Global Opportunities III LP; Addtronics, LLC",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270213",
-      "date": "2026-11-18"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 64"
-     }
-    ]
-   },
-   "tech": {
-    "close": 99.53,
-    "chg_5d": 4.8,
-    "chg_20d": 11.2,
-    "rsi": 64,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 84.34,
-    "high_20d": 101.6,
-    "atr_pct": 4.2,
-    "typical_10d_move_pct": 5.4,
-    "vol_ratio": 0.93,
-    "dollar_vol_20d_m": 472.2,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "PLBY",
-   "company": "Playboy, Inc.",
-   "sector": "Retail & consumer",
-   "industry": "Retail-Miscellaneous Retail",
+   "ticker": "CCAP",
+   "company": "Crescent Capital BDC, Inc.",
+   "sector": null,
+   "industry": "",
    "score": 2,
    "families": [
     "insiders",
@@ -373,32 +554,32 @@
    "evidence": {
     "insiders": [
      {
-      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $340,912 on 2026-11-23",
-      "value": 340912.0,
-      "who": "Docler Holding S.a r.l.",
+      "text": "Chung Henry (Director, President) bought $88,380 on 2026-11-20",
+      "value": 88380.0,
+      "who": "Chung Henry",
+      "date": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633336/0001193125-26-472359.txt"
+     },
+     {
+      "text": "Barrios Erik G (Chief Compliance Officer) bought $24,775 on 2026-11-23",
+      "value": 24775.0,
+      "who": "Barrios Erik G",
       "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1803914/0001012975-26-001116.txt"
+      "url": "https://www.sec.gov/Archives/edgar/data/1633336/0001193125-26-472364.txt"
      },
      {
-      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $342,611 on 2026-11-24",
-      "value": 342610.6,
-      "who": "Docler Holding S.a r.l.",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/1803914/0001012975-26-001116.txt"
-     },
-     {
-      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $1,018,634 on 2026-11-25",
-      "value": 1018634.2,
-      "who": "Docler Holding S.a r.l.",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1803914/0001012975-26-001116.txt"
-     },
-     {
-      "text": "Docler Holding S.a r.l. (Director, 10% owner) bought $340,912 on 2026-11-23",
-      "value": 340912.0,
-      "who": "Docler Holding S.a r.l.",
+      "text": "Barrios Erik G (Chief Compliance Officer) bought $24,775 on 2026-11-23",
+      "value": 24775.0,
+      "who": "Barrios Erik G",
       "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/2044274/0001012975-26-001116.txt"
+      "url": "https://www.sec.gov/Archives/edgar/data/1732974/0001193125-26-472364.txt"
+     },
+     {
+      "text": "Chung Henry (Director, President) bought $88,380 on 2026-11-20",
+      "value": 88380.0,
+      "who": "Chung Henry",
+      "date": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2010011/0001193125-26-472359.txt"
      }
     ],
     "trend": [
@@ -408,19 +589,19 @@
     ]
    },
    "tech": {
-    "close": 1.3,
-    "chg_5d": 11.1,
-    "chg_20d": 11.1,
+    "close": 10.05,
+    "chg_5d": 2.6,
+    "chg_20d": 8.4,
     "rsi": 58,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 1.1,
-    "high_20d": 1.43,
-    "atr_pct": 9.2,
-    "typical_10d_move_pct": 6.7,
-    "vol_ratio": 1.41,
-    "dollar_vol_20d_m": 2.0,
+    "low_20d": 9.21,
+    "high_20d": 10.41,
+    "atr_pct": 3.2,
+    "typical_10d_move_pct": 5.1,
+    "vol_ratio": 0.82,
+    "dollar_vol_20d_m": 2.1,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -476,130 +657,21 @@
     ]
    },
    "tech": {
-    "close": 23.21,
-    "chg_5d": 6.2,
-    "chg_20d": 10.9,
-    "rsi": 61,
+    "close": 23.1,
+    "chg_5d": 3.5,
+    "chg_20d": 7.9,
+    "rsi": 59,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": false,
     "low_20d": 21.1,
     "high_20d": 23.36,
-    "atr_pct": 2.0,
+    "atr_pct": 2.1,
     "typical_10d_move_pct": 4.2,
-    "vol_ratio": 0.94,
-    "dollar_vol_20d_m": 947.9,
+    "vol_ratio": 1.02,
+    "dollar_vol_20d_m": 980.1,
     "days": 78,
     "uptrend": false,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "CWST",
-   "company": "CASELLA WASTE SYSTEMS INC",
-   "sector": "Utilities & power",
-   "industry": "Refuse Systems",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "FTC: 20270180: JANA Strategic Investments Benchmark Fund, L.P.; Casella Waste Systems, Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270180",
-      "date": "2026-11-25"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 58"
-     }
-    ]
-   },
-   "tech": {
-    "close": 100.17,
-    "chg_5d": 1.8,
-    "chg_20d": 10.9,
-    "rsi": 58,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 89,
-    "high_20d": 103.27,
-    "atr_pct": 3.7,
-    "typical_10d_move_pct": 4.2,
-    "vol_ratio": 0.68,
-    "dollar_vol_20d_m": 68.4,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "CCAP",
-   "company": "Crescent Capital BDC, Inc.",
-   "sector": null,
-   "industry": "",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Chung Henry (Director, President) bought $88,380 on 2026-11-20",
-      "value": 88380.0,
-      "who": "Chung Henry",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1633336/0001193125-26-472359.txt"
-     },
-     {
-      "text": "Barrios Erik G (Chief Compliance Officer) bought $24,775 on 2026-11-23",
-      "value": 24775.0,
-      "who": "Barrios Erik G",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1633336/0001193125-26-472364.txt"
-     },
-     {
-      "text": "Barrios Erik G (Chief Compliance Officer) bought $24,775 on 2026-11-23",
-      "value": 24775.0,
-      "who": "Barrios Erik G",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1732974/0001193125-26-472364.txt"
-     },
-     {
-      "text": "Chung Henry (Director, President) bought $88,380 on 2026-11-20",
-      "value": 88380.0,
-      "who": "Chung Henry",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2010011/0001193125-26-472359.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 61"
-     }
-    ]
-   },
-   "tech": {
-    "close": 10.12,
-    "chg_5d": 1.5,
-    "chg_20d": 8.8,
-    "rsi": 61,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 9.1,
-    "high_20d": 10.41,
-    "atr_pct": 3.3,
-    "typical_10d_move_pct": 5.1,
-    "vol_ratio": 0.77,
-    "dollar_vol_20d_m": 2.1,
-    "days": 78,
-    "uptrend": true,
     "volume_surge": false
    }
   },
@@ -637,19 +709,19 @@
     ]
    },
    "tech": {
-    "close": 172.86,
-    "chg_5d": 3.0,
-    "chg_20d": 7.6,
+    "close": 172.96,
+    "chg_5d": 2.1,
+    "chg_20d": 7.0,
     "rsi": 66,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 161.03,
+    "low_20d": 161.47,
     "high_20d": 174.56,
-    "atr_pct": 1.7,
+    "atr_pct": 1.6,
     "typical_10d_move_pct": 2.0,
-    "vol_ratio": 0.93,
-    "dollar_vol_20d_m": 1661.7,
+    "vol_ratio": 0.9,
+    "dollar_vol_20d_m": 1657.9,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -675,32 +747,32 @@
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 60"
+      "text": "above 20- and 50-day averages, RSI 55"
      }
     ]
    },
    "tech": {
-    "close": 354.34,
-    "chg_5d": 3.8,
-    "chg_20d": 7.2,
-    "rsi": 60,
+    "close": 348.85,
+    "chg_5d": 2.9,
+    "chg_20d": 5.4,
+    "rsi": 55,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
     "low_20d": 329.15,
     "high_20d": 363.95,
-    "atr_pct": 2.4,
+    "atr_pct": 2.3,
     "typical_10d_move_pct": 3.5,
-    "vol_ratio": 0.83,
-    "dollar_vol_20d_m": 506.7,
+    "vol_ratio": 0.86,
+    "dollar_vol_20d_m": 511.3,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
    }
   },
   {
-   "ticker": "DG",
-   "company": "DOLLAR GENERAL CORP",
+   "ticker": "WMT",
+   "company": "Walmart Inc.",
    "sector": "Retail & consumer",
    "industry": "Retail-Variety Stores",
    "score": 2,
@@ -711,510 +783,36 @@
    "evidence": {
     "gov_mention": [
      {
-      "text": "FTC: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
-      "date": "2026-11-20"
+      "text": "SEC EDGAR: Walmart Inc. (WMT) 8-K: Results of operations",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm",
+      "date": "2026-11-19"
+     },
+     {
+      "text": "SEC EDGAR: Walmart Inc. (WMT) 8-K: Officer/director departure or appointment",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000165/wmt-20261113.htm",
+      "date": "2026-11-16"
      }
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 58"
+      "text": "above 20- and 50-day averages, RSI 61"
      }
     ]
    },
    "tech": {
-    "close": 138.84,
-    "chg_5d": 4.0,
-    "chg_20d": 6.7,
-    "rsi": 58,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 129.95,
-    "high_20d": 144.61,
-    "atr_pct": 2.9,
-    "typical_10d_move_pct": 2.8,
-    "vol_ratio": 1.17,
-    "dollar_vol_20d_m": 292.4,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "MKL",
-   "company": "MARKEL GROUP INC.",
-   "sector": "Insurance",
-   "industry": "Fire, Marine & Casualty Insurance",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Harris Greta J (Director) bought $184,832 on 2026-11-23",
-      "value": 184832.0,
-      "who": "Harris Greta J",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1096343/0001857626-26-000006.txt"
-     },
-     {
-      "text": "Harris Greta J (Director) bought $184,832 on 2026-11-23",
-      "value": 184832.0,
-      "who": "Harris Greta J",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1857626/0001857626-26-000006.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 65"
-     }
-    ]
-   },
-   "tech": {
-    "close": 1986.53,
-    "chg_5d": 1.8,
-    "chg_20d": 6.4,
-    "rsi": 65,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 1861.98,
-    "high_20d": 1999.91,
-    "atr_pct": 1.6,
-    "typical_10d_move_pct": 2.4,
-    "vol_ratio": 1.0,
-    "dollar_vol_20d_m": 123.4,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "CCK",
-   "company": "CROWN HOLDINGS, INC.",
-   "sector": null,
-   "industry": "Metal Cans",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "FTC: 20270160: Sentinel Capital Partners VII, L.P.; Crown Investment Fund LLC",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270160",
-      "date": "2026-11-18"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 65"
-     }
-    ]
-   },
-   "tech": {
-    "close": 125.27,
-    "chg_5d": 5.8,
-    "chg_20d": 6.0,
-    "rsi": 65,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 116.35,
-    "high_20d": 126.36,
-    "atr_pct": 2.5,
-    "typical_10d_move_pct": 3.9,
-    "vol_ratio": 0.84,
-    "dollar_vol_20d_m": 76.1,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "PUK",
-   "company": "PRUDENTIAL PLC",
-   "sector": "Insurance",
-   "industry": "Life Insurance",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "Bank of England: General insurance stress test highlights value of rehearsing crisis response and recovery",
-      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-      "date": "2026-11-23"
-     },
-     {
-      "text": "Bank of England: Regulators implement growth-friendly securitisation reforms",
-      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-      "date": "2026-11-25"
-     },
-     {
-      "text": "Bank of England: Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
-      "date": "2026-11-03"
-     },
-     {
-      "text": "US House: House Financial Services: Oversight of Prudential Regulators",
-      "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119615",
-      "date": "2026-11-24"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 57"
-     }
-    ]
-   },
-   "tech": {
-    "close": 25.69,
-    "chg_5d": 3.7,
+    "close": 130.03,
+    "chg_5d": 1.6,
     "chg_20d": 5.3,
-    "rsi": 57,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 24.12,
-    "high_20d": 26.4,
-    "atr_pct": 2.3,
-    "typical_10d_move_pct": 3.8,
-    "vol_ratio": 1.02,
-    "dollar_vol_20d_m": 34.0,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "KO",
-   "company": "COCA COLA CO",
-   "sector": "Retail & consumer",
-   "industry": "Beverages",
-   "score": 2,
-   "families": [
-    "politicians",
-    "trend"
-   ],
-   "evidence": {
-    "politicians": [
-     {
-      "text": "Lloyd Doggett (D-TX37) bought $1,001 - $15,000 on 2026-10-01",
-      "date": "2026-10-01",
-      "who": "Lloyd Doggett",
-      "overlap": 0,
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 58"
-     }
-    ]
-   },
-   "tech": {
-    "close": 97.4,
-    "chg_5d": 1.4,
-    "chg_20d": 4.9,
-    "rsi": 58,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 93,
-    "high_20d": 100.56,
-    "atr_pct": 1.8,
-    "typical_10d_move_pct": 2.3,
-    "vol_ratio": 1.11,
-    "dollar_vol_20d_m": 1955.7,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "TRTX",
-   "company": "TPG RE Finance Trust, Inc.",
-   "sector": "Real estate & REITs",
-   "industry": "Real Estate Investment Trusts",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Smith Michael Bradley (Director) bought $64,000 on 2026-11-20",
-      "value": 64000.0,
-      "who": "Smith Michael Bradley",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1630472/0001193125-26-473330.txt"
-     },
-     {
-      "text": "Smith Michael Bradley (Director) bought $64,000 on 2026-11-20",
-      "value": 64000.0,
-      "who": "Smith Michael Bradley",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1711988/0001193125-26-473330.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 55"
-     }
-    ]
-   },
-   "tech": {
-    "close": 6.67,
-    "chg_5d": 3.9,
-    "chg_20d": 3.9,
-    "rsi": 55,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 6.24,
-    "high_20d": 7.45,
-    "atr_pct": 3.4,
-    "typical_10d_move_pct": 6.6,
-    "vol_ratio": 0.77,
-    "dollar_vol_20d_m": 10.0,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "AAPL",
-   "company": "Apple Inc.",
-   "sector": "Computers & networking hardware",
-   "industry": "Electronic Computers",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "SEC EDGAR: Apple Inc. (AAPL) 8-K: Results of operations",
-      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
-      "date": "2026-11-02"
-     },
-     {
-      "text": "SEC EDGAR: Apple Inc. (AAPL) 8-K: Other events",
-      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
-      "date": "2026-11-09"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 60"
-     }
-    ]
-   },
-   "tech": {
-    "close": 358.54,
-    "chg_5d": 2.7,
-    "chg_20d": 2.8,
-    "rsi": 60,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 325.33,
-    "high_20d": 360.83,
-    "atr_pct": 2.2,
-    "typical_10d_move_pct": 2.0,
-    "vol_ratio": 1.02,
-    "dollar_vol_20d_m": 17580.8,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "ADV",
-   "company": "Advantage Solutions Inc.",
-   "sector": "Business services",
-   "industry": "Services-Business Services, NEC",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "PEACOCK DAVID A (Director, Chief Executive Officer) bought $50,000 on 2026-11-23",
-      "value": 50000.0,
-      "who": "PEACOCK DAVID A",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1382184/0001193125-26-478513.txt"
-     },
-     {
-      "text": "PEACOCK DAVID A (Director, Chief Executive Officer) bought $50,000 on 2026-11-23",
-      "value": 50000.0,
-      "who": "PEACOCK DAVID A",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1776661/0001193125-26-478513.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 54"
-     }
-    ]
-   },
-   "tech": {
-    "close": 31.05,
-    "chg_5d": 20.5,
-    "chg_20d": 2.3,
-    "rsi": 54,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 23.64,
-    "high_20d": 40.31,
-    "atr_pct": 8.8,
-    "typical_10d_move_pct": 6.2,
-    "vol_ratio": 0.82,
-    "dollar_vol_20d_m": 3.1,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "SO",
-   "company": "SOUTHERN CO",
-   "sector": "Utilities & power",
-   "industry": "Electric Services",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "GovInfo: S. Hrg. 119-199 - CONFIRMATION HEARING ON FEDERAL APPOINTMENTS",
-      "url": "https://www.govinfo.gov/app/details/CHRG-119shrg61888",
-      "date": "2026-11-20"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 61"
-     }
-    ]
-   },
-   "tech": {
-    "close": 95.04,
-    "chg_5d": 1.9,
-    "chg_20d": 2.2,
     "rsi": 61,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 90.4,
-    "high_20d": 95.72,
-    "atr_pct": 1.7,
-    "typical_10d_move_pct": 2.9,
-    "vol_ratio": 0.62,
-    "dollar_vol_20d_m": 820.3,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "VRNS",
-   "company": "VARONIS SYSTEMS INC",
-   "sector": "Software & IT services",
-   "industry": "Services-Prepackaged Software",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "FTC: 20270127: Proofpoint Co-Invest Fund, L.P.; Varonis Systems, Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270127",
-      "date": "2026-11-18"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 61"
-     }
-    ]
-   },
-   "tech": {
-    "close": 49.6,
-    "chg_5d": 0.9,
-    "chg_20d": 1.6,
-    "rsi": 61,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 48.7,
-    "high_20d": 49.65,
-    "atr_pct": 0.5,
-    "typical_10d_move_pct": 1.3,
-    "vol_ratio": 0.8,
-    "dollar_vol_20d_m": 173.4,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "ZYME",
-   "company": "Zymeworks Inc.",
-   "sector": "Pharma & biotech",
-   "industry": "Pharmaceutical Preparations",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "FTC: 20270212: Roche Holding Ltd; Zymeworks Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270212",
-      "date": "2026-11-18"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 56"
-     }
-    ]
-   },
-   "tech": {
-    "close": 29.14,
-    "chg_5d": 8.5,
-    "chg_20d": 1.5,
-    "rsi": 56,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 24.86,
-    "high_20d": 31.97,
-    "atr_pct": 5.5,
-    "typical_10d_move_pct": 8.2,
-    "vol_ratio": 0.76,
-    "dollar_vol_20d_m": 34.1,
+    "low_20d": 123.03,
+    "high_20d": 133.19,
+    "atr_pct": 2.1,
+    "typical_10d_move_pct": 4.0,
+    "vol_ratio": 1.0,
+    "dollar_vol_20d_m": 3258.7,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -1240,163 +838,88 @@
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 57"
+      "text": "above 20- and 50-day averages, RSI 59"
      }
     ]
    },
    "tech": {
-    "close": 48.59,
-    "chg_5d": 6.6,
-    "chg_20d": 1.4,
-    "rsi": 57,
+    "close": 49.04,
+    "chg_5d": 10.6,
+    "chg_20d": 5.1,
+    "rsi": 59,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
     "low_20d": 44.09,
     "high_20d": 50.95,
-    "atr_pct": 3.9,
-    "typical_10d_move_pct": 4.3,
-    "vol_ratio": 0.86,
-    "dollar_vol_20d_m": 116.8,
+    "atr_pct": 3.7,
+    "typical_10d_move_pct": 4.2,
+    "vol_ratio": 1.01,
+    "dollar_vol_20d_m": 121.3,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
    }
   },
   {
-   "ticker": "TRIN",
-   "company": "Trinity Capital Inc.",
-   "sector": null,
-   "industry": "",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Brown Steve Louis (Director, Executive Chairman) bought $12,283 on 2026-11-23",
-      "value": 12283.2,
-      "who": "Brown Steve Louis",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1786108/0001193125-26-478554.txt"
-     },
-     {
-      "text": "Brown Steve Louis (Director, Executive Chairman) bought $11,536 on 2026-11-23",
-      "value": 11535.75,
-      "who": "Brown Steve Louis",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1786108/0001193125-26-478554.txt"
-     },
-     {
-      "text": "Brown Steve Louis (Director, Executive Chairman) bought $12,283 on 2026-11-23",
-      "value": 12283.2,
-      "who": "Brown Steve Louis",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1796793/0001193125-26-478554.txt"
-     },
-     {
-      "text": "Brown Steve Louis (Director, Executive Chairman) bought $11,536 on 2026-11-23",
-      "value": 11535.75,
-      "who": "Brown Steve Louis",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1796793/0001193125-26-478554.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 54"
-     }
-    ]
-   },
-   "tech": {
-    "close": 17.47,
-    "chg_5d": 3.3,
-    "chg_20d": 1.3,
-    "rsi": 54,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 16.61,
-    "high_20d": 18.16,
-    "atr_pct": 1.9,
-    "typical_10d_move_pct": 3.6,
-    "vol_ratio": 1.02,
-    "dollar_vol_20d_m": 16.5,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "SLN",
-   "company": "Silence Therapeutics plc",
+   "ticker": "ZYME",
+   "company": "Zymeworks Inc.",
    "sector": "Pharma & biotech",
    "industry": "Pharmaceutical Preparations",
    "score": 2,
    "families": [
     "gov_mention",
-    "volume"
+    "trend"
    ],
    "evidence": {
     "gov_mention": [
      {
-      "text": "FTC: 20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270193",
+      "text": "FTC: 20270212: Roche Holding Ltd; Zymeworks Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270212",
       "date": "2026-11-18"
      }
     ],
-    "volume": [
+    "trend": [
      {
-      "text": "volume 1.88x its 20-day average"
+      "text": "above 20- and 50-day averages, RSI 59"
      }
     ]
    },
    "tech": {
-    "close": 20.02,
-    "chg_5d": 1.1,
-    "chg_20d": 1.1,
-    "rsi": 79,
+    "close": 30,
+    "chg_5d": 14.8,
+    "chg_20d": 4.9,
+    "rsi": 59,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 19.7,
-    "high_20d": 20.16,
-    "atr_pct": 0.4,
-    "typical_10d_move_pct": 11.0,
-    "vol_ratio": 1.88,
-    "dollar_vol_20d_m": 24.0,
+    "low_20d": 24.86,
+    "high_20d": 31.97,
+    "atr_pct": 5.3,
+    "typical_10d_move_pct": 8.2,
+    "vol_ratio": 0.9,
+    "dollar_vol_20d_m": 31.9,
     "days": 78,
-    "uptrend": false,
-    "volume_surge": true
+    "uptrend": true,
+    "volume_surge": false
    }
   },
   {
-   "ticker": "BBT",
-   "company": "Beacon Financial Corp",
-   "sector": "Banks",
-   "industry": "Savings Institutions, Not Federally Chartered",
+   "ticker": "DG",
+   "company": "DOLLAR GENERAL CORP",
+   "sector": "Retail & consumer",
+   "industry": "Retail-Variety Stores",
    "score": 2,
    "families": [
-    "insiders",
+    "gov_mention",
     "trend"
    ],
    "evidence": {
-    "insiders": [
+    "gov_mention": [
      {
-      "text": "Pustake Sumant S (Chief Operating Officer) bought $50,034 on 2026-11-23",
-      "value": 50034.2,
-      "who": "Pustake Sumant S",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1108134/0001628280-26-075923.txt"
-     },
-     {
-      "text": "Pustake Sumant S (Chief Operating Officer) bought $50,034 on 2026-11-23",
-      "value": 50034.2,
-      "who": "Pustake Sumant S",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/2165351/0001628280-26-075923.txt"
+      "text": "FTC: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
+      "date": "2026-11-20"
      }
     ],
     "trend": [
@@ -1406,29 +929,29 @@
     ]
    },
    "tech": {
-    "close": 30.68,
-    "chg_5d": 1.9,
-    "chg_20d": 0.1,
+    "close": 137.97,
+    "chg_5d": 5.7,
+    "chg_20d": 4.3,
     "rsi": 56,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 29.29,
-    "high_20d": 32.23,
-    "atr_pct": 2.3,
-    "typical_10d_move_pct": 2.2,
-    "vol_ratio": 0.89,
-    "dollar_vol_20d_m": 26.2,
+    "low_20d": 129.95,
+    "high_20d": 144.61,
+    "atr_pct": 2.8,
+    "typical_10d_move_pct": 2.8,
+    "vol_ratio": 1.22,
+    "dollar_vol_20d_m": 303.9,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
    }
   },
   {
-   "ticker": "EQH",
-   "company": "Equitable Holdings, Inc.",
-   "sector": "Insurance",
-   "industry": "Insurance Agents, Brokers & Service",
+   "ticker": "CCK",
+   "company": "CROWN HOLDINGS, INC.",
+   "sector": null,
+   "industry": "Metal Cans",
    "score": 2,
    "families": [
     "gov_mention",
@@ -1437,97 +960,31 @@
    "evidence": {
     "gov_mention": [
      {
-      "text": "CBO: H.R. 7086, Equitable Access to School Facilities",
-      "url": "https://www.cbo.gov/publication/62912",
-      "date": "2026-11-17"
+      "text": "FTC: 20270160: Sentinel Capital Partners VII, L.P.; Crown Investment Fund LLC",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270160",
+      "date": "2026-11-18"
      }
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 53"
+      "text": "above 20- and 50-day averages, RSI 60"
      }
     ]
    },
    "tech": {
-    "close": 54.49,
-    "chg_5d": 5.1,
-    "chg_20d": -0.2,
-    "rsi": 53,
+    "close": 123.64,
+    "chg_5d": 4.8,
+    "chg_20d": 3.7,
+    "rsi": 60,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 50.17,
-    "high_20d": 56.83,
-    "atr_pct": 3.3,
-    "typical_10d_move_pct": 2.8,
-    "vol_ratio": 0.95,
-    "dollar_vol_20d_m": 125.8,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "GRNT",
-   "company": "Granite Ridge Resources, Inc.",
-   "sector": "Oil & gas",
-   "industry": "Crude Petroleum & Natural Gas",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "MCCARTNEY JOHN (Director) bought $11,140 on 2026-11-24",
-      "value": 11140.0,
-      "who": "MCCARTNEY JOHN",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/1928446/0001628280-26-076080.txt"
-     },
-     {
-      "text": "MCCARTNEY JOHN (Director) bought $11,140 on 2026-11-24",
-      "value": 11140.0,
-      "who": "MCCARTNEY JOHN",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/923380/0001628280-26-076080.txt"
-     },
-     {
-      "text": "Kettler Ronald Kyle (Chief Financial Officer) bought $27,450 on 2026-11-23",
-      "value": 27450.0,
-      "who": "Kettler Ronald Kyle",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1928446/0001628280-26-075637.txt"
-     },
-     {
-      "text": "Kettler Ronald Kyle (Chief Financial Officer) bought $27,450 on 2026-11-23",
-      "value": 27450.0,
-      "who": "Kettler Ronald Kyle",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/2112743/0001628280-26-075637.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 54"
-     }
-    ]
-   },
-   "tech": {
-    "close": 5.77,
-    "chg_5d": 2.7,
-    "chg_20d": -0.3,
-    "rsi": 54,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 4.59,
-    "high_20d": 6.54,
-    "atr_pct": 5.3,
-    "typical_10d_move_pct": 8.9,
-    "vol_ratio": 0.75,
-    "dollar_vol_20d_m": 9.0,
+    "low_20d": 116.35,
+    "high_20d": 126.36,
+    "atr_pct": 2.5,
+    "typical_10d_move_pct": 3.9,
+    "vol_ratio": 0.94,
+    "dollar_vol_20d_m": 77.4,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -1576,34 +1033,440 @@
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 57"
+      "text": "above 20- and 50-day averages, RSI 61"
      }
     ]
    },
    "tech": {
-    "close": 12.59,
-    "chg_5d": 20.2,
-    "chg_20d": -10.9,
-    "rsi": 57,
+    "close": 13.43,
+    "chg_5d": 29.0,
+    "chg_20d": 3.1,
+    "rsi": 61,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
     "low_20d": 10.05,
-    "high_20d": 14.68,
-    "atr_pct": 9.0,
-    "typical_10d_move_pct": 9.0,
-    "vol_ratio": 0.91,
-    "dollar_vol_20d_m": 3.3,
+    "high_20d": 14.45,
+    "atr_pct": 8.9,
+    "typical_10d_move_pct": 8.8,
+    "vol_ratio": 1.02,
+    "dollar_vol_20d_m": 3.0,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
    }
   },
   {
-   "ticker": "WRD",
-   "company": "WeRide Inc.",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "sector": "Computers & networking hardware",
+   "industry": "Electronic Computers",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "SEC EDGAR: Apple Inc. (AAPL) 8-K: Results of operations",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+      "date": "2026-11-02"
+     },
+     {
+      "text": "SEC EDGAR: Apple Inc. (AAPL) 8-K: Other events",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
+      "date": "2026-11-09"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 55"
+     }
+    ]
+   },
+   "tech": {
+    "close": 354,
+    "chg_5d": 3.3,
+    "chg_20d": 2.7,
+    "rsi": 55,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 325.33,
+    "high_20d": 360.83,
+    "atr_pct": 2.1,
+    "typical_10d_move_pct": 2.0,
+    "vol_ratio": 0.95,
+    "dollar_vol_20d_m": 17513.0,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "EQH",
+   "company": "Equitable Holdings, Inc.",
+   "sector": "Insurance",
+   "industry": "Insurance Agents, Brokers & Service",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "CBO: H.R. 7086, Equitable Access to School Facilities",
+      "url": "https://www.cbo.gov/publication/62912",
+      "date": "2026-11-17"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 55"
+     }
+    ]
+   },
+   "tech": {
+    "close": 55.04,
+    "chg_5d": 9.4,
+    "chg_20d": 2.2,
+    "rsi": 55,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 50.17,
+    "high_20d": 56.83,
+    "atr_pct": 3.0,
+    "typical_10d_move_pct": 2.7,
+    "vol_ratio": 0.96,
+    "dollar_vol_20d_m": 124.8,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "GRNT",
+   "company": "Granite Ridge Resources, Inc.",
+   "sector": "Oil & gas",
+   "industry": "Crude Petroleum & Natural Gas",
+   "score": 2,
+   "families": [
+    "insiders",
+    "trend"
+   ],
+   "evidence": {
+    "insiders": [
+     {
+      "text": "MCCARTNEY JOHN (Director) bought $11,140 on 2026-11-24",
+      "value": 11140.0,
+      "who": "MCCARTNEY JOHN",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1928446/0001628280-26-076080.txt"
+     },
+     {
+      "text": "MCCARTNEY JOHN (Director) bought $11,140 on 2026-11-24",
+      "value": 11140.0,
+      "who": "MCCARTNEY JOHN",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/923380/0001628280-26-076080.txt"
+     },
+     {
+      "text": "Kettler Ronald Kyle (Chief Financial Officer) bought $27,450 on 2026-11-23",
+      "value": 27450.0,
+      "who": "Kettler Ronald Kyle",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1928446/0001628280-26-075637.txt"
+     },
+     {
+      "text": "Kettler Ronald Kyle (Chief Financial Officer) bought $27,450 on 2026-11-23",
+      "value": 27450.0,
+      "who": "Kettler Ronald Kyle",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2112743/0001628280-26-075637.txt"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 55"
+     }
+    ]
+   },
+   "tech": {
+    "close": 5.81,
+    "chg_5d": 5.8,
+    "chg_20d": 1.4,
+    "rsi": 55,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 4.59,
+    "high_20d": 6.54,
+    "atr_pct": 4.9,
+    "typical_10d_move_pct": 8.9,
+    "vol_ratio": 0.77,
+    "dollar_vol_20d_m": 9.2,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "VRNS",
+   "company": "VARONIS SYSTEMS INC",
    "sector": "Software & IT services",
-   "industry": "Services-Computer Integrated Systems Design",
+   "industry": "Services-Prepackaged Software",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270127: Proofpoint Co-Invest Fund, L.P.; Varonis Systems, Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270127",
+      "date": "2026-11-18"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 60"
+     }
+    ]
+   },
+   "tech": {
+    "close": 49.54,
+    "chg_5d": 0.7,
+    "chg_20d": 1.4,
+    "rsi": 60,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 48.7,
+    "high_20d": 49.65,
+    "atr_pct": 0.5,
+    "typical_10d_move_pct": 1.2,
+    "vol_ratio": 0.73,
+    "dollar_vol_20d_m": 175.2,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "SLN",
+   "company": "Silence Therapeutics plc",
+   "sector": "Pharma & biotech",
+   "industry": "Pharmaceutical Preparations",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "volume"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270193",
+      "date": "2026-11-18"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 1.9x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 20,
+    "chg_5d": 1.0,
+    "chg_20d": 1.3,
+    "rsi": 78,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 19.7,
+    "high_20d": 20.16,
+    "atr_pct": 0.4,
+    "typical_10d_move_pct": 10.1,
+    "vol_ratio": 1.9,
+    "dollar_vol_20d_m": 23.8,
+    "days": 78,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "SO",
+   "company": "SOUTHERN CO",
+   "sector": "Utilities & power",
+   "industry": "Electric Services",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "GovInfo: S. Hrg. 119-199 - CONFIRMATION HEARING ON FEDERAL APPOINTMENTS",
+      "url": "https://www.govinfo.gov/app/details/CHRG-119shrg61888",
+      "date": "2026-11-20"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 58"
+     }
+    ]
+   },
+   "tech": {
+    "close": 94.4,
+    "chg_5d": 1.4,
+    "chg_20d": 0.7,
+    "rsi": 58,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 90.4,
+    "high_20d": 95.72,
+    "atr_pct": 1.7,
+    "typical_10d_move_pct": 2.9,
+    "vol_ratio": 0.64,
+    "dollar_vol_20d_m": 829.9,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "PTC",
+   "company": "PTC INC.",
+   "sector": "Software & IT services",
+   "industry": "Services-Prepackaged Software",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270198: Schneider Electric SE; PTC Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270198",
+      "date": "2026-11-25"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 69"
+     }
+    ]
+   },
+   "tech": {
+    "close": 196.52,
+    "chg_5d": 0.7,
+    "chg_20d": 0.5,
+    "rsi": 69,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 193.94,
+    "high_20d": 197.07,
+    "atr_pct": 0.5,
+    "typical_10d_move_pct": 2.3,
+    "vol_ratio": 0.87,
+    "dollar_vol_20d_m": 342.7,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "SNEX",
+   "company": "StoneX Group Inc.",
+   "sector": "Financial services & fintech",
+   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "score": 2,
+   "families": [
+    "gov_money",
+    "insiders"
+   ],
+   "evidence": {
+    "gov_money": [
+     {
+      "text": "$34M from United States Mint: Silver raw material mint mac silver bullion",
+      "amount": 34457385.24,
+      "date": "2026-11-18",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044",
+      "recipient": "STONEX FINANCIAL LTD"
+     },
+     {
+      "text": "$28M from United States Mint: Silver raw material mint mac silver bullion",
+      "amount": 28127882.58,
+      "date": "2026-11-12",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56096_2044_2031JG21D00023_2044",
+      "recipient": "STONEX FINANCIAL LTD"
+     }
+    ],
+    "insiders": [
+     {
+      "text": "Thamodaran Dhamu R. (Director) bought $95,750 on 2026-11-24",
+      "value": 95750.0,
+      "who": "Thamodaran Dhamu R.",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1531352/0001531352-26-000016.txt"
+     },
+     {
+      "text": "Lyon Charles M (President) bought $401,718 on 2026-11-23",
+      "value": 401718.08,
+      "who": "Lyon Charles M",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1620576/0001620576-26-000010.txt"
+     },
+     {
+      "text": "Thamodaran Dhamu R. (Director) bought $95,750 on 2026-11-24",
+      "value": 95750.0,
+      "who": "Thamodaran Dhamu R.",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/913760/0001531352-26-000016.txt"
+     },
+     {
+      "text": "Lyon Charles M (President) bought $401,718 on 2026-11-23",
+      "value": 401718.08,
+      "who": "Lyon Charles M",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/913760/0001620576-26-000010.txt"
+     }
+    ]
+   },
+   "tech": {
+    "close": 37.98,
+    "chg_5d": 3.7,
+    "chg_20d": -28.1,
+    "rsi": 27,
+    "above_sma20": false,
+    "above_sma50": false,
+    "sma20_over_sma50": false,
+    "low_20d": 35.03,
+    "high_20d": 58.94,
+    "atr_pct": 8.1,
+    "typical_10d_move_pct": 4.3,
+    "vol_ratio": 1.29,
+    "dollar_vol_20d_m": 65.6,
+    "days": 78,
+    "uptrend": false,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "CUE",
+   "company": "Cue Biopharma, Inc.",
+   "sector": "Pharma & biotech",
+   "industry": "Pharmaceutical Preparations",
    "score": 2,
    "families": [
     "insiders",
@@ -1612,40 +1475,40 @@
    "evidence": {
     "insiders": [
      {
-      "text": "Han Tony Xu (Director, Chairman and CEO) bought $593,912 on 2026-11-24",
-      "value": 593911.95,
-      "who": "Han Tony Xu",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/1867729/0001104659-26-132349.txt"
+      "text": "Sarraf Pasha (Director) bought $99,015 on 2026-11-25",
+      "value": 99014.85,
+      "who": "Sarraf Pasha",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645460/0001193125-26-481994.txt"
      },
      {
-      "text": "Han Tony Xu (Director, Chairman and CEO) bought $593,912 on 2026-11-24",
-      "value": 593911.95,
-      "who": "Han Tony Xu",
-      "date": "2026-11-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/2056390/0001104659-26-132349.txt"
+      "text": "Sarraf Pasha (Director) bought $99,015 on 2026-11-25",
+      "value": 99014.85,
+      "who": "Sarraf Pasha",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/2059447/0001193125-26-481994.txt"
      }
     ],
     "volume": [
      {
-      "text": "volume 1.63x its 20-day average"
+      "text": "volume 1.54x its 20-day average"
      }
     ]
    },
    "tech": {
-    "close": 3.16,
-    "chg_5d": -3.2,
-    "chg_20d": -27.5,
-    "rsi": 34,
+    "close": 8.16,
+    "chg_5d": 96.6,
+    "chg_20d": -60.9,
+    "rsi": 38,
     "above_sma20": false,
     "above_sma50": false,
     "sma20_over_sma50": false,
-    "low_20d": 2.7,
-    "high_20d": 4.53,
-    "atr_pct": 9.4,
-    "typical_10d_move_pct": 5.8,
-    "vol_ratio": 1.63,
-    "dollar_vol_20d_m": 10.7,
+    "low_20d": 2.83,
+    "high_20d": 21.4,
+    "atr_pct": 34.3,
+    "typical_10d_move_pct": 18.9,
+    "vol_ratio": 1.54,
+    "dollar_vol_20d_m": 10.8,
     "days": 78,
     "uptrend": false,
     "volume_surge": true
@@ -1654,305 +1517,331 @@
  ],
  "sectors": [
   {
-   "sector": "Business services",
-   "stocks": 5,
-   "median_5d": 21.3,
-   "breadth_pct": 100,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "ADV"
-   ],
-   "rank_score": 26.3
-  },
-  {
    "sector": "Pharma & biotech",
-   "stocks": 24,
-   "median_5d": 21.0,
-   "breadth_pct": 92,
+   "stocks": 27,
+   "median_5d": 26.6,
+   "breadth_pct": 93,
    "themes": [],
    "gov_money_m": 0,
    "players": [
+    "KYMR",
     "ZYME",
-    "SLN"
+    "SLN",
+    "CUE"
    ],
-   "rank_score": 25.2
-  },
-  {
-   "sector": "Insurance",
-   "stocks": 6,
-   "median_5d": 3.8,
-   "breadth_pct": 100,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "MKL",
-    "PUK",
-    "EQH"
-   ],
-   "rank_score": 8.8
-  },
-  {
-   "sector": "Mining & metals",
-   "stocks": 5,
-   "median_5d": 11.2,
-   "breadth_pct": 20,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [],
-   "rank_score": 8.2
-  },
-  {
-   "sector": "Transportation & logistics",
-   "stocks": 5,
-   "median_5d": 4.8,
-   "breadth_pct": 80,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "VIK"
-   ],
-   "rank_score": 7.8
-  },
-  {
-   "sector": "Retail & consumer",
-   "stocks": 20,
-   "median_5d": 5.2,
-   "breadth_pct": 75,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "PLBY",
-    "COR",
-    "DG",
-    "KO"
-   ],
-   "rank_score": 7.7
-  },
-  {
-   "sector": "Financial services & fintech",
-   "stocks": 7,
-   "median_5d": 6.6,
-   "breadth_pct": 57,
-   "themes": [],
-   "gov_money_m": 63,
-   "players": [
-    "SNEX",
-    "TPG"
-   ],
-   "rank_score": 7.6
+   "rank_score": 30.9
   },
   {
    "sector": "Telecom",
-   "stocks": 5,
-   "median_5d": 6.2,
-   "breadth_pct": 60,
+   "stocks": 6,
+   "median_5d": 27.0,
+   "breadth_pct": 67,
    "themes": [],
    "gov_money_m": 0,
    "players": [
     "T"
    ],
-   "rank_score": 7.2
+   "rank_score": 28.7
   },
   {
-   "sector": "Chemicals & materials",
+   "sector": "Mining & metals",
    "stocks": 5,
-   "median_5d": 4.2,
-   "breadth_pct": 60,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "PG"
-   ],
-   "rank_score": 5.2
-  },
-  {
-   "sector": "Software & IT services",
-   "stocks": 27,
-   "median_5d": 4.5,
-   "breadth_pct": 56,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "BILL",
-    "VRNS",
-    "AEYE",
-    "WRD"
-   ],
-   "rank_score": 5.0
-  },
-  {
-   "sector": "Industrial machinery",
-   "stocks": 7,
-   "median_5d": 3.3,
-   "breadth_pct": 57,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [],
-   "rank_score": 4.0
-  },
-  {
-   "sector": "Aerospace & defense",
-   "stocks": 5,
-   "median_5d": 4.2,
+   "median_5d": 26.6,
    "breadth_pct": 40,
    "themes": [],
    "gov_money_m": 0,
    "players": [],
-   "rank_score": 3.2
+   "rank_score": 25.6
+  },
+  {
+   "sector": "Computers & networking hardware",
+   "stocks": 7,
+   "median_5d": 14.4,
+   "breadth_pct": 100,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "AAPL"
+   ],
+   "rank_score": 19.4
+  },
+  {
+   "sector": "Aerospace & defense",
+   "stocks": 6,
+   "median_5d": 14.4,
+   "breadth_pct": 67,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 16.1
+  },
+  {
+   "sector": "Business services",
+   "stocks": 6,
+   "median_5d": 12.8,
+   "breadth_pct": 83,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 16.1
+  },
+  {
+   "sector": "Electrical equipment & batteries",
+   "stocks": 6,
+   "median_5d": 15.2,
+   "breadth_pct": 50,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 15.2
+  },
+  {
+   "sector": "Transportation & logistics",
+   "stocks": 6,
+   "median_5d": 9.0,
+   "breadth_pct": 100,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "VIK"
+   ],
+   "rank_score": 14.0
+  },
+  {
+   "sector": "Financial services & fintech",
+   "stocks": 8,
+   "median_5d": 9.7,
+   "breadth_pct": 50,
+   "themes": [],
+   "gov_money_m": 63,
+   "players": [
+    "TPG",
+    "SNEX"
+   ],
+   "rank_score": 10.0
+  },
+  {
+   "sector": "Software & IT services",
+   "stocks": 31,
+   "median_5d": 8.1,
+   "breadth_pct": 68,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "BILL",
+    "AEYE",
+    "VRNS",
+    "PTC"
+   ],
+   "rank_score": 9.9
+  },
+  {
+   "sector": "Industrial machinery",
+   "stocks": 7,
+   "median_5d": 9.1,
+   "breadth_pct": 57,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [],
+   "rank_score": 9.8
+  },
+  {
+   "sector": "Chemicals & materials",
+   "stocks": 5,
+   "median_5d": 6.6,
+   "breadth_pct": 60,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "SLSN",
+    "PG"
+   ],
+   "rank_score": 7.6
   }
  ],
  "movers": [
   {
-   "ticker": "BNAI",
-   "sector": "Software & IT services",
-   "chg_5d": 265.0,
-   "vol_ratio": 3.87,
-   "close": 9.38,
-   "dollar_vol_m": 32.5,
+   "ticker": "SLGL",
+   "sector": "Pharma & biotech",
+   "chg_5d": 251.4,
+   "vol_ratio": 3.35,
+   "close": 193.84,
+   "dollar_vol_m": 27.8,
    "on_board": false
   },
   {
-   "ticker": "CUE",
+   "ticker": "BNAI",
+   "sector": "Software & IT services",
+   "chg_5d": 219.3,
+   "vol_ratio": 3.78,
+   "close": 10.73,
+   "dollar_vol_m": 35.1,
+   "on_board": false
+  },
+  {
+   "ticker": "RETO",
+   "sector": null,
+   "chg_5d": 194.0,
+   "vol_ratio": 3.37,
+   "close": 11.85,
+   "dollar_vol_m": 25.9,
+   "on_board": false
+  },
+  {
+   "ticker": "SMMT",
    "sector": "Pharma & biotech",
-   "chg_5d": 111.1,
-   "vol_ratio": 1.63,
-   "close": 9.5,
-   "dollar_vol_m": 10.6,
+   "chg_5d": 105.1,
+   "vol_ratio": 1.66,
+   "close": 20.41,
+   "dollar_vol_m": 151.8,
    "on_board": false
   },
   {
    "ticker": "OTLY",
    "sector": "Retail & consumer",
-   "chg_5d": 93.7,
-   "vol_ratio": 3.64,
-   "close": 13.89,
-   "dollar_vol_m": 11.9,
+   "chg_5d": 104.2,
+   "vol_ratio": 3.67,
+   "close": 14.16,
+   "dollar_vol_m": 12.1,
    "on_board": false
   },
   {
-   "ticker": "AKAN",
-   "sector": "Telecom",
-   "chg_5d": 51.0,
-   "vol_ratio": 1.24,
-   "close": 5.18,
-   "dollar_vol_m": 77.7,
-   "on_board": false
-  },
-  {
-   "ticker": "KYMR",
+   "ticker": "CUE",
    "sector": "Pharma & biotech",
-   "chg_5d": 47.0,
-   "vol_ratio": 2.28,
-   "close": 175.53,
-   "dollar_vol_m": 276.9,
+   "chg_5d": 96.6,
+   "vol_ratio": 1.54,
+   "close": 8.16,
+   "dollar_vol_m": 10.8,
+   "on_board": true
+  },
+  {
+   "ticker": "AEHL",
+   "sector": "Telecom",
+   "chg_5d": 93.2,
+   "vol_ratio": 1.23,
+   "close": 13,
+   "dollar_vol_m": 35.3,
    "on_board": false
   },
   {
    "ticker": "FLNC",
    "sector": "Electrical equipment & batteries",
-   "chg_5d": 35.5,
-   "vol_ratio": 1.84,
-   "close": 5.19,
-   "dollar_vol_m": 48.6,
+   "chg_5d": 52.3,
+   "vol_ratio": 1.75,
+   "close": 5.27,
+   "dollar_vol_m": 50.3,
+   "on_board": false
+  },
+  {
+   "ticker": "KYMR",
+   "sector": "Pharma & biotech",
+   "chg_5d": 50.0,
+   "vol_ratio": 2.38,
+   "close": 173,
+   "dollar_vol_m": 294.1,
+   "on_board": true
+  },
+  {
+   "ticker": "COGT",
+   "sector": "Pharma & biotech",
+   "chg_5d": 42.6,
+   "vol_ratio": 1.53,
+   "close": 38.1,
+   "dollar_vol_m": 86.1,
+   "on_board": false
+  },
+  {
+   "ticker": "STOK",
+   "sector": "Pharma & biotech",
+   "chg_5d": 38.4,
+   "vol_ratio": 1.23,
+   "close": 37.11,
+   "dollar_vol_m": 29.0,
+   "on_board": false
+  },
+  {
+   "ticker": "NVDX",
+   "sector": null,
+   "chg_5d": 37.7,
+   "vol_ratio": 1.5,
+   "close": 7.92,
+   "dollar_vol_m": 152.9,
+   "on_board": false
+  },
+  {
+   "ticker": "VERA",
+   "sector": "Pharma & biotech",
+   "chg_5d": 37.2,
+   "vol_ratio": 1.2,
+   "close": 34.92,
+   "dollar_vol_m": 46.4,
+   "on_board": false
+  },
+  {
+   "ticker": "NVDG",
+   "sector": null,
+   "chg_5d": 36.2,
+   "vol_ratio": 1.47,
+   "close": 7.9,
+   "dollar_vol_m": 13.3,
+   "on_board": false
+  },
+  {
+   "ticker": "NVDL",
+   "sector": null,
+   "chg_5d": 36.2,
+   "vol_ratio": 1.33,
+   "close": 14.07,
+   "dollar_vol_m": 934.3,
    "on_board": false
   },
   {
    "ticker": "ANF",
    "sector": "Retail & consumer",
+   "chg_5d": 34.9,
+   "vol_ratio": 1.83,
+   "close": 186.12,
+   "dollar_vol_m": 221.9,
+   "on_board": false
+  },
+  {
+   "ticker": "LIND",
+   "sector": "Transportation & logistics",
    "chg_5d": 34.0,
-   "vol_ratio": 1.78,
-   "close": 184.43,
-   "dollar_vol_m": 207.7,
+   "vol_ratio": 2.21,
+   "close": 40.56,
+   "dollar_vol_m": 55.4,
    "on_board": false
   },
   {
-   "ticker": "TGLS",
-   "sector": null,
-   "chg_5d": 29.2,
-   "vol_ratio": 1.56,
-   "close": 59.35,
-   "dollar_vol_m": 27.1,
-   "on_board": false
-  },
-  {
-   "ticker": "GLOB",
+   "ticker": "ZS",
    "sector": "Software & IT services",
-   "chg_5d": 28.6,
-   "vol_ratio": 1.54,
-   "close": 51.4,
-   "dollar_vol_m": 64.3,
+   "chg_5d": 33.7,
+   "vol_ratio": 2.11,
+   "close": 260.46,
+   "dollar_vol_m": 793.1,
    "on_board": false
   },
   {
-   "ticker": "COGT",
-   "sector": "Pharma & biotech",
-   "chg_5d": 28.5,
-   "vol_ratio": 1.41,
-   "close": 35.64,
-   "dollar_vol_m": 81.4,
+   "ticker": "DLLL",
+   "sector": null,
+   "chg_5d": 31.8,
+   "vol_ratio": 2.24,
+   "close": 9.73,
+   "dollar_vol_m": 34.9,
    "on_board": false
   },
   {
-   "ticker": "GAP",
-   "sector": "Retail & consumer",
-   "chg_5d": 26.0,
-   "vol_ratio": 1.45,
-   "close": 23.68,
-   "dollar_vol_m": 187.1,
-   "on_board": false
-  },
-  {
-   "ticker": "AYA",
-   "sector": "Mining & metals",
-   "chg_5d": 20.8,
-   "vol_ratio": 1.27,
-   "close": 22.84,
-   "dollar_vol_m": 20.8,
-   "on_board": false
-  },
-  {
-   "ticker": "KSS",
-   "sector": "Retail & consumer",
-   "chg_5d": 20.8,
-   "vol_ratio": 1.6,
-   "close": 27.77,
-   "dollar_vol_m": 110.0,
-   "on_board": false
-  },
-  {
-   "ticker": "DKS",
-   "sector": "Retail & consumer",
-   "chg_5d": 20.8,
-   "vol_ratio": 1.6,
-   "close": 164.41,
-   "dollar_vol_m": 305.7,
-   "on_board": false
-  },
-  {
-   "ticker": "SA",
-   "sector": "Mining & metals",
-   "chg_5d": 19.2,
-   "vol_ratio": 1.48,
-   "close": 21.52,
-   "dollar_vol_m": 32.1,
+   "ticker": "BULZ",
+   "sector": "Banks",
+   "chg_5d": 30.3,
+   "vol_ratio": 1.23,
+   "close": 19.9,
+   "dollar_vol_m": 31.6,
    "on_board": false
   }
  ],
  "contracts": [
-  {
-   "recipient": "CSI AVIATION, INC",
-   "ticker": null,
-   "amount": 277971276.0,
-   "agency": "U.S. Immigration and Customs Enforcement",
-   "start": "2026-11-01",
-   "naics": {
-    "code": "561599",
-    "description": "ALL OTHER TRAVEL ARRANGEMENT AND RESERVATION SERVICES"
-   },
-   "description": "This call order obtains dedicated and on-demand chartered flight services for enforcement and removal operations under the ice air program. ice air facilitates",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR27FC0000001_7012_70CDCR24A00000001_7012"
-  },
   {
    "recipient": "WHITING-TURNER CONTRACTING COMPANY, THE",
    "ticker": null,
@@ -2213,7 +2102,7 @@
     "d5": -0.8,
     "d10": -6.9,
     "d20": -9.9,
-    "since_filed": 5.3
+    "since_filed": 3.7
    },
    {
     "member": "Harriet M. Hageman",
@@ -2225,7 +2114,7 @@
     "d5": -2.8,
     "d10": -8.3,
     "d20": -12.1,
-    "since_filed": 5.3
+    "since_filed": 3.7
    },
    {
     "member": "Harriet M. Hageman",
@@ -2234,10 +2123,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 0.5,
-    "d10": -4.2,
-    "d20": -6.0,
-    "since_filed": -0.4
+    "d5": -2.5,
+    "d10": -5.7,
+    "d20": -7.8,
+    "since_filed": 2.1
    },
    {
     "member": "Harriet M. Hageman",
@@ -2246,10 +2135,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 2.6,
-    "d10": 6.8,
-    "d20": 6.4,
-    "since_filed": 4.1
+    "d5": 1.6,
+    "d10": 5.2,
+    "d20": 2.7,
+    "since_filed": 3.6
    },
    {
     "member": "Harriet M. Hageman",
@@ -2258,10 +2147,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -3.7,
-    "d10": -3.8,
-    "d20": -10.6,
-    "since_filed": 4.6
+    "d5": -4.8,
+    "d10": -4.7,
+    "d20": -12.4,
+    "since_filed": 2.7
    },
    {
     "member": "Harriet M. Hageman",
@@ -2270,10 +2159,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -7.2,
-    "d10": -3.2,
-    "d20": -9.5,
-    "since_filed": 10.5
+    "d5": -3.0,
+    "d10": -4.5,
+    "d20": -9.6,
+    "since_filed": 7.4
    },
    {
     "member": "Harriet M. Hageman",
@@ -2282,10 +2171,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 0.4,
-    "d10": 5.0,
-    "d20": 0.5,
-    "since_filed": 3.1
+    "d5": 1.2,
+    "d10": 2.8,
+    "d20": -1.2,
+    "since_filed": 1.4
    },
    {
     "member": "Harriet M. Hageman",
@@ -2294,10 +2183,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.7,
-    "d10": 3.4,
-    "d20": 2.7,
-    "since_filed": 4.1
+    "d5": 2.4,
+    "d10": 7.3,
+    "d20": 4.4,
+    "since_filed": 4.3
    },
    {
     "member": "Harriet M. Hageman",
@@ -2306,10 +2195,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.3,
+    "d5": -1.2,
     "d10": 0.1,
-    "d20": -0.6,
-    "since_filed": 1.9
+    "d20": -1.8,
+    "since_filed": 2.0
    },
    {
     "member": "Harriet M. Hageman",
@@ -2318,10 +2207,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 1.0,
-    "d10": -1.4,
-    "d20": -2.6,
-    "since_filed": 2.1
+    "d5": 0.2,
+    "d10": -2.1,
+    "d20": -3.9,
+    "since_filed": 1.4
    },
    {
     "member": "Harriet M. Hageman",
@@ -2330,10 +2219,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.3,
+    "d5": -1.2,
     "d10": 0.1,
-    "d20": -0.6,
-    "since_filed": 1.9
+    "d20": -1.8,
+    "since_filed": 2.0
    },
    {
     "member": "Harriet M. Hageman",
@@ -2342,10 +2231,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.3,
+    "d5": -1.2,
     "d10": 0.1,
-    "d20": -0.6,
-    "since_filed": 1.9
+    "d20": -1.8,
+    "since_filed": 2.0
    },
    {
     "member": "Harriet M. Hageman",
@@ -2354,10 +2243,10 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.3,
+    "d5": -1.2,
     "d10": 0.1,
-    "d20": -0.6,
-    "since_filed": 1.9
+    "d20": -1.8,
+    "since_filed": 2.0
    },
    {
     "member": "David J. Taylor",
@@ -2368,7 +2257,7 @@
     "overlap": 0,
     "d5": 2.6,
     "d10": 4.2,
-    "since_filed": 4.6
+    "since_filed": 4.1
    },
    {
     "member": "David J. Taylor",
@@ -2379,7 +2268,7 @@
     "overlap": 0,
     "d5": 2.6,
     "d10": 4.2,
-    "since_filed": 4.6
+    "since_filed": 4.1
    },
    {
     "member": "Lloyd Doggett",
@@ -2391,7 +2280,7 @@
     "d5": 1.9,
     "d10": 6.9,
     "d20": 7.8,
-    "since_filed": -0.2
+    "since_filed": -1.7
    },
    {
     "member": "Maria Elvira Salazar",
@@ -2403,7 +2292,7 @@
     "d5": 0.3,
     "d10": 2.7,
     "d20": 5.2,
-    "since_filed": 3.4
+    "since_filed": 3.5
    },
    {
     "member": "Maria Elvira Salazar",
@@ -2415,7 +2304,7 @@
     "d5": 0.3,
     "d10": 2.7,
     "d20": 5.2,
-    "since_filed": 3.4
+    "since_filed": 3.5
    },
    {
     "member": "David J. Taylor",
@@ -2427,7 +2316,7 @@
     "d5": -3.2,
     "d10": -11.0,
     "d20": -5.6,
-    "since_filed": 10.9
+    "since_filed": 10.4
    },
    {
     "member": "David J. Taylor",
@@ -2439,7 +2328,7 @@
     "d5": 5.7,
     "d10": -5.6,
     "d20": -2.5,
-    "since_filed": -1.2
+    "since_filed": -1.7
    },
    {
     "member": "Lisa C. McClain",
@@ -2451,7 +2340,7 @@
     "d5": 1.8,
     "d10": -8.0,
     "d20": -6.9,
-    "since_filed": -20.5
+    "since_filed": -26.7
    },
    {
     "member": "Lisa C. McClain",
@@ -2463,7 +2352,7 @@
     "d5": 0.0,
     "d10": -3.1,
     "d20": 2.8,
-    "since_filed": -7.5
+    "since_filed": -9.3
    },
    {
     "member": "Lloyd Doggett",
@@ -2475,7 +2364,7 @@
     "d5": -3.4,
     "d10": -6.6,
     "d20": 1.9,
-    "since_filed": 28.8
+    "since_filed": 26.4
    },
    {
     "member": "Michael A. Rulli",
@@ -2487,7 +2376,7 @@
     "d5": -0.8,
     "d10": -9.2,
     "d20": -13.0,
-    "since_filed": -9.9
+    "since_filed": -8.0
    },
    {
     "member": "David J. Taylor",
@@ -2499,7 +2388,7 @@
     "d5": -5.7,
     "d10": -6.1,
     "d20": 3.2,
-    "since_filed": 28.2
+    "since_filed": 25.8
    },
    {
     "member": "David J. Taylor",
@@ -2511,7 +2400,7 @@
     "d5": -5.7,
     "d10": -6.1,
     "d20": 3.2,
-    "since_filed": 28.2
+    "since_filed": 25.8
    },
    {
     "member": "Kevin Hern",
@@ -2523,7 +2412,7 @@
     "d5": -0.3,
     "d10": 0.0,
     "d20": -2.1,
-    "since_filed": 10.9
+    "since_filed": 9.3
    },
    {
     "member": "Scott Franklin",
@@ -2535,7 +2424,7 @@
     "d5": -1.2,
     "d10": -3.9,
     "d20": -9.9,
-    "since_filed": 8.2
+    "since_filed": 6.4
    },
    {
     "member": "Scott Franklin",
@@ -2547,7 +2436,7 @@
     "d5": -1.2,
     "d10": -3.9,
     "d20": -9.9,
-    "since_filed": 8.2
+    "since_filed": 6.4
    },
    {
     "member": "Gilbert Ray Cisneros, Jr.",
@@ -2559,7 +2448,7 @@
     "d5": -3.5,
     "d10": -2.0,
     "d20": -11.3,
-    "since_filed": -20.3
+    "since_filed": -18.6
    },
    {
     "member": "Gilbert Ray Cisneros, Jr.",
@@ -2571,7 +2460,7 @@
     "d5": 8.3,
     "d10": 4.2,
     "d20": -1.0,
-    "since_filed": -13.4
+    "since_filed": -15.2
    },
    {
     "member": "Lloyd Doggett",
@@ -2583,7 +2472,7 @@
     "d5": 2.4,
     "d10": 1.4,
     "d20": 2.5,
-    "since_filed": 18.7
+    "since_filed": 18.8
    },
    {
     "member": "Gilbert Ray Cisneros, Jr.",
@@ -2592,32 +2481,32 @@
     "filed": "2026-09-04",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 1.7,
-    "d10": -4.1,
-    "d20": -5.2,
-    "since_filed": -1.2
+    "d5": -0.3,
+    "d10": -3.6,
+    "d20": -6.8,
+    "since_filed": -2.9
    }
   ],
   "tally": {
    "d5": {
     "n": 33,
-    "median": -0.7,
-    "pct_up": 42
+    "median": -0.8,
+    "pct_up": 39
    },
    "d10": {
     "n": 33,
-    "median": -2.0,
+    "median": -2.1,
     "pct_up": 42
    },
    "d20": {
     "n": 31,
-    "median": -1.0,
-    "pct_up": 35
+    "median": -1.8,
+    "pct_up": 32
    },
    "since_filed": {
     "n": 33,
-    "median": 3.4,
-    "pct_up": 73
+    "median": 3.5,
+    "pct_up": 76
    }
   }
  },
@@ -2628,13 +2517,13 @@
     "label": "US large companies (S&P 500)",
     "how": "Company profits grow, plus dividends",
     "risk": "Can fall 20–50% in a recession and take years to recover",
-    "m1": -7.0,
-    "m3": -7.1,
-    "y1": 7.1,
+    "m1": -4.9,
+    "m3": -4.4,
+    "y1": 7.8,
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 325,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -2642,9 +2531,9 @@
     "label": "Tech-heavy stocks (Nasdaq)",
     "how": "Faster profit growth in tech",
     "risk": "Swings harder than the S&P both ways; fell about 78% in 2000–02",
-    "m1": -9.1,
-    "m3": -8.6,
-    "y1": 4.8,
+    "m1": -6.5,
+    "m3": -7.2,
+    "y1": 5.4,
     "vol": 21,
     "worst_drop": -18,
     "trend": "down",
@@ -2656,9 +2545,9 @@
     "label": "Blue chips (Dow)",
     "how": "Mature companies, steadier dividends",
     "risk": "Slower growth; 30 stocks only",
-    "m1": -3.2,
-    "m3": -5.2,
-    "y1": 7.8,
+    "m1": -2.9,
+    "m3": -4.4,
+    "y1": 7.2,
     "vol": 14,
     "worst_drop": -11,
     "trend": "down",
@@ -2670,8 +2559,8 @@
     "label": "Small companies (IWM fund)",
     "how": "More room to grow; first to rebound after cuts",
     "risk": "Hit hardest by high rates and recessions",
-    "m1": -2.7,
-    "m3": -7.4,
+    "m1": -3.7,
+    "m3": -6.9,
     "y1": null,
     "vol": 19,
     "worst_drop": -16,
@@ -2684,8 +2573,8 @@
     "label": "Chipmakers (SMH fund)",
     "how": "AI and data center spending",
     "risk": "Boom-and-bust industry",
-    "m1": -22.5,
-    "m3": -20.4,
+    "m1": -20.0,
+    "m3": -19.3,
     "y1": null,
     "vol": 56,
     "worst_drop": -37,
@@ -2698,8 +2587,8 @@
     "label": "Oil & gas (XLE fund)",
     "how": "Oil prices and dividends",
     "risk": "Swings with oil; OPEC and recessions",
-    "m1": -9.9,
-    "m3": -1.6,
+    "m1": -9.4,
+    "m3": -2.7,
     "y1": null,
     "vol": 23,
     "worst_drop": -14,
@@ -2712,8 +2601,8 @@
     "label": "Aerospace & defense (ITA fund)",
     "how": "Federal contracts",
     "risk": "Budget fights, program cuts",
-    "m1": 1.6,
-    "m3": -9.3,
+    "m1": -0.3,
+    "m3": -6.5,
     "y1": null,
     "vol": 23,
     "worst_drop": -22,
@@ -2726,8 +2615,8 @@
     "label": "Gold (GLD fund)",
     "how": "Price only, no income; tends to rise in fear and inflation",
     "risk": "Can go nowhere for years",
-    "m1": -10.5,
-    "m3": -18.2,
+    "m1": -9.9,
+    "m3": -18.7,
     "y1": null,
     "vol": 26,
     "worst_drop": -25,
@@ -2740,8 +2629,8 @@
     "label": "Silver (SLV fund)",
     "how": "Price only; part precious metal, part industrial",
     "risk": "About twice as jumpy as gold",
-    "m1": -19.7,
-    "m3": -34.4,
+    "m1": -17.9,
+    "m3": -35.5,
     "y1": null,
     "vol": 44,
     "worst_drop": -41,
@@ -2754,9 +2643,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": -3.3,
-    "m1": -23.8,
-    "y1": -31.2,
+    "d7": 0.8,
+    "m1": -21.3,
+    "y1": -30.0,
     "source": "CoinPaprika"
    },
    {
@@ -2764,9 +2653,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": -4.2,
-    "m1": -27.1,
-    "y1": -41.8,
+    "d7": 0.6,
+    "m1": -24.8,
+    "y1": -39.3,
     "source": "CoinPaprika"
    },
    {
@@ -2774,8 +2663,8 @@
     "label": "Treasury bills (1–12 months)",
     "how": "Interest: buy below face value, get the full amount back at maturity (TreasuryDirect or any brokerage)",
     "risk": "Almost none; can trail inflation",
-    "yield": 4.34,
-    "after_inflation": 0.24,
+    "yield": 4.35,
+    "after_inflation": 0.25,
     "source": "US Treasury via FRED"
    },
    {
@@ -2783,8 +2672,8 @@
     "label": "10-year Treasury notes",
     "how": "Interest every 6 months; price rises if rates fall, so a note bought now gains if rates drop",
     "risk": "Price falls if rates rise (2022: long bonds fell about 30%)",
-    "yield": 4.85,
-    "after_inflation": 0.75,
+    "yield": 4.94,
+    "after_inflation": 0.84,
     "source": "US Treasury via FRED"
    }
   ],
@@ -2802,15 +2691,15 @@
  },
  "notes": {
   "prices": {
-   "calls": 24,
-   "days_added": 24,
+   "calls": 4,
+   "days_added": 4,
    "days_held": 82
   },
-  "contracts": "20 new awards (started in 90 days) of $25M+, 2 matched to listed companies",
-  "insiders": "1486 open-market purchases in 60 days, all companies",
-  "sector_coverage": "180 of 3520 liquid stocks have a sector code so far"
+  "contracts": "19 new awards (started in 90 days) of $25M+, 2 matched to listed companies",
+  "insiders": "1940 open-market purchases in 60 days, all companies",
+  "sector_coverage": "197 of 3516 liquid stocks have a sector code so far"
  },
  "errors": [],
  "price_data": true,
- "price_through": "2026-11-27"
+ "price_through": "2026-11-30"
 }
