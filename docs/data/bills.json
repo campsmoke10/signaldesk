@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-01T13:22:37+00:00",
+ "generated": "2026-12-02T13:23:05+00:00",
  "congress": 119,
- "count": 308,
+ "count": 343,
  "stages": {
   "1": "Introduced",
   "2": "Committee action",
@@ -10,6 +10,1428 @@
   "5": "Law"
  },
  "bills": [
+  {
+   "id": "119-hres-1682",
+   "label": "H.Res. 1682",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1682",
+   "title": "Commemorating the 85th anniversary of the Civil Air Patrol.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T08:56:00+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1682ih",
+     "item_id": "180930a2f3ca0357",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T08:56:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hres-1681",
+   "label": "H.Res. 1681",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1681",
+   "title": "Commemorating and supporting the goals of World AIDS Day.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T07:54:00+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1681ih",
+     "item_id": "8cf93574b23141d5",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T07:54:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-4600",
+   "label": "S. 4600",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
+   "title": "South China Sea Strategy Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T07:38:00+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s4600es",
+     "item_id": "347b43b615117be1",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T07:38:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hres-1678",
+   "label": "H.Res. 1678",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1678",
+   "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:11:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1678eh",
+     "item_id": "e07211625f93c3ab",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1678rh",
+     "item_id": "dbb51eb8ad389da4",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:11:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-1669",
+   "label": "H.R. 1669",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1669",
+   "title": "An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:11:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr1669eh",
+     "item_id": "0a539bf37e58139c",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:11:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-185",
+   "label": "H.R. 185",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+   "title": "Epstein Files Transparency Act II",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:11:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr185eh",
+     "item_id": "ef861aa47ef8cdb0",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:11:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-921",
+   "label": "S. 921",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/921",
+   "title": "Tyler’s Law",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:11:00+00:00",
+     "what": "House amendment to Senate bill",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s921eah",
+     "item_id": "70b11984aec5e631",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:11:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-2347",
+   "label": "H.R. 2347",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:11:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1678eh",
+     "item_id": "e07211625f93c3ab",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1678rh",
+     "item_id": "dbb51eb8ad389da4",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    },
+    {
+     "date": "2026-11-25T16:59:27+00:00",
+     "what": "House Rules: Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+     "source": "House committee hearings and markups",
+     "org": "US House",
+     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
+     "item_id": "9dd3805c5dbd169d",
+     "quiet": true,
+     "doc_type": "house_meeting"
+    },
+    {
+     "date": "2026-11-13T14:40:00+00:00",
+     "what": "Preliminary Estimate of the Budgetary Effects of the Bipartisan American Affordability and Jobs Act of 2026, an Amendment in the Nature of a Substitute to H.R. 2347, the Survivor Justice Tax Prevention Act",
+     "source": "Congressional Budget Office publications",
+     "org": "CBO",
+     "url": "https://www.cbo.gov/publication/62908",
+     "item_id": "c26e5e79cfaacbd5",
+     "quiet": false,
+     "doc_type": "release"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:11:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11170",
+   "label": "H.R. 11170",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11170",
+   "title": "Protect College Sports Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:11:00+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11170ih",
+     "item_id": "6431eec9ff2b2b4d",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:11:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11090",
+   "label": "H.R. 11090",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11090",
+   "title": "Bolstering Long-term Understanding and Exploration of the Great Lakes, Oceans, Bays, and Estuaries Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:08+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11090ih",
+     "item_id": "c10aae5529c8bdc6",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:08+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5805",
+   "label": "S. 5805",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5805",
+   "title": "Combating Workplace Discrimination in Correctional Facilities Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:08+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5805is",
+     "item_id": "98155763fee01888",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:08+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-2332",
+   "label": "H.R. 2332",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332",
+   "title": "States Handling Access to Reciprocity for Employment Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr2332eh",
+     "item_id": "e225882f23f3cee8",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hres-1680",
+   "label": "H.Res. 1680",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1680",
+   "title": "Electing a Member to certain standing committees of the House of Representatives.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1680eh",
+     "item_id": "82a39268d3def9e0",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-3100",
+   "label": "H.R. 3100",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
+   "title": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr3100eh",
+     "item_id": "c8c15f499c8899a6",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-11168",
+   "label": "H.R. 11168",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11168",
+   "title": "Strengthening Sanctions on Russia Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11168ih",
+     "item_id": "d087b9f95761e4e0",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5809",
+   "label": "S. 5809",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5809",
+   "title": "To amend the Internal Revenue Code of 1986 to extend the advanced manufacturing investment credit.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5809is",
+     "item_id": "b35522ecceaf0562",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5810",
+   "label": "S. 5810",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5810",
+   "title": "Increasing Transparency and Accountability in Federal Spending Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5810is",
+     "item_id": "57e0039e7a63db4f",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11145",
+   "label": "H.R. 11145",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11145",
+   "title": "U.S.-Kenya Trade, Research, Agriculture, Commerce, Technology, Opportunities, and Resources Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11145ih",
+     "item_id": "834dc80ec307b020",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11150",
+   "label": "H.R. 11150",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11150",
+   "title": "The Federal Grant Neutrality Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11150ih",
+     "item_id": "0d109cadac11ad88",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5784",
+   "label": "S. 5784",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5784",
+   "title": "Death in Detention Transparency Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5784is",
+     "item_id": "981d68a0490c59de",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5798",
+   "label": "S. 5798",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5798",
+   "title": "Protecting Miranda Rights for Kids Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5798is",
+     "item_id": "706c8f10e3df8702",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5806",
+   "label": "S. 5806",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5806",
+   "title": "Community-Based Gang Intervention Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5806is",
+     "item_id": "279b9c0ecbb68548",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5807",
+   "label": "S. 5807",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5807",
+   "title": "FOIA Clarification Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5807is",
+     "item_id": "2a9765ad15731b00",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5811",
+   "label": "S. 5811",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5811",
+   "title": "To reauthorize the Junior Duck Stamp Conservation and Design Program Act of 1994, and for other purposes.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5811is",
+     "item_id": "dcf4784a0c989909",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5812",
+   "label": "S. 5812",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5812",
+   "title": "Priority for Pediatric Cures Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:07+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5812is",
+     "item_id": "942369d18069fbca",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:07+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11121",
+   "label": "H.R. 11121",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11121",
+   "title": "Investing in America’s Children Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:06+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11121ih",
+     "item_id": "63ebb4525f795050",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:06+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11146",
+   "label": "H.R. 11146",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11146",
+   "title": "Education Technology Standards Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:06+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11146ih",
+     "item_id": "6b540de4939cdae5",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:06+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5794",
+   "label": "S. 5794",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5794",
+   "title": "Merit-Based Military Promotions Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:06+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5794is",
+     "item_id": "eb5602d2efb80f1b",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:06+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5796",
+   "label": "S. 5796",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5796",
+   "title": "No Subsidies for Wealthy Universities Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:06+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5796is",
+     "item_id": "27aa305f15ab80db",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:06+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5808",
+   "label": "S. 5808",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5808",
+   "title": "Re-Entry Support Through Opportunities for Resources and Essentials Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:06+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5808is",
+     "item_id": "6aed3f897c843490",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-02T06:09:06+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hres-1679",
+   "label": "H.Res. 1679",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679",
+   "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair…",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:05+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1679rh",
+     "item_id": "384ee8858c41b777",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:09:05+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-hr-11142",
+   "label": "H.R. 11142",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142",
+   "title": "Stop Insider Trading Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:05+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1679rh",
+     "item_id": "384ee8858c41b777",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    },
+    {
+     "date": "2026-11-25T16:59:27+00:00",
+     "what": "House Rules: Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+     "source": "House committee hearings and markups",
+     "org": "US House",
+     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
+     "item_id": "9dd3805c5dbd169d",
+     "quiet": true,
+     "doc_type": "house_meeting"
+    },
+    {
+     "date": "2026-11-25T06:53:03+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11142ih",
+     "item_id": "21ecb9e3ce156fb9",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:09:05+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-3495",
+   "label": "H.R. 3495",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-02T06:09:05+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hres1679rh",
+     "item_id": "384ee8858c41b777",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    },
+    {
+     "date": "2026-11-25T16:59:27+00:00",
+     "what": "House Rules: Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+     "source": "House committee hearings and markups",
+     "org": "US House",
+     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
+     "item_id": "9dd3805c5dbd169d",
+     "quiet": true,
+     "doc_type": "house_meeting"
+    },
+    {
+     "date": "2026-11-18T14:40:22+00:00",
+     "what": "House Rules: H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+     "source": "House committee hearings and markups",
+     "org": "US House",
+     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118862",
+     "item_id": "35261f8eab92a9eb",
+     "quiet": false,
+     "doc_type": "house_meeting"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-02T06:09:05+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-10152",
+   "label": "H.R. 10152",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-01T20:54:00+00:00",
+     "what": "H.R. 10152, Open-Source AI Leadership Act",
+     "source": "Congressional Budget Office publications",
+     "org": "CBO",
+     "url": "https://www.cbo.gov/publication/62943",
+     "item_id": "69413d047e8c33a2",
+     "quiet": false,
+     "doc_type": "release"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-01T20:54:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-2785",
+   "label": "H.R. 2785",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T20:23:00+00:00",
+     "what": "H.R. 2785, New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+     "source": "Congressional Budget Office publications",
+     "org": "CBO",
+     "url": "https://www.cbo.gov/publication/62941",
+     "item_id": "bb4ae47954e0a3a7",
+     "quiet": false,
+     "doc_type": "release"
+    },
+    {
+     "date": "2026-11-18T21:59:58+00:00",
+     "what": "House Natural Resources: : • H.R. 1031 (Rep. Tenney), “Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act” • H.R. 2323 (Rep. Gonzales), “Big Bend National Park Boundary Adjustment Act” • H.R. 2785 (Rep. Leger Fernandez), “New Mexico Land Grant-Mercedes Historical or Traditional Use…",
+     "source": "House committee hearings and markups",
+     "org": "US House",
+     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119607",
+     "item_id": "9d5785caa0d16633",
+     "quiet": true,
+     "doc_type": "house_markup"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T20:23:00+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-hr-9779",
+   "label": "H.R. 9779",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9779",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-01T20:23:00+00:00",
+     "what": "H.R. 9779, Hands Off Our Boca Chica Beach Act of 2026",
+     "source": "Congressional Budget Office publications",
+     "org": "CBO",
+     "url": "https://www.cbo.gov/publication/62939",
+     "item_id": "17bef4feacc0cc17",
+     "quiet": false,
+     "doc_type": "release"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-01T20:23:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-3168",
+   "label": "H.R. 3168",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3168",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-01T20:22:00+00:00",
+     "what": "H.R. 3168, National Earthquake Hazards Reduction Program Reauthorization Act of 2026",
+     "source": "Congressional Budget Office publications",
+     "org": "CBO",
+     "url": "https://www.cbo.gov/publication/62935",
+     "item_id": "0311031da5d5bf42",
+     "quiet": false,
+     "doc_type": "release"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-01T20:22:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-953",
+   "label": "S. 953",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/953",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-01T19:56:00+00:00",
+     "what": "S. Hrg. 119-517 - OVERSIGHT HEARING ON EXAMINING FEDERAL POLICIES GOVERNING INDIAN WATER RIGHTS SETTLEMENTS, AND LEGISLATIVE HEARING ON S. 953, NORTHEASTERN ARIZONA INDIAN WATER RIGHTS SETTLEMENT ACT OF 2025",
+     "source": "Committee hearing transcripts (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/CHRG-119shrg64511",
+     "item_id": "136fb149e6a045c7",
+     "quiet": false,
+     "doc_type": "hearing_transcript"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-01T19:56:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-pn-1479",
+   "label": "PN 1479",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1479",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:36:18+00:00",
+     "what": "Senate Commerce, Science, and Transportation: Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826",
+     "item_id": "0f141e9d7611d572",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-27T20:53:37+00:00",
+     "what": "Senate Banking, Housing, and Urban Affairs: Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator, Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, and Rebekah Jurata, of California, to be an Assistant Secretary, both…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "b309709b94e31714",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-27T20:53:37+00:00",
+     "what": "Senate Banking, Housing, and Urban Affairs: Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator, Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, and Rebekah Jurata, of California, to be an Assistant Secretary, both…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "b309709b94e31714",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-27T20:53:37+00:00",
+     "what": "Senate Banking, Housing, and Urban Affairs: Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator, Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, and Rebekah Jurata, of California, to be an Assistant Secretary, both…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "b309709b94e31714",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-20T16:37:27+00:00",
+     "what": "Senate Commerce, Science, and Transportation: Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426",
+     "item_id": "3ae24bf6aaf0940b",
+     "quiet": true,
+     "doc_type": "senate_hearing"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:36:18+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1430",
+   "label": "PN 1430",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1430",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:36:18+00:00",
+     "what": "Senate Commerce, Science, and Transportation: Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826",
+     "item_id": "0f141e9d7611d572",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-25T19:25:14+00:00",
+     "what": "Senate Energy and Natural Resources: Business meeting to consider S.462, to provide for economic development and conservation in Washoe County, Nevada, S.791, to establish the Justice Thurgood Marshall National Historic Site in the State of Maryland as an affiliated area of the National Park…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=energy&filename=energy120126",
+     "item_id": "b94087aadd452ee3",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-25T19:18:20+00:00",
+     "what": "Senate Health, Education, Labor, and Pensions: Hearings to examine the nomination of Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission.",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=help&filename=help120226",
+     "item_id": "5245e9940b9b9b3a",
+     "quiet": true,
+     "doc_type": "senate_hearing"
+    },
+    {
+     "date": "2026-11-20T16:37:27+00:00",
+     "what": "Senate Commerce, Science, and Transportation: Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426",
+     "item_id": "3ae24bf6aaf0940b",
+     "quiet": true,
+     "doc_type": "senate_hearing"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:36:18+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1425",
+   "label": "PN 1425",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1425",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:36:18+00:00",
+     "what": "Senate Commerce, Science, and Transportation: Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826",
+     "item_id": "0f141e9d7611d572",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-20T16:37:27+00:00",
+     "what": "Senate Commerce, Science, and Transportation: Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426",
+     "item_id": "3ae24bf6aaf0940b",
+     "quiet": true,
+     "doc_type": "senate_hearing"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:36:18+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1429",
+   "label": "PN 1429",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1429",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:00:38+00:00",
+     "what": "Senate Homeland Security and Governmental Affairs: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States,…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126",
+     "item_id": "135f099be421ef4b",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:00:38+00:00",
+     "what": "Senate Homeland Security and Governmental Affairs: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States,…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126",
+     "item_id": "135f099be421ef4b",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:00:38+00:00",
+     "what": "Senate Homeland Security and Governmental Affairs: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States,…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126",
+     "item_id": "135f099be421ef4b",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:18:40+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1272",
+   "label": "PN 1272",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1272",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:18:40+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1428",
+   "label": "PN 1428",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1428",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:18:40+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1478",
+   "label": "PN 1478",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1478",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:18:40+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-pn-1505",
+   "label": "PN 1505",
+   "url": "https://www.congress.gov/bill/119th-congress/pn/1505",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-12-01T18:18:40+00:00",
+     "what": "Senate Judiciary: Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826",
+     "item_id": "abd871c623f15752",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    },
+    {
+     "date": "2026-11-24T20:20:47+00:00",
+     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
+     "source": "Senate committee hearings and meetings",
+     "org": "US Senate",
+     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
+     "item_id": "a0f7c41c2d2debfe",
+     "quiet": true,
+     "doc_type": "senate_markup"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-01T18:18:40+00:00",
+   "stage_label": "Committee action"
+  },
   {
    "id": "119-hres-1677",
    "label": "H.Res. 1677",
@@ -869,58 +2291,6 @@
    "stage_label": "Introduced"
   },
   {
-   "id": "119-pn-1479",
-   "label": "PN 1479",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1479",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-27T20:53:37+00:00",
-     "what": "Senate Banking, Housing, and Urban Affairs: Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator, Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, and Rebekah Jurata, of California, to be an Assistant Secretary, both…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "b309709b94e31714",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-27T20:53:37+00:00",
-     "what": "Senate Banking, Housing, and Urban Affairs: Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator, Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, and Rebekah Jurata, of California, to be an Assistant Secretary, both…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "b309709b94e31714",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-27T20:53:37+00:00",
-     "what": "Senate Banking, Housing, and Urban Affairs: Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator, Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, and Rebekah Jurata, of California, to be an Assistant Secretary, both…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "b309709b94e31714",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-20T16:37:27+00:00",
-     "what": "Senate Commerce, Science, and Transportation: Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426",
-     "item_id": "3ae24bf6aaf0940b",
-     "quiet": true,
-     "doc_type": "senate_hearing"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-27T20:53:37+00:00",
-   "stage_label": "Committee action"
-  },
-  {
    "id": "119-pn-1489",
    "label": "PN 1489",
    "url": "https://www.congress.gov/bill/119th-congress/pn/1489",
@@ -1689,48 +3059,6 @@
    "stage_label": "Committee action"
   },
   {
-   "id": "119-pn-1430",
-   "label": "PN 1430",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1430",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-25T19:25:14+00:00",
-     "what": "Senate Energy and Natural Resources: Business meeting to consider S.462, to provide for economic development and conservation in Washoe County, Nevada, S.791, to establish the Justice Thurgood Marshall National Historic Site in the State of Maryland as an affiliated area of the National Park…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=energy&filename=energy120126",
-     "item_id": "b94087aadd452ee3",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-25T19:18:20+00:00",
-     "what": "Senate Health, Education, Labor, and Pensions: Hearings to examine the nomination of Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission.",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=help&filename=help120226",
-     "item_id": "5245e9940b9b9b3a",
-     "quiet": false,
-     "doc_type": "senate_hearing"
-    },
-    {
-     "date": "2026-11-20T16:37:27+00:00",
-     "what": "Senate Commerce, Science, and Transportation: Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426",
-     "item_id": "3ae24bf6aaf0940b",
-     "quiet": true,
-     "doc_type": "senate_hearing"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-25T19:25:14+00:00",
-   "stage_label": "Committee action"
-  },
-  {
    "id": "119-sn-1005",
    "label": "SN 1005",
    "url": "https://www.congress.gov/bill/119th-congress/sn/1005",
@@ -2125,102 +3453,6 @@
    "quiet": true,
    "last_activity": "2026-11-25T19:25:14+00:00",
    "stage_label": "Committee action"
-  },
-  {
-   "id": "119-hr-2347",
-   "label": "H.R. 2347",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-11-25T16:59:27+00:00",
-     "what": "House Rules: Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
-     "source": "House committee hearings and markups",
-     "org": "US House",
-     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
-     "item_id": "9dd3805c5dbd169d",
-     "quiet": true,
-     "doc_type": "house_meeting"
-    },
-    {
-     "date": "2026-11-13T14:40:00+00:00",
-     "what": "Preliminary Estimate of the Budgetary Effects of the Bipartisan American Affordability and Jobs Act of 2026, an Amendment in the Nature of a Substitute to H.R. 2347, the Survivor Justice Tax Prevention Act",
-     "source": "Congressional Budget Office publications",
-     "org": "CBO",
-     "url": "https://www.cbo.gov/publication/62908",
-     "item_id": "c26e5e79cfaacbd5",
-     "quiet": false,
-     "doc_type": "release"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-25T16:59:27+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11142",
-   "label": "H.R. 11142",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142",
-   "title": "Stop Insider Trading Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-11-25T16:59:27+00:00",
-     "what": "House Rules: Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
-     "source": "House committee hearings and markups",
-     "org": "US House",
-     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
-     "item_id": "9dd3805c5dbd169d",
-     "quiet": true,
-     "doc_type": "house_meeting"
-    },
-    {
-     "date": "2026-11-25T06:53:03+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11142ih",
-     "item_id": "21ecb9e3ce156fb9",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-25T16:59:27+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-3495",
-   "label": "H.R. 3495",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-11-25T16:59:27+00:00",
-     "what": "House Rules: Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
-     "source": "House committee hearings and markups",
-     "org": "US House",
-     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
-     "item_id": "9dd3805c5dbd169d",
-     "quiet": true,
-     "doc_type": "house_meeting"
-    },
-    {
-     "date": "2026-11-18T14:40:22+00:00",
-     "what": "House Rules: H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
-     "source": "House committee hearings and markups",
-     "org": "US House",
-     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118862",
-     "item_id": "35261f8eab92a9eb",
-     "quiet": false,
-     "doc_type": "house_meeting"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-25T16:59:27+00:00",
-   "stage_label": "Introduced"
   },
   {
    "id": "119-hr-5267",
@@ -3329,236 +4561,6 @@
    "stage_label": "Committee action"
   },
   {
-   "id": "119-pn-1429",
-   "label": "PN 1429",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1429",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:00:38+00:00",
-     "what": "Senate Homeland Security and Governmental Affairs: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States,…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126",
-     "item_id": "135f099be421ef4b",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:00:38+00:00",
-     "what": "Senate Homeland Security and Governmental Affairs: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States,…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126",
-     "item_id": "135f099be421ef4b",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:00:38+00:00",
-     "what": "Senate Homeland Security and Governmental Affairs: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States,…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126",
-     "item_id": "135f099be421ef4b",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-24T20:20:47+00:00",
-   "stage_label": "Committee action"
-  },
-  {
-   "id": "119-pn-1272",
-   "label": "PN 1272",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1272",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-24T20:20:47+00:00",
-   "stage_label": "Committee action"
-  },
-  {
-   "id": "119-pn-1428",
-   "label": "PN 1428",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1428",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-24T20:20:47+00:00",
-   "stage_label": "Committee action"
-  },
-  {
-   "id": "119-pn-1478",
-   "label": "PN 1478",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1478",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-24T20:20:47+00:00",
-   "stage_label": "Committee action"
-  },
-  {
-   "id": "119-pn-1505",
-   "label": "PN 1505",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1505",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    },
-    {
-     "date": "2026-11-24T20:20:47+00:00",
-     "what": "Senate Judiciary: Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/committees/hearings_meetings.htm",
-     "item_id": "a0f7c41c2d2debfe",
-     "quiet": true,
-     "doc_type": "senate_markup"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-24T20:20:47+00:00",
-   "stage_label": "Committee action"
-  },
-  {
    "id": "119-sn-5289",
    "label": "SN 5289",
    "url": "https://www.congress.gov/bill/119th-congress/sn/5289",
@@ -4599,28 +5601,6 @@
    "stage_label": "Introduced"
   },
   {
-   "id": "119-pn-1425",
-   "label": "PN 1425",
-   "url": "https://www.congress.gov/bill/119th-congress/pn/1425",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-11-20T16:37:27+00:00",
-     "what": "Senate Commerce, Science, and Transportation: Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of…",
-     "source": "Senate committee hearings and meetings",
-     "org": "US Senate",
-     "url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426",
-     "item_id": "3ae24bf6aaf0940b",
-     "quiet": true,
-     "doc_type": "senate_hearing"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-20T16:37:27+00:00",
-   "stage_label": "Introduced"
-  },
-  {
    "id": "119-hr-8286",
    "label": "H.R. 8286",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8286",
@@ -4854,28 +5834,6 @@
      "item_id": "baef5d760f8c491b",
      "quiet": false,
      "doc_type": "house_hearing"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-11-18T21:59:58+00:00",
-   "stage_label": "Committee action"
-  },
-  {
-   "id": "119-hr-2785",
-   "label": "H.R. 2785",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785",
-   "title": "Title appears once GovInfo or Congress.gov posts this bill",
-   "stage": 2,
-   "events": [
-    {
-     "date": "2026-11-18T21:59:58+00:00",
-     "what": "House Natural Resources: : • H.R. 1031 (Rep. Tenney), “Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act” • H.R. 2323 (Rep. Gonzales), “Big Bend National Park Boundary Adjustment Act” • H.R. 2785 (Rep. Leger Fernandez), “New Mexico Land Grant-Mercedes Historical or Traditional Use…",
-     "source": "House committee hearings and markups",
-     "org": "US House",
-     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119607",
-     "item_id": "9d5785caa0d16633",
-     "quiet": true,
-     "doc_type": "house_markup"
     }
    ],
    "quiet": true,
@@ -7069,6 +8027,28 @@
    "quiet": true,
    "last_activity": "2026-09-08T16:23:59+00:00",
    "stage_label": "Committee action"
+  },
+  {
+   "id": "119-hr-5877",
+   "label": "H.R. 5877",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5877",
+   "title": "Title appears once GovInfo or Congress.gov posts this bill",
+   "stage": 5,
+   "events": [
+    {
+     "date": "2026-09-02T16:23:00+00:00",
+     "what": "Public Law 111 - 365 - An act to designate the facility of the United States Postal Service located at 655 Centre Street in Jamaica Plain, Massachusetts, as the \"Lance Corporal Alexander Scott Arredondo, United States Marine Corps Post Office Building\". NOTE: Jan. 4, 2011 - [H.R. 5877]",
+     "source": "Public laws (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/PLAW-111publ365",
+     "item_id": "a936c0d1dabd5e5e",
+     "quiet": true,
+     "doc_type": "public_law"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-09-02T16:23:00+00:00",
+   "stage_label": "Law"
   },
   {
    "id": "119-hr-9436",

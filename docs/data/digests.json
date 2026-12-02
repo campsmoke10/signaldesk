@@ -15911,5 +15911,1072 @@
    "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-10/mods.xml"
   },
   "rules": "40cc0502e4"
+ },
+ "26a8f61498f97938": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63984/html/CHRG-119jhrg63984.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 19085,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 245,
+     "per_10k_words": 128.4
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 63,
+     "per_10k_words": 33.0
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 51,
+     "per_10k_words": 26.7
+    }
+   ],
+   "witnesses": [
+    {
+     "name": "Mr. Will Rinehart",
+     "role": "Senior Fellow, American Enterprise Institute"
+    },
+    {
+     "name": "Mr. Evan Beard",
+     "role": "Co-Founder, CEO, and Chief Engineer, Standard Bots"
+    },
+    {
+     "name": "Ms. Ruth Whittaker",
+     "role": "Director of Technology Policy, Third Way"
+    }
+   ],
+   "speakers": [
+    {
+     "name": "Chairman Schweikert",
+     "turns": 34
+    },
+    {
+     "name": "Ms. Whittaker",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Beard",
+     "turns": 15
+    },
+    {
+     "name": "Mr. De Masi",
+     "turns": 14
+    },
+    {
+     "name": "Mr. Rinehart",
+     "turns": 13
+    }
+   ],
+   "terms": [
+    {
+     "term": "member hassan",
+     "count": 19
+    },
+    {
+     "term": "small businesses",
+     "count": 16
+    },
+    {
+     "term": "quantum computing",
+     "count": 15
+    },
+    {
+     "term": "quantum computers",
+     "count": 13
+    },
+    {
+     "term": "federal government",
+     "count": 10
+    },
+    {
+     "term": "economic growth",
+     "count": 8
+    },
+    {
+     "term": "private sector",
+     "count": 7
+    },
+    {
+     "term": "new hampshire",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "And third, that quantum computing is vital to and advances our national security interests, and we must invest to ensure we beat China.",
+    "This tremendous speed up in a single generation is a hallmark of IonQ's quantum computing technology, which is inflecting powerfully in the mid-2020s.",
+    "Frontier technologies like artificial intelligence and advanced robotics present enormous opportunities to increase economic growth by augmenting human productivity, speeding up research, and allowing us more time for deep thinking and creativity."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "To ensure a fair playing field for the domestic robotics industry, the U.S. should restrict or tariff Chinese robots."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "war with",
+     "quote": "And, I would just note that back when we were in a Cold War with the Soviet Union and other Communist countries, the United States spent trillions and trillions of dollars supporting innovation in defense and other areas, to try …"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "illegal",
+     "quote": "It is illegal to automate a port."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 13
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "You",
+    "IonQ",
+    "American",
+    "There",
+    "Yeah",
+    "United States",
+    "Ranking Member Hassan",
+    "Our",
+    "They",
+    "How",
+    "Congress",
+    "China",
+    "America",
+    "What",
+    "R&D",
+    "Well",
+    "Okay",
+    "Absolutely",
+    "When",
+    "CEO",
+    "Tennessee",
+    "Representative Moore",
+    "Just",
+    "Chinese",
+    "Because",
+    "Now",
+    "Representative Casten",
+    "Chair",
+    "New Hampshire",
+    "GPU",
+    "Look",
+    "Yes",
+    "Anthropic",
+    "GPUs",
+    "Chattanooga",
+    "Will Rinehart",
+    "American Enterprise Institute",
+    "Niccolo De Masi",
+    "Evan Beard"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63984/html/CHRG-119jhrg63984.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "136fb149e6a045c7": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64511/html/CHRG-119shrg64511.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12021,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 65,
+     "per_10k_words": 54.1
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 12,
+     "per_10k_words": 10.0
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 7,
+     "per_10k_words": 5.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Cameron",
+     "turns": 29
+    },
+    {
+     "name": "Senator Schatz",
+     "turns": 16
+    },
+    {
+     "name": "Senator Lujan",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Nygren",
+     "turns": 6
+    },
+    {
+     "name": "Senator Daines",
+     "turns": 5
+    }
+   ],
+   "terms": [
+    {
+     "term": "water rights",
+     "count": 48
+    },
+    {
+     "term": "indian water rights",
+     "count": 29
+    },
+    {
+     "term": "navajo nation",
+     "count": 27
+    },
+    {
+     "term": "upper basin",
+     "count": 20
+    },
+    {
+     "term": "san juan southern",
+     "count": 19
+    },
+    {
+     "term": "juan southern paiute",
+     "count": 19
+    },
+    {
+     "term": "water rights settlements",
+     "count": 18
+    },
+    {
+     "term": "colorado river",
+     "count": 16
+    }
+   ],
+   "key_lines": [
+    "S. 953 addresses water rights claims across approximately 11 and a half million acres in northeastern Arizona, which is home to more than 100,000 members of the Navajo Nation, the Hopi Tribe and the San Juan Southern Paiute Tribe.",
+    "It seeks to resolve decades of litigation that has left the Navajo Nation, the Hopi Tribe and the San Juan Southern Paiute Tribe tied up in disputes over the waters of the Colorado River.",
+    "I really appreciate the opportunity to testify on Indian water rights settlements, and in particular, S. 953, the Northeastern Arizona Indian Water Rights Settlement Act."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "Congress",
+    "Thank",
+    "Indian",
+    "Arizona",
+    "Navajo Nation",
+    "State",
+    "Federal",
+    "San Juan Southern Paiute",
+    "President Nygren",
+    "Hopi",
+    "Navajo",
+    "Upper Basin States",
+    "Hopi Tribe",
+    "Tribe",
+    "New Mexico",
+    "Montana",
+    "They",
+    "There",
+    "United States",
+    "President",
+    "You",
+    "For",
+    "Colorado River",
+    "Department",
+    "Bureau",
+    "Northeastern Arizona Indian Water",
+    "Interior",
+    "Again",
+    "Yes",
+    "Because",
+    "Hi-Line",
+    "Rights Settlement Act",
+    "Federal Government",
+    "Vice President Lehi",
+    "Reclamation",
+    "Secretary",
+    "Our",
+    "House",
+    "Can",
+    "States"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64511/html/CHRG-119shrg64511.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "59e21ba2d58bd7a3": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61816/html/CHRG-119hhrg61816.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 26888,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 17,
+     "per_10k_words": 6.3
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 16,
+     "per_10k_words": 6.0
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 15,
+     "per_10k_words": 5.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Dr. Brinton",
+     "turns": 50
+    },
+    {
+     "name": "Mr. Ezell",
+     "turns": 48
+    },
+    {
+     "name": "Mr. Griffith",
+     "turns": 42
+    },
+    {
+     "name": "Mr. Auchincloss",
+     "turns": 22
+    },
+    {
+     "name": "Ms. DeGette",
+     "turns": 21
+    }
+   ],
+   "terms": [
+    {
+     "term": "early detection",
+     "count": 66
+    },
+    {
+     "term": "multicancer early detection",
+     "count": 32
+    },
+    {
+     "term": "false positives",
+     "count": 21
+    },
+    {
+     "term": "medicare coverage",
+     "count": 20
+    },
+    {
+     "term": "medicare beneficiaries",
+     "count": 19
+    },
+    {
+     "term": "national coverage",
+     "count": 19
+    },
+    {
+     "term": "false negatives",
+     "count": 18
+    },
+    {
+     "term": "medical devices",
+     "count": 17
+    }
+   ],
+   "key_lines": [
+    "This Act would establish a new coverage pathway at CMS for multicancer early detection screening tests so that, once these tests are approved by FDA, Medicare beneficiaries can access these tests in a timely manner.",
+    "A revolutionary new generation of multicancer early detection screening tests offers the ability, through a simple blood draw, to detect the presence of up to 50 different kinds of cancer with a very high rate of accuracy and low false positive rate.",
+    "Ezell, I want to ask you, because in your testimony about multicancer early detection screening tests you talk about how China is prioritizing the development of these tests to expand its leadership in biotech while we are defunding it."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "government shutdown",
+     "quote": "They are now continuing to put fuel on the fire and marching forward toward a Government shutdown."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 7
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Medicare",
+    "Thank",
+    "FDA",
+    "Yes",
+    "CMS",
+    "Congress",
+    "Mrs",
+    "You",
+    "NIH",
+    "Well",
+    "United States",
+    "America",
+    "Americans",
+    "Carter",
+    "MCED",
+    "TCET",
+    "American",
+    "They",
+    "There",
+    "Members",
+    "Louisiana",
+    "Now",
+    "NCD",
+    "Medicare Advantage",
+    "National Coverage Decision",
+    "CED",
+    "China",
+    "Health",
+    "These",
+    "All",
+    "When",
+    "What",
+    "Can",
+    "Trump",
+    "Republicans",
+    "Edwards",
+    "R&D",
+    "Georgia",
+    "One",
+    "Nancy Gardner Sewell Medicare"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61816/html/CHRG-119hhrg61816.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "74dc8eb07851c32d": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62675/html/CHRG-119hhrg62675.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 24196,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 129,
+     "per_10k_words": 53.3
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 39,
+     "per_10k_words": 16.1
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 20,
+     "per_10k_words": 8.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Joyce",
+     "turns": 45
+    },
+    {
+     "name": "Dr. Diggans",
+     "turns": 34
+    },
+    {
+     "name": "Dr. Havers",
+     "turns": 33
+    },
+    {
+     "name": "Dr. Pannu",
+     "turns": 24
+    },
+    {
+     "name": "Mr. McKnight",
+     "turns": 22
+    }
+   ],
+   "terms": [
+    {
+     "term": "public health",
+     "count": 46
+    },
+    {
+     "term": "trump administration",
+     "count": 18
+    },
+    {
+     "term": "minutes of questioning",
+     "count": 18
+    },
+    {
+     "term": "biothreat radar",
+     "count": 15
+    },
+    {
+     "term": "national security",
+     "count": 13
+    },
+    {
+     "term": "biological data",
+     "count": 12
+    },
+    {
+     "term": "next pandemic",
+     "count": 11
+    },
+    {
+     "term": "votes aye",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "National security experts warn that adversarial nations like China, North Korea, Iran, Russia, and others might seek to exploit AI-enabled biologic design tools for malicious purposes.",
+    "Biological AI models, those models that are trained on biological data such as sequence and structure data, pose a different set of challenges.",
+    "The National Security Commission on Emerging Biotechnology also called for similar security controls on sensitive biological data."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 4,
+     "word": "export control*",
+     "quote": "Are export controls effective at restricting adversarial access to certain AI models, biological data software, or automated lab equipment, Mr."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 80
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 9
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "CDC",
+    "Secretary Kennedy",
+    "Mrs",
+    "Congress",
+    "Americans",
+    "Yes",
+    "There",
+    "DNA",
+    "United States",
+    "Republicans",
+    "Federal",
+    "What",
+    "Trump",
+    "HHS",
+    "American",
+    "COVID-",
+    "State",
+    "Well",
+    "AI-enabled",
+    "You",
+    "NIH",
+    "President Trump",
+    "China",
+    "America",
+    "When",
+    "COVID",
+    "For",
+    "They",
+    "States",
+    "Aye",
+    "Members",
+    "Now",
+    "September",
+    "ACIP",
+    "Health",
+    "With",
+    "Executive",
+    "FDA",
+    "How"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62675/html/CHRG-119hhrg62675.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "8adc72b159b9b5a8": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63998/html/CHRG-119shrg63998.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 14906,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 24,
+     "per_10k_words": 16.1
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 10,
+     "per_10k_words": 6.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Dr. Travnicek",
+     "turns": 30
+    },
+    {
+     "name": "Senator Heinrich",
+     "turns": 19
+    },
+    {
+     "name": "Senator Cortez Masto",
+     "turns": 5
+    },
+    {
+     "name": "Senator Padilla",
+     "turns": 5
+    },
+    {
+     "name": "Mr. Vickrey",
+     "turns": 5
+    }
+   ],
+   "terms": [
+    {
+     "term": "colorado river",
+     "count": 56
+    },
+    {
+     "term": "upper basin",
+     "count": 36
+    },
+    {
+     "term": "lower basin",
+     "count": 32
+    },
+    {
+     "term": "lake powell",
+     "count": 28
+    },
+    {
+     "term": "basin states",
+     "count": 27
+    },
+    {
+     "term": "lake mead",
+     "count": 18
+    },
+    {
+     "term": "flaming gorge",
+     "count": 12
+    },
+    {
+     "term": "colorado river basin",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "And yet, despite already bearing those realities, Upper Basin states continue to face demands from the Lower Basin states for additional cuts.",
+    "The Colorado River Basin is now in its 27th year of historic drought.",
+    "Now, releases from Flaming Gorge to help Lake Powell's elevation and to help protect hydropower generation so we don't dip below minimum power pool, which, you know, would have all kinds of spillover consequences, those have begun."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "Basin",
+    "Thank",
+    "Upper Basin",
+    "Lower Basin",
+    "Colorado River",
+    "Department",
+    "Lake Powell",
+    "Utah",
+    "Congress",
+    "Wyoming",
+    "California",
+    "Lake Mead",
+    "Interior",
+    "Reclamation",
+    "Now",
+    "Colorado River Basin",
+    "Flaming Gorge",
+    "Committee",
+    "They",
+    "Upper Division",
+    "Our",
+    "President",
+    "Yes",
+    "ICS",
+    "You",
+    "Metropolitan",
+    "Arizona",
+    "Thanks",
+    "Right",
+    "For",
+    "Federal Government",
+    "American Rivers",
+    "Assistant Secretary Travnicek",
+    "Assistant Secretary",
+    "IRA",
+    "What",
+    "These",
+    "When",
+    "Executive Director",
+    "Senate"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63998/html/CHRG-119shrg63998.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b717b22736a5931b": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt154/html/CRPT-119srpt154.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 55102,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 445,
+     "per_10k_words": 80.8
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 96,
+     "per_10k_words": 17.4
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 85,
+     "per_10k_words": 15.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "oceanic and atmospheric",
+     "count": 169
+    },
+    {
+     "term": "harmful algal",
+     "count": 142
+    },
+    {
+     "term": "national oceanic",
+     "count": 136
+    },
+    {
+     "term": "atmospheric administration",
+     "count": 131
+    },
+    {
+     "term": "harmful algal blooms",
+     "count": 82
+    },
+    {
+     "term": "national weather service",
+     "count": 80
+    },
+    {
+     "term": "weather research",
+     "count": 71
+    },
+    {
+     "term": "federal agencies",
+     "count": 56
+    }
+   ],
+   "key_lines": [
+    "(c) Activities.--In carrying out subsection (a), the Under Secretary shall award grants for research, including relating to the following: (1) Implementing key strategies and following priorities and objectives outlined by the 2019 report of the National Oceanic and Atmospheric Administration entitled, ``Hurricane Forecast Improvement Program''.",
+    "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION WEATHER READY ALL HAZARDS AWARD PROGRAM. [(a) Program.--The Director of the National Weather Service is authorized to establish the National Oceanic and Atmospheric Administration Weather Ready All Hazards Award Program.",
+    "(B) Consultation.-- (i) In general.--In carrying out subparagraph (A), the Secretaries shall consult with the Under Secretary of Commerce for Oceans and Atmosphere regarding any development of impact- based decision support services that relate to wildfire-related activities of the National Oceanic and Atmospheric Administration."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "outbreak",
+     "quote": "(3) Harmful algal bloom.--The term ``harmful algal bloom'' means [marine and freshwater phytoplankton that proliferate to high concentrations, resulting in nuisance conditions or harmful impacts on marine and aquatic ecosystems, coastal communities, and human health through the production of toxic …"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "illegal",
+     "quote": "Technical assistance for illegal, unreported, or unregulated fishing enforcement."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 16
+    }
+   ],
+   "orgs": [
+    "Federal",
+    "Under Secretary",
+    "National Oceanic",
+    "State",
+    "Committee",
+    "NOAA",
+    "Atmospheric Administration",
+    "Secretary",
+    "Science",
+    "United States",
+    "SEC",
+    "Commerce",
+    "System",
+    "Section",
+    "National Weather Service",
+    "Congress",
+    "Administrator",
+    "Not",
+    "Tribal",
+    "Act",
+    "Senate",
+    "Indian",
+    "Transportation",
+    "Technology",
+    "House",
+    "Representatives",
+    "Program",
+    "Office",
+    "Space",
+    "Native Hawaiian",
+    "Council",
+    "States",
+    "Director",
+    "Oceanic",
+    "Atmospheric Research",
+    "Weather Research",
+    "Department",
+    "Task Force",
+    "Administration",
+    "Great Lakes"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt154/html/CRPT-119srpt154.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "59f95636fb12811f": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt830/html/CRPT-119hrpt830.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 737,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 17,
+     "per_10k_words": 230.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "northern border",
+     "count": 12
+    },
+    {
+     "term": "clause of rule",
+     "count": 7
+    },
+    {
+     "term": "rule xiii",
+     "count": 6
+    },
+    {
+     "term": "congressional budget",
+     "count": 6
+    },
+    {
+     "term": "threat analysis",
+     "count": 5
+    },
+    {
+     "term": "congressional budget office",
+     "count": 4
+    },
+    {
+     "term": "review act",
+     "count": 3
+    },
+    {
+     "term": "northern border strategy",
+     "count": 3
+    }
+   ],
+   "key_lines": [
+    "STATEMENT OF GENERAL PERFORMANCE GOALS AND OBJECTIVES Pursuant to clause 3(c)(4) of rule XIII, the objective of H.R. 5517 is to conduct biennial assessments of the Northern border threat analysis and Northern border strategy.",
+    "Previous CBO estimate: On August 18, 2025, CBO transmitted a cost estimate for S. 850, the Northern Border Security Enhancement and Review Act, as ordered reported by the Senate Committee on Homeland Security and Governmental Affairs on July 30, 2025.",
+    "Short title This section provides the Act's short title, the ``Northern Border Security Enhancement and Review Act.'' Section 2."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "CONGRESSIONAL EARMARKS, LIMITED TAX BENEFITS, AND LIMITED TARIFF BENEFITS In compliance with rule XXI, this bill, as reported, contains no congressional earmarks, limited tax benefits, or limited tariff benefits as defined in clause 9(d), 9(e), or 9(f) of rule XXI."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Committee",
+    "XIII",
+    "DHS",
+    "Northern",
+    "Section",
+    "Congress",
+    "Director",
+    "Congressional Budget Office",
+    "CBO",
+    "Act",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF",
+    "FORMAT",
+    "Congressional Budget Act",
+    "Homeland Security",
+    "Northern Border Security Enhancement",
+    "Review Act",
+    "Federal",
+    "XXI",
+    "Secretary"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt830/html/CRPT-119hrpt830.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4e62a65dea3c2afd": {
+  "at": "2026-12-02T13:23:05+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-15/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 212,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 6,
+     "per_10k_words": 41.1
+    },
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 5,
+     "per_10k_words": 34.2
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 3,
+     "per_10k_words": 20.5
+    }
+   ],
+   "topics": [
+    "TAX RELIEF FOR FRAUD VICTIMS ACT",
+    "HIGH-CAPACITY GRID ACT",
+    "AFFORDABLE INNOVATION FOR THE GRID ACT",
+    "BATTERY RECYCLING FOR AMERICA'S COMPETITIVE ECONOMY ACT",
+    "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO CALIFORNIA STATE NONROAD ENGINE POLLUTION CONTROL STANDARDS; OCEAN-GOING VESSELS AT",
+    "END TAX PENALTIES ON AMERICAN HOSTAGES ACT",
+    "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CALIFORNIA STATE NONROAD ENGINE POLLUTION CONTROL STANDARDS; OCEAN-GOING VESSELS",
+    "DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
+    "PROVIDING FOR CONSIDERATION OF H.R. 9576, NATIONAL FRAUD ENFORCEMENT DIVISION ACT OF 2026; PROVIDING FOR CONSIDERATION OF H.R. 10326, PREVENTING RIP-OFFS AND OBTAINING OVERSIGHT OF FUNDS ACT",
+    "DIESEL EMISSIONS REDUCTION ACT OF 2025"
+   ],
+   "speakers": [
+    {
+     "name": "James E. Risch",
+     "turns": 19
+    },
+    {
+     "name": "Brett Guthrie",
+     "turns": 16
+    },
+    {
+     "name": "Lizzie Fletcher",
+     "turns": 12
+    },
+    {
+     "name": "Cleo Fields",
+     "turns": 10
+    },
+    {
+     "name": "Brittany Pettersen",
+     "turns": 10
+    },
+    {
+     "name": "Frederica S. Wilson",
+     "turns": 9
+    }
+   ],
+   "flags": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "quote": "TARIFFS ON CANADA"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "quote": "Artificial Intelligence (Executive Session)"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-15/mods.xml"
+  },
+  "rules": "40cc0502e4"
  }
 }

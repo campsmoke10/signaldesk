@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-01T13:22:37+00:00",
+ "updated": "2026-12-02T13:23:05+00:00",
  "events": [
-  {
-   "date": "2026-12-01",
-   "time": "10:00 ET",
-   "kind": "data",
-   "title": "Job openings (JOLTS)",
-   "why": "Hiring demand; falling openings cool wages.",
-   "source": "Bureau of Labor Statistics",
-   "url": "https://www.bls.gov/schedule/news_release/"
-  },
   {
    "date": "2026-12-04",
    "time": "08:30 ET",
@@ -58,13 +49,13 @@
   "projections": false
  },
  "fed_expectation": {
-  "fed_rate": 3.88,
-  "bill_3m": 4.35,
-  "two_year": 4.69,
-  "gap": 0.47,
+  "fed_rate": 3.89,
+  "bill_3m": 4.32,
+  "two_year": 4.74,
+  "gap": 0.43,
   "lean": "a hike",
-  "change_90d": 0.25,
-  "as_of": "2026-11-27",
+  "change_90d": 0.26,
+  "as_of": "2026-11-30",
   "rule": "* My rough read: 3-month Treasury bill yield minus the Fed's current overnight rate. +0.15 or more = traders lean toward a hike; -0.15 or less = toward a cut; between = hold. Bills can drift from the Fed rate for other reasons (supply, quarter-ends), so check the market's odds at CME FedWatch before relying on it.",
   "fedwatch_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
  },

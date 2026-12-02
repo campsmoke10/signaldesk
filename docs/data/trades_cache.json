@@ -4989,6 +4989,69 @@
     "security": "Class C Capital Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/ownership.xml"
    }
+  ],
+  "0000789019-26-000240": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "Jolla Alice L.",
+    "role": "Chief Accounting Officer",
+    "date": "2026-11-30",
+    "filed": "2026-12-01",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 442.395,
+    "price": 492.85,
+    "value": 218034.38,
+    "direction": "sell",
+    "owned_after": 80676.7146,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/form4.xml"
+   }
+  ],
+  "0000789019-26-000239": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "Coleman Amy",
+    "role": "EVP, Chief Human Resources Off",
+    "date": "2026-11-30",
+    "filed": "2026-12-01",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 449.257,
+    "price": 492.85,
+    "value": 221416.31,
+    "direction": "sell",
+    "owned_after": 50387.1581,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/form4.xml"
+   }
+  ],
+  "0001781198-26-000010": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Kumar Suresh",
+    "role": "Chief Technology Officer",
+    "date": "2026-11-27",
+    "filed": "2026-12-01",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 33268.0,
+    "price": 131.86,
+    "value": 4386718.48,
+    "direction": "sell",
+    "owned_after": 1598955.13,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/wk-form4_1796160851.xml"
+   }
   ]
  },
  "ptr": {
@@ -20717,6 +20780,226 @@
    "sic": "4899",
    "desc": "Communications Services, NEC",
    "name": "VIASAT INC"
+  },
+  "1132651": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "AMES NATIONAL CORP"
+  },
+  "1000177": {
+   "sic": "4400",
+   "desc": "Water Transportation",
+   "name": "NORDIC AMERICAN TANKERS Ltd"
+  },
+  "102037": {
+   "sic": "5150",
+   "desc": "Wholesale-Farm Product Raw Materials",
+   "name": "UNIVERSAL CORP /VA/"
+  },
+  "1043219": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "ANNALY CAPITAL MANAGEMENT INC"
+  },
+  "1127371": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Community West Bancshares"
+  },
+  "1072627": {
+   "sic": "6331",
+   "desc": "Fire, Marine & Casualty Insurance",
+   "name": "KINGSWAY Corp"
+  },
+  "1093691": {
+   "sic": "3620",
+   "desc": "Electrical Industrial Apparatus",
+   "name": "PLUG POWER INC"
+  },
+  "1169770": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "BANC OF CALIFORNIA, INC."
+  },
+  "40417": {
+   "sic": "0000",
+   "desc": "",
+   "name": "GENERAL AMERICAN INVESTORS CO INC"
+  },
+  "1332349": {
+   "sic": "8050",
+   "desc": "Services-Nursing & Personal Care Facilities",
+   "name": "Brookdale Senior Living Inc."
+  },
+  "1549084": {
+   "sic": "3569",
+   "desc": "General Industrial Machinery & Equipment, NEC",
+   "name": "ChronoScale Holdings Corp"
+  },
+  "1819580": {
+   "sic": "2844",
+   "desc": "Perfumes, Cosmetics & Other Toilet Preparations",
+   "name": "Yatsen Holding Ltd"
+  },
+  "1574085": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Braemar Hotels & Resorts Inc."
+  },
+  "1673358": {
+   "sic": "5812",
+   "desc": "Retail-Eating  Places",
+   "name": "Yum China Holdings, Inc."
+  },
+  "1625414": {
+   "sic": "5961",
+   "desc": "Retail-Catalog & Mail-Order Houses",
+   "name": "Baozun Inc."
+  },
+  "1627282": {
+   "sic": "6500",
+   "desc": "Real Estate",
+   "name": "CaliberCos Inc."
+  },
+  "1726126": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Epsilon Energy Ltd."
+  },
+  "1779128": {
+   "sic": "4700",
+   "desc": "Transportation Services",
+   "name": "Strata Critical Medical, Inc."
+  },
+  "1829311": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "BITMINE IMMERSION TECHNOLOGIES, INC."
+  },
+  "1956955": {
+   "sic": "3663",
+   "desc": "Radio & Tv Broadcasting & Communications Equipment",
+   "name": "Unusual Machines, Inc."
+  },
+  "1842556": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "EON Resources Inc."
+  },
+  "1913971": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Princeton Bancorp, Inc."
+  },
+  "1951089": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "Critical Metals Corp."
+  },
+  "3570": {
+   "sic": "4924",
+   "desc": "Natural Gas Distribution",
+   "name": "Cheniere Energy, Inc."
+  },
+  "1670076": {
+   "sic": "4512",
+   "desc": "Air Transportation, Scheduled",
+   "name": "Frontier Group Holdings, Inc."
+  },
+  "1989930": {
+   "sic": "1700",
+   "desc": "Construction - Special Trade Contractors",
+   "name": "Founder Group Ltd"
+  },
+  "895421": {
+   "sic": "6211",
+   "desc": "Security Brokers, Dealers & Flotation Companies",
+   "name": "MORGAN STANLEY"
+  },
+  "1110803": {
+   "sic": "3826",
+   "desc": "Laboratory Analytical Instruments",
+   "name": "ILLUMINA, INC."
+  },
+  "2018222": {
+   "sic": "5600",
+   "desc": "Retail-Apparel & Accessory Stores",
+   "name": "707 Cayman Holdings Ltd."
+  },
+  "1944902": {
+   "sic": "6531",
+   "desc": "Real Estate Agents & Managers (For Others)",
+   "name": "Ohmyswift Ltd"
+  },
+  "2091017": {
+   "sic": "1040",
+   "desc": "Gold and Silver Ores",
+   "name": "Sunshine Silver Mining & Refining Co"
+  },
+  "2068385": {
+   "sic": "7374",
+   "desc": "Services-Computer Processing & Data Preparation",
+   "name": "SharonAI Holdings Inc."
+  },
+  "2118195": {
+   "sic": "3728",
+   "desc": "Aircraft Parts & Auxiliary Equipment, NEC",
+   "name": "Applied Aerospace & Defense, Inc."
+  },
+  "886128": {
+   "sic": "3620",
+   "desc": "Electrical Industrial Apparatus",
+   "name": "FUELCELL ENERGY INC"
+  },
+  "1137091": {
+   "sic": "3510",
+   "desc": "Engines & Turbines",
+   "name": "POWER SOLUTIONS INTERNATIONAL, INC."
+  },
+  "1831651": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Shoals Technologies Group, Inc."
+  },
+  "1899287": {
+   "sic": "3690",
+   "desc": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "name": "Amprius Technologies, Inc."
+  },
+  "1689548": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Praxis Precision Medicines, Inc."
+  },
+  "1964789": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Hut 8 Corp."
+  },
+  "1390478": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "SELLAS Life Sciences Group, Inc."
+  },
+  "883569": {
+   "sic": "3873",
+   "desc": "Watches, Clocks, Clockwork Operated Devices/Parts",
+   "name": "Fossil Group, Inc."
+  },
+  "1935979": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Biohaven Ltd."
+  },
+  "2136387": {
+   "sic": "6531",
+   "desc": "Real Estate Agents & Managers (For Others)",
+   "name": "Real REMAX Group Inc."
+  },
+  "43196": {
+   "sic": "4833",
+   "desc": "Television Broadcasting Stations",
+   "name": "GRAY MEDIA, INC"
   }
  }
 }

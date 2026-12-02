@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-01T13:22:37+00:00",
+ "generated": "2026-12-02T13:23:05+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "MSFT",
+   "company": "MICROSOFT CORP",
+   "insider": "Jolla Alice L.",
+   "role": "Chief Accounting Officer",
+   "date": "2026-11-30",
+   "filed": "2026-12-01",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 442.395,
+   "price": 492.85,
+   "value": 218034.38,
+   "direction": "sell",
+   "owned_after": 80676.7146,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "MSFT",
+   "company": "MICROSOFT CORP",
+   "insider": "Coleman Amy",
+   "role": "EVP, Chief Human Resources Off",
+   "date": "2026-11-30",
+   "filed": "2026-12-01",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 449.257,
+   "price": 492.85,
+   "value": 221416.31,
+   "direction": "sell",
+   "owned_after": 50387.1581,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "WMT",
+   "company": "Walmart Inc.",
+   "insider": "Kumar Suresh",
+   "role": "Chief Technology Officer",
+   "date": "2026-11-27",
+   "filed": "2026-12-01",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 33268.0,
+   "price": 131.86,
+   "value": 4386718.48,
+   "direction": "sell",
+   "owned_after": 1598955.13,
+   "plan_10b5_1": true,
+   "security": "Common",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/wk-form4_1796160851.xml"
+  },
   {
    "kind": "insider",
    "ticker": "AAPL",
@@ -3781,25 +3838,6 @@
    "plan_10b5_1": false,
    "security": "Common Stock",
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526445930/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "WMT",
-   "company": "Walmart Inc.",
-   "insider": "Bartlett Daniel J",
-   "role": "Executive Vice President",
-   "date": "2026-11-02",
-   "filed": "2026-11-03",
-   "code": "S",
-   "code_label": "Open-market sale",
-   "shares": 3346.0,
-   "price": 124.509,
-   "value": 416607.11,
-   "direction": "sell",
-   "owned_after": 615012.533,
-   "plan_10b5_1": true,
-   "security": "Common",
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000157929926000028/wk-form4_1793741841.xml"
   },
   {
    "kind": "insider",
@@ -12412,145 +12450,6 @@
    "filed": "2026-09-03",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035370.pdf",
    "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Michael A. Rulli",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OH06",
-   "committees": [
-    {
-     "id": "HSED",
-     "name": "House Committee on Education and Workforce"
-    },
-    {
-     "id": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "filed": "2026-09-02",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035365.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "Allstate Corporation (ALL)",
-   "ticker": "ALL",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-12",
-   "amount": "$1,001 - $15,000",
-   "company": "ALLSTATE CORP",
-   "sic": "6331",
-   "sic_desc": "Fire, Marine & Casualty Insurance",
-   "days_to_file": 21,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": "Insurance",
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Cleo Fields",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "LA06",
-   "committees": [
-    {
-     "id": "HSBA",
-     "name": "House Committee on Financial Services"
-    }
-   ],
-   "filed": "2026-09-02",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035345.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "John J. McGuire III",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "VA05",
-   "committees": [
-    {
-     "id": "HSAS",
-     "name": "House Committee on Armed Services"
-    },
-    {
-     "id": "HSGO",
-     "name": "House Committee on Oversight and Government Reform"
-    }
-   ],
-   "filed": "2026-09-02",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035367.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Tony Wied",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "WI08",
-   "committees": [
-    {
-     "id": "HSAG",
-     "name": "House Committee on Agriculture"
-    },
-    {
-     "id": "HSPW",
-     "name": "House Committee on Transportation and Infrastructure"
-    },
-    {
-     "id": "HSSM",
-     "name": "House Committee on Small Business"
-    }
-   ],
-   "filed": "2026-09-02",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116326.pdf",
-   "report_status": "scanned",
    "company": null,
    "sic": null,
    "sic_desc": null,
