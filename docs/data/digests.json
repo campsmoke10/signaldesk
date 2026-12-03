@@ -14590,120 +14590,6 @@
   },
   "rules": "40cc0502e4"
  },
- "d947322fe31ab0f9": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-04/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 40,
-   "about": [],
-   "topics": [
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "APPOINTMENT",
-    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS",
-    "RESERVATION OF LEADER TIME",
-    "CONCLUSION OF MORNING BUSINESS",
-    "LEGISLATIVE SESSION",
-    "MEASURE PLACED ON THE CALENDAR--S. 5221",
-    "AGOA EXTENSION ACT--Motion to Proceed",
-    "AGOA EXTENSION ACT--Motion to Proceed--Continued",
-    "RECOGNIZING THE 80TH ANNIVERSARY OF THE FULBRIGHT PROGRAM"
-   ],
-   "speakers": [
-    {
-     "name": "John Thune",
-     "turns": 8
-    },
-    {
-     "name": "Rand Paul",
-     "turns": 6
-    },
-    {
-     "name": "Steve Daines",
-     "turns": 3
-    },
-    {
-     "name": "John Kennedy",
-     "turns": 2
-    },
-    {
-     "name": "Alex Padilla",
-     "turns": 2
-    },
-    {
-     "name": "Charles E. Schumer",
-     "turns": 1
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-04/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
- "5f0a629e3c8417ee": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-06-18/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 145,
-   "about": [
-    {
-     "id": "sanctions_geopolitics",
-     "label": "Sanctions, security and geopolitics",
-     "mentions": 3,
-     "per_10k_words": 30.8
-    }
-   ],
-   "topics": [
-    "TRUMP ADMINISTRATION'S MEMORANDUM OF UNDERSTANDING WITH IRAN",
-    "RECOGNIZING GAVIN MINICH ON HIS OFFER OF APPOINTMENT TO ATTEND THE UNITED STATES MILITARY ACADEMY",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "Iran (Executive Session)",
-    "Iran (Executive Calendar)",
-    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS",
-    "LEGISLATIVE SESSION",
-    "EXECUTIVE CALENDAR (Executive Session)",
-    "HONORING THE TOWN OF YARMOUTH'S 250TH INDEPENDENCE DAY"
-   ],
-   "speakers": [
-    {
-     "name": "David McCormick",
-     "turns": 9
-    },
-    {
-     "name": "John Thune",
-     "turns": 7
-    },
-    {
-     "name": "Todd Young",
-     "turns": 5
-    },
-    {
-     "name": "Steve Daines",
-     "turns": 5
-    },
-    {
-     "name": "Deb Fischer",
-     "turns": 4
-    },
-    {
-     "name": "Cory A. Booker",
-     "turns": 4
-    }
-   ],
-   "flags": [
-    {
-     "category": "ethics_legal",
-     "label": "Ethics / legal jeopardy",
-     "mentions": 1,
-     "quote": "Insider Trading (Executive Session)"
-    }
-   ],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-06-18/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -16976,6 +16862,1163 @@
     }
    ],
    "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-15/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "da90c9093ce58cd3": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61511/html/CHRG-119hhrg61511.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 44138,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 119,
+     "per_10k_words": 27.0
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 44,
+     "per_10k_words": 10.0
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 34,
+     "per_10k_words": 7.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Simpson",
+     "turns": 203
+    },
+    {
+     "name": "Ms. Pingree",
+     "turns": 53
+    },
+    {
+     "name": "Mr. Zinke",
+     "turns": 27
+    },
+    {
+     "name": "Mr. Ellzey",
+     "turns": 23
+    },
+    {
+     "name": "Mr. Antonio",
+     "turns": 21
+    }
+   ],
+   "terms": [
+    {
+     "term": "indian country",
+     "count": 69
+    },
+    {
+     "term": "law enforcement",
+     "count": 69
+    },
+    {
+     "term": "public safety",
+     "count": 54
+    },
+    {
+     "term": "indian health",
+     "count": 39
+    },
+    {
+     "term": "speaking native language",
+     "count": 39
+    },
+    {
+     "term": "tribal nations",
+     "count": 36
+    },
+    {
+     "term": "federal government",
+     "count": 27
+    },
+    {
+     "term": "tribal members",
+     "count": 22
+    }
+   ],
+   "key_lines": [
+    "Navajo programs should not be subjected to the same cuts as discretionary spending, and we urge you to exempt Indian Country programs from sequestration and provide stable and advanced appropriations for both Indian Health Services and the Bureau of Indian Affairs.",
+    "I appreciate the opportunity to provide testimony regarding Fiscal Year 2026 budget appropriations for Indian Health Service, Bureau of Indian Affairs, and Bureau of Indian Education.",
+    "Oneida Nation strongly supports increased Bureau of Indian Affairs law enforcement funding for all Tribal public safety programs, including those in Public Law 280 States."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "As of 2024, the Nation has received over 4,500 criminal referrals from non- Indian governments, referred over 4,300 criminal matters to non-Indian governments, and issued over 1,800 civil and criminal sanctions for violations."
+    },
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 1,
+     "word": "state of emergency",
+     "quote": "Fourth, our 650,000-acre forest is in a state of emergency."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 3,
+     "word": "nuclear weapon*",
+     "quote": "Laguna people helped defend the United States by extracting the raw material to make U.S. nuclear weapons, but our people paid for their patriotism with their health."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 7,
+     "word": "pandemic",
+     "quote": "It went from a full hospital to just basically a clinic, and in the middle of the pandemic, IHS was going to shut it down."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Tribal",
+    "Thank",
+    "Yes",
+    "Federal",
+    "Tribes",
+    "IHS",
+    "Congress",
+    "Indian Country",
+    "Tribe",
+    "BIA",
+    "Our",
+    "You",
+    "United States",
+    "Indian",
+    "Speaking",
+    "Fiscal Year",
+    "Okay",
+    "They",
+    "Federal Government",
+    "State",
+    "There",
+    "Nation",
+    "Well",
+    "Bureau",
+    "Now",
+    "Voice",
+    "Laughter",
+    "Ranking Member Pingree",
+    "For",
+    "Indian Health Service",
+    "When",
+    "Good",
+    "These",
+    "Department",
+    "Interior",
+    "First",
+    "Alaska",
+    "Indian Affairs",
+    "CHAIRMAN",
+    "Chair"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61511/html/CHRG-119hhrg61511.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c8825a500b0eafd2": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60042/html/CHRG-119hhrg60042.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 51027,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 113,
+     "per_10k_words": 22.1
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 76,
+     "per_10k_words": 14.9
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 39,
+     "per_10k_words": 7.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Simpson",
+     "turns": 183
+    },
+    {
+     "name": "Ms. Pingree",
+     "turns": 42
+    },
+    {
+     "name": "Mr. Zinke",
+     "turns": 29
+    },
+    {
+     "name": "Mr. Ahmann",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Cole",
+     "turns": 14
+    }
+   ],
+   "terms": [
+    {
+     "term": "law enforcement",
+     "count": 106
+    },
+    {
+     "term": "indian country",
+     "count": 56
+    },
+    {
+     "term": "speaking native language",
+     "count": 44
+    },
+    {
+     "term": "indian health",
+     "count": 35
+    },
+    {
+     "term": "federal government",
+     "count": 33
+    },
+    {
+     "term": "tribal members",
+     "count": 30
+    },
+    {
+     "term": "tribal nations",
+     "count": 27
+    },
+    {
+     "term": "federal funding",
+     "count": 24
+    }
+   ],
+   "key_lines": [
+    "Today, I will focus on one, protecting funding for Indian Health Service (IHS) and Bureau of Indian Affairs (BIA); two, increasing law enforcement funding; and three, funding drinking water and wastewater infrastructure needs.",
+    "Last year, the BIA issued a report on law enforcement showing that funding needs across Indian Country are over $1.7 billion, but the BIA is funded at just $256 million.",
+    "Although the goal of Public Law 280 was to improve public safety on Tribal lands, Public Law 280 only made the problem worse by creating an unfunded mandate on States without any real oversight from the Federal Government."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "unconstitutional",
+     "quote": "In 1983, the Texas attorney general for the State issued an opinion that stated that it was unconstitutional for Texas to have a trust responsibility with our Tribe, and that the Tribe was merely an unincorporated association under Texas law …"
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "boots on the ground",
+     "quote": "We need more boots on the ground, and we need them to stick around and invest in protecting our Northern Cheyenne communities."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 4,
+     "word": "data center*",
+     "quote": "Now we are in development with nearly 60 different Tribes across the country, also some nontribal governments and big corporations, including some of the largest data center clients in the world."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 11
+    }
+   ],
+   "orgs": [
+    "Tribal",
+    "Tribes",
+    "Thank",
+    "Federal",
+    "Yes",
+    "Tribe",
+    "BIA",
+    "Congress",
+    "Our",
+    "IHS",
+    "Indian Country",
+    "You",
+    "Indian",
+    "Speaking",
+    "United States",
+    "EPA",
+    "Federal Government",
+    "State",
+    "Department",
+    "They",
+    "There",
+    "Interior",
+    "Well",
+    "Laughter",
+    "Fiscal Year",
+    "Ranking Member Pingree",
+    "Okay",
+    "When",
+    "Good",
+    "Bureau",
+    "Oklahoma",
+    "For",
+    "With",
+    "Indian Affairs",
+    "CHAIRMAN",
+    "Now",
+    "Forest Service",
+    "Tiwahe",
+    "These",
+    "Indian Health Service"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60042/html/CHRG-119hhrg60042.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "5b3ae2c8f9735799": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65764/html/CHRG-119hhrg65764.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 55505,
+   "about": [
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 65,
+     "per_10k_words": 11.7
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 65,
+     "per_10k_words": 11.7
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 43,
+     "per_10k_words": 7.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Schulgen",
+     "turns": 63
+    },
+    {
+     "name": "Ms. Fuentes",
+     "turns": 44
+    },
+    {
+     "name": "Ms. Galica",
+     "turns": 34
+    },
+    {
+     "name": "Mr. Ezell",
+     "turns": 29
+    },
+    {
+     "name": "Mr. Graves",
+     "turns": 21
+    }
+   ],
+   "terms": [
+    {
+     "term": "home depot",
+     "count": 53
+    },
+    {
+     "term": "supply chain",
+     "count": 47
+    },
+    {
+     "term": "transportation and infrastructure",
+     "count": 37
+    },
+    {
+     "term": "infrastructure projects",
+     "count": 34
+    },
+    {
+     "term": "local governments",
+     "count": 34
+    },
+    {
+     "term": "federal government",
+     "count": 31
+    },
+    {
+     "term": "surface transportation",
+     "count": 24
+    },
+    {
+     "term": "transportation network",
+     "count": 23
+    }
+   ],
+   "key_lines": [
+    "Mayor Pro Tem Fuentes, can you talk a little bit about the Austin Infrastructure Academy, what is unique about it, and how the Federal Government can serve as a good partner to local governments creating such programs.",
+    "With Congress' support, more than 72,000 infrastructure projects are moving forward today--including 1,500+ core transportation projects led directly by cities and towns building the safety and performance of our transportation networks, supporting jobs and growing economic development.",
+    "On the topic of sustainability, The Home Depot is committed to finding solutions across the supply chain."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "artificial intelligence",
+     "quote": "Artificial intelligence is really taking off to create that efficiency that you were talking about."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 7,
+     "word": "tariff*",
+     "quote": "I will also say that, from a port's perspective--and we have talked a little bit about that--America's ports are incredibly important, especially--as we know, there is going to be a big debate about tariffs and about what the future of …"
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 10,
+     "word": "pandemic",
+     "quote": "DOT and moving all the necessary work for it on a 5-year schedule was a substantial effort, especially with the global pandemic and inflation increasing project costs, yet these conditions are hopefully now in the rear view."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Congress",
+    "State",
+    "IIJA",
+    "America",
+    "States",
+    "Texas",
+    "Federal",
+    "Louisiana",
+    "Austin",
+    "Nation",
+    "You",
+    "Yes",
+    "Transportation",
+    "Governor Landry",
+    "California",
+    "These",
+    "Governor",
+    "American",
+    "They",
+    "What",
+    "Federal Government",
+    "Committee",
+    "AGC",
+    "Let",
+    "Home Depot",
+    "Hon",
+    "Washington",
+    "Americans",
+    "One",
+    "Chair",
+    "There",
+    "Our",
+    "BIL",
+    "Cities",
+    "Can",
+    "Infrastructure",
+    "COVID",
+    "Members",
+    "For"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65764/html/CHRG-119hhrg65764.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "cc920f3139ce88ce": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65579/html/CHRG-119hhrg65579.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 31774,
+   "about": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 24,
+     "per_10k_words": 7.6
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 17,
+     "per_10k_words": 5.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Miller-Meeks",
+     "turns": 36
+    },
+    {
+     "name": "Mr. Bergman",
+     "turns": 23
+    },
+    {
+     "name": "Dr. Koeniger",
+     "turns": 19
+    },
+    {
+     "name": "Ms. Brownley",
+     "turns": 16
+    },
+    {
+     "name": "Mr. Conaway",
+     "turns": 14
+    }
+   ],
+   "terms": [
+    {
+     "term": "mental health",
+     "count": 50
+    },
+    {
+     "term": "health care",
+     "count": 40
+    },
+    {
+     "term": "medicare advantage",
+     "count": 33
+    },
+    {
+     "term": "spinal cord",
+     "count": 27
+    },
+    {
+     "term": "wait times",
+     "count": 22
+    },
+    {
+     "term": "community care",
+     "count": 21
+    },
+    {
+     "term": "veterans affairs",
+     "count": 17
+    },
+    {
+     "term": "stand act",
+     "count": 17
+    }
+   ],
+   "key_lines": [
+    "For example, a provision in the discussion draft on coordination and administering the Veterans Community Care program fails to define duplicative healthcare and could be interpreted to broadly deny VA-provided care to veterans when similar services are available to through the veterans' Medicare Advantage plans.",
+    "The VA-CMS Memorandum of Understanding Act would require VA to seek a formal data- sharing agreement with HHS to improve oversight of veterans who are simultaneously enrolled in VA health care and Medicare, Medicaid, or Medicare Advantage plans.",
+    "Its goal is to identify veterans enrolled in both VA health care and Medicare, Medicaid, or Medicare Advantage plans to reduce duplicative, improper, or erroneous billings and payments."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "epidemic",
+     "quote": "This data would help VA replicate the areas where its mental health services are making a positive difference in the epidemic of veteran suicide."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Congress",
+    "Veterans",
+    "VHA",
+    "Medicare Advantage",
+    "Yes",
+    "Medicare",
+    "CMS",
+    "Department",
+    "Ranking Member Brownley",
+    "What",
+    "Veterans Affairs",
+    "For",
+    "There",
+    "You",
+    "SCI",
+    "They",
+    "PVA",
+    "Nation",
+    "Federal",
+    "While",
+    "One",
+    "When",
+    "However",
+    "Act",
+    "IBX",
+    "These",
+    "HHS",
+    "With",
+    "TOURS Act",
+    "Understanding",
+    "Care",
+    "Freely Associated States",
+    "Health",
+    "Madam Chair",
+    "Office",
+    "Okay",
+    "General Bergman",
+    "Accountability Act",
+    "Secretary"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65579/html/CHRG-119hhrg65579.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4753507350f2d691": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65553/html/CHRG-119shrg65553.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 10985,
+   "about": [
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 59,
+     "per_10k_words": 53.7
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 53,
+     "per_10k_words": 48.2
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 40,
+     "per_10k_words": 36.4
+    }
+   ],
+   "witnesses": [
+    {
+     "name": "Senator Rick Scott",
+     "role": "Chairman"
+    },
+    {
+     "name": "Senator Kirsten E. Gillibrand",
+     "role": "Ranking Member"
+    }
+   ],
+   "speakers": [
+    {
+     "name": "Ms. Baeder",
+     "turns": 35
+    },
+    {
+     "name": "Senator Gillibrand",
+     "turns": 16
+    },
+    {
+     "name": "Mr. Torsekar",
+     "turns": 14
+    },
+    {
+     "name": "Mr. Orlofski",
+     "turns": 13
+    },
+    {
+     "name": "Senator Kim",
+     "turns": 5
+    }
+   ],
+   "terms": [
+    {
+     "term": "supply chain",
+     "count": 35
+    },
+    {
+     "term": "day exclusivity",
+     "count": 15
+    },
+    {
+     "term": "generic drugs",
+     "count": 13
+    },
+    {
+     "term": "federal government",
+     "count": 9
+    },
+    {
+     "term": "north american",
+     "count": 9
+    },
+    {
+     "term": "pharmaceutical supply chain",
+     "count": 9
+    },
+    {
+     "term": "communist china",
+     "count": 8
+    },
+    {
+     "term": "domestic manufacturing",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "I would like to welcome our witness panel of industry and trade experts who are here today to talk about how we can bring drug manufacturing back to the country and stop relying on Communist China and India for our medicines.",
+    "His work has been featured in major publications and I appreciate him being here to discuss the critically important issue of securing our supply chains and bringing generic drug manufacturing back to our country.",
+    "To incentivize the domestic manufacturing of APIs, the FDA has launched a pilot program in October 2025 to accelerate the review process for U.S- manufactured generic drugs."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "brib*",
+     "quote": "Just recently, the Chinese equivalent of FDA leadership got convicted for taking bribes to approve ineffective drugs."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "If another pandemic hits six months from now or a year from now, the first to file on a drug 12 years from now isn't going to help."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 10
+    }
+   ],
+   "orgs": [
+    "FDA",
+    "American",
+    "APIs",
+    "API",
+    "Thank",
+    "United States",
+    "You",
+    "India",
+    "Americans",
+    "Committee",
+    "Congress",
+    "China",
+    "They",
+    "What",
+    "America",
+    "Apotex",
+    "Yes",
+    "NCE-",
+    "Ranking Member Gillibrand",
+    "KSMs",
+    "Communist China",
+    "North American",
+    "NCE",
+    "There",
+    "How",
+    "Response",
+    "COVID",
+    "Federal Government",
+    "CLEAR LABELS Act",
+    "Why",
+    "Like",
+    "October",
+    "Question",
+    "Senate Special Committee",
+    "Aging",
+    "Trump Administration",
+    "Now",
+    "Thanks",
+    "First",
+    "Let"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65553/html/CHRG-119shrg65553.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "9243095bd2928719": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64566/html/CHRG-119hhrg64566.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 25502,
+   "about": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 18,
+     "per_10k_words": 7.1
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 17,
+     "per_10k_words": 6.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Luttrell",
+     "turns": 53
+    },
+    {
+     "name": "Ms. Durham-Aguilera",
+     "turns": 24
+    },
+    {
+     "name": "Mr. Lyle",
+     "turns": 19
+    },
+    {
+     "name": "Mr. Bergman",
+     "turns": 15
+    },
+    {
+     "name": "Mr. McGarvey",
+     "turns": 14
+    }
+   ],
+   "terms": [
+    {
+     "term": "national cemetery",
+     "count": 67
+    },
+    {
+     "term": "arlington national cemetery",
+     "count": 31
+    },
+    {
+     "term": "state and tribal",
+     "count": 26
+    },
+    {
+     "term": "veteran cemeteries",
+     "count": 24
+    },
+    {
+     "term": "national cemeteries",
+     "count": 23
+    },
+    {
+     "term": "veterans cemeteries",
+     "count": 19
+    },
+    {
+     "term": "service members",
+     "count": 19
+    },
+    {
+     "term": "veterans affairs",
+     "count": 18
+    }
+   ],
+   "key_lines": [
+    "Through this mission OAC provides management oversight for 11 Department of War cemeteries and 32 Army cemeteries, which include two national cemeteries, the Soldiers' and Airmen's Home National Cemetery and Arlington National Cemetery.",
+    "This past Memorial Day, working in partnership with the National Cemetery Administration and Arlington National Cemetery, the Travis Manion Foundation empowered more than 2,500 volunteers to visit 78 veteran cemeteries nationwide.",
+    "Along with Arlington National Cemetery, Soldiers' and Airmen's Home National Cemetery is one of two national cemeteries maintained by the Department of the Army."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "ABMC",
+    "State",
+    "NCA",
+    "Thank",
+    "Nation",
+    "Congress",
+    "Department",
+    "Army",
+    "Arlington National Cemetery",
+    "Veterans",
+    "You",
+    "Tribal",
+    "Our",
+    "Kentucky",
+    "American",
+    "Yes",
+    "They",
+    "These",
+    "Federal",
+    "VHA",
+    "Ranking Member McGarvey",
+    "Veterans Affairs",
+    "Americans",
+    "Through",
+    "OAC",
+    "Okay",
+    "ANC",
+    "VCGP",
+    "United States",
+    "There",
+    "National Cemetery Administration",
+    "With",
+    "Well",
+    "Arlington",
+    "For",
+    "America",
+    "Today",
+    "Memorial Day",
+    "American Battle Monuments Commission",
+    "What"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64566/html/CHRG-119hhrg64566.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "f8b28e2f2f3ac512": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-07/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 80,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 4,
+     "per_10k_words": 81.6
+    }
+   ],
+   "topics": [
+    "Russia Sanctions (Executive Session)",
+    "EXECUTIVE RESOLUTION (Executive Session)",
+    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
+    "Jobs Report (Executive Session)",
+    "Tariffs (Executive Session)",
+    "STOP SECRET SPENDING ACT OF 2025",
+    "DOUG LaMALFA FEDERAL DISASTER TAX RELIEF CERTAINTY ACT",
+    "DIVERSITY JURISDICTION INFLATION ADJUSTMENT ACT",
+    "RESOLUTIONS SUBMITTED TODAY",
+    "DIGITAL ASSET MARKET CLARITY ACT OF 2025--Motion to Proceed"
+   ],
+   "speakers": [
+    {
+     "name": "John Thune",
+     "turns": 16
+    },
+    {
+     "name": "Bernie Moreno",
+     "turns": 16
+    },
+    {
+     "name": "Tim Sheehy",
+     "turns": 10
+    },
+    {
+     "name": "John Barrasso",
+     "turns": 8
+    },
+    {
+     "name": "Charles E. Schumer",
+     "turns": 4
+    },
+    {
+     "name": "Bill Cassidy",
+     "turns": 4
+    }
+   ],
+   "flags": [
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 1,
+     "quote": "NATIONAL EMERGENCY MEDICAL SERVICES MEMORIAL EXTENSION ACT"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "quote": "Russia Sanctions (Executive Session)"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-07/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b6a35719eb401a25": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 90,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ca0aadb44b4c54f8": {
+  "at": "2026-12-03T13:29:56+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-116hhrg56466/html/CHRG-116hhrg56466.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 22902,
+   "about": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 19,
+     "per_10k_words": 8.3
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 16,
+     "per_10k_words": 7.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Schakowsky",
+     "turns": 33
+    },
+    {
+     "name": "Mr. Kendall",
+     "turns": 19
+    },
+    {
+     "name": "Mr. Ginsberg",
+     "turns": 17
+    },
+    {
+     "name": "Mr. Donohue",
+     "turns": 13
+    },
+    {
+     "name": "Mrs. Rodgers",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "social media",
+     "count": 117
+    },
+    {
+     "term": "social media companies",
+     "count": 45
+    },
+    {
+     "term": "law enforcement",
+     "count": 33
+    },
+    {
+     "term": "extremist content",
+     "count": 16
+    },
+    {
+     "term": "social media platforms",
+     "count": 13
+    },
+    {
+     "term": "free speech",
+     "count": 12
+    },
+    {
+     "term": "police officers",
+     "count": 12
+    },
+    {
+     "term": "new york",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "Major social media companies, and I am referring to Facebook, YouTube, Instagram, and Twitter, are consistently breaking their pledges to do better to protect Americans from extremist content.",
+    "I speak from experience when I say that when online social media companies are left to regulate themselves, instances of hate, bigotry, and prejudice run rampant under the guise of free speech.",
+    "And then the third thing is to compel social media companies to be accountable and to be transparent by supporting research and enacting legislation so that people like me don't have to experience hate crimes in person or digitally on a daily basis."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "Moreover, Facebook's artificial intelligence flagged these videos as graphic violence, sort of giving it an R rating, enabling them to remain."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "illegal",
+     "quote": "And, even worse, online platforms like Facebook and YouTube make billions of dollars as this goes on, with this stomach-churning stew of illegal activity like the sale of opioids, child sex trafficking, fomenting of violence, online abuse."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 6
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Facebook",
+    "Thank",
+    "Twitter",
+    "Congress",
+    "They",
+    "You",
+    "Well",
+    "There",
+    "Americans",
+    "YouTube",
+    "What",
+    "Mrs",
+    "United States",
+    "Madam Chair",
+    "QAnon",
+    "These",
+    "Telegram",
+    "President",
+    "May",
+    "For",
+    "Can",
+    "Social",
+    "Nazi",
+    "How",
+    "Absolutely",
+    "Yes",
+    "However",
+    "American",
+    "Unfortunately",
+    "Let",
+    "FBI",
+    "Ambassador Ginsberg",
+    "Congressman",
+    "COVID-",
+    "Despite",
+    "Semitism",
+    "Texas",
+    "Chairwoman Schakowsky",
+    "Their",
+    "Now"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-116hhrg56466/html/CHRG-116hhrg56466.htm"
   },
   "rules": "40cc0502e4"
  }

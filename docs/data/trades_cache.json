@@ -5052,6 +5052,183 @@
     "security": "Common",
     "url": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/wk-form4_1796160851.xml"
    }
+  ],
+  "0001193125-26-485643": [
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Sergey Brin",
+    "role": "Director, 10% owner",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "C",
+    "code_label": "Conversion",
+    "shares": 58220.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 95689.0,
+    "plan_10b5_1": false,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Sergey Brin",
+    "role": "Director, 10% owner",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "G",
+    "code_label": "Gift",
+    "shares": 58220.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "sell",
+    "owned_after": 37469.0,
+    "plan_10b5_1": false,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Sergey Brin",
+    "role": "Director, 10% owner",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "G",
+    "code_label": "Gift",
+    "shares": 58220.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "sell",
+    "owned_after": 359101692.0,
+    "plan_10b5_1": false,
+    "security": "Class C Capital Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/ownership.xml"
+   }
+  ],
+  "0001193125-26-485640": [
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "role": "Director",
+    "date": "2026-12-01",
+    "filed": "2026-12-02",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 291.67,
+    "value": 23916.94,
+    "direction": "sell",
+    "owned_after": 19075.0,
+    "plan_10b5_1": false,
+    "security": "Class C Capital Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/ownership.xml"
+   }
+  ],
+  "0000950103-26-018755": [
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 837.0,
+    "price": 630.99,
+    "value": 528138.63,
+    "direction": "sell",
+    "owned_after": 9179.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 630.99,
+    "value": 51741.18,
+    "direction": "sell",
+    "owned_after": 5178.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 57.0,
+    "price": 630.99,
+    "value": 35966.43,
+    "direction": "sell",
+    "owned_after": 605.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 630.99,
+    "value": 51741.18,
+    "direction": "sell",
+    "owned_after": 5178.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-11-30",
+    "filed": "2026-12-02",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 408.0,
+    "price": 630.99,
+    "value": 257443.92,
+    "direction": "sell",
+    "owned_after": 73357.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
+   }
   ]
  },
  "ptr": {
@@ -8325,6 +8502,91 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
    "status": "unparsed",
    "txns": []
+  },
+  "20035340": {
+   "last": "Keating",
+   "first": "William R.",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "MA09",
+   "year": "2026",
+   "filed": "2026-12-01",
+   "doc_id": "20035340",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "Abbvie Inc Note MAT 3/15/34",
+     "ticker": null,
+     "asset_type": "CS",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-16",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Focus Partners IRA Aramark Common Stock (ARMK)",
+     "ticker": "ARMK",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-16",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "Palo Alto Networks, Inc. (PANW)",
+     "ticker": "PANW",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-16",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Focus Partners IRA Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-16",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Focus Partners IRA Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-16",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Focus Partners IRA TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-16",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Focus Partners IRA US Treas Bills MAT 1/06/2026",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2025-11-14",
+     "notified": "2025-11-14",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
   }
  },
  "ticker_cik": {
@@ -21000,6 +21262,126 @@
    "sic": "4833",
    "desc": "Television Broadcasting Stations",
    "name": "GRAY MEDIA, INC"
+  },
+  "1584509": {
+   "sic": "5812",
+   "desc": "Retail-Eating  Places",
+   "name": "Aramark"
+  },
+  "1718939": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "T Stamp Inc"
+  },
+  "1588014": {
+   "sic": "7310",
+   "desc": "Services-Advertising",
+   "name": "ADM ENDEAVORS, INC."
+  },
+  "1641489": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "vTv Therapeutics Inc."
+  },
+  "1157408": {
+   "sic": "8200",
+   "desc": "Services-Educational Services",
+   "name": "Stride, Inc."
+  },
+  "1309402": {
+   "sic": "2860",
+   "desc": "Industrial Organic Chemicals",
+   "name": "Green Plains Inc."
+  },
+  "1841387": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "Candel Therapeutics, Inc."
+  },
+  "1650132": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Four Corners Property Trust, Inc."
+  },
+  "1892492": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Eightco Holdings Inc."
+  },
+  "1872292": {
+   "sic": "2086",
+   "desc": "Bottled & Canned Soft Drinks & Carbonated Waters",
+   "name": "Rainmaker Worldwide Inc."
+  },
+  "857855": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "UNITED COMMUNITY BANKS INC"
+  },
+  "1806904": {
+   "sic": "3751",
+   "desc": "Motorcycles, Bicycles & Parts",
+   "name": "EZGO Technologies Ltd."
+  },
+  "2007825": {
+   "sic": "7374",
+   "desc": "Services-Computer Processing & Data Preparation",
+   "name": "Infleqtion, Inc."
+  },
+  "2042022": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "WhiteFiber, Inc."
+  },
+  "1907982": {
+   "sic": "7374",
+   "desc": "Services-Computer Processing & Data Preparation",
+   "name": "D-Wave Quantum Inc."
+  },
+  "1630805": {
+   "sic": "3433",
+   "desc": "Heating Equipment, Except Electric & Warm Air Furnaces",
+   "name": "Babcock & Wilcox Enterprises, Inc."
+  },
+  "2021728": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Cerebras Systems Inc."
+  },
+  "1838359": {
+   "sic": "7371",
+   "desc": "Services-Computer Programming Services",
+   "name": "Rigetti Computing, Inc."
+  },
+  "1789029": {
+   "sic": "3714",
+   "desc": "Motor Vehicle Parts & Accessories",
+   "name": "Aeva Technologies, Inc."
+  },
+  "1816581": {
+   "sic": "3569",
+   "desc": "General Industrial Machinery & Equipment, NEC",
+   "name": "Ouster, Inc."
+  },
+  "1687187": {
+   "sic": "1220",
+   "desc": "Silver Ores",
+   "name": "Ramaco Resources, Inc."
+  },
+  "1853868": {
+   "sic": "4911",
+   "desc": "Electric Services",
+   "name": "Fervo Energy Co"
+  },
+  "2109150": {
+   "sic": "3621",
+   "desc": "Motors & Generators",
+   "name": "INNIO N.V."
+  },
+  "1083301": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "TERAWULF INC."
   }
  }
 }

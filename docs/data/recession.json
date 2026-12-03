@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-02T13:23:05+00:00",
+ "updated": "2026-12-03T13:29:56+00:00",
  "overall": "warning",
  "counts": {
-  "clear": 5,
-  "watch": 4,
-  "warning": 5
+  "clear": 8,
+  "watch": 3,
+  "warning": 3
  },
  "overall_rule": "Warning when 3+ lights are red · Watch when any light is red or 3+ are yellow · otherwise Clear. Counting lights is a rule of thumb, not a model.",
  "indicators": [
   {
    "id": "vix",
    "label": "VIX (fear gauge)",
-   "status": "watch",
-   "value": 22.0,
+   "status": "clear",
+   "value": 19.3,
    "unit": "",
-   "reading": "22.0: elevated nerves",
+   "reading": "19.3: calm market",
    "rule": "Clear under 20 · Watch 20–30 · Warning 30+",
    "why": "Expected 30-day swings in the S&P 500, priced from options. Spikes come with selloffs; it spent long stretches above 30 during the 2008 and 2020 recessions.",
    "source": "CBOE via FRED",
    "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "chart": {
     "points": [
      [
@@ -435,8 +435,8 @@
       23.81
      ],
      [
-      "2026-11-30",
-      21.96
+      "2026-12-01",
+      19.26
      ]
     ],
     "bands": [
@@ -450,14 +450,14 @@
    "id": "t10y3m",
    "label": "Yield curve: 10-year minus 3-month",
    "status": "watch",
-   "value": 0.61,
+   "value": 0.74,
    "unit": "pts",
-   "reading": "+0.61 pts: back above zero after 95 trading days inverted in 2 years",
+   "reading": "+0.74 pts: back above zero after 94 trading days inverted in 2 years",
    "rule": "Warning below 0 · Watch if positive again after a long inversion (recessions have often started after the curve un-inverts) · Clear otherwise",
    "why": "When the 10-year Treasury pays less than shorter bonds, lenders expect rate cuts ahead, usually because they expect a slowdown. The 10y–3m curve inverted before each of the 8 recessions since 1968, but the lead time has run from months to about two years, so it says 'conditions are ripe', not 'when'.",
    "source": "US Treasury via FRED",
    "source_url": "https://fred.stlouisfed.org/series/T10Y3M",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "chart": {
     "points": [
      [
@@ -889,8 +889,8 @@
       0.55
      ],
      [
-      "2026-11-30",
-      0.61
+      "2026-12-02",
+      0.74
      ]
     ],
     "bands": [
@@ -899,21 +899,21 @@
     "fmt": ".2f"
    },
    "m": {
-    "inverted_days_2y": 95
+    "inverted_days_2y": 94
    }
   },
   {
    "id": "t10y2y",
    "label": "Yield curve: 10-year minus 2-year",
    "status": "clear",
-   "value": 0.19,
+   "value": 0.21,
    "unit": "pts",
-   "reading": "+0.19 pts: normal slope",
+   "reading": "+0.21 pts: normal slope",
    "rule": "Warning below 0 · Watch if positive again after a long inversion (recessions have often started after the curve un-inverts) · Clear otherwise",
    "why": "When the 10-year Treasury pays less than shorter bonds, lenders expect rate cuts ahead, usually because they expect a slowdown. The 10y–3m curve inverted before each of the 8 recessions since 1968, but the lead time has run from months to about two years, so it says 'conditions are ripe', not 'when'.",
    "source": "US Treasury via FRED",
    "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "chart": {
     "points": [
      [
@@ -1345,8 +1345,8 @@
       0.28
      ],
      [
-      "2026-11-30",
-      0.19
+      "2026-12-02",
+      0.21
      ]
     ],
     "bands": [
@@ -3231,447 +3231,447 @@
    "why": "The Fed's overnight rate, which sets the floor for most borrowing costs.",
    "source": "Federal Reserve via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "chart": {
     "points": [
      [
-      "2025-09-20",
+      "2025-09-21",
       4.08
      ],
      [
-      "2025-09-24",
+      "2025-09-25",
       4.09
      ],
      [
-      "2025-09-28",
+      "2025-09-29",
       4.09
      ],
      [
-      "2025-10-02",
+      "2025-10-03",
       4.09
      ],
      [
-      "2025-10-06",
+      "2025-10-07",
       4.09
      ],
      [
-      "2025-10-10",
+      "2025-10-11",
       4.1
      ],
      [
-      "2025-10-14",
+      "2025-10-15",
       4.1
      ],
      [
-      "2025-10-18",
+      "2025-10-19",
       4.11
      ],
      [
-      "2025-10-22",
+      "2025-10-23",
       4.11
      ],
      [
-      "2025-10-26",
-      4.11
+      "2025-10-27",
+      4.12
      ],
      [
-      "2025-10-30",
+      "2025-10-31",
+      3.86
+     ],
+     [
+      "2025-11-04",
       3.87
      ],
      [
-      "2025-11-03",
+      "2025-11-08",
       3.87
      ],
      [
-      "2025-11-07",
+      "2025-11-12",
       3.87
      ],
      [
-      "2025-11-11",
-      3.87
-     ],
-     [
-      "2025-11-15",
+      "2025-11-16",
       3.88
      ],
      [
-      "2025-11-19",
+      "2025-11-20",
       3.88
      ],
      [
-      "2025-11-23",
+      "2025-11-24",
       3.88
      ],
      [
-      "2025-11-27",
-      3.88
-     ],
-     [
-      "2025-12-01",
+      "2025-11-28",
       3.89
      ],
      [
-      "2025-12-05",
+      "2025-12-02",
       3.89
      ],
      [
-      "2025-12-09",
+      "2025-12-06",
       3.89
      ],
      [
-      "2025-12-13",
+      "2025-12-10",
+      3.89
+     ],
+     [
+      "2025-12-14",
       3.64
      ],
      [
-      "2025-12-17",
+      "2025-12-18",
       3.64
      ],
      [
-      "2025-12-21",
+      "2025-12-22",
       3.64
      ],
      [
-      "2025-12-25",
+      "2025-12-26",
       3.64
      ],
      [
-      "2025-12-29",
+      "2025-12-30",
       3.64
      ],
      [
-      "2026-01-02",
+      "2026-01-03",
       3.64
      ],
      [
-      "2026-01-06",
+      "2026-01-07",
       3.64
      ],
      [
-      "2026-01-10",
+      "2026-01-11",
       3.64
      ],
      [
-      "2026-01-14",
+      "2026-01-15",
       3.64
      ],
      [
-      "2026-01-18",
+      "2026-01-19",
       3.64
      ],
      [
-      "2026-01-22",
+      "2026-01-23",
       3.64
      ],
      [
-      "2026-01-26",
+      "2026-01-27",
       3.64
      ],
      [
-      "2026-01-30",
+      "2026-01-31",
       3.64
      ],
      [
-      "2026-02-03",
+      "2026-02-04",
       3.64
      ],
      [
-      "2026-02-07",
+      "2026-02-08",
       3.64
      ],
      [
-      "2026-02-11",
+      "2026-02-12",
       3.64
      ],
      [
-      "2026-02-15",
+      "2026-02-16",
       3.64
      ],
      [
-      "2026-02-19",
+      "2026-02-20",
       3.64
      ],
      [
-      "2026-02-23",
+      "2026-02-24",
       3.64
      ],
      [
-      "2026-02-27",
+      "2026-02-28",
       3.64
      ],
      [
-      "2026-03-03",
+      "2026-03-04",
       3.64
      ],
      [
-      "2026-03-07",
+      "2026-03-08",
       3.64
      ],
      [
-      "2026-03-11",
+      "2026-03-12",
       3.64
      ],
      [
-      "2026-03-15",
+      "2026-03-16",
       3.64
      ],
      [
-      "2026-03-19",
+      "2026-03-20",
       3.64
      ],
      [
-      "2026-03-23",
+      "2026-03-24",
       3.64
      ],
      [
-      "2026-03-27",
+      "2026-03-28",
       3.64
      ],
      [
-      "2026-03-31",
+      "2026-04-01",
       3.64
      ],
      [
-      "2026-04-04",
+      "2026-04-05",
       3.64
      ],
      [
-      "2026-04-08",
+      "2026-04-09",
       3.64
      ],
      [
-      "2026-04-12",
+      "2026-04-13",
       3.64
      ],
      [
-      "2026-04-16",
+      "2026-04-17",
       3.64
      ],
      [
-      "2026-04-20",
+      "2026-04-21",
       3.64
      ],
      [
-      "2026-04-24",
+      "2026-04-25",
       3.64
      ],
      [
-      "2026-04-28",
+      "2026-04-29",
       3.64
      ],
      [
-      "2026-05-02",
+      "2026-05-03",
       3.64
      ],
      [
-      "2026-05-06",
-      3.64
-     ],
-     [
-      "2026-05-10",
+      "2026-05-07",
       3.63
      ],
      [
-      "2026-05-14",
+      "2026-05-11",
       3.63
      ],
      [
-      "2026-05-18",
+      "2026-05-15",
       3.63
      ],
      [
-      "2026-05-22",
+      "2026-05-19",
       3.62
      ],
      [
-      "2026-05-26",
+      "2026-05-23",
       3.62
      ],
      [
-      "2026-05-30",
+      "2026-05-27",
       3.62
      ],
      [
-      "2026-06-03",
+      "2026-05-31",
       3.62
      ],
      [
-      "2026-06-07",
+      "2026-06-04",
       3.62
      ],
      [
-      "2026-06-11",
+      "2026-06-08",
       3.62
      ],
      [
-      "2026-06-15",
-      3.63
-     ],
-     [
-      "2026-06-19",
-      3.63
-     ],
-     [
-      "2026-06-23",
-      3.63
-     ],
-     [
-      "2026-06-27",
-      3.63
-     ],
-     [
-      "2026-07-01",
-      3.63
-     ],
-     [
-      "2026-07-05",
-      3.63
-     ],
-     [
-      "2026-07-09",
+      "2026-06-12",
       3.62
      ],
      [
-      "2026-07-13",
+      "2026-06-16",
+      3.63
+     ],
+     [
+      "2026-06-20",
+      3.63
+     ],
+     [
+      "2026-06-24",
+      3.63
+     ],
+     [
+      "2026-06-28",
+      3.63
+     ],
+     [
+      "2026-07-02",
+      3.63
+     ],
+     [
+      "2026-07-06",
+      3.63
+     ],
+     [
+      "2026-07-10",
       3.62
      ],
      [
-      "2026-07-17",
+      "2026-07-14",
       3.63
      ],
      [
-      "2026-07-21",
+      "2026-07-18",
       3.63
      ],
      [
-      "2026-07-25",
+      "2026-07-22",
       3.63
      ],
      [
-      "2026-07-29",
+      "2026-07-26",
       3.63
      ],
      [
-      "2026-08-02",
+      "2026-07-30",
       3.63
      ],
      [
-      "2026-08-06",
+      "2026-08-03",
       3.63
      ],
      [
-      "2026-08-10",
+      "2026-08-07",
       3.63
      ],
      [
-      "2026-08-14",
+      "2026-08-11",
       3.63
      ],
      [
-      "2026-08-18",
+      "2026-08-15",
       3.63
      ],
      [
-      "2026-08-22",
+      "2026-08-19",
       3.63
      ],
      [
-      "2026-08-26",
+      "2026-08-23",
       3.63
      ],
      [
-      "2026-08-30",
+      "2026-08-27",
       3.63
      ],
      [
-      "2026-09-03",
+      "2026-08-31",
       3.63
      ],
      [
-      "2026-09-07",
+      "2026-09-04",
       3.63
      ],
      [
-      "2026-09-11",
+      "2026-09-08",
       3.63
      ],
      [
-      "2026-09-15",
+      "2026-09-12",
       3.63
      ],
      [
-      "2026-09-19",
+      "2026-09-16",
+      3.63
+     ],
+     [
+      "2026-09-20",
       3.88
      ],
      [
-      "2026-09-23",
+      "2026-09-24",
       3.88
      ],
      [
-      "2026-09-27",
+      "2026-09-28",
       3.88
      ],
      [
-      "2026-10-01",
+      "2026-10-02",
       3.88
      ],
      [
-      "2026-10-05",
+      "2026-10-06",
       3.88
      ],
      [
-      "2026-10-09",
+      "2026-10-10",
       3.88
      ],
      [
-      "2026-10-13",
+      "2026-10-14",
       3.88
      ],
      [
-      "2026-10-17",
+      "2026-10-18",
       3.88
      ],
      [
-      "2026-10-21",
+      "2026-10-22",
       3.88
      ],
      [
-      "2026-10-25",
+      "2026-10-26",
       3.88
      ],
      [
-      "2026-10-29",
+      "2026-10-30",
       3.88
      ],
      [
-      "2026-11-02",
+      "2026-11-03",
       3.88
      ],
      [
-      "2026-11-06",
+      "2026-11-07",
       3.88
      ],
      [
-      "2026-11-10",
+      "2026-11-11",
       3.88
      ],
      [
-      "2026-11-14",
+      "2026-11-15",
       3.88
      ],
      [
-      "2026-11-18",
+      "2026-11-19",
       3.88
      ],
      [
-      "2026-11-22",
+      "2026-11-23",
       3.88
      ],
      [
-      "2026-11-26",
+      "2026-11-27",
       3.88
      ],
      [
-      "2026-11-30",
+      "2026-12-01",
       3.89
      ]
     ],
@@ -3685,15 +3685,15 @@
   {
    "id": "tech_sp500",
    "label": "S&P 500: weekly RSI · MACD · Bollinger",
-   "status": "warning",
-   "value": 48,
+   "status": "clear",
+   "value": 49,
    "unit": "RSI",
-   "reading": "MACD below zero and below its signal: weekly downtrend",
+   "reading": "RSI 49, MACD below signal, inside the bands: no stress",
    "rule": "Warning: RSI under 30, MACD below zero and below signal, or a close under the lower band · Watch: RSI over 70, a fresh MACD cross down, a close over the upper band, or a 2-year band squeeze",
    "why": "Chart signals of momentum and volatility for the whole index, weekly so daily noise drops out. They show what the market is doing, not why, and they flip often; use them to time a closer look, not to call a recession.",
    "source": "FRED daily closes (computed here)",
    "source_url": "https://fred.stlouisfed.org/series/SP500",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "chart": {
     "points": [
      [
@@ -4109,8 +4109,8 @@
       46.3
      ],
      [
-      "2026-11-30",
-      47.5
+      "2026-12-02",
+      48.9
      ]
     ],
     "bands": [
@@ -4120,11 +4120,11 @@
     "fmt": ".0f"
    },
    "detail": {
-    "rsi": 47.5,
+    "rsi": 48.9,
     "macd_above_signal": false,
-    "macd_above_zero": false,
-    "percent_b": 0.23,
-    "band_width_pct": 11.2,
+    "macd_above_zero": true,
+    "percent_b": 0.29,
+    "band_width_pct": 11.1,
     "squeeze": false
    }
   },
@@ -4139,7 +4139,7 @@
    "why": "Chart signals of momentum and volatility for the whole index, weekly so daily noise drops out. They show what the market is doing, not why, and they flip often; use them to time a closer look, not to call a recession.",
    "source": "FRED daily closes (computed here)",
    "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "chart": {
     "points": [
      [
@@ -4555,8 +4555,8 @@
       43.4
      ],
      [
-      "2026-12-01",
-      47.2
+      "2026-12-02",
+      46.6
      ]
     ],
     "bands": [
@@ -4566,26 +4566,26 @@
     "fmt": ".0f"
    },
    "detail": {
-    "rsi": 47.2,
+    "rsi": 46.6,
     "macd_above_signal": false,
     "macd_above_zero": false,
-    "percent_b": 0.28,
-    "band_width_pct": 17.8,
+    "percent_b": 0.26,
+    "band_width_pct": 17.9,
     "squeeze": false
    }
   },
   {
    "id": "tech_djia",
    "label": "Dow: weekly RSI · MACD · Bollinger",
-   "status": "warning",
-   "value": 49,
+   "status": "clear",
+   "value": 50,
    "unit": "RSI",
-   "reading": "MACD below zero and below its signal: weekly downtrend",
+   "reading": "RSI 50, MACD below signal, inside the bands: no stress",
    "rule": "Warning: RSI under 30, MACD below zero and below signal, or a close under the lower band · Watch: RSI over 70, a fresh MACD cross down, a close over the upper band, or a 2-year band squeeze",
    "why": "Chart signals of momentum and volatility for the whole index, weekly so daily noise drops out. They show what the market is doing, not why, and they flip often; use them to time a closer look, not to call a recession.",
    "source": "FRED daily closes (computed here)",
    "source_url": "https://fred.stlouisfed.org/series/DJIA",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "chart": {
     "points": [
      [
@@ -5001,8 +5001,8 @@
       48.0
      ],
      [
-      "2026-12-01",
-      48.7
+      "2026-12-02",
+      50.0
      ]
     ],
     "bands": [
@@ -5012,11 +5012,11 @@
     "fmt": ".0f"
    },
    "detail": {
-    "rsi": 48.7,
+    "rsi": 50.0,
     "macd_above_signal": false,
-    "macd_above_zero": false,
-    "percent_b": 0.28,
-    "band_width_pct": 9.9,
+    "macd_above_zero": true,
+    "percent_b": 0.34,
+    "band_width_pct": 9.8,
     "squeeze": false
    }
   }
@@ -5030,7 +5030,7 @@
    "history": "Bianco Research measured an average of 334 days from first inversion to recession, but only about 66 days from un-inversion to recession (2001, 2007 and 2020 all followed this pattern).",
    "caveat": "This cycle the curve first un-inverted in late 2024 and no recession had been declared as of mid-2026, so the 66-day average has already failed once this cycle.",
    "state": "on",
-   "evidence": "positive at +0.61 pts after 95 trading days inverted in the last 2 years"
+   "evidence": "positive at +0.74 pts after 94 trading days inverted in the last 2 years"
   },
   {
    "id": "stagflation",
@@ -5048,7 +5048,7 @@
    "history": "1970s stop-go policy, and 2022–23, when the Fed kept hiking despite an inverted curve.",
    "caveat": "Core inflation (no food or energy) matters more to the Fed; a spike in energy prices alone often fades.",
    "state": "near",
-   "evidence": "CPI 4.1%, curve +0.61 pts"
+   "evidence": "CPI 4.1%, curve +0.74 pts"
   },
   {
    "id": "fear_trend",
@@ -5057,7 +5057,7 @@
    "history": "Short spikes: 2011, 2015, 2018, 2022. Long stretches above 30: 2008–09 and 2020.",
    "caveat": "Whether it fades depends on the jobs data. Check the Sahm and claims lights before reading a spike as the start of something bigger.",
    "state": "near",
-   "evidence": "VIX 22.0; Nasdaq weekly light: warning"
+   "evidence": "VIX 19.3; Nasdaq weekly light: warning"
   },
   {
    "id": "curve_cuts",
@@ -5066,7 +5066,7 @@
    "history": "First cut after the 10y–3m curve first inverted: about 6 months (mid-2000 → Jan 2001), about 20 months (Jan 2006 → Sep 2007), about 4 months (Mar 2019 → Jul 2019), about 23 months (Oct 2022 → Sep 2024).",
    "caveat": "The curve shows what traders expect, not what the Fed must do. If inflation stays high the Fed can hold rates up anyway, as it did through 2023.",
    "state": "off",
-   "evidence": "10y–3m is +0.61 pts; the Fed is hiking"
+   "evidence": "10y–3m is +0.74 pts; the Fed is hiking"
   },
   {
    "id": "ai_bust",
