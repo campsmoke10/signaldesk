@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-03T13:33:38+00:00",
+ "generated": "2026-12-04T12:25:09+00:00",
  "watch": [
+  {
+   "id": "5521effd3df3fdf9",
+   "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+   "date": "2026-12-03",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
+     "how": "name"
+    },
+    {
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
+     "how": "name"
+    },
+    {
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
   {
    "id": "a1590c0d912ba4a9",
    "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
@@ -415,6 +442,66 @@
   }
  ],
  "all": [
+  {
+   "id": "1df2b32cdaedf221",
+   "title": "FTC Sends Payments to Consumers Harmed by Leader Automotive Group’s Deceptive Pricing Practices",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+   "date": "2026-12-03",
+   "action": "other",
+   "action_label": "Other FTC news",
+   "why": "",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "825daa0a01e39f10",
+   "title": "FTC Urges Court to Reject the District of Columbia’s Attempt to Twist Deception Law to Impose Liability for Failure to Disclose Alleged Climate Impacts of Gasoline",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+   "date": "2026-12-03",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "5521effd3df3fdf9",
+   "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+   "date": "2026-12-03",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
+     "how": "name"
+    },
+    {
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
+     "how": "name"
+    },
+    {
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "6b194247009f90e2",
+   "title": "Spray Foam Genie Settles FTC Charges the Franchisor Violated the Franchise Rule",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+   "date": "2026-12-03",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [],
+   "crypto": false
+  },
   {
    "id": "c0ee617c7aab9125",
    "title": "FTC Releases Annual Report on Ethanol Market Concentration",

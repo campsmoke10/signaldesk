@@ -5229,6 +5229,153 @@
     "security": "Class A Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
    }
+  ],
+  "0001140361-26-046868": [
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 2398.0,
+    "price": 350.93,
+    "value": 841530.14,
+    "direction": "sell",
+    "owned_after": 20404.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/form4.xml"
+   }
+  ],
+  "0001018724-26-000060": [
+   {
+    "kind": "insider",
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "insider": "Herrington Douglas J",
+    "role": "CEO Worldwide Amazon Stores",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 1000.0,
+    "price": 254.52,
+    "value": 254520.0,
+    "direction": "sell",
+    "owned_after": 487835.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock, par value $.01  per share",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/wk-form4_1796333012.xml"
+   }
+  ],
+  "0001579299-26-000031": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Bartlett Daniel J",
+    "role": "Executive Vice President",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 3220.0,
+    "price": 129.335,
+    "value": 416458.7,
+    "direction": "sell",
+    "owned_after": 592892.533,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000157929926000031/wk-form4_1796335073.xml"
+   }
+  ],
+  "0002110304-26-000026": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Guggina David W",
+    "role": "Executive Vice President",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 117.725,
+    "price": 130.03,
+    "value": 15307.78,
+    "direction": "sell",
+    "owned_after": 124370.952,
+    "plan_10b5_1": false,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000211030426000026/wk-form4_1796335067.xml"
+   }
+  ],
+  "0002110643-26-000024": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Milum Dwayne M",
+    "role": "SVP & Controller",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 121.609,
+    "price": 130.03,
+    "value": 15812.82,
+    "direction": "sell",
+    "owned_after": 40971.627,
+    "plan_10b5_1": false,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000211064326000024/wk-form4_1796335061.xml"
+   }
+  ],
+  "0002058309-26-000022": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Dallaire Seth",
+    "role": "Executive Vice President",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 386.619,
+    "price": 130.03,
+    "value": 50272.07,
+    "direction": "sell",
+    "owned_after": 376082.68,
+    "plan_10b5_1": false,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000022/wk-form4_1796335055.xml"
+   }
+  ],
+  "0001886367-26-000032": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Watkins Latriece",
+    "role": "Executive Vice President",
+    "date": "2026-12-01",
+    "filed": "2026-12-03",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 227.113,
+    "price": 130.03,
+    "value": 29531.5,
+    "direction": "sell",
+    "owned_after": 109977.7522,
+    "plan_10b5_1": false,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000188636726000032/wk-form4_1796335049.xml"
+   }
   ]
  },
  "ptr": {
@@ -8585,6 +8732,31 @@
      "date": "2025-11-14",
      "notified": "2025-11-14",
      "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "20035601": {
+   "last": "Dingell",
+   "first": "Debbie",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "MI06",
+   "year": "2026",
+   "filed": "2026-12-02",
+   "doc_id": "20035601",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-23",
+     "notified": "2026-11-30",
+     "amount": "$15,001 - $50,000"
     }
    ]
   }
@@ -21382,6 +21554,176 @@
    "sic": "6199",
    "desc": "Finance Services",
    "name": "TERAWULF INC."
+  },
+  "1730984": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "BayCom Corp"
+  },
+  "1040130": {
+   "sic": "5912",
+   "desc": "Retail-Drug Stores and Proprietary Stores",
+   "name": "PETMED EXPRESS INC"
+  },
+  "1069533": {
+   "sic": "4923",
+   "desc": "Natural Gas Transmisison & Distribution",
+   "name": "RGC RESOURCES INC"
+  },
+  "1803696": {
+   "sic": "4841",
+   "desc": "Cable & Other Pay Television Services",
+   "name": "Adeia Inc."
+  },
+  "1892704": {
+   "sic": "3480",
+   "desc": "Ordnance & Accessories, (No Vehicles/Guided Missiles)",
+   "name": "First Breach, Inc."
+  },
+  "1710482": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "John Marshall Bancorp, Inc."
+  },
+  "1325670": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Primis Financial Corp."
+  },
+  "1411690": {
+   "sic": "3826",
+   "desc": "Laboratory Analytical Instruments",
+   "name": "Bionano Genomics, Inc."
+  },
+  "1584831": {
+   "sic": "6331",
+   "desc": "Fire, Marine & Casualty Insurance",
+   "name": "OXBRIDGE RE HOLDINGS Ltd"
+  },
+  "1474167": {
+   "sic": "5122",
+   "desc": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+   "name": "Cosmos Health Inc."
+  },
+  "1791942": {
+   "sic": "2011",
+   "desc": "Meat Packing Plants",
+   "name": "JBS N.V."
+  },
+  "1653242": {
+   "sic": "6029",
+   "desc": "Commercial Banks, NEC",
+   "name": "Bank of N.T. Butterfield & Son Ltd"
+  },
+  "1755953": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "American Bitcoin Corp."
+  },
+  "1758021": {
+   "sic": "3089",
+   "desc": "Plastics Products, NEC",
+   "name": "Karat Packaging Inc."
+  },
+  "1774342": {
+   "sic": "",
+   "desc": "",
+   "name": "Nuveen Municipal Credit Opportunities Fund"
+  },
+  "1991792": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "CG Oncology, Inc."
+  },
+  "2084261": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "URSB Bancorp, Inc."
+  },
+  "900391": {
+   "sic": "2510",
+   "desc": "Household Furniture",
+   "name": "NATUZZI S P A"
+  },
+  "723254": {
+   "sic": "2320",
+   "desc": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+   "name": "CINTAS CORP"
+  },
+  "717954": {
+   "sic": "7200",
+   "desc": "Services-Personal Services",
+   "name": "UNIFIRST CORP"
+  },
+  "1318605": {
+   "sic": "3711",
+   "desc": "Motor Vehicles & Passenger Car Bodies",
+   "name": "Tesla, Inc."
+  },
+  "1931717": {
+   "sic": "3640",
+   "desc": "Electric Lighting & Wiring Equipment",
+   "name": "CCSC Technology International Holdings Ltd"
+  },
+  "1859690": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Arqit Quantum Inc."
+  },
+  "1253689": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "CRESCENT BIOPHARMA, INC."
+  },
+  "1824920": {
+   "sic": "7373",
+   "desc": "Services-Computer Integrated Systems Design",
+   "name": "IonQ, Inc."
+  },
+  "1462056": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Backblaze, Inc."
+  },
+  "855658": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "LATTICE SEMICONDUCTOR CORP"
+  },
+  "2110029": {
+   "sic": "3620",
+   "desc": "Electrical Industrial Apparatus",
+   "name": "ERock, Inc."
+  },
+  "2063196": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Netskope Inc"
+  },
+  "1040470": {
+   "sic": "3825",
+   "desc": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+   "name": "AEHR TEST SYSTEMS"
+  },
+  "2023554": {
+   "sic": "3572",
+   "desc": "Computer Storage Devices",
+   "name": "Sandisk Corp"
+  },
+  "1806540": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "Lycia Therapeutics, Inc."
+  },
+  "1758009": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Quantum Computing Inc."
+  },
+  "1513845": {
+   "sic": "7370",
+   "desc": "Services-Computer Programming, Data Processing, Etc.",
+   "name": "Nebius Group N.V."
   }
  }
 }
