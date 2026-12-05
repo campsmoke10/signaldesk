@@ -5376,6 +5376,27 @@
     "security": "Common",
     "url": "https://www.sec.gov/Archives/edgar/data/104169/000188636726000032/wk-form4_1796335049.xml"
    }
+  ],
+  "0001197647-26-000015": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "COXE TENCH",
+    "role": "Director",
+    "date": "2026-12-02",
+    "filed": "2026-12-04",
+    "code": "G",
+    "code_label": "Gift",
+    "shares": 500000.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "sell",
+    "owned_after": 22671360.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml"
+   }
   ]
  },
  "ptr": {
@@ -8756,6 +8777,170 @@
      "type": "Sale",
      "date": "2026-11-23",
      "notified": "2026-11-30",
+     "amount": "$15,001 - $50,000"
+    }
+   ]
+  },
+  "20036879": {
+   "last": "Biggs",
+   "first": "Sheri",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "SC03",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "20036879",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Spouse",
+     "asset": "BARCLAYS BANK PLC",
+     "ticker": null,
+     "asset_type": "CS",
+     "type": "Purchase",
+     "date": "2026-10-26",
+     "notified": "2026-11-13",
+     "amount": null
+    },
+    {
+     "owner": "Spouse",
+     "asset": "JP Morgan Chase Finance",
+     "ticker": null,
+     "asset_type": "CS",
+     "type": "Sale",
+     "date": "2026-10-23",
+     "notified": "2026-11-13",
+     "amount": "$500,001 - $1,000,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Morgan Stanley Finance",
+     "ticker": null,
+     "asset_type": "CS",
+     "type": "Sale",
+     "date": "2026-10-23",
+     "notified": "2026-11-13",
+     "amount": null
+    },
+    {
+     "owner": "Self",
+     "asset": "account. SP Morgan Stanley Finance",
+     "ticker": null,
+     "asset_type": "CS",
+     "type": "Purchase",
+     "date": "2026-10-26",
+     "notified": "2026-11-13",
+     "amount": null
+    },
+    {
+     "owner": "Spouse",
+     "asset": "SL Partners VII (ICapital) Fund",
+     "ticker": null,
+     "asset_type": "HN",
+     "type": "Purchase",
+     "date": "2026-10-22",
+     "notified": "2026-11-13",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "20037952": {
+   "last": "Hageman",
+   "first": "Harriet",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "WY00",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "20037952",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Spouse",
+     "asset": "Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-09",
+     "notified": "2026-11-09",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-09",
+     "notified": "2026-11-09",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "20037958": {
+   "last": "Liccardo",
+   "first": "Sam T.",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "CA16",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "20037958",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "Federal Home Loan Bank bonds",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2026-11-30",
+     "notified": "2026-11-30",
+     "amount": "$15,001 - $50,000"
+    }
+   ]
+  },
+  "20037954": {
+   "last": "Miller",
+   "first": "Max",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "OH07",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "20037954",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037956": {
+   "last": "Suozzi",
+   "first": "Thomas",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "NY03",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "20037956",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "US Treasury Bill",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2026-11-19",
+     "notified": "2026-12-03",
      "amount": "$15,001 - $50,000"
     }
    ]
@@ -21724,6 +21909,201 @@
    "sic": "7370",
    "desc": "Services-Computer Programming, Data Processing, Etc.",
    "name": "Nebius Group N.V."
+  },
+  "1000228": {
+   "sic": "5047",
+   "desc": "Wholesale-Medical, Dental & Hospital Equipment & Supplies",
+   "name": "HENRY SCHEIN INC"
+  },
+  "1979330": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "NB Bancorp, Inc."
+  },
+  "1533615": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Chiron Real Estate Inc."
+  },
+  "1979414": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "NEONC TECHNOLOGIES HOLDINGS, INC."
+  },
+  "1468642": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "Aura Minerals Inc."
+  },
+  "1711375": {
+   "sic": "3241",
+   "desc": "Cement, Hydraulic",
+   "name": "Loma Negra Compania Industrial Argentina Sociedad Anonima"
+  },
+  "1375877": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Canadian Solar Inc."
+  },
+  "1120193": {
+   "sic": "6200",
+   "desc": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "name": "NASDAQ, INC."
+  },
+  "1852207": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Bold Eagle Acquisition Corp."
+  },
+  "1389050": {
+   "sic": "4922",
+   "desc": "Natural Gas Transmission",
+   "name": "Archrock, Inc."
+  },
+  "1539838": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Diamondback Energy, Inc."
+  },
+  "1018724": {
+   "sic": "5961",
+   "desc": "Retail-Catalog & Mail-Order Houses",
+   "name": "AMAZON COM INC"
+  },
+  "879764": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "TotalEnergies SE"
+  },
+  "1003935": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "NICE Ltd."
+  },
+  "1789832": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Hess Midstream LP"
+  },
+  "93410": {
+   "sic": "2911",
+   "desc": "Petroleum Refining",
+   "name": "CHEVRON CORP"
+  },
+  "1113232": {
+   "sic": "3559",
+   "desc": "Special Industry Machinery, NEC",
+   "name": "AXCELIS TECHNOLOGIES INC"
+  },
+  "103145": {
+   "sic": "3559",
+   "desc": "Special Industry Machinery, NEC",
+   "name": "VEECO INSTRUMENTS INC"
+  },
+  "2133022": {
+   "sic": "3571",
+   "desc": "Electronic Computers",
+   "name": "Oura Inc."
+  },
+  "1338940": {
+   "sic": "7371",
+   "desc": "Services-Computer Programming Services",
+   "name": "Perion Network Ltd."
+  },
+  "1776985": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "BioNTech SE"
+  },
+  "1727196": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "Scholar Rock Holding Corp"
+  },
+  "1750735": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "Meridian Corp"
+  },
+  "821026": {
+   "sic": "5150",
+   "desc": "Wholesale-Farm Product Raw Materials",
+   "name": "Andersons, Inc."
+  },
+  "1820721": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Array Technologies, Inc."
+  },
+  "750686": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "CAMDEN NATIONAL CORP"
+  },
+  "832489": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "GeoVax Labs, Inc."
+  },
+  "1655210": {
+   "sic": "2000",
+   "desc": "Food and Kindred Products",
+   "name": "BEYOND MEAT, INC."
+  },
+  "1720265": {
+   "sic": "6221",
+   "desc": "Commodity Contracts Brokers & Dealers",
+   "name": "Zcash ETF"
+  },
+  "1477333": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Cloudflare, Inc."
+  },
+  "1811063": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Nuvation Bio Inc."
+  },
+  "1262039": {
+   "sic": "3577",
+   "desc": "Computer Peripheral Equipment, NEC",
+   "name": "Fortinet, Inc."
+  },
+  "1984060": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Atlas Energy Solutions Inc."
+  },
+  "1583708": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "SentinelOne, Inc."
+  },
+  "1831097": {
+   "sic": "8090",
+   "desc": "Services-Misc Health & Allied Services, NEC",
+   "name": "agilon health, inc."
+  },
+  "2013649": {
+   "sic": "5810",
+   "desc": "Retail-Eating & Drinking Places",
+   "name": "Chagee Holdings Ltd."
+  },
+  "1819989": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Cipher Digital Inc."
+  },
+  "1535527": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "CrowdStrike Holdings, Inc."
+  },
+  "1048695": {
+   "sic": "3576",
+   "desc": "Computer Communications Equipment",
+   "name": "F5, INC."
   }
  }
 }

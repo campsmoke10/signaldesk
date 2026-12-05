@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-04T12:20:44+00:00",
+ "generated": "2026-12-05T12:06:57+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "NVDA",
+   "company": "NVIDIA CORP",
+   "insider": "COXE TENCH",
+   "role": "Director",
+   "date": "2026-12-02",
+   "filed": "2026-12-04",
+   "code": "G",
+   "code_label": "Gift",
+   "shares": 500000.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "sell",
+   "owned_after": 22671360.0,
+   "plan_10b5_1": true,
+   "security": "Common",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml"
+  },
   {
    "kind": "insider",
    "ticker": "AAPL",
@@ -4051,6 +4070,425 @@
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sam T. Liccardo",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA16",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Federal Home Loan Bank bonds",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-11-30",
+   "amount": "$15,001 - $50,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 3,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Thomas R. Suozzi",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "NY03",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "US Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-11-19",
+   "amount": "$15,001 - $50,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 14,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSWM"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Harriet M. Hageman",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WY00",
+   "committees": [
+    {
+     "id": "HSII",
+     "name": "House Committee on Natural Resources"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    },
+    {
+     "id": "HSQJ",
+     "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Pepsico, Inc. (PEP)",
+   "ticker": "PEP",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-09",
+   "amount": "$15,001 - $50,000",
+   "company": "PEPSICO INC",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 24,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Harriet M. Hageman",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WY00",
+   "committees": [
+    {
+     "id": "HSII",
+     "name": "House Committee on Natural Resources"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    },
+    {
+     "id": "HSQJ",
+     "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Pepsico, Inc. (PEP)",
+   "ticker": "PEP",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-09",
+   "amount": "$1,001 - $15,000",
+   "company": "PEPSICO INC",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 24,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "BARCLAYS BANK PLC",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Purchase",
+   "date": "2026-10-26",
+   "amount": null,
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 38,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "account. SP Morgan Stanley Finance",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Purchase",
+   "date": "2026-10-26",
+   "amount": null,
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 38,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "JP Morgan Chase Finance",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Sale",
+   "date": "2026-10-23",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 41,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Morgan Stanley Finance",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Sale",
+   "date": "2026-10-23",
+   "amount": null,
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 41,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sheri Biggs",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "SC03",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSHM",
+     "name": "House Committee on Homeland Security"
+    },
+    {
+     "id": "HSSY",
+     "name": "House Committee on Science, Space, and Technology"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "SL Partners VII (ICapital) Fund",
+   "ticker": null,
+   "asset_type": "HN",
+   "type": "Purchase",
+   "date": "2026-10-22",
+   "amount": "$1,001 - $15,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 42,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Max L. Miller",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "OH07",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",
@@ -12377,39 +12815,6 @@
    ],
    "filed": "2026-09-08",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035403.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "David J. Taylor",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OH02",
-   "committees": [
-    {
-     "id": "HSAG",
-     "name": "House Committee on Agriculture"
-    },
-    {
-     "id": "HSPW",
-     "name": "House Committee on Transportation and Infrastructure"
-    }
-   ],
-   "filed": "2026-09-05",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035392.pdf",
    "report_status": "unparsed",
    "company": null,
    "sic": null,

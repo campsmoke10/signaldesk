@@ -18679,5 +18679,580 @@
    "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-06/mods.xml"
   },
   "rules": "40cc0502e4"
+ },
+ "9534d1fed5c20be9": {
+  "at": "2026-12-05T12:06:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg60737/html/CHRG-118shrg60737.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 28722,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 135,
+     "per_10k_words": 47.0
+    },
+    {
+     "id": "digital_money",
+     "label": "Digital money, payments and crypto",
+     "mentions": 24,
+     "per_10k_words": 8.4
+    },
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 16,
+     "per_10k_words": 5.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. DeFord",
+     "turns": 39
+    },
+    {
+     "name": "Mr. Urben",
+     "turns": 32
+    },
+    {
+     "name": "Mr. Yoes",
+     "turns": 23
+    },
+    {
+     "name": "Senator Tillis",
+     "turns": 10
+    },
+    {
+     "name": "Senator Warren",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "law enforcement",
+     "count": 81
+    },
+    {
+     "term": "mexican cartels",
+     "count": 23
+    },
+    {
+     "term": "fentanyl act",
+     "count": 21
+    },
+    {
+     "term": "southern border",
+     "count": 19
+    },
+    {
+     "term": "law enforcement officers",
+     "count": 18
+    },
+    {
+     "term": "fentanyl crisis",
+     "count": 15
+    },
+    {
+     "term": "jelly roll",
+     "count": 13
+    },
+    {
+     "term": "chinese money-laundering",
+     "count": 13
+    }
+   ],
+   "key_lines": [
+    "This new Chinese money-laundering model was a dramatic improvement for the Mexican cartels because they achieved greater profits, more quickly, with less risk than more traditional forms of money laundering such as the Black Market Peso Exchange and bulk cash smuggling.",
+    "Third, it uses technology to its advantage, transacting primarily via WeChat, which is an encrypted network that is resistant to surveillance by U.S. law enforcement, and that facilitates speed and trust within the Chinese money-laundering network, again, a very important component to this.",
+    "Financial institutions, transnational criminal organizations, and Chinese money-laundering organizations maintain detailed transaction data that can be exploited by law enforcement with the aid of targeting analysts and data scientists."
+   ],
+   "side_topics": [
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 4,
+     "word": "national emergency",
+     "quote": "The FEND Off Fentanyl Act makes clear what we all know too well--the fentanyl crisis facing America is a national emergency and must be treated as a national health emergency."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 29
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 21
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 10
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 8
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "United States",
+    "Chinese",
+    "China",
+    "Americans",
+    "State",
+    "You",
+    "Committee",
+    "Chair Brown",
+    "Mexican",
+    "There",
+    "Mexico",
+    "They",
+    "DEA",
+    "Yes",
+    "America",
+    "FEND Off Fentanyl Act",
+    "What",
+    "Congress",
+    "Nation",
+    "Jelly Roll",
+    "CMLOs",
+    "WeChat",
+    "TCOs",
+    "Now",
+    "Montana",
+    "Senate",
+    "Ranking Member Scott",
+    "Law",
+    "States",
+    "President",
+    "These",
+    "American",
+    "Tennessee",
+    "All",
+    "Federal",
+    "Well",
+    "Members",
+    "Every",
+    "Fentanyl"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg60737/html/CHRG-118shrg60737.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "9774905c9dfbe1e2": {
+  "at": "2026-12-05T12:06:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg60364/html/CHRG-118shrg60364.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 22040,
+   "about": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 83,
+     "per_10k_words": 37.7
+    },
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 39,
+     "per_10k_words": 17.7
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 25,
+     "per_10k_words": 11.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Titus",
+     "turns": 30
+    },
+    {
+     "name": "Ms. Hruska",
+     "turns": 20
+    },
+    {
+     "name": "Senator Rounds",
+     "turns": 11
+    },
+    {
+     "name": "Ms. Dinesen",
+     "turns": 10
+    },
+    {
+     "name": "Senator Tester",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "military families",
+     "count": 63
+    },
+    {
+     "term": "medical debt",
+     "count": 43
+    },
+    {
+     "term": "servicemembers veterans",
+     "count": 27
+    },
+    {
+     "term": "military personnel",
+     "count": 27
+    },
+    {
+     "term": "military and veteran",
+     "count": 25
+    },
+    {
+     "term": "financial challenges",
+     "count": 22
+    },
+    {
+     "term": "consumer financial",
+     "count": 20
+    },
+    {
+     "term": "credit reports",
+     "count": 18
+    }
+   ],
+   "key_lines": [
+    "According to the Consumer Financial Protection Bureau's (CFPB) 2022 Annual Report, common consumer issues reported by servicemembers and their families include: Fraud and Dispute Resolution with Payment apps Identity Theft Credit-Reporting Errors, including Medical Debt Credit-reporting errors have been a perennial issue since 2020.",
+    "Aware of the financial challenges facing servicemembers in the early 2000s, TMC supported the Military Lending Act when it was passed in the NDA, and defended it against attacks in the years since.",
+    "However, while loans to military personnel and dependents may not exceed the ``all-in'' 36 percent MAPR, many military families are still considered subprime borrowers and are thus eligible only for loans with above-average interest rates and costs."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "We must put Maximum Pressure sanctions on terrorist organizations and their benefactors that are threatening U.S. citizens, our troops, our allies, and regional stability."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "data center*",
+     "quote": "We urge institutions to proactively check the Defense Manpower Data Center (DMDC) for a servicemember's eligibility and the automatic application across all eligible accounts."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "unconstitutional",
+     "quote": "If the Supreme Court were to unequivocally find the CFPB unconstitutional, MLA's supervisory authority would return to the DoD, a department structured and equipped to defend our Nation, not provide oversight of financial institutions."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 20
+    }
+   ],
+   "orgs": [
+    "CFPB",
+    "Thank",
+    "SCRA",
+    "DoD",
+    "MLA",
+    "Congress",
+    "They",
+    "Chair Brown",
+    "Federal",
+    "AMBA",
+    "Office",
+    "Committee",
+    "Servicemembers",
+    "Department",
+    "Military Lending Act",
+    "MOAA",
+    "Americans",
+    "Defense",
+    "Our",
+    "You",
+    "For",
+    "America",
+    "How",
+    "Servicemember Affairs",
+    "These",
+    "While",
+    "Association",
+    "When",
+    "Consumer Financial Protection Bureau",
+    "One",
+    "Air Force",
+    "Government",
+    "Servicemembers Civil Relief Act",
+    "Yes",
+    "Are",
+    "Military",
+    "VSOs",
+    "TRICARE",
+    "Our Association",
+    "Nation"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg60364/html/CHRG-118shrg60364.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e2f0d96a93555ede": {
+  "at": "2026-12-05T12:06:57+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-14/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 193,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 7,
+     "per_10k_words": 47.0
+    },
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 3,
+     "per_10k_words": 20.1
+    }
+   ],
+   "topics": [
+    "DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
+    "CONGRESSIONAL EARMARKS, LIMITED TAX BENEFITS, OR LIMITED TARIFF BENEFITS",
+    "Artificial Intelligence (Executive Session)",
+    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS",
+    "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+    "NOTICE OF INTENTION TO OFFER RESOLUTION RAISING A QUESTION OF THE PRIVILEGES OF THE HOUSE",
+    "MODERNIZING ACCESS TO OUR PUBLIC OCEANS ACT",
+    "CROW TRIBE WATER RIGHTS SETTLEMENT AMENDMENTS ACT OF 2025",
+    "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION SEXUAL HARASSMENT AND ASSAULT PREVENTION IMPROVEMENTS ACT OF 2025",
+    "PROVIDING FOR THE EQUITABLE SETTLEMENT OF CERTAIN INDIAN LAND DISPUTES REGARDING LAND IN ILLINOIS, AND FOR OTHER PURPOSES"
+   ],
+   "speakers": [
+    {
+     "name": "Bruce Westerman",
+     "turns": 20
+    },
+    {
+     "name": "Sarah Elfreth",
+     "turns": 13
+    },
+    {
+     "name": "John Thune",
+     "turns": 10
+    },
+    {
+     "name": "Cleo Fields",
+     "turns": 10
+    },
+    {
+     "name": "Brittany Pettersen",
+     "turns": 10
+    },
+    {
+     "name": "Beth Van Duyne",
+     "turns": 9
+    }
+   ],
+   "flags": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "quote": "COMMEMORATING THE 63RD ANNIVERSARY OF THE 16TH STREET BAPTIST CHURCH BOMBING"
+    },
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 1,
+     "quote": "CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO PERSONS WHO COMMIT, THREATEN TO COMMIT, OR SUPPORT TERRORISM--MESSAGE FROM THE PRESIDENT OF THE UNITED STATES (H. DOC. NO. 119-195)"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "quote": "CONGRESSIONAL EARMARKS, LIMITED TAX BENEFITS, OR LIMITED TARIFF BENEFITS"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "quote": "PRESIDENT TRUMP'S IMPEACHABLE OFFENSES"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "quote": "Artificial Intelligence (Executive Session)"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-14/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "381d29b8caf6b70c": {
+  "at": "2026-12-05T12:06:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg58563/html/CHRG-117shrg58563.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12671,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 11,
+     "per_10k_words": 8.7
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 11,
+     "per_10k_words": 8.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Kennedy",
+     "turns": 23
+    },
+    {
+     "name": "Ms. Rochon",
+     "turns": 22
+    },
+    {
+     "name": "Senator Cruz",
+     "turns": 20
+    },
+    {
+     "name": "Senator Blackburn",
+     "turns": 16
+    },
+    {
+     "name": "Senator Hawley",
+     "turns": 12
+    }
+   ],
+   "terms": [
+    {
+     "term": "central district",
+     "count": 23
+    },
+    {
+     "term": "supreme court",
+     "count": 18
+    },
+    {
+     "term": "new york",
+     "count": 15
+    },
+    {
+     "term": "district of california",
+     "count": 13
+    },
+    {
+     "term": "southern district",
+     "count": 10
+    },
+    {
+     "term": "class action",
+     "count": 10
+    },
+    {
+     "term": "district of new",
+     "count": 10
+    },
+    {
+     "term": "district court",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "Judge Kenly Kato--and I hope I'm pronouncing that correctly--Judge Kenly Kato, nominated to the Central District of California; Jennifer Rochon, Southern District of New York; Sunshine Sykes, Central District of California.",
+    "So, the broad range of legal issues that I have litigated over my 25 years of experience, as well as all stages of litigation, I think make me well suited for a position on the Southern District of New York.",
+    "You're going to be on Southern District of New York, if confirmed."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "sanction*",
+     "quote": "Her practice also includes criminal and regulatory cases, involving--including those involving widespread financial fraud, market manipulation, and violations of international sanctions, and she represented clients before the U.S."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "epidemic",
+     "quote": "And we have a drug epidemic."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "unconstitutional",
+     "quote": "You contributed to an amicus brief that supported an argument that mandatory detention of criminal aliens pending deportation proceedings is unconstitutional."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Judge Kato",
+    "Thank",
+    "Judge Sykes",
+    "You",
+    "Federal",
+    "Chair Durbin",
+    "She",
+    "Okay",
+    "California",
+    "Central District",
+    "Supreme Court",
+    "State",
+    "Constitution",
+    "New York",
+    "Committee",
+    "Yes",
+    "America",
+    "Thanks",
+    "Southern District",
+    "Girl Scouts",
+    "United States",
+    "All",
+    "Ranking Member Grassley",
+    "Asian Americans",
+    "Let",
+    "When",
+    "Well",
+    "Justice Breyer",
+    "World War II",
+    "What",
+    "Daubert",
+    "Chair",
+    "SENATOR FROM THE STATE",
+    "President",
+    "Now",
+    "Nation",
+    "Native",
+    "There",
+    "Michigan",
+    "Navajo"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg58563/html/CHRG-117shrg58563.htm"
+  },
+  "rules": "40cc0502e4"
  }
 }
