@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:10:51+00:00",
+ "generated": "2026-12-06T12:08:20+00:00",
  "watch": [
   {
    "id": "3de050df6c05dce8",
@@ -212,6 +212,24 @@
    "crypto": false
   },
   {
+   "id": "df6ae913e11e1366",
+   "title": "20270314: AbbVie Inc.; Nxera Pharma Co., Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270314",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "ABBV",
+     "company": "AbbVie Inc.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "9c05a983af5ccf9e",
    "title": "20270333: Anuj Khanna Sohum; Perion Network Ltd.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270333",
@@ -323,11 +341,6 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
-     "how": "name"
-    },
-    {
      "ticker": "XYZ",
      "company": "Block, Inc.",
      "how": "name"
@@ -335,6 +348,11 @@
     {
      "ticker": "CTAS",
      "company": "CINTAS CORP",
+     "how": "name"
+    },
+    {
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -563,14 +581,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     }
@@ -969,6 +987,17 @@
    "crypto": false
   },
   {
+   "id": "8415c1333503135d",
+   "title": "20270307: FLB Partners T, L.P.; ADT Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270307",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "50e15f9536e6a7c0",
    "title": "20270309: The Goldman Sachs Group, Inc.; Evelyn D. Strange",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270309",
@@ -982,6 +1011,24 @@
      "company": "GOLDMAN SACHS GROUP INC",
      "how": "name",
      "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "df6ae913e11e1366",
+   "title": "20270314: AbbVie Inc.; Nxera Pharma Co., Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270314",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "ABBV",
+     "company": "AbbVie Inc.",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -1142,11 +1189,6 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
-     "how": "name"
-    },
-    {
      "ticker": "XYZ",
      "company": "Block, Inc.",
      "how": "name"
@@ -1154,6 +1196,11 @@
     {
      "ticker": "CTAS",
      "company": "CINTAS CORP",
+     "how": "name"
+    },
+    {
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -1558,14 +1605,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     }

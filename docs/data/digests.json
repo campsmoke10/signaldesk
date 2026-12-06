@@ -492,26 +492,6 @@
   },
   "rules": "40cc0502e4"
  },
- "4d9f733a517f011e": {
-  "at": "2026-11-29T02:02:07+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 84,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "219854e5badcb01c": {
-  "at": "2026-11-29T02:02:07+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 160,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "e7c14dbafe247882": {
   "at": "2026-11-29T02:02:07+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64507/html/CHRG-119hhrg64507.htm",
@@ -4683,16 +4663,6 @@
   },
   "rules": "40cc0502e4"
  },
- "596e608f39e91d6f": {
-  "at": "2026-11-29T02:22:19+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 106,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "c25c023e00847a49": {
   "at": "2026-11-29T02:22:19+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62985/html/CHRG-119shrg62985.htm",
@@ -6460,16 +6430,6 @@
   },
   "rules": "40cc0502e4"
  },
- "053c59a4ffabc61c": {
-  "at": "2026-11-29T02:22:19+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 82,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "7d8ddb79e3d95854": {
   "at": "2026-11-29T02:22:19+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65550/html/CHRG-119hhrg65550.htm",
@@ -6947,16 +6907,6 @@
     }
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65509/html/CHRG-119shrg65509.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "589060d1f1e1b39e": {
-  "at": "2026-11-29T02:22:19+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 52,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm"
   },
   "rules": "40cc0502e4"
  },
@@ -19252,6 +19202,570 @@
     "Navajo"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg58563/html/CHRG-117shrg58563.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "6e0766ec65bf02f3": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65876/html/CHRG-119shrg65876.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 8421,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 51,
+     "per_10k_words": 60.6
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 43,
+     "per_10k_words": 51.1
+    },
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 31,
+     "per_10k_words": 36.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Schwab",
+     "turns": 41
+    },
+    {
+     "name": "Senator Lummis",
+     "turns": 15
+    },
+    {
+     "name": "Senator Kelly",
+     "turns": 11
+    },
+    {
+     "name": "Senator Capito",
+     "turns": 9
+    },
+    {
+     "name": "Senator Ricketts",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "clean air act",
+     "count": 18
+    },
+    {
+     "term": "air quality",
+     "count": 10
+    },
+    {
+     "term": "power plants",
+     "count": 7
+    },
+    {
+     "term": "office of air",
+     "count": 7
+    },
+    {
+     "term": "air and radiation",
+     "count": 7
+    },
+    {
+     "term": "state and local",
+     "count": 7
+    },
+    {
+     "term": "small refinery",
+     "count": 6
+    },
+    {
+     "term": "small refiners",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "The Office of Air and Radiation implements one of our Nation's most important environmental laws, the Clean Air Act.",
+    "The Biden EPA power sector strategy imposed costly requirements on coal-fired and natural gas power plants--you are aware of this--raising serious legal questions and threatening the continued operation of reliable and affordable electricity generation units.",
+    "At the same time, grid experts have warned us about the consequences of shutting down dependable power plants, what the consequences would be, and now electricity prices have increased as power supply has not kept up."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "Yet the State remains potentially exposed to unnecessary sanctions despite the progress it has made."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "conflict of interest",
+     "quote": "He is a walking, breathing, conflict of interest with zero business anywhere near an EPA position protecting our air."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 12
+    }
+   ],
+   "orgs": [
+    "EPA",
+    "Thank",
+    "State",
+    "Congress",
+    "Federal",
+    "Clean Air Act",
+    "Utah",
+    "States",
+    "Yes",
+    "California",
+    "Well",
+    "Country",
+    "Nebraska",
+    "Nation",
+    "Wyoming",
+    "Ohio",
+    "Air",
+    "Radiation",
+    "Ranking Member Whitehouse",
+    "Now",
+    "With",
+    "Trump",
+    "What",
+    "You",
+    "Administrator Zeldin",
+    "Madam Chair",
+    "NOx",
+    "Office",
+    "One",
+    "Juliet",
+    "All",
+    "OAR",
+    "American",
+    "Rule",
+    "Energy",
+    "Americans",
+    "November",
+    "Will",
+    "Okay",
+    "Presiding"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65876/html/CHRG-119shrg65876.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4d9f733a517f011e": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 84,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "219854e5badcb01c": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 160,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "596e608f39e91d6f": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 106,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "053c59a4ffabc61c": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 82,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "589060d1f1e1b39e": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 52,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "bd47e306562c02c3": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt820/html/CRPT-119hrpt820.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 2541,
+   "about": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 67,
+     "per_10k_words": 263.7
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 25,
+     "per_10k_words": 98.4
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 13,
+     "per_10k_words": 51.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "critical minerals",
+     "count": 36
+    },
+    {
+     "term": "discarded materials",
+     "count": 21
+    },
+    {
+     "term": "critical mineral recovery",
+     "count": 17
+    },
+    {
+     "term": "national critical mineral",
+     "count": 11
+    },
+    {
+     "term": "mineral recovery strategy",
+     "count": 11
+    },
+    {
+     "term": "clause of rule",
+     "count": 10
+    },
+    {
+     "term": "rule xiii",
+     "count": 9
+    },
+    {
+     "term": "recover critical minerals",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "It directs EPA, in consultation with the heads of other Federal agencies that EPA determines to be relevant, to develop and carry out a National Critical Mineral Recovery Strategy (the Strategy), to coordinate Federal efforts to recover critical minerals from discarded materials.",
+    "National Critical Mineral Recovery Strategy. * * * * * * * Subtitle B--Office of Solid Waste; Authorities of the Administrator * * * * * * * SEC. 2009.",
+    "National Critical Mineral Recovery Strategy This section amends Subtitle B of the Solid Waste Disposal Act by adding a new section on the National Critical Mineral Recovery Strategy."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 3,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Purpose and Summary.............................................. 1 Background and Need for Legislation.............................. 2 Committee Action................................................. 3 Committee Votes.................................................. 3 Oversight Findings and Recommendations........................... 5 New Budget Authority, Entitlement Authority, and Tax Expenditures 5 Congressional Budget Office Estimate............................. 5 Federal Mandates Statement....................................... …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Strategy",
+    "EPA",
+    "Federal",
+    "Committee",
+    "Administrator",
+    "National Critical Mineral Recovery",
+    "XIII",
+    "Congress",
+    "Energy",
+    "Sec",
+    "Environment",
+    "Congressional Budget Office",
+    "Solid Waste Disposal Act",
+    "Recovery",
+    "Department",
+    "Subcommittee",
+    "Chief Executive Officer",
+    "President",
+    "Commerce",
+    "Gov",
+    "Accountability Office",
+    "Geological Survey",
+    "Union",
+    "Environmental Protection Agency",
+    "United States",
+    "Critical Minerals",
+    "Resource Conservation",
+    "House",
+    "Director",
+    "Background",
+    "Need",
+    "Legislation",
+    "Oversight Findings",
+    "New Budget Authority",
+    "Entitlement Authority",
+    "Congressional Budget Office Estimate",
+    "Statement",
+    "General Performance Goals",
+    "Duplication",
+    "Related Committee"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt820/html/CRPT-119hrpt820.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "00455289e98b4a11": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt777/html/CRPT-119hrpt777.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 1592,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 9,
+     "per_10k_words": 56.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "administrative jurisdiction",
+     "count": 14
+    },
+    {
+     "term": "national park",
+     "count": 14
+    },
+    {
+     "term": "ackerson meadow",
+     "count": 13
+    },
+    {
+     "term": "national forest",
+     "count": 10
+    },
+    {
+     "term": "congressional budget",
+     "count": 7
+    },
+    {
+     "term": "transfer of administrative",
+     "count": 7
+    },
+    {
+     "term": "yosemite national park",
+     "count": 7
+    },
+    {
+     "term": "system land",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "Transfer of administrative jurisdiction over certain Federal land in the State of California Section 1 transfers administrative jurisdiction over approximately 160 acres of National Forest System land in the Stanislaus National Forest from USFS to NPS to be managed as part of Yosemite National Park.",
+    "As required by clause 3(c)(4) of rule XIII, the general performance goal or objective of this bill is to provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+    "This administrative boundary adjustment would transfer jurisdiction of 160 acres of USFS land to Yosemite National Park and 170 acres of NPS land to the Stanislaus National Forest."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "EARMARK STATEMENT This bill does not contain any Congressional earmarks, limited tax benefits, or limited tariff benefits as defined under clause 9(e), 9(f), and 9(g) of rule XXI of the Rules of the House of Representatives."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Committee",
+    "Yosemite National Park",
+    "Natural Resources",
+    "California",
+    "Stanislaus National Forest",
+    "House",
+    "State",
+    "Federal",
+    "Secretary",
+    "USFS",
+    "XIII",
+    "Ackerson Meadow",
+    "NPS",
+    "Federal Lands",
+    "National Forest System",
+    "Interior",
+    "National Park System",
+    "Agriculture",
+    "National Park Service",
+    "Subcommittee",
+    "July",
+    "Representatives",
+    "Section",
+    "Congressional Budget Act",
+    "Congressional Budget Office",
+    "Public Law",
+    "Congress",
+    "Transfer",
+    "National",
+    "Administrative",
+    "Mount Diablo Meridian",
+    "Tuolumne County",
+    "Ackerson Meadow Land Interchange",
+    "February",
+    "Any",
+    "For",
+    "Ackerson Meadow Land Exchange",
+    "American Rivers Action Fund",
+    "Representative Tom McClintock",
+    "R-CA"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt777/html/CRPT-119hrpt777.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "a278c47d662d8fb4": {
+  "at": "2026-12-06T12:01:57+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt146/html/CRPT-119srpt146.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 5006,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 42,
+     "per_10k_words": 83.9
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 29,
+     "per_10k_words": 57.9
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 12,
+     "per_10k_words": 24.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "connected vehicles",
+     "count": 32
+    },
+    {
+     "term": "vehicle connectivity",
+     "count": 19
+    },
+    {
+     "term": "supply chain",
+     "count": 19
+    },
+    {
+     "term": "department of commerce",
+     "count": 19
+    },
+    {
+     "term": "national security",
+     "count": 14
+    },
+    {
+     "term": "covered software",
+     "count": 13
+    },
+    {
+     "term": "vehicle connectivity system",
+     "count": 13
+    },
+    {
+     "term": "communications technology",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "Paperwork As reported, S. 4429 would require importers, manufacturers, suppliers, sellers, and resellers of connected vehicles, covered software, and vehicle connectivity system hardware to submit declarations of conformity certifying compliance with the Act.",
+    "The bill would establish a regulatory framework, compliance requirements, enforcement authorities, and review procedures governing covered connected vehicles, software, and vehicle connectivity system hardware, and it would direct the Federal Government to assess related automotive supply chain vulnerabilities.",
+    "The bill would primarily affect connected vehicle manufacturers, vehicle connectivity system hardware importers, software developers, component suppliers, and other entities that import, manufacture, develop, design, supply, sell, or resell connected vehicles, covered software, or vehicle connectivity system hardware."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "artificial intelligence",
+     "quote": "Apply the software and hardware prohibitions to technologies that directly enable vehicle connectivity systems or automated driving systems, including artificial intelligence and machine-learning components, telematics units, cellular modems, Wi-Fi and Bluetooth modules, satellite communication systems, antennas, digital signal processors, field-programmable …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Secretary",
+    "Commerce",
+    "Department",
+    "United States",
+    "January",
+    "Information",
+    "Communications Technology",
+    "Congress",
+    "Securing",
+    "Services Supply Chain",
+    "Section",
+    "Federal Register",
+    "China",
+    "Committee",
+    "Transportation",
+    "Federal",
+    "Executive Order",
+    "May",
+    "BIS",
+    "Russia",
+    "CBO",
+    "These",
+    "Connected Vehicles",
+    "Industry",
+    "Security",
+    "Ibid",
+    "North Korea",
+    "Iran",
+    "Chinese",
+    "Senate",
+    "September",
+    "Act",
+    "December",
+    "Standing Rules",
+    "Bureau",
+    "Science",
+    "Congressional Budget Office",
+    "ICTS",
+    "XXVI",
+    "Entities"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt146/html/CRPT-119srpt146.htm"
   },
   "rules": "40cc0502e4"
  }

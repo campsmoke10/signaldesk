@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:06:57+00:00",
+ "updated": "2026-12-06T12:01:57+00:00",
  "board": [
   {
    "ticker": "IBM",
@@ -2148,21 +2148,6 @@
    "rank_score": 12.5
   },
   {
-   "sector": "Pharma & biotech",
-   "stocks": 37,
-   "median_5d": 4.8,
-   "breadth_pct": 95,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "KYMR",
-    "CGON",
-    "SRRK",
-    "ANAB"
-   ],
-   "rank_score": 9.3
-  },
-  {
    "sector": "Autos & transport equipment",
    "stocks": 5,
    "median_5d": 3.8,
@@ -2197,6 +2182,21 @@
     "VIK"
    ],
    "rank_score": 8.5
+  },
+  {
+   "sector": "Pharma & biotech",
+   "stocks": 38,
+   "median_5d": 4.0,
+   "breadth_pct": 92,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "KYMR",
+    "CGON",
+    "SRRK",
+    "ANAB"
+   ],
+   "rank_score": 8.2
   },
   {
    "sector": "Mining & metals",
@@ -2641,19 +2641,6 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA27F0016_4732_47QTCA21A0003_4732"
   },
   {
-   "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
-   "ticker": null,
-   "amount": 39254898.92,
-   "agency": "National Aeronautics and Space Administration",
-   "start": "2026-11-05",
-   "naics": {
-    "code": "541715",
-    "description": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)"
-   },
-   "description": "Space reactor-1 freedom heat rejection system",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC27F7003_8000_80MSFC20D0004_8000"
-  },
-  {
    "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
    "ticker": "IBM",
    "amount": 38888456.71,
@@ -2704,32 +2691,6 @@
    },
    "description": "Nis-child eo 14398",
    "url": "https://www.usaspending.gov/award/CONT_AWD_75D30127F00019_7523_75D30123D17068_7523"
-  },
-  {
-   "recipient": "SK2 LLC",
-   "ticker": null,
-   "amount": 31777231.0,
-   "agency": "U.S. Immigration and Customs Enforcement",
-   "start": "2026-11-05",
-   "naics": {
-    "code": "541614",
-    "description": "PROCESS, PHYSICAL DISTRIBUTION, AND LOGISTICS CONSULTING SERVICES"
-   },
-   "description": "This task order is to procure maintenance, and develop a design for renovation of the existing ice-owned permanent structure in roxbury, nj to serve as a proces",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR27FR0000002_7012_N0002325D0139_9700"
-  },
-  {
-   "recipient": "CAPE-APTIM JV1, LLC",
-   "ticker": null,
-   "amount": 30000000.0,
-   "agency": "Department of the Army",
-   "start": "2026-11-05",
-   "naics": {
-    "code": "562910",
-    "description": "REMEDIATION SERVICES"
-   },
-   "description": "Roebling ra ou4/ou5",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_W912DQ27CA002_9700_-NONE-_-NONE-"
   },
   {
    "recipient": "STONEX FINANCIAL LTD",
@@ -3242,7 +3203,7 @@
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3256,7 +3217,7 @@
     "vol": 21,
     "worst_drop": -18,
     "trend": "down",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3270,7 +3231,7 @@
     "vol": 14,
     "worst_drop": -11,
     "trend": "down",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3362,9 +3323,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": -27.4,
-    "m1": -42.9,
-    "y1": -51.6,
+    "d7": -23.9,
+    "m1": -40.7,
+    "y1": -49.6,
     "source": "CoinPaprika"
    },
    {
@@ -3372,9 +3333,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": -16.9,
-    "m1": -38.5,
-    "y1": -54.7,
+    "d7": -14.1,
+    "m1": -37.4,
+    "y1": -53.8,
     "source": "CoinPaprika"
    },
    {
@@ -3414,9 +3375,9 @@
    "days_added": 5,
    "days_held": 83
   },
-  "contracts": "23 new awards (started in 90 days) of $25M+, 3 matched to listed companies",
+  "contracts": "20 new awards (started in 90 days) of $25M+, 3 matched to listed companies",
   "insiders": "2921 open-market purchases in 60 days, all companies",
-  "sector_coverage": "282 of 3481 liquid stocks have a sector code so far"
+  "sector_coverage": "284 of 3481 liquid stocks have a sector code so far"
  },
  "errors": [],
  "price_data": true,
