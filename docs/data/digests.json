@@ -12744,16 +12744,6 @@
   },
   "rules": "40cc0502e4"
  },
- "fbbef876bb212a46": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 212,
-   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "460d5d06600d49b1": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt821/html/CRPT-119hrpt821.htm",
@@ -14338,208 +14328,6 @@
   },
   "rules": "40cc0502e4"
  },
- "636c705fd98ece1f": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-07-13/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 246,
-   "about": [
-    {
-     "id": "global_development",
-     "label": "Global development and the UN agenda",
-     "mentions": 5,
-     "per_10k_words": 30.5
-    }
-   ],
-   "topics": [
-    "CONGRESSIONAL EARMARKS, LIMITED TAX BENEFITS, OR LIMITED TARIFF BENEFITS",
-    "Iran (Executive Session)",
-    "RECOGNIZING THE NATION'S COMMUNITY SUPERVISION PROFESSIONALS",
-    "RECOGNIZING OLIVIA BRISCOE, CONGRESSIONAL ART COMPETITION WINNER",
-    "SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
-    "VACATING ORDERING OF RECORDED VOTE ON RECONSIDERATION OF HOUSE RESOLUTION 1398, AND LAYING ON THE TABLE HOUSE RESOLUTION 1377",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "National Defense Authorization Act (Executive Session)",
-    "RECOGNIZING CORNER MARKET & GREENHOUSE",
-    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS"
-   ],
-   "speakers": [
-    {
-     "name": "John Thune",
-     "turns": 13
-    },
-    {
-     "name": "James R. Walkinshaw",
-     "turns": 12
-    },
-    {
-     "name": "Ron Johnson",
-     "turns": 11
-    },
-    {
-     "name": "Frederica S. Wilson",
-     "turns": 10
-    },
-    {
-     "name": "Andrew R. Garbarino",
-     "turns": 10
-    },
-    {
-     "name": "Richard J. Durbin",
-     "turns": 9
-    }
-   ],
-   "flags": [
-    {
-     "category": "trade_sanctions",
-     "label": "Trade / tariffs / sanctions",
-     "mentions": 1,
-     "quote": "CONGRESSIONAL EARMARKS, LIMITED TAX BENEFITS, OR LIMITED TARIFF BENEFITS"
-    }
-   ],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-07-13/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
- "fc3a0a06d509a015": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-05/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 62,
-   "about": [],
-   "topics": [
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "Iran (Executive Session)",
-    "Immigration and Customs Enforcement (Executive Session)",
-    "Economy (Executive Calendar)",
-    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS",
-    "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
-    "LEGISLATIVE SESSION",
-    "Cloture Motion (Executive Session)",
-    "Nomination of Todd Blanche (Executive Session)",
-    "Nomination of Todd Blanche (Executive Calendar)"
-   ],
-   "speakers": [
-    {
-     "name": "John Thune",
-     "turns": 21
-    },
-    {
-     "name": "John Barrasso",
-     "turns": 10
-    },
-    {
-     "name": "Richard J. Durbin",
-     "turns": 7
-    },
-    {
-     "name": "Charles E. Schumer",
-     "turns": 4
-    },
-    {
-     "name": "Sheldon Whitehouse",
-     "turns": 4
-    },
-    {
-     "name": "Alex Padilla",
-     "turns": 3
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-05/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
- "93d844d7517fde28": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-07-22/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 183,
-   "about": [
-    {
-     "id": "global_development",
-     "label": "Global development and the UN agenda",
-     "mentions": 7,
-     "per_10k_words": 53.2
-    },
-    {
-     "id": "sanctions_geopolitics",
-     "label": "Sanctions, security and geopolitics",
-     "mentions": 6,
-     "per_10k_words": 45.6
-    },
-    {
-     "id": "fiscal_budget",
-     "label": "Fiscal policy, budget and debt",
-     "mentions": 3,
-     "per_10k_words": 22.8
-    }
-   ],
-   "topics": [
-    "CONCURRENT RESOLUTION ON THE BUDGET FOR FISCAL YEAR 2027",
-    "DIRECTING THE PRESIDENT PURSUANT TO SECTION 5(C) OF THE WAR POWERS RESOLUTION TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
-    "Sanctioning Russia Act (Executive Calendar)",
-    "NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
-    "IRAN",
-    "BRING YOUR CHIPS TO THE TABLE",
-    "MAKING IN ORDER AT ANY TIME CONSIDERATION OF H. CON. RES. 89, DIRECTING THE PRESIDENT PURSUANT TO SECTION 5(C) OF THE WAR POWERS RESOLUTION TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "DELETION OF SPONSORS FROM PUBLIC BILLS AND RESOLUTIONS",
-    "Iran (Executive Session)"
-   ],
-   "speakers": [
-    {
-     "name": "Frederica S. Wilson",
-     "turns": 10
-    },
-    {
-     "name": "Charles E. Schumer",
-     "turns": 8
-    },
-    {
-     "name": "John Barrasso",
-     "turns": 8
-    },
-    {
-     "name": "Richard J. Durbin",
-     "turns": 6
-    },
-    {
-     "name": "Bryan Steil",
-     "turns": 5
-    },
-    {
-     "name": "John Thune",
-     "turns": 5
-    }
-   ],
-   "flags": [
-    {
-     "category": "emergency_powers",
-     "label": "Emergency powers",
-     "mentions": 1,
-     "quote": "CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO MALI--MESSAGE FROM THE PRESIDENT OF THE UNITED STATES (H. DOC. NO. 119-175)"
-    },
-    {
-     "category": "trade_sanctions",
-     "label": "Trade / tariffs / sanctions",
-     "mentions": 1,
-     "quote": "Sanctioning Russia Act (Executive Calendar)"
-    },
-    {
-     "category": "ethics_legal",
-     "label": "Ethics / legal jeopardy",
-     "mentions": 1,
-     "quote": "STOP INSIDER TRADING ACT"
-    }
-   ],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-07-22/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -15124,16 +14912,6 @@
     "Holly Teeter"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-115shrg64492/html/CHRG-115shrg64492.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "4f52cd14d467017d": {
-  "at": "2026-11-29T21:20:33+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 212,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
   },
   "rules": "40cc0502e4"
  },
@@ -19766,6 +19544,26 @@
     "Entities"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt146/html/CRPT-119srpt146.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "fbbef876bb212a46": {
+  "at": "2026-12-07T12:21:29+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 212,
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4f52cd14d467017d": {
+  "at": "2026-12-07T12:21:29+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 212,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
   },
   "rules": "40cc0502e4"
  }

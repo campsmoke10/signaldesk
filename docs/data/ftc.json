@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:08:20+00:00",
+ "generated": "2026-12-07T12:24:55+00:00",
  "watch": [
   {
    "id": "3de050df6c05dce8",
@@ -74,6 +74,24 @@
    "crypto": false
   },
   {
+   "id": "eca60aba5e9d9d02",
+   "title": "20270337: Diamondback Energy, Inc.; Double Eagle Energy Holdings IV, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270337",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "FANG",
+     "company": "Diamondback Energy, Inc.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "4ef4dfc11d4136bb",
    "title": "20270338: EnCap Energy Capital Fund XI, L.P.; Diamondback Energy, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270338",
@@ -95,6 +113,24 @@
    "id": "c6ae7a30376131a6",
    "title": "20270339: EnCap Energy Capital Fund XII, L.P.; Diamondback Energy, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270339",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "FANG",
+     "company": "Diamondback Energy, Inc.",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "5348634a8a6d5d5e",
+   "title": "20270340: Mr. Cody Campbell; Diamondback Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270340",
    "date": "2026-12-04",
    "action": "hsr_early",
    "action_label": "Merger cleared early (HSR)",
@@ -187,6 +223,30 @@
     {
      "ticker": "VECO",
      "company": "VEECO INSTRUMENTS INC",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "7321b4355fab9109",
+   "title": "20270280: Ares Capital Corporation; MidCap Financial Investment Corporation",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270280",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "ARCC",
+     "company": "ARES CAPITAL CORP",
+     "how": "name",
+     "role": "buyer"
+    },
+    {
+     "ticker": "MFIC",
+     "company": "MidCap Financial Investment Corp",
      "how": "name",
      "role": "target"
     }
@@ -308,6 +368,24 @@
    "crypto": false
   },
   {
+   "id": "d683cd91c4df024c",
+   "title": "20270368: Teva Pharmaceutical Industries, Ltd.; Samsung Epis Holdings Co., Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270368",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TEVA",
+     "company": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "9d0f264728162f27",
    "title": "20270373: Array Technologies, Inc.; Shoals Technologies Group, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270373",
@@ -341,6 +419,11 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
+     "how": "name"
+    },
+    {
      "ticker": "XYZ",
      "company": "Block, Inc.",
      "how": "name"
@@ -348,11 +431,6 @@
     {
      "ticker": "CTAS",
      "company": "CINTAS CORP",
-     "how": "name"
-    },
-    {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -581,14 +659,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }
@@ -845,6 +923,24 @@
    "crypto": false
   },
   {
+   "id": "eca60aba5e9d9d02",
+   "title": "20270337: Diamondback Energy, Inc.; Double Eagle Energy Holdings IV, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270337",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "FANG",
+     "company": "Diamondback Energy, Inc.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "4ef4dfc11d4136bb",
    "title": "20270338: EnCap Energy Capital Fund XI, L.P.; Diamondback Energy, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270338",
@@ -866,6 +962,24 @@
    "id": "c6ae7a30376131a6",
    "title": "20270339: EnCap Energy Capital Fund XII, L.P.; Diamondback Energy, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270339",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "FANG",
+     "company": "Diamondback Energy, Inc.",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "5348634a8a6d5d5e",
+   "title": "20270340: Mr. Cody Campbell; Diamondback Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270340",
    "date": "2026-12-04",
    "action": "hsr_early",
    "action_label": "Merger cleared early (HSR)",
@@ -917,6 +1031,28 @@
    "crypto": false
   },
   {
+   "id": "8b5ebab7ff855d49",
+   "title": "20270295: Arcline Double Eagle Master Fund LP; JLL Partners Fund VIII, L.P.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270295",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "f585fc8f84819568",
+   "title": "20270311: QR Digital Infrastructure Fund LP; QR Digital Infrastructure US Partnership (Rowan) LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270311",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "b37843868b2e535a",
    "title": "20270239: Hess Midstream LP; Chevron Corporation",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270239",
@@ -938,6 +1074,17 @@
      "role": "target"
     }
    ],
+   "crypto": false
+  },
+  {
+   "id": "074b026fcc77cc9e",
+   "title": "20270260: Princeton Equity Partners II, LP; Philip Yocom and Kiran Yocom",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270260",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
    "crypto": false
   },
   {
@@ -976,9 +1123,55 @@
    "crypto": false
   },
   {
+   "id": "7321b4355fab9109",
+   "title": "20270280: Ares Capital Corporation; MidCap Financial Investment Corporation",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270280",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "ARCC",
+     "company": "ARES CAPITAL CORP",
+     "how": "name",
+     "role": "buyer"
+    },
+    {
+     "ticker": "MFIC",
+     "company": "MidCap Financial Investment Corp",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "3f81c936280ffd25",
+   "title": "20270286: Sita Group Foundation; CAE Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270286",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "56fc7c3ef9570a7d",
    "title": "20270292: Oura, Inc.; Counsel Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270292",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "5c8697793b6e0e30",
+   "title": "20270304: KKR Global Impact Fund II SCSp; Hoerbiger Stiftung",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270304",
    "date": "2026-12-04",
    "action": "hsr_early",
    "action_label": "Merger cleared early (HSR)",
@@ -1045,6 +1238,17 @@
    "crypto": false
   },
   {
+   "id": "2289ad92989d98d4",
+   "title": "20270327: MidOcean Partners VI, L.P.; Highland Collaborative, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270327",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "9c05a983af5ccf9e",
    "title": "20270333: Anuj Khanna Sohum; Perion Network Ltd.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270333",
@@ -1087,6 +1291,17 @@
    "crypto": false
   },
   {
+   "id": "dc9405edd148ffc4",
+   "title": "20270344: BC Flex Holdings, LP; Muriel K. Holland",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270344",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "061d9b3ed07e4189",
    "title": "20270347: Cidron Ocala 3 SARL; DrFirst Holdings, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270347",
@@ -1116,6 +1331,17 @@
    "crypto": false
   },
   {
+   "id": "a5128295070f6f21",
+   "title": "20270362: Pool Corporation; Team Horner Group, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270362",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "89486cc272d97d88",
    "title": "20270366: The Andersons, Inc.; ECP V-D, LP",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270366",
@@ -1129,6 +1355,24 @@
      "company": "Andersons, Inc.",
      "how": "name",
      "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "d683cd91c4df024c",
+   "title": "20270368: Teva Pharmaceutical Industries, Ltd.; Samsung Epis Holdings Co., Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270368",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TEVA",
+     "company": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -1155,6 +1399,17 @@
      "role": "buyer"
     }
    ],
+   "crypto": false
+  },
+  {
+   "id": "8ef74017429adfb4",
+   "title": "20270390: WindRose Health Investors VII-A, L.P.; Quad-C Partners IX, L.P.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270390",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
    "crypto": false
   },
   {
@@ -1189,6 +1444,11 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
+     "how": "name"
+    },
+    {
      "ticker": "XYZ",
      "company": "Block, Inc.",
      "how": "name"
@@ -1196,11 +1456,6 @@
     {
      "ticker": "CTAS",
      "company": "CINTAS CORP",
-     "how": "name"
-    },
-    {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -1605,14 +1860,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }

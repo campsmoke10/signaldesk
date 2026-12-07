@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:01:57+00:00",
+ "updated": "2026-12-07T12:21:29+00:00",
  "board": [
   {
    "ticker": "IBM",
@@ -797,6 +797,11 @@
    "evidence": {
     "gov_mention": [
      {
+      "text": "SEC EDGAR: Tesla, Inc. (TSLA) 8-K: Other events",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "date": "2026-12-07"
+     },
+     {
       "text": "SEC EDGAR: Tesla, Inc. (TSLA) 8-K: Shareholder vote results",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
       "date": "2026-12-04"
@@ -1278,6 +1283,49 @@
     "typical_10d_move_pct": 4.6,
     "vol_ratio": 1.17,
     "dollar_vol_20d_m": 586.0,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "CAE",
+   "company": "CAE INC",
+   "sector": "Electrical equipment & batteries",
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270286: Sita Group Foundation; CAE Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270286",
+      "date": "2026-12-04"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 68"
+     }
+    ]
+   },
+   "tech": {
+    "close": 28.84,
+    "chg_5d": 3.2,
+    "chg_20d": 7.7,
+    "rsi": 68,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 26.33,
+    "high_20d": 30.34,
+    "atr_pct": 2.1,
+    "typical_10d_move_pct": 3.7,
+    "vol_ratio": 1.15,
+    "dollar_vol_20d_m": 19.7,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -1837,6 +1885,49 @@
    }
   },
   {
+   "ticker": "POOL",
+   "company": "POOL CORP",
+   "sector": "Retail & consumer",
+   "industry": "Wholesale-Misc Durable Goods",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270362: Pool Corporation; Team Horner Group, Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270362",
+      "date": "2026-12-04"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 62"
+     }
+    ]
+   },
+   "tech": {
+    "close": 219.66,
+    "chg_5d": 0.7,
+    "chg_20d": 1.4,
+    "rsi": 62,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 203.71,
+    "high_20d": 225.6,
+    "atr_pct": 3.1,
+    "typical_10d_move_pct": 5.2,
+    "vol_ratio": 1.01,
+    "dollar_vol_20d_m": 113.6,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
    "ticker": "PTC",
    "company": "PTC INC.",
    "sector": "Software & IT services",
@@ -1874,6 +1965,49 @@
     "typical_10d_move_pct": 1.7,
     "vol_ratio": 0.84,
     "dollar_vol_20d_m": 291.8,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "MFIC",
+   "company": "MidCap Financial Investment Corp",
+   "sector": null,
+   "industry": "",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270280: Ares Capital Corporation; MidCap Financial Investment Corporation",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270280",
+      "date": "2026-12-04"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 63"
+     }
+    ]
+   },
+   "tech": {
+    "close": 10.21,
+    "chg_5d": 0.4,
+    "chg_20d": -0.6,
+    "rsi": 63,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 9.83,
+    "high_20d": 10.37,
+    "atr_pct": 1.4,
+    "typical_10d_move_pct": 3.4,
+    "vol_ratio": 0.81,
+    "dollar_vol_20d_m": 6.2,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -1923,62 +2057,10 @@
    }
   },
   {
-   "ticker": "ENOV",
-   "company": "Enovis CORP",
-   "sector": "Medical devices",
-   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Kelly Liam (Director) bought $98,708 on 2026-11-19",
-      "value": 98707.5,
-      "who": "Kelly Liam",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1420800/0001193125-26-472902.txt"
-     },
-     {
-      "text": "Kelly Liam (Director) bought $98,708 on 2026-11-19",
-      "value": 98707.5,
-      "who": "Kelly Liam",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1552476/0001193125-26-472902.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 60"
-     }
-    ]
-   },
-   "tech": {
-    "close": 28.19,
-    "chg_5d": -4.1,
-    "chg_20d": -1.5,
-    "rsi": 60,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 25.38,
-    "high_20d": 29.64,
-    "atr_pct": 4.2,
-    "typical_10d_move_pct": 7.7,
-    "vol_ratio": 0.88,
-    "dollar_vol_20d_m": 32.4,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "PERI",
-   "company": "Perion Network Ltd.",
-   "sector": "Software & IT services",
-   "industry": "Services-Computer Programming Services",
+   "ticker": "ARCC",
+   "company": "ARES CAPITAL CORP",
+   "sector": null,
+   "industry": "",
    "score": 2,
    "families": [
     "gov_mention",
@@ -1987,153 +2069,50 @@
    "evidence": {
     "gov_mention": [
      {
-      "text": "FTC: 20270333: Anuj Khanna Sohum; Perion Network Ltd.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270333",
+      "text": "FTC: 20270280: Ares Capital Corporation; MidCap Financial Investment Corporation",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270280",
       "date": "2026-12-04"
      }
     ],
     "trend": [
      {
-      "text": "above 20- and 50-day averages, RSI 67"
+      "text": "above 20- and 50-day averages, RSI 53"
      }
     ]
    },
    "tech": {
-    "close": 11.24,
-    "chg_5d": -0.5,
-    "chg_20d": -1.5,
-    "rsi": 67,
+    "close": 19.09,
+    "chg_5d": -0.1,
+    "chg_20d": -1.3,
+    "rsi": 53,
     "above_sma20": true,
     "above_sma50": true,
     "sma20_over_sma50": true,
-    "low_20d": 10.5,
-    "high_20d": 11.42,
-    "atr_pct": 1.6,
-    "typical_10d_move_pct": 3.2,
-    "vol_ratio": 0.55,
-    "dollar_vol_20d_m": 9.9,
+    "low_20d": 18.4,
+    "high_20d": 19.52,
+    "atr_pct": 1.5,
+    "typical_10d_move_pct": 2.1,
+    "vol_ratio": 1.11,
+    "dollar_vol_20d_m": 71.3,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
-   }
-  },
-  {
-   "ticker": "FCPT",
-   "company": "Four Corners Property Trust, Inc.",
-   "sector": "Real estate & REITs",
-   "industry": "Real Estate Investment Trusts",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Lenehan William H (Director, President and CEO) bought $150,001 on 2026-12-02",
-      "value": 150000.74,
-      "who": "Lenehan William H",
-      "date": "2026-12-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1548409/0001193125-26-485647.txt"
-     },
-     {
-      "text": "Lenehan William H (Director, President and CEO) bought $150,001 on 2026-12-02",
-      "value": 150000.74,
-      "who": "Lenehan William H",
-      "date": "2026-12-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1650132/0001193125-26-485647.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 54"
-     }
-    ]
-   },
-   "tech": {
-    "close": 23.19,
-    "chg_5d": -1.5,
-    "chg_20d": -2.1,
-    "rsi": 54,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 22.4,
-    "high_20d": 23.8,
-    "atr_pct": 1.7,
-    "typical_10d_move_pct": 3.8,
-    "vol_ratio": 1.03,
-    "dollar_vol_20d_m": 19.8,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "NLY",
-   "company": "ANNALY CAPITAL MANAGEMENT INC",
-   "sector": "Real estate & REITs",
-   "industry": "Real Estate Investment Trusts",
-   "score": 2,
-   "families": [
-    "insiders",
-    "volume"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Wede Scott (Director) bought $875,000 on 2026-11-30",
-      "value": 875000.0,
-      "who": "Wede Scott",
-      "date": "2026-11-30",
-      "url": "https://www.sec.gov/Archives/edgar/data/1043219/0001994436-26-000005.txt"
-     },
-     {
-      "text": "Wede Scott (Director) bought $875,000 on 2026-11-30",
-      "value": 875000.0,
-      "who": "Wede Scott",
-      "date": "2026-11-30",
-      "url": "https://www.sec.gov/Archives/edgar/data/1994436/0001994436-26-000005.txt"
-     }
-    ],
-    "volume": [
-     {
-      "text": "volume 1.58x its 20-day average"
-     }
-    ]
-   },
-   "tech": {
-    "close": 17.73,
-    "chg_5d": -0.7,
-    "chg_20d": -5.9,
-    "rsi": 47,
-    "above_sma20": true,
-    "above_sma50": false,
-    "sma20_over_sma50": false,
-    "low_20d": 16.52,
-    "high_20d": 19.1,
-    "atr_pct": 2.6,
-    "typical_10d_move_pct": 4.4,
-    "vol_ratio": 1.58,
-    "dollar_vol_20d_m": 274.8,
-    "days": 78,
-    "uptrend": false,
-    "volume_surge": true
    }
   }
  ],
  "sectors": [
   {
    "sector": "Electrical equipment & batteries",
-   "stocks": 11,
-   "median_5d": 14.4,
-   "breadth_pct": 82,
+   "stocks": 12,
+   "median_5d": 12.9,
+   "breadth_pct": 83,
    "themes": [],
    "gov_money_m": 0,
    "players": [
-    "NRGV"
+    "NRGV",
+    "CAE"
    ],
-   "rank_score": 17.5
+   "rank_score": 16.2
   },
   {
    "sector": "Computers & networking hardware",
@@ -2184,21 +2163,6 @@
    "rank_score": 8.5
   },
   {
-   "sector": "Pharma & biotech",
-   "stocks": 38,
-   "median_5d": 4.0,
-   "breadth_pct": 92,
-   "themes": [],
-   "gov_money_m": 0,
-   "players": [
-    "KYMR",
-    "CGON",
-    "SRRK",
-    "ANAB"
-   ],
-   "rank_score": 8.2
-  },
-  {
    "sector": "Mining & metals",
    "stocks": 9,
    "median_5d": 5.1,
@@ -2232,6 +2196,21 @@
    "gov_money_m": 0,
    "players": [],
    "rank_score": 7.3
+  },
+  {
+   "sector": "Pharma & biotech",
+   "stocks": 39,
+   "median_5d": 3.1,
+   "breadth_pct": 90,
+   "themes": [],
+   "gov_money_m": 0,
+   "players": [
+    "KYMR",
+    "CGON",
+    "SRRK",
+    "ANAB"
+   ],
+   "rank_score": 7.1
   },
   {
    "sector": "Semiconductors & electronics",
@@ -2563,6 +2542,19 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000007_7014_70B01C26D00000025_7014"
   },
   {
+   "recipient": "CHRISTMAN COMPANY, THE",
+   "ticker": null,
+   "amount": 89806545.0,
+   "agency": "Public Buildings Service",
+   "start": "2026-12-03",
+   "naics": {
+    "code": "236118",
+    "description": "RESIDENTIAL REMODELERS"
+   },
+   "description": "Construction services for the armed forces retirement home sheridan hall building renovation located at 3700 north capitol street nw, washington, district of co",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PB5227C0001_4740_-NONE-_-NONE-"
+  },
+  {
    "recipient": "MEDLINE INDUSTRIES, LP",
    "ticker": null,
    "amount": 87139505.65,
@@ -2743,19 +2735,6 @@
    },
    "description": "Renovate b 14 ab/cd",
    "url": "https://www.usaspending.gov/award/CONT_AWD_36C24227C0008_3600_-NONE-_-NONE-"
-  },
-  {
-   "recipient": "SERVIAM CONSTRUCTION LLC",
-   "ticker": null,
-   "amount": 26009451.0,
-   "agency": "Department of Veterans Affairs",
-   "start": "2026-11-02",
-   "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
-   },
-   "description": "Ud chiller capacity and controls upgrade",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36C24427C0002_3600_-NONE-_-NONE-"
   }
  ],
  "politician_followthrough": {
@@ -3203,7 +3182,7 @@
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 326,
+    "window_days": 325,
     "source": "FRED (computed here)"
    },
    {
@@ -3217,7 +3196,7 @@
     "vol": 21,
     "worst_drop": -18,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3231,7 +3210,7 @@
     "vol": 14,
     "worst_drop": -11,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3323,9 +3302,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": -23.9,
-    "m1": -40.7,
-    "y1": -49.6,
+    "d7": -20.6,
+    "m1": -37.3,
+    "y1": -48.3,
     "source": "CoinPaprika"
    },
    {
@@ -3333,9 +3312,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": -14.1,
-    "m1": -37.4,
-    "y1": -53.8,
+    "d7": -11.2,
+    "m1": -33.9,
+    "y1": -53.0,
     "source": "CoinPaprika"
    },
    {
@@ -3371,13 +3350,13 @@
  },
  "notes": {
   "prices": {
-   "calls": 5,
-   "days_added": 5,
-   "days_held": 83
+   "calls": 4,
+   "days_added": 4,
+   "days_held": 82
   },
   "contracts": "20 new awards (started in 90 days) of $25M+, 3 matched to listed companies",
   "insiders": "2921 open-market purchases in 60 days, all companies",
-  "sector_coverage": "284 of 3481 liquid stocks have a sector code so far"
+  "sector_coverage": "287 of 3481 liquid stocks have a sector code so far"
  },
  "errors": [],
  "price_data": true,
