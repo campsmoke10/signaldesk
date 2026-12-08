@@ -8944,6 +8944,59 @@
      "amount": "$15,001 - $50,000"
     }
    ]
+  },
+  "20037960": {
+   "last": "Doggett",
+   "first": "Lloyd",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TX37",
+   "year": "2026",
+   "filed": "2026-12-04",
+   "doc_id": "20037960",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-16",
+     "notified": "2026-12-04",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "20037961": {
+   "last": "Kelly",
+   "first": "Mike",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "PA16",
+   "year": "2026",
+   "filed": "2026-12-04",
+   "doc_id": "20037961",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20035057": {
+   "last": "Steube",
+   "first": "Greg",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "FL17",
+   "year": "2026",
+   "filed": "2026-12-04",
+   "doc_id": "20035057",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "status": "unparsed",
+   "txns": []
   }
  },
  "ticker_cik": {
@@ -22139,6 +22192,56 @@
    "sic": "2834",
    "desc": "Pharmaceutical Preparations",
    "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD"
+  },
+  "1783407": {
+   "sic": "7370",
+   "desc": "Services-Computer Programming, Data Processing, Etc.",
+   "name": "Sound Group Inc."
+  },
+  "916793": {
+   "sic": "3576",
+   "desc": "Computer Communications Equipment",
+   "name": "SILICOM LTD."
+  },
+  "67347": {
+   "sic": "3585",
+   "desc": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
+   "name": "MODEXUS SOLUTIONS, INC."
+  },
+  "1484769": {
+   "sic": "7812",
+   "desc": "Services-Motion Picture & Video Tape Production",
+   "name": "FuboTV Inc."
+  },
+  "1818331": {
+   "sic": "8000",
+   "desc": "Services-Health Services",
+   "name": "GeneDx Holdings Corp."
+  },
+  "821130": {
+   "sic": "4812",
+   "desc": "Radiotelephone Communications",
+   "name": "ARRAY DIGITAL INFRASTRUCTURE, INC."
+  },
+  "912728": {
+   "sic": "4731",
+   "desc": "Arrangement of  Transportation of  Freight & Cargo",
+   "name": "FORWARD AIR CORP"
+  },
+  "1697862": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "ARGENX SE"
+  },
+  "1859836": {
+   "sic": "5411",
+   "desc": "Retail-Grocery Stores",
+   "name": "Yesway, Inc."
+  },
+  "1568100": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "PagerDuty, Inc."
   }
  }
 }

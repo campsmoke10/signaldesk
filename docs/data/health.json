@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07T12:21:29+00:00",
+ "generated": "2026-12-08T12:20:19+00:00",
  "counts": {
-  "ok": 49,
-  "needs_key": 1
+  "ok": 48,
+  "needs_key": 1,
+  "failing": 1
  },
  "sources": [
   {
@@ -15,11 +16,11 @@
    "message": "Primary method working.",
    "strategy": "sec_api",
    "url_used": "11/11 companies",
-   "items_found": 15,
+   "items_found": 16,
    "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 17,
    "attempts": [
     {
@@ -62,7 +63,7 @@
      "strategy": "sec_api",
      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
      "result": "ok",
-     "detail": "JPMorgan Chase: 1 8-Ks"
+     "detail": "JPMorgan Chase: 2 8-Ks"
     },
     {
      "strategy": "sec_api",
@@ -96,22 +97,22 @@
    "org": "ARPA-E",
    "group": "energy",
    "type": "table",
-   "status": "ok",
-   "message": "Primary method working.",
-   "strategy": "rendered",
-   "url_used": "https://arpa-e.energy.gov/investor-hub",
-   "items_found": 26,
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
    "new_items": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_success": "2026-12-07T12:21:29+00:00",
    "last_new_item": "2026-11-29T01:18:33+00:00",
-   "usual_items": 26,
+   "usual_items": 26.0,
    "attempts": [
     {
      "strategy": "rendered",
      "url": "https://arpa-e.energy.gov/investor-hub",
-     "result": "ok",
-     "detail": "26 items"
+     "result": "render_error",
+     "detail": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://arpa-e.energy.gov/investor-hub\", waiting until \"domcontentloaded\"\n"
     }
    ]
   },
@@ -128,8 +129,8 @@
    "items_found": 15,
    "new_items": 11,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 15,
    "attempts": [
     {
@@ -161,7 +162,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-04T12:20:44+00:00",
    "usual_items": 10,
    "attempts": [
@@ -186,7 +187,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -215,10 +216,10 @@
    "strategy": "feed",
    "url_used": "https://www.energy.gov/feed/",
    "items_found": 10,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-02T13:23:05+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -244,17 +245,17 @@
    "status": "ok",
    "message": "Primary method working.",
    "strategy": "osti_api",
-   "url_used": "https://www.osti.gov/api/v1/records?entry_date_start=11/30/2026&sort=entry_date&order=desc&rows=100",
+   "url_used": "https://www.osti.gov/api/v1/records?entry_date_start=12/01/2026&sort=entry_date&order=desc&rows=100",
    "items_found": 40,
-   "new_items": 1,
+   "new_items": 11,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "osti_api",
-     "url": "https://www.osti.gov/api/v1/records?entry_date_start=11/30/2026&sort=entry_date&order=desc&rows=100",
+     "url": "https://www.osti.gov/api/v1/records?entry_date_start=12/01/2026&sort=entry_date&order=desc&rows=100",
      "result": "ok",
      "detail": "100 items"
     }
@@ -270,18 +271,18 @@
    "message": "Primary method working.",
    "strategy": "feed",
    "url_used": "https://www.bis.org/doclist/all_pressrels.rss",
-   "items_found": 4,
-   "new_items": 0,
+   "items_found": 5,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-04T12:20:44+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 3,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://www.bis.org/doclist/all_pressrels.rss",
      "result": "ok",
-     "detail": "4 items"
+     "detail": "5 items"
     }
    ]
   },
@@ -296,9 +297,9 @@
    "strategy": "feed",
    "url_used": "https://www.bankofengland.co.uk/rss/news",
    "items_found": 40,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-07T12:21:29+00:00",
    "usual_items": 40,
    "attempts": [
@@ -321,17 +322,17 @@
    "strategy": "feed",
    "url_used": "https://www.boj.or.jp/en/rss/whatsnew.xml",
    "items_found": 40,
-   "new_items": 3,
+   "new_items": 2,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
      "result": "ok",
-     "detail": "43 items"
+     "detail": "42 items"
     }
    ]
   },
@@ -346,10 +347,10 @@
    "strategy": "feed",
    "url_used": "https://www.ecb.europa.eu/rss/press.html",
    "items_found": 15,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-05T12:06:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 15,
    "attempts": [
     {
@@ -371,10 +372,10 @@
    "strategy": "feed",
    "url_used": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "items_found": 30,
-   "new_items": 7,
+   "new_items": 8,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 30,
    "attempts": [
     {
@@ -398,7 +399,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
@@ -421,10 +422,10 @@
    "strategy": "feed",
    "url_used": "https://press.un.org/en/rss.xml",
    "items_found": 10,
-   "new_items": 1,
+   "new_items": 9,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -471,10 +472,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/bills.xml",
    "items_found": 100,
-   "new_items": 0,
+   "new_items": 35,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-05T12:06:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 100,
    "attempts": [
     {
@@ -498,15 +499,15 @@
    "items_found": 40,
    "new_items": 5,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://docs.house.gov/BillsThisWeek-RSS.xml",
      "result": "ok",
-     "detail": "2266 items"
+     "detail": "2270 items"
     }
    ]
   },
@@ -520,18 +521,18 @@
    "message": "Primary method working.",
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/chrg.xml",
-   "items_found": 100,
-   "new_items": 0,
+   "items_found": 99,
+   "new_items": 3,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-06T12:01:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 100,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://www.govinfo.gov/rss/chrg.xml",
      "result": "ok",
-     "detail": "100 items"
+     "detail": "99 items"
     }
    ]
   },
@@ -546,10 +547,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/crpt.xml",
    "items_found": 40,
-   "new_items": 0,
+   "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-06T12:01:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -571,10 +572,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/crec.xml",
    "items_found": 40,
-   "new_items": 15,
+   "new_items": 18,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -598,8 +599,8 @@
    "items_found": 40,
    "new_items": 39,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -623,8 +624,8 @@
    "items_found": 285,
    "new_items": 110,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 285,
    "attempts": [
     {
@@ -714,15 +715,15 @@
    "items_found": 40,
    "new_items": 30,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://www.govinfo.gov/rss/plaw.xml",
      "result": "ok",
-     "detail": "100 items"
+     "detail": "99 items"
     }
    ]
   },
@@ -736,10 +737,10 @@
    "message": "Primary method working.",
    "strategy": "senate_xml",
    "url_used": "https://www.senate.gov/general/committee_schedules/hearings.xml",
-   "items_found": 13,
+   "items_found": 12,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-05T12:06:57+00:00",
    "usual_items": 13,
    "attempts": [
@@ -747,7 +748,7 @@
      "strategy": "senate_xml",
      "url": "https://www.senate.gov/general/committee_schedules/hearings.xml",
      "result": "ok",
-     "detail": "13 items"
+     "detail": "12 items"
     }
    ]
   },
@@ -760,7 +761,7 @@
    "items_found": 3,
    "new_items": 0,
    "message": "3 events in 45 days",
-   "last_checked": "2026-12-06T12:01:57+00:00"
+   "last_checked": "2026-12-07T12:21:29+00:00"
   },
   {
    "id": "calendar",
@@ -771,7 +772,7 @@
    "items_found": 3,
    "new_items": 0,
    "message": "3 events in 45 days",
-   "last_checked": "2026-12-07T12:21:29+00:00"
+   "last_checked": "2026-12-08T12:20:19+00:00"
   },
   {
    "id": "crypto",
@@ -786,7 +787,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -807,7 +808,7 @@
    "items_found": 15,
    "new_items": 0,
    "message": "15 indicators, 4 red / 3 yellow",
-   "last_checked": "2026-12-06T12:01:57+00:00"
+   "last_checked": "2026-12-07T12:21:29+00:00"
   },
   {
    "id": "recession",
@@ -817,8 +818,8 @@
    "strategy": "fred_csv+census+economist",
    "items_found": 15,
    "new_items": 0,
-   "message": "15 indicators, 4 red / 3 yellow",
-   "last_checked": "2026-12-07T12:21:29+00:00"
+   "message": "15 indicators, 5 red / 4 yellow",
+   "last_checked": "2026-12-08T12:20:19+00:00"
   },
   {
    "id": "trades",
@@ -827,13 +828,13 @@
    "group": "markets",
    "type": "trades",
    "status": "ok",
-   "message": "213 insider transactions, 231 House transaction rows.",
+   "message": "212 insider transactions, 232 House transaction rows.",
    "strategy": "official filings",
    "url_used": null,
    "items_found": 444,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -889,7 +890,7 @@
      "strategy": "form4",
      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
      "result": "ok",
-     "detail": "Berkshire Hathaway: 7 Form 4 filings"
+     "detail": "Berkshire Hathaway: 6 Form 4 filings"
     },
     {
      "strategy": "form4",
@@ -907,13 +908,13 @@
      "strategy": "house_fd_index",
      "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.zip",
      "result": "ok",
-     "detail": "1892 filings in index, 113 transaction reports in window"
+     "detail": "1898 filings in index, 114 transaction reports in window"
     },
     {
      "strategy": "house_ptr_pdf",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{year}/{docid}.pdf",
      "result": "ok",
-     "detail": "0 new reports read, 113 in window"
+     "detail": "3 new reports read, 114 in window"
     }
    ]
   },
@@ -930,7 +931,7 @@
    "items_found": 12,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -938,25 +939,25 @@
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XAU",
      "result": "ok",
-     "detail": "gold: 3760.9"
+     "detail": "gold: 3770.16"
     },
     {
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XAG",
      "result": "ok",
-     "detail": "silver: 45.2"
+     "detail": "silver: 45.54"
     },
     {
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XPT",
      "result": "ok",
-     "detail": "platinum: 1376.29"
+     "detail": "platinum: 1355.18"
     },
     {
      "strategy": "gold_api",
      "url": "https://api.gold-api.com/price/XPD",
      "result": "ok",
-     "detail": "palladium: 960.0"
+     "detail": "palladium: 932.75"
     },
     {
      "strategy": "fred_csv",
@@ -986,38 +987,27 @@
      "strategy": "fred_csv",
      "url": "https://fred.stlouisfed.org/series/DGS10",
      "result": "ok",
-     "detail": "ust10: 5.08"
+     "detail": "ust10: 5.01"
     },
     {
      "strategy": "fred_csv",
      "url": "https://fred.stlouisfed.org/series/SP500",
      "result": "ok",
-     "detail": "sp500: 7405.98"
+     "detail": "sp500: 7222.54"
     },
     {
      "strategy": "fred_csv",
      "url": "https://fred.stlouisfed.org/series/DJIA",
      "result": "ok",
-     "detail": "dow: 50760.79"
+     "detail": "dow: 50420.61"
     },
     {
      "strategy": "fred_csv",
      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
      "result": "ok",
-     "detail": "nasdaq: 24186.78"
+     "detail": "nasdaq: 23826.04"
     }
    ]
-  },
-  {
-   "id": "opportunity",
-   "name": "Opportunity radar (Take page)",
-   "group": "markets",
-   "status": "ok",
-   "strategy": "usaspending+sec_form4+massive",
-   "items_found": 47,
-   "new_items": 0,
-   "message": "47 converging names, 20 sectors, 32 movers",
-   "last_checked": "2026-12-06T12:01:57+00:00"
   },
   {
    "id": "opportunity",
@@ -1029,6 +1019,17 @@
    "new_items": 0,
    "message": "51 converging names, 20 sectors, 32 movers",
    "last_checked": "2026-12-07T12:21:29+00:00"
+  },
+  {
+   "id": "opportunity",
+   "name": "Opportunity radar (Take page)",
+   "group": "markets",
+   "status": "ok",
+   "strategy": "usaspending+sec_form4+massive",
+   "items_found": 46,
+   "new_items": 0,
+   "message": "46 converging names, 21 sectors, 31 movers",
+   "last_checked": "2026-12-08T12:20:19+00:00"
   },
   {
    "id": "bls-latest",
@@ -1043,7 +1044,7 @@
    "items_found": 1,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 1,
    "attempts": [
@@ -1066,10 +1067,10 @@
    "strategy": "feed",
    "url_used": "https://www.cbo.gov/publications/all/rss.xml",
    "items_found": 30,
-   "new_items": 0,
+   "new_items": 5,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-05T12:06:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 30,
    "attempts": [
     {
@@ -1093,8 +1094,8 @@
    "items_found": 10,
    "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -1116,9 +1117,9 @@
    "strategy": "feed",
    "url_used": "https://www.ftc.gov/feeds/hsr-early-termination-notices.xml",
    "items_found": 20,
-   "new_items": 13,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-07T12:21:29+00:00",
    "usual_items": 20,
    "attempts": [
@@ -1143,7 +1144,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-04T12:20:44+00:00",
    "usual_items": 10,
    "attempts": [
@@ -1166,10 +1167,10 @@
    "strategy": "fr_api",
    "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department",
    "items_found": 40,
-   "new_items": 0,
+   "new_items": 3,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-05T12:06:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1191,10 +1192,10 @@
    "strategy": "fr_api",
    "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=PRESDOCU",
    "items_found": 40,
-   "new_items": 0,
+   "new_items": 2,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-03T13:29:56+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1218,7 +1219,7 @@
    "items_found": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-05T12:06:57+00:00",
    "usual_items": 20,
    "attempts": [
@@ -1243,7 +1244,7 @@
    "items_found": 15,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 15,
    "attempts": [
@@ -1266,10 +1267,10 @@
    "strategy": "feed",
    "url_used": "https://www.sec.gov/news/pressreleases.rss",
    "items_found": 25,
-   "new_items": 0,
+   "new_items": 2,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-05T12:06:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 25,
    "attempts": [
     {
@@ -1293,8 +1294,8 @@
    "items_found": 40,
    "new_items": 9,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1318,8 +1319,8 @@
    "items_found": 40,
    "new_items": 29,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1341,10 +1342,10 @@
    "strategy": "heuristic",
    "url_used": "https://home.treasury.gov/news/press-releases",
    "items_found": 10,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-05T12:06:57+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -1376,7 +1377,7 @@
    "items_found": 4,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1419,7 +1420,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-05T12:06:57+00:00",
    "usual_items": 30,
    "attempts": [
@@ -1444,8 +1445,8 @@
    "items_found": 30,
    "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
-   "last_new_item": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
+   "last_new_item": "2026-12-08T12:20:19+00:00",
    "usual_items": 30,
    "attempts": [
     {
@@ -1469,7 +1470,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-07T12:21:29+00:00",
+   "last_success": "2026-12-08T12:20:19+00:00",
    "last_new_item": "2026-12-05T12:06:57+00:00",
    "usual_items": 30,
    "attempts": [

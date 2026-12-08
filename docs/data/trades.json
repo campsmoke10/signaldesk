@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:21:29+00:00",
+ "generated": "2026-12-08T12:20:19+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -4028,29 +4028,120 @@
    "plan_10b5_1": false,
    "security": "Common Stock",
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526438090/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "BRK.A",
-   "company": "BERKSHIRE HATHAWAY INC",
-   "insider": "Jain Ajit",
-   "role": "Director, Vice Chairman",
-   "date": "2026-10-21",
-   "filed": "2026-10-23",
-   "code": "G",
-   "code_label": "Gift",
-   "shares": 19.0,
-   "price": null,
-   "value": null,
-   "direction": "sell",
-   "owned_after": 298.0,
-   "plan_10b5_1": false,
-   "security": "Class B Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845126000005/primary_doc.xml"
   }
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Lloyd Doggett",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "TX37",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSTX",
+     "name": "Joint Committee on Taxation"
+    }
+   ],
+   "filed": "2026-12-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "Procter & Gamble Company (PG)",
+   "ticker": "PG",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-16",
+   "amount": "$1,001 - $15,000",
+   "company": "PROCTER & GAMBLE Co",
+   "sic": "2840",
+   "sic_desc": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "days_to_file": 18,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Other chemicals",
+    "committees": [],
+    "broad": [
+     "HSBU",
+     "HSWM",
+     "JSTX"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Mike Kelly",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "PA16",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-12-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "W. Gregory Steube",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL17",
+   "committees": [
+    {
+     "id": "HLIG",
+     "name": "House Permanent Select Committee on Intelligence"
+    },
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-12-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",
@@ -12719,83 +12810,6 @@
    ],
    "filed": "2026-09-09",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035411.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Lloyd Doggett",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "TX37",
-   "committees": [
-    {
-     "id": "HSBU",
-     "name": "House Committee on the Budget"
-    },
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    },
-    {
-     "id": "JSTX",
-     "name": "Joint Committee on Taxation"
-    }
-   ],
-   "filed": "2026-09-08",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035401.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "Procter & Gamble Company (PG)",
-   "ticker": "PG",
-   "asset_type": "ST",
-   "type": "Purchase",
-   "date": "2026-08-17",
-   "amount": "$1,001 - $15,000",
-   "company": "PROCTER & GAMBLE Co",
-   "sic": "2840",
-   "sic_desc": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
-   "days_to_file": 22,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": "Other chemicals",
-    "committees": [],
-    "broad": [
-     "HSBU",
-     "HSWM",
-     "JSTX"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Mike Kelly",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "PA16",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-08",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035403.pdf",
    "report_status": "unparsed",
    "company": null,
    "sic": null,
