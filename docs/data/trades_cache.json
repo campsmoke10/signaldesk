@@ -5397,6 +5397,116 @@
     "security": "Common",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/wk-form4_1796419973.xml"
    }
+  ],
+  "0000789019-26-000264": [],
+  "0000789019-26-000263": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "STANTON JOHN W",
+    "role": "Director",
+    "date": "2026-12-07",
+    "filed": "2026-12-08",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 137.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 84316.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000263/form4.xml"
+   }
+  ],
+  "0000789019-26-000262": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "SCHARF CHARLES W",
+    "role": "Director",
+    "date": "2026-12-07",
+    "filed": "2026-12-08",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 137.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 45303.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000262/form4.xml"
+   }
+  ],
+  "0000789019-26-000261": [],
+  "0000789019-26-000260": [],
+  "0000789019-26-000259": [],
+  "0000789019-26-000258": [],
+  "0000789019-26-000257": [],
+  "0000789019-26-000256": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "List Teri",
+    "role": "Director",
+    "date": "2026-12-07",
+    "filed": "2026-12-08",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 137.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 137.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000256/form4.xml"
+   }
+  ],
+  "0000789019-26-000255": [],
+  "0001104659-26-135696": [
+   {
+    "kind": "insider",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "insider": "Taneja Vaibhav",
+    "role": "Chief Financial Officer",
+    "date": "2026-12-05",
+    "filed": "2026-12-08",
+    "code": "M",
+    "code_label": "Option exercise",
+    "shares": 6538.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 32510.25,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/tm2631517-1_4seq1.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "insider": "Taneja Vaibhav",
+    "role": "Chief Financial Officer",
+    "date": "2026-12-07",
+    "filed": "2026-12-08",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 2897.5,
+    "price": 364.722,
+    "value": 1056781.99,
+    "direction": "sell",
+    "owned_after": 29612.75,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/tm2631517-1_4seq1.xml"
+   }
   ]
  },
  "ptr": {
@@ -8995,6 +9105,34 @@
    "filed": "2026-12-04",
    "doc_id": "20035057",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037942": {
+   "last": "Goldman",
+   "first": "Daniel",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "NY10",
+   "year": "2026",
+   "filed": "2026-12-07",
+   "doc_id": "20037942",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037987": {
+   "last": "Miller",
+   "first": "Carol Devine",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "WV01",
+   "year": "2026",
+   "filed": "2026-12-07",
+   "doc_id": "20037987",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
    "status": "unparsed",
    "txns": []
   }
@@ -22242,6 +22380,91 @@
    "sic": "7372",
    "desc": "Services-Prepackaged Software",
    "name": "PagerDuty, Inc."
+  },
+  "40545": {
+   "sic": "3600",
+   "desc": "Electronic & Other Electrical Equipment (No Computer Equip)",
+   "name": "GENERAL ELECTRIC CO"
+  },
+  "1038143": {
+   "sic": "4813",
+   "desc": "Telephone Communications (No Radiotelephone)",
+   "name": "ORANGE"
+  },
+  "1262823": {
+   "sic": "2860",
+   "desc": "Industrial Organic Chemicals",
+   "name": "WESTLAKE CORP"
+  },
+  "1386044": {
+   "sic": "6163",
+   "desc": "Loan Brokers",
+   "name": "Awareness Group, Inc."
+  },
+  "2007846": {
+   "sic": "8711",
+   "desc": "Services-Engineering Services",
+   "name": "Julong Holding Ltd"
+  },
+  "1616543": {
+   "sic": "3823",
+   "desc": "Industrial Instruments For Measurement, Display, and Control",
+   "name": "Senseonics Holdings, Inc."
+  },
+  "1091667": {
+   "sic": "4841",
+   "desc": "Cable & Other Pay Television Services",
+   "name": "CHARTER COMMUNICATIONS, INC. /MO/"
+  },
+  "1107843": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "QUALYS, INC."
+  },
+  "1653482": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Gitlab Inc."
+  },
+  "1943896": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Rubrik, Inc."
+  },
+  "1290677": {
+   "sic": "2100",
+   "desc": "Tobacco Products",
+   "name": "Turning Point Brands, Inc."
+  },
+  "1660280": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Tenable Holdings, Inc."
+  },
+  "1020859": {
+   "sic": "5141",
+   "desc": "Wholesale-Groceries, General Line",
+   "name": "UNITED NATURAL FOODS INC"
+  },
+  "1496443": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "Paysign, Inc."
+  },
+  "1580808": {
+   "sic": "3576",
+   "desc": "Computer Communications Equipment",
+   "name": "A10 Networks, Inc."
+  },
+  "1086222": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "AKAMAI TECHNOLOGIES INC"
+  },
+  "875045": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "BIOGEN INC."
   }
  }
 }

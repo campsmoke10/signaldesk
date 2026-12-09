@@ -14278,56 +14278,6 @@
   },
   "rules": "40cc0502e4"
  },
- "fad849557cdc13cf": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-10/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 41,
-   "about": [],
-   "topics": [
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "HONORING THE REEVES FAMILY AND REEVES CAKE SHOP",
-    "HONORING MOUNT OLIVE BAPTIST CHURCH ON 155 YEARS OF SERVICE",
-    "HONORING THE LIFE AND LEGACY OF DON PATCHEN",
-    "REMEMBERING THE LIFE AND LEGACY OF STEVEN DUANE WALLACE",
-    "HONORING BARRY E. BOYER",
-    "RECOGNIZING THE UNITED WAY OF ST. FRANCOIS COUNTY",
-    "RECOGNIZING THE RETIREMENT OF REAR ADMIRAL RICHARD S. LOFGREN, UNITED STATES NAVY",
-    "HONORING THE MEMORY OF RAMIRO \"RAM\" CHAVEZ"
-   ],
-   "speakers": [
-    {
-     "name": "John R. Carter",
-     "turns": 3
-    },
-    {
-     "name": "Emilia Strong Sykes",
-     "turns": 2
-    },
-    {
-     "name": "Michael Guest",
-     "turns": 2
-    },
-    {
-     "name": "Jason Smith",
-     "turns": 2
-    },
-    {
-     "name": "Eugene Simon Vindman",
-     "turns": 1
-    },
-    {
-     "name": "Aaron Bean",
-     "turns": 1
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-10/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -15221,26 +15171,6 @@
     "American Indian"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61512/html/CHRG-119hhrg61512.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "cd126f077810b86b": {
-  "at": "2026-12-01T13:22:37+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64181/html/CHRG-119shrg64181.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 73,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64181/html/CHRG-119shrg64181.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "2322e7938453d866": {
-  "at": "2026-12-01T13:22:37+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64357/html/CHRG-119shrg64357.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 84,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64357/html/CHRG-119shrg64357.htm"
   },
   "rules": "40cc0502e4"
  },
@@ -21120,6 +21050,1646 @@
     "Estimate"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt832/html/CRPT-119hrpt832.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "51f8b532b8d1ecb0": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg56052/html/CHRG-118hhrg56052.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17883,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 43,
+     "per_10k_words": 24.0
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 16,
+     "per_10k_words": 8.9
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 16,
+     "per_10k_words": 8.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "General Rainey",
+     "turns": 26
+    },
+    {
+     "name": "Mr. Wittman",
+     "turns": 22
+    },
+    {
+     "name": "General Phillips",
+     "turns": 13
+    },
+    {
+     "name": "Secretary Bush",
+     "turns": 12
+    },
+    {
+     "name": "Mr. Bush",
+     "turns": 12
+    }
+   ],
+   "terms": [
+    {
+     "term": "launched effects",
+     "count": 27
+    },
+    {
+     "term": "national guard",
+     "count": 26
+    },
+    {
+     "term": "industrial base",
+     "count": 23
+    },
+    {
+     "term": "black hawk",
+     "count": 22
+    },
+    {
+     "term": "army national",
+     "count": 22
+    },
+    {
+     "term": "gray eagle",
+     "count": 18
+    },
+    {
+     "term": "unmanned aircraft",
+     "count": 17
+    },
+    {
+     "term": "utility helicopter",
+     "count": 16
+    }
+   ],
+   "key_lines": [
+    "Public reporting has indicated that you are planning to re-allocate FARA resources towards Apache, Chinook, and Blackhawk helicopters, but there has been no reporting on how you plan to invest in the Army National Guard's UH-72 Lakota light utility helicopter fleet.",
+    "The UH-72 Lakota light utility helicopter provides the Army National Guard with a capability to conduct general support utility helicopter missions, and since 2016, the UH-72A has been used as a trainer at Fort Novosel, AL.",
+    "Two, when you see the 2025 budget, you will see, across the FYDP [Future Years Defense Program], a commitment to Black Hawk R&D [research and development] that was not there before."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "go to war",
+     "quote": "I mean, you can talk about whether it was earlier and we should have seen that earlier-- which I wouldn't contest--but the next time we go to war, Shadows and Ravens are not part of that solution."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Army",
+    "UH-",
+    "FARA",
+    "General Rainey",
+    "Thank",
+    "Lakota",
+    "What",
+    "UAS",
+    "Army National Guard",
+    "Black Hawk",
+    "Shadow",
+    "You",
+    "Secretary Bush",
+    "Ukraine",
+    "General McCurry",
+    "General Phillips",
+    "Apache",
+    "FLRAA",
+    "How",
+    "Sir",
+    "Gray Eagle",
+    "National Guard",
+    "Gray Eagles",
+    "Divisions",
+    "Special Operations",
+    "Launched Effects",
+    "Army Aviation",
+    "Raven",
+    "Congress",
+    "Guard",
+    "Yes",
+    "Blackhawk",
+    "RQ-",
+    "ITEP",
+    "Given",
+    "These",
+    "Why",
+    "Total Army Analysis",
+    "TAA",
+    "Reserve"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg56052/html/CHRG-118hhrg56052.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "67d26e59d3c5ee4d": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg56193/html/CHRG-118hhrg56193.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 9342,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 61,
+     "per_10k_words": 65.3
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 12,
+     "per_10k_words": 12.8
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 10,
+     "per_10k_words": 10.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "General Fenton",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Bergman",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Scott",
+     "turns": 6
+    },
+    {
+     "name": "Ms. Slotkin",
+     "turns": 5
+    },
+    {
+     "name": "Mr. Panetta",
+     "turns": 5
+    }
+   ],
+   "terms": [
+    {
+     "term": "special operations",
+     "count": 62
+    },
+    {
+     "term": "special operations command",
+     "count": 16
+    },
+    {
+     "term": "special operations forces",
+     "count": 13
+    },
+    {
+     "term": "middle east",
+     "count": 11
+    },
+    {
+     "term": "joint force",
+     "count": 9
+    },
+    {
+     "term": "integrated deterrence",
+     "count": 8
+    },
+    {
+     "term": "special operations community",
+     "count": 8
+    },
+    {
+     "term": "special forces",
+     "count": 7
+    }
+   ],
+   "key_lines": [
+    "There is no starker reminder of these sacrifices than the 15 teammates we have lost in recent months as they prepared for and executed high-risk missions in support of integrated deterrence, crisis response, and counterterrorism in Europe, the Middle East, and the Pacific.",
+    "And as our footprint in the Middle East grows increasingly smaller, we will continually rely on our elite special operations community to suppress these threats as we attempt to shift our primary focus to the challenges of great power competition.",
+    "Spending each dollar more effectively than each Chinese yuan is how we win great power competition, and that is what our special operations community can provide."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "invasion",
+     "quote": "Russia's unprovoked and illegal invasion of Ukraine grinds into its third year with attack on innocent civilians, abductions, and other crimes fueling their objectives in Europe."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "We start with our people, enhancing warfighting performance and education, then wrapping technology around them like AI [artificial intelligence] and uncrewed systems to solve problems for the joint force via agile innovation."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "General, one of the things that's concerned me, and Secretary, is that we know the geopolitical alignment of Russia, China, Iran, North Korea; we've seen the malign activities and forward aggression through the now more accessible funds that's been made …"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "illegal",
+     "quote": "In Russia--I mean in Europe we still have Russia's illegal and unjust war in Ukraine entering its third year, and obviously the Indo-Pacific and beyond, Chinese Communist Party increasingly using coercive actions that run counter to the international global order."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "SOF",
+    "SOCOM",
+    "General Fenton",
+    "Thank",
+    "USSOCOM",
+    "Congress",
+    "Middle East",
+    "Ukraine",
+    "SOUTHCOM",
+    "They",
+    "Russia",
+    "Department",
+    "What",
+    "PRC",
+    "Congressman",
+    "NSW",
+    "Special Operations Command",
+    "China",
+    "United States",
+    "Africa",
+    "Iran",
+    "Nation",
+    "Army",
+    "Defense",
+    "LIC",
+    "Europe",
+    "Special Forces",
+    "Well",
+    "Secretary",
+    "First",
+    "UAS",
+    "European Command",
+    "National Defense Strategy",
+    "There",
+    "Pentagon",
+    "POTFF",
+    "You",
+    "CENTCOM",
+    "Because",
+    "EUCOM"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg56193/html/CHRG-118hhrg56193.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "610d1579a92cd28d": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63800/html/CHRG-119hhrg63800.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12632,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 15,
+     "per_10k_words": 11.9
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 14,
+     "per_10k_words": 11.1
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 11,
+     "per_10k_words": 8.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Steil",
+     "turns": 86
+    },
+    {
+     "name": "Mr. Morelle",
+     "turns": 26
+    },
+    {
+     "name": "Ms. Lee",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Loudermilk",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Griffith",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "votes aye",
+     "count": 65
+    },
+    {
+     "term": "nature of substitute",
+     "count": 25
+    },
+    {
+     "term": "campaign finance",
+     "count": 17
+    },
+    {
+     "term": "foreign nationals",
+     "count": 14
+    },
+    {
+     "term": "legislative branch",
+     "count": 14
+    },
+    {
+     "term": "saying aye",
+     "count": 14
+    },
+    {
+     "term": "roll call",
+     "count": 14
+    },
+    {
+     "term": "favor signify",
+     "count": 13
+    }
+   ],
+   "key_lines": [
+    "The Library, the Copyright Office, and the other support agencies we rely on are funded out of a legislative branch budget that accounts for roughly four-tenths of 1 percent of all Federal discretionary spending.",
+    "Through our investigation, we have learned that fraudsters and foreign nationals could exploit the current system to make illegal campaign finance contributions.",
+    "That is why we have introduced the Preventing Foreign Interference in American Elections Act, which bans foreign nationals from donating to electioneering activities."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "Before the President fired the Librarian and tried to unlawfully remove the Register, the Copyright Office was preparing a series of eagerly anticipated reports on artificial intelligence and copyright."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 5
+    }
+   ],
+   "orgs": [
+    "Mrs",
+    "Aye",
+    "Congress",
+    "Chair",
+    "American",
+    "All",
+    "Nature",
+    "Members",
+    "Without",
+    "Substitute",
+    "Thank",
+    "Amendment",
+    "Committee",
+    "States",
+    "House",
+    "FEC",
+    "President",
+    "Yes",
+    "Americans",
+    "Article",
+    "Copyright Office",
+    "Does",
+    "State",
+    "With",
+    "Member",
+    "Library",
+    "Sewell",
+    "Have",
+    "Ranking Member Morelle",
+    "Register",
+    "Librarian",
+    "Also",
+    "There",
+    "They",
+    "Our",
+    "Act",
+    "These",
+    "Ranking Member",
+    "Representative Bice",
+    "VOTE Act"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63800/html/CHRG-119hhrg63800.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e341a5f71e14bbaa": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64670/html/CHRG-119shrg64670.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 10729,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 9,
+     "per_10k_words": 8.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Moran",
+     "turns": 40
+    },
+    {
+     "name": "Mr. Fleck",
+     "turns": 24
+    },
+    {
+     "name": "Senator Blumenthal",
+     "turns": 22
+    },
+    {
+     "name": "Senator King",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Jones",
+     "turns": 17
+    }
+   ],
+   "terms": [
+    {
+     "term": "veterans claims",
+     "count": 17
+    },
+    {
+     "term": "court of appeals",
+     "count": 17
+    },
+    {
+     "term": "white house",
+     "count": 13
+    },
+    {
+     "term": "veterans' appeals",
+     "count": 10
+    },
+    {
+     "term": "board of veterans'",
+     "count": 10
+    },
+    {
+     "term": "states court",
+     "count": 8
+    },
+    {
+     "term": "public service",
+     "count": 8
+    },
+    {
+     "term": "veterans affairs",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "And what is concerning me is that I understand there is a report from the Board of Veterans' Appeals predicting a 21 percent increase in appeals it expects to receive in this fiscal year.",
+    "I want to thank the President for nominating me to be a judge on the Court of Appeals for Veterans Claims.",
+    "MARIA LOPEZ, TO BE CHAIRMAN OF THE BOARD OF VETERANS' APPEALS FOR A TERM OF SIX YEARS Ms."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 4,
+     "word": "conflict of interest",
+     "quote": "Let me ask you, the VA's Office of Inspector General found that you violated laws and regulations related to nepotism, conflict of interest, confidentiality, and making false statements to investigators."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Committee",
+    "Court",
+    "Board",
+    "Appeals",
+    "Veterans Claims",
+    "Congress",
+    "Department",
+    "Veterans",
+    "American",
+    "President",
+    "James",
+    "Appendix",
+    "Yes",
+    "White House",
+    "Nation",
+    "Army",
+    "Office",
+    "For",
+    "AMA",
+    "You",
+    "Members",
+    "United States Attorney",
+    "These",
+    "Ranking Member",
+    "There",
+    "Veterans Affairs",
+    "Ranking Member Blumenthal",
+    "Okay",
+    "Well",
+    "HON",
+    "How",
+    "Chair",
+    "United States Court",
+    "State",
+    "She",
+    "JUDGE OF THE UNITED",
+    "STATES COURT OF APPEALS",
+    "FOR VETERANS CLAIMS FOR",
+    "TERM OF FIFTEEN YEARS"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64670/html/CHRG-119shrg64670.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "0300e91655427e42": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62689/html/CHRG-119shrg62689.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 20756,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 16,
+     "per_10k_words": 7.7
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 11,
+     "per_10k_words": 5.3
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 11,
+     "per_10k_words": 5.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Secretary Collins",
+     "turns": 95
+    },
+    {
+     "name": "Mr. Goins",
+     "turns": 33
+    },
+    {
+     "name": "Chairman Moran",
+     "turns": 28
+    },
+    {
+     "name": "Senator Duckworth",
+     "turns": 20
+    },
+    {
+     "name": "Senator Blumenthal",
+     "turns": 19
+    }
+   ],
+   "terms": [
+    {
+     "term": "community care",
+     "count": 26
+    },
+    {
+     "term": "alex pretti",
+     "count": 14
+    },
+    {
+     "term": "medical center",
+     "count": 13
+    },
+    {
+     "term": "mental health",
+     "count": 9
+    },
+    {
+     "term": "veterans affairs",
+     "count": 8
+    },
+    {
+     "term": "federal agents",
+     "count": 8
+    },
+    {
+     "term": "healthcare system",
+     "count": 7
+    },
+    {
+     "term": "wait times",
+     "count": 7
+    }
+   ],
+   "key_lines": [
+    "And while they have made good-faith efforts to do so, we continue to look for long-lasting successful changes and improvements at the Department of Veterans Affairs.",
+    "DEPARTMENT OF VETERANS AFFAIRS; MARK ENGELBAUM, ASSISTANT SECRETARY FOR HUMAN RESOURCES AND ADMINISTRATION, U.S.",
+    "DEPARTMENT OF VETERANS AFFAIRS; AND GREGORY GOINS, ACTING CHIEF OPERATING OFFICER, VETERANS HEALTH ADMINISTRATION, U.S."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "First, you put out something with penguins and Greenland, but then you put out a statement that said, ``Such tragedies are unfortunately happening in Minnesota because state and local officials' refusal to cooperate with the Federal Government to enforce the …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Secretary Collins",
+    "You",
+    "Thank",
+    "VISN",
+    "Yes",
+    "Secretary",
+    "They",
+    "Well",
+    "Committee",
+    "VHA",
+    "VISNs",
+    "What",
+    "Now",
+    "Okay",
+    "Alex Pretti",
+    "Because",
+    "Under Secretary",
+    "Can",
+    "HON",
+    "Congress",
+    "Indiana",
+    "Department",
+    "Alaska",
+    "RISE",
+    "There",
+    "Ranking Member",
+    "Federal",
+    "How",
+    "When",
+    "One",
+    "HSA",
+    "Arizona",
+    "FTE",
+    "For",
+    "HSAs",
+    "January",
+    "Let",
+    "Minnesota",
+    "Not",
+    "Project"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62689/html/CHRG-119shrg62689.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e75d5830d76eafc0": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63763/html/CHRG-119hhrg63763.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 51394,
+   "about": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 317,
+     "per_10k_words": 61.7
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 195,
+     "per_10k_words": 37.9
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 142,
+     "per_10k_words": 27.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Secretary Burgum",
+     "turns": 286
+    },
+    {
+     "name": "Mr. Huffman",
+     "turns": 39
+    },
+    {
+     "name": "Mr. Magaziner",
+     "turns": 30
+    },
+    {
+     "name": "Dr. Dexter",
+     "turns": 23
+    },
+    {
+     "name": "Mrs. Grijalva",
+     "turns": 23
+    }
+   ],
+   "terms": [
+    {
+     "term": "public lands",
+     "count": 38
+    },
+    {
+     "term": "fish and wildlife",
+     "count": 38
+    },
+    {
+     "term": "full document",
+     "count": 30
+    },
+    {
+     "term": "docs house",
+     "count": 29
+    },
+    {
+     "term": "national parks",
+     "count": 26
+    },
+    {
+     "term": "information follows",
+     "count": 23
+    },
+    {
+     "term": "president trump's",
+     "count": 21
+    },
+    {
+     "term": "reflecting pool",
+     "count": 21
+    }
+   ],
+   "key_lines": [
+    "The 2027 President's Budget advances key administration priorities, including American Energy Dominance, and making public lands accessible to all Americans for recreation, responsible development, and other authorized uses.",
+    "And while your Administration promotes oil, gas, and coal, the fuels of the 20th century, the rest of the world is looking to the future and rushing to buy EVs, batteries, solar panels, and wind turbines from China and others.",
+    "This budget reflects President Trump's priorities to pursue American energy dominance, deliver services more efficiently, uphold law and order, and make Federal lands safe and accessible for all Americans, all of which will make life more affordable for families across this country."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "And your only answer is to hearken back to the depths of the pandemic."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 2,
+     "word": "war with",
+     "quote": "California's biggest fuel problem is not the war with Iran; it is the war on fossil fuels waged by leftist Democrats."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 5,
+     "word": "illegal",
+     "quote": "I would also note that if we are talking about subsidies for energy, some might say that the $75 billion and counting that we are paying right now for this illegal war in Iran is a direct subsidy for oil …"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 6,
+     "word": "semiconductor*",
+     "quote": "This would have nationally significant impacts on defense, copper production, semiconductors, and medical research."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Secretary Burgum",
+    "Department",
+    "Secretary",
+    "Thank",
+    "Interior",
+    "Well",
+    "You",
+    "State",
+    "Yes",
+    "Question",
+    "Federal",
+    "American",
+    "Committee",
+    "Alaska",
+    "America",
+    "States",
+    "President",
+    "President Trump",
+    "Administration",
+    "Fish",
+    "They",
+    "Trump",
+    "What",
+    "China",
+    "BLM",
+    "California",
+    "Mrs",
+    "Chair",
+    "Bureau",
+    "Tribes",
+    "There",
+    "Americans",
+    "Congress",
+    "HHRG-",
+    "Nation",
+    "Without",
+    "Wildlife",
+    "Doug Burgum",
+    "Please",
+    "Can"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63763/html/CHRG-119hhrg63763.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "1ea4b7ff10d0213e": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg55950/html/CHRG-118hhrg55950.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 19199,
+   "about": [
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 108,
+     "per_10k_words": 56.3
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 36,
+     "per_10k_words": 18.8
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 31,
+     "per_10k_words": 16.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Waltz",
+     "turns": 32
+    },
+    {
+     "name": "Mr. Owens",
+     "turns": 23
+    },
+    {
+     "name": "Ms. Jacobson",
+     "turns": 15
+    },
+    {
+     "name": "Ms. Berger",
+     "turns": 13
+    },
+    {
+     "name": "Mr. Garamendi",
+     "turns": 12
+    }
+   ],
+   "terms": [
+    {
+     "term": "air force",
+     "count": 32
+    },
+    {
+     "term": "service members",
+     "count": 27
+    },
+    {
+     "term": "mass timber",
+     "count": 18
+    },
+    {
+     "term": "quality of life",
+     "count": 18
+    },
+    {
+     "term": "unaccompanied housing",
+     "count": 13
+    },
+    {
+     "term": "department of defense",
+     "count": 12
+    },
+    {
+     "term": "marine corps",
+     "count": 11
+    },
+    {
+     "term": "family housing",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "Out of all the infrastructure we provide our service members' housing has the greatest impact on their quality of life.",
+    "My service has given me first-hand knowledge of how housing can impact the quality of life of our personnel and as a concerned parent of an Air Force officer candidate I can tell you that no issue is more personal to me than this one.",
+    "We are also focused on resiliency in Indo-Pacific and I would like to highlight the installation of a micro grid at Kadena Air Force base in Okinawa."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "Additionally, our housing provider still points to the effect of the COVID-19 pandemic as an excuse for staff shortages and delays in required maintenance and upkeep."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Army",
+    "Navy",
+    "Department",
+    "Air Force",
+    "Defense",
+    "What",
+    "FSRM",
+    "NDAA",
+    "Congress",
+    "Marines",
+    "Guam",
+    "Ranking Member Garamendi",
+    "You",
+    "GAO",
+    "With",
+    "NAF",
+    "Wi-Fi",
+    "These",
+    "Guard",
+    "Well",
+    "Our",
+    "DoD",
+    "DON",
+    "Okay",
+    "Marine Corps",
+    "United States",
+    "P&R",
+    "White Sands Missile Range",
+    "Appendix",
+    "They",
+    "For",
+    "MILCON",
+    "Rep",
+    "Chair",
+    "MWR",
+    "BAH",
+    "DOD",
+    "More",
+    "Your"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg55950/html/CHRG-118hhrg55950.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "2322e7938453d866": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64357/html/CHRG-119shrg64357.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 84,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64357/html/CHRG-119shrg64357.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "cd126f077810b86b": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64181/html/CHRG-119shrg64181.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 73,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64181/html/CHRG-119shrg64181.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "396e5ed255523e15": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt833/html/CRPT-119hrpt833.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 5145,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 15,
+     "per_10k_words": 29.2
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 8,
+     "per_10k_words": 15.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "student organizations",
+     "count": 57
+    },
+    {
+     "term": "religious student",
+     "count": 47
+    },
+    {
+     "term": "first amendment",
+     "count": 20
+    },
+    {
+     "term": "religious student organizations",
+     "count": 18
+    },
+    {
+     "term": "campus access",
+     "count": 17
+    },
+    {
+     "term": "higher education",
+     "count": 17
+    },
+    {
+     "term": "student groups",
+     "count": 15
+    },
+    {
+     "term": "public ihes",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "Purpose H.R. 5505 amends the Higher Education Act of 1965 (HEA) to ensure campus access at public institutions of higher education (IHEs) for religious student groups.",
+    "CONCLUSION H.R. 5505 requires public IHEs that receive federal student aid to treat religious student groups equally to any other student organization on campus.",
+    "Suzanne Bonamici (D-OR) prohibited the use of interagency agreements related to enforcement of requirements for campus access for religious student organizations and requires the Secretary of Education to carry out enforcement of the provisions of H.R. 5505, as it amends HEA."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "unconstitutional",
+     "quote": "The Martinez Court noted that if an all- comers policy was uniformly applied to all student groups, it would not be unconstitutional.\\4\\ In practice, that is incredibly unlikely to occur, and religious groups often win in court when a policy …"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "Earmark Statement H.R. 5505 does not contain any congressional earmarks, limited tax benefits, or limited tariff benefits as defined in clause 9 of House rule XXI."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "IHEs",
+    "First Amendment",
+    "Committee",
+    "Education",
+    "House",
+    "Representatives",
+    "Sec",
+    "CLS",
+    "Final Rule",
+    "Workforce",
+    "IHE",
+    "XIII",
+    "Department",
+    "Martinez",
+    "Rules",
+    "Rep",
+    "Congress",
+    "Equal Campus Access Act",
+    "HEA",
+    "New York",
+    "See",
+    "Educ",
+    "March",
+    "Subcommittee",
+    "Higher Education",
+    "June",
+    "Christian Legal Society",
+    "Hastings Law School",
+    "Higher Education Act",
+    "April",
+    "Hastings",
+    "Christian",
+    "Cong",
+    "July",
+    "Trump Administration",
+    "Union",
+    "Walberg",
+    "SEC",
+    "CAMPUS ACCESS FOR RELIGIOUS",
+    "STUDENT GROUPS"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt833/html/CRPT-119hrpt833.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d32e016e9a0cd55d": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt839/html/CRPT-119hrpt839.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 6821,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 74,
+     "per_10k_words": 108.5
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 20,
+     "per_10k_words": 29.3
+    },
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 8,
+     "per_10k_words": 11.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "mental health",
+     "count": 60
+    },
+    {
+     "term": "pilot program",
+     "count": 33
+    },
+    {
+     "term": "mental health care",
+     "count": 29
+    },
+    {
+     "term": "loan described",
+     "count": 25
+    },
+    {
+     "term": "outpatient mental health",
+     "count": 24
+    },
+    {
+     "term": "direct spending",
+     "count": 16
+    },
+    {
+     "term": "construct dwelling",
+     "count": 16
+    },
+    {
+     "term": "veterans affairs",
+     "count": 14
+    }
+   ],
+   "key_lines": [
+    "Provisions that affect direct spending and spending subject to appropriation: H.R. 2283 would establish a three-year pilot program under which VA would provide grants to mental health care providers who serve veterans in outpatient settings.",
+    "The discussion under ``Provisions That Affect Direct Spending and Spending Subject to Appropriation'' describes the costs of implementing the pilot grant program for providers of outpatient mental health care.",
+    "DEPARTMENT OF VETERANS AFFAIRS PILOT PROGRAM TO PROVIDE GRANTS TO MENTAL HEALTH CARE PROVIDERS FOR THE PROVISION OF MENTAL HEALTH CARE FOR VETERANS."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Amendment........................................................ 2 Purpose and Summary.............................................. 4 Background and Need for Legislation.............................. 5 Hearings......................................................... 7 Subcommittee Consideration....................................... 7 Committee Consideration.......................................... 7 Committee Votes.................................................. 8 Committee Oversight Findings..................................... 12 Statement of General Performance Goals and Objectives............ 12 Earmarks and Tax …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Secretary",
+    "July",
+    "Committee",
+    "Veterans",
+    "Veterans Affairs",
+    "Department",
+    "January",
+    "CBO",
+    "Loan",
+    "June",
+    "House",
+    "Rules",
+    "Health",
+    "Representatives",
+    "April",
+    "Affairs",
+    "Federal",
+    "Congress",
+    "Statement",
+    "XIII",
+    "Subcommittee",
+    "Section",
+    "VCCP",
+    "Estimated Outlays",
+    "TEF",
+    "Congressional Budget Office",
+    "Budget Authority",
+    "Bill",
+    "Recognizing Community Organizations",
+    "Recovery Act",
+    "United States Code",
+    "Veterans Community Care Program",
+    "During",
+    "President",
+    "CEO",
+    "House Committee",
+    "Legislative Hearing",
+    "Under",
+    "For",
+    "Initial"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt839/html/CRPT-119hrpt839.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b5039ed2ec578b4d": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt826/html/CRPT-119hrpt826.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 31148,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 72,
+     "per_10k_words": 23.1
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 45,
+     "per_10k_words": 14.4
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 37,
+     "per_10k_words": 11.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "group health plan",
+     "count": 91
+    },
+    {
+     "term": "service provider",
+     "count": 86
+    },
+    {
+     "term": "health insurance",
+     "count": 67
+    },
+    {
+     "term": "health care",
+     "count": 47
+    },
+    {
+     "term": "covered service provider",
+     "count": 46
+    },
+    {
+     "term": "responsible plan fiduciary",
+     "count": 43
+    },
+    {
+     "term": "plan sponsor",
+     "count": 42
+    },
+    {
+     "term": "investment advice",
+     "count": 40
+    }
+   ],
+   "key_lines": [
+    "(cc) If the covered service provider fails to comply with a written request described in subclause (III) within 90 days of the request, the responsible plan fiduciary notifies the Secretary of the covered service provider's failure, in accordance with subclauses (III) and (IV).",
+    "Rept. 118-260 (2023). --------------------------------------------------------------------------- CONGRESS SHOULD FOCUS ON RISING HEALTH CARE COSTS, INCLUDING WASTEFUL SERVICE PROVIDER FEES AND CONFLICTS OF INTERESTS High health care costs represent an urgent issue for consumers across America, who increasingly face unaffordable health insurance premiums and out-of-pocket expenses.",
+    "Section 2(a) of H.R. 9228 amends section 408(b)(2) of ERISA to provide that data held by a service provider must be available to the responsible plan fiduciary of a group health plan for certain purposes."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "Earmark Statement H.R. 9228 does not contain any congressional earmarks, limited tax benefits, or limited tariff benefits as defined in clause 9 of rule XXI of the Rules of the House of Representatives."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "conflicts of interest",
+     "quote": "It balanced the important interests of increasing transparency and ensuring data would be used for the appropriate purpose of auditing service providers to identify conflicts of interest and excessive fees."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 2,
+     "word": "interest rate*",
+     "quote": "(3) A loan to an employee stock ownership plan (as defined in section 407(d)(6)), if-- (A) such loan is primarily for the benefit of participants and beneficiaries of the plan, and (B) such loan is at an interest rate which …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Secretary",
+    "For",
+    "Internal Revenue Code",
+    "Act",
+    "Code",
+    "ERISA",
+    "State",
+    "Any",
+    "Washington",
+    "III",
+    "Committee",
+    "Labor",
+    "HIPAA",
+    "Nothing",
+    "Treasury",
+    "Congress",
+    "PBMs",
+    "Subsection",
+    "House",
+    "Except",
+    "Representatives",
+    "United States",
+    "Section",
+    "Health",
+    "Such",
+    "Department",
+    "TPAs",
+    "Transparency",
+    "Sec",
+    "Rules",
+    "Health Insurance Portability",
+    "Accountability Act",
+    "XIII",
+    "Federal",
+    "Health Data Access",
+    "Health DATA Act",
+    "HELP Subcommittee",
+    "President",
+    "Affordability Act",
+    "All"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt826/html/CRPT-119hrpt826.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "66bed7280de9b151": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt838/html/CRPT-119hrpt838.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 9461,
+   "about": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 93,
+     "per_10k_words": 98.3
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 88,
+     "per_10k_words": 93.0
+    },
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 9,
+     "per_10k_words": 9.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "grant program",
+     "count": 37
+    },
+    {
+     "term": "loan described",
+     "count": 25
+    },
+    {
+     "term": "grant programs",
+     "count": 21
+    },
+    {
+     "term": "veterans affairs",
+     "count": 19
+    },
+    {
+     "term": "traumatic brain injury",
+     "count": 18
+    },
+    {
+     "term": "direct spending",
+     "count": 17
+    },
+    {
+     "term": "construct dwelling",
+     "count": 16
+    },
+    {
+     "term": "department of veterans",
+     "count": 14
+    }
+   ],
+   "key_lines": [
+    "Provisions that affect direct spending and spending subject to appropriation: H.R. 6993 would establish two grant programs related to the treatment of chronic mild traumatic brain injury among veterans.",
+    "DEPARTMENT OF VETERANS AFFAIRS GRANT PROGRAM FOR INDEPENDENT THIRD-PARTY RESEARCH STUDIES AND TREATMENT WITH RESPECT TO SUPPLEMENTAL NEUROREHABILITATION TREATMENTS FOR MTBI.",
+    "This bill would establish two complementary Department of Veterans' Affairs (VA) grant programs to accelerate research, evaluation, and implementation of innovative neurorehabilitation treatments for mTBI."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Amendment........................................................ 2 Purpose and Summary.............................................. 6 Background and Need for Legislation.............................. 6 Hearings......................................................... 8 Subcommittee Consideration....................................... 9 Committee Consideration.......................................... 10 Committee Votes.................................................. 10 Committee Oversight Findings..................................... 22 Statement of General Performance Goals and Objectives............ 22 Earmarks and Tax …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Secretary",
+    "Department",
+    "Veterans Affairs",
+    "Congress",
+    "July",
+    "June",
+    "Section",
+    "CBO",
+    "Loan",
+    "Committee",
+    "Veterans",
+    "January",
+    "House",
+    "April",
+    "Act",
+    "Rules",
+    "Representatives",
+    "Federal",
+    "Subcommittee",
+    "XIII",
+    "Affairs",
+    "Health",
+    "Committee Democrats",
+    "Statement",
+    "SEC",
+    "Veterans Health Administration",
+    "During",
+    "Estimated Outlays",
+    "TEF",
+    "Republicans",
+    "Congressional Budget Office",
+    "Bill",
+    "Veterans TBI Breakthrough Exploration",
+    "Adaptive Care Opportunities Nationwide",
+    "Authorization",
+    "TBI",
+    "These",
+    "Under",
+    "California",
+    "Estimated Budget Authority"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt838/html/CRPT-119hrpt838.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "418524c53b109a45": {
+  "at": "2026-12-09T12:51:09+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-17/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 101,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 3,
+     "per_10k_words": 46.9
+    }
+   ],
+   "topics": [
+    "PUBLIC BILLS AND RESOLUTIONS",
+    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS",
+    "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+    "LEGISLATIVE SESSION",
+    "ARMS SALES NOTIFICATION",
+    "PERSONAL EXPLANATION",
+    "EXECUTIVE CALENDAR (Executive Session)",
+    "Cloture Motion (Executive Session)",
+    "CELEBRATING THE 40TH ANNIVERSARY OF THE LINCOLN TRAIL BEHAVIORAL HEALTH SYSTEM",
+    "RECOGNIZING THE 125TH ANNIVERSARY OF BETTS INDUSTRIES"
+   ],
+   "speakers": [
+    {
+     "name": "John Thune",
+     "turns": 12
+    },
+    {
+     "name": "Cynthia M. Lummis",
+     "turns": 6
+    },
+    {
+     "name": "James E. Risch",
+     "turns": 5
+    },
+    {
+     "name": "Jeff Merkley",
+     "turns": 5
+    },
+    {
+     "name": "John Barrasso",
+     "turns": 4
+    },
+    {
+     "name": "Richard J. Durbin",
+     "turns": 3
+    }
+   ],
+   "flags": [],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-17/mods.xml"
   },
   "rules": "40cc0502e4"
  }
