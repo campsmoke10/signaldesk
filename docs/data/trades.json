@@ -1,6 +1,120 @@
 {
- "generated": "2026-12-09T12:51:09+00:00",
+ "generated": "2026-12-10T12:48:35+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "NVDA",
+   "company": "NVIDIA CORP",
+   "insider": "Dabiri John",
+   "role": "Director",
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 439.0,
+   "price": 129.72,
+   "value": 56947.08,
+   "direction": "sell",
+   "owned_after": 14935.0,
+   "plan_10b5_1": true,
+   "security": "Common",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/wk-form4_1796852890.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 837.0,
+   "price": 638.48,
+   "value": 534407.76,
+   "direction": "sell",
+   "owned_after": 8342.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 82.0,
+   "price": 638.48,
+   "value": 52355.36,
+   "direction": "sell",
+   "owned_after": 5096.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 57.0,
+   "price": 638.48,
+   "value": 36393.36,
+   "direction": "sell",
+   "owned_after": 548.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 82.0,
+   "price": 638.48,
+   "value": 52355.36,
+   "direction": "sell",
+   "owned_after": 5096.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 408.0,
+   "price": 638.48,
+   "value": 260499.84,
+   "direction": "sell",
+   "owned_after": 72949.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+  },
   {
    "kind": "insider",
    "ticker": "MSFT",
@@ -3632,44 +3746,6 @@
   },
   {
    "kind": "insider",
-   "ticker": "META",
-   "company": "Meta Platforms, Inc.",
-   "insider": "Elkann John",
-   "role": "Director",
-   "date": "2026-11-15",
-   "filed": "2026-11-17",
-   "code": "M",
-   "code_label": "Option exercise",
-   "shares": 109.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 1554.0,
-   "plan_10b5_1": false,
-   "security": "Class A Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326017703/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "META",
-   "company": "Meta Platforms, Inc.",
-   "insider": "Elkann John",
-   "role": "Director",
-   "date": "2026-11-15",
-   "filed": "2026-11-17",
-   "code": "F",
-   "code_label": "Tax withholding",
-   "shares": 10.0,
-   "price": 641.69,
-   "value": 6416.9,
-   "direction": "sell",
-   "owned_after": 1544.0,
-   "plan_10b5_1": false,
-   "security": "Class A Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326017703/ownership.xml"
-  },
-  {
-   "kind": "insider",
    "ticker": "GOOGL",
    "company": "Alphabet Inc.",
    "insider": "Shriram Kavitark Ram",
@@ -3997,6 +4073,152 @@
   {
    "kind": "congress",
    "chamber": "House",
+   "member": "Maria Elvira Salazar",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL27",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-12-08",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS Brokerage Account Pfizer, Inc. Common Stock (PFE)",
+   "ticker": "PFE",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-05",
+   "amount": "$1,001 - $15,000",
+   "company": "PFIZER INC",
+   "sic": "2834",
+   "sic_desc": "Pharmaceutical Preparations",
+   "days_to_file": 33,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Pharmaceuticals and biologics",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Maria Elvira Salazar",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "FL27",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-12-08",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS IRA Account Pfizer, Inc. Common Stock (PFE)",
+   "ticker": "PFE",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-05",
+   "amount": "$1,001 - $15,000",
+   "company": "PFIZER INC",
+   "sic": "2834",
+   "sic_desc": "Pharmaceutical Preparations",
+   "days_to_file": 33,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Pharmaceuticals and biologics",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Steve Cohen",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "TN09",
+   "committees": [
+    {
+     "id": "HLIG",
+     "name": "House Permanent Select Committee on Intelligence"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    }
+   ],
+   "filed": "2026-12-08",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "John J. McGuire III",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "VA05",
+   "committees": [
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSGO",
+     "name": "House Committee on Oversight and Government Reform"
+    }
+   ],
+   "filed": "2026-12-08",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
    "member": "Daniel S. Goldman",
    "matched": true,
    "party": "Democrat",
@@ -4153,6 +4375,43 @@
    "filed": "2026-12-04",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
    "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Tony Wied",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WI08",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSPW",
+     "name": "House Committee on Transportation and Infrastructure"
+    },
+    {
+     "id": "HSSM",
+     "name": "House Committee on Small Business"
+    }
+   ],
+   "filed": "2026-12-04",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+   "report_status": "scanned",
    "company": null,
    "sic": null,
    "sic_desc": null,
@@ -4588,6 +4847,93 @@
   {
    "kind": "congress",
    "chamber": "House",
+   "member": "Harold Rogers",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "KY05",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Harold Rogers",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "KY05",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Harold Rogers",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "KY05",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    }
+   ],
+   "filed": "2026-12-03",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
    "member": "Debbie Dingell",
    "matched": true,
    "party": "Democrat",
@@ -4905,6 +5251,35 @@
     "committees": [],
     "broad": [],
     "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Sam T. Liccardo",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA16",
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services"
+    }
+   ],
+   "filed": "2026-11-30",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
    }
   },
   {
@@ -6222,6 +6597,122 @@
     "committees": [],
     "broad": [],
     "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-11-23",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-11-23",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-11-23",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-11-23",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
    }
   },
   {
@@ -12544,166 +13035,6 @@
     "broad": [],
     "meetings": [],
     "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Gilbert Ray Cisneros, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "CA31",
-   "committees": [
-    {
-     "id": "HSAS",
-     "name": "House Committee on Armed Services"
-    },
-    {
-     "id": "HSSM",
-     "name": "House Committee on Small Business"
-    }
-   ],
-   "filed": "2026-09-10",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America - municipal securities Nike, Inc. Common Stock (NKE)",
-   "ticker": "NKE",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-27",
-   "amount": "$15,001 - $50,000",
-   "company": "NIKE, Inc.",
-   "sic": "3021",
-   "sic_desc": "Rubber & Plastics Footwear",
-   "days_to_file": 14,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Gilbert Ray Cisneros, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "CA31",
-   "committees": [
-    {
-     "id": "HSAS",
-     "name": "House Committee on Armed Services"
-    },
-    {
-     "id": "HSSM",
-     "name": "House Committee on Small Business"
-    }
-   ],
-   "filed": "2026-09-10",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Goldman Sachs Group, Inc. (GS)",
-   "ticker": "GS",
-   "asset_type": "ST",
-   "type": "Purchase",
-   "date": "2026-08-26",
-   "amount": "$1,001 - $15,000",
-   "company": "GOLDMAN SACHS GROUP INC",
-   "sic": "6211",
-   "sic_desc": "Security Brokers, Dealers & Flotation Companies",
-   "days_to_file": 15,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": "Banking, credit, securities",
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Gilbert Ray Cisneros, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "CA31",
-   "committees": [
-    {
-     "id": "HSAS",
-     "name": "House Committee on Armed Services"
-    },
-    {
-     "id": "HSSM",
-     "name": "House Committee on Small Business"
-    }
-   ],
-   "filed": "2026-09-10",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America CarMax Inc (KMX)",
-   "ticker": "KMX",
-   "asset_type": "ST",
-   "type": "Purchase",
-   "date": "2026-08-19",
-   "amount": "$1,001 - $15,000",
-   "company": "CARMAX INC",
-   "sic": "5500",
-   "sic_desc": "Retail-Auto Dealers & Gasoline Stations",
-   "days_to_file": 22,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Gilbert Ray Cisneros, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "CA31",
-   "committees": [
-    {
-     "id": "HSAS",
-     "name": "House Committee on Armed Services"
-    },
-    {
-     "id": "HSSM",
-     "name": "House Committee on Small Business"
-    }
-   ],
-   "filed": "2026-09-10",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: 150 Main Street Trust > Bank of America Coherent Corp. (COHR)",
-   "ticker": "COHR",
-   "asset_type": "ST",
-   "type": "Sale",
-   "date": "2026-08-18",
-   "amount": "$1,001 - $15,000",
-   "company": "COHERENT CORP.",
-   "sic": "3827",
-   "sic_desc": "Optical Instruments & Lenses",
-   "days_to_file": 23,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
    }
   }
  ]

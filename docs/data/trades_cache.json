@@ -5507,6 +5507,124 @@
     "security": "Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/tm2631517-1_4seq1.xml"
    }
+  ],
+  "0001818224-26-000008": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Dabiri John",
+    "role": "Director",
+    "date": "2026-12-07",
+    "filed": "2026-12-09",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 439.0,
+    "price": 129.72,
+    "value": 56947.08,
+    "direction": "sell",
+    "owned_after": 14935.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/wk-form4_1796852890.xml"
+   }
+  ],
+  "0000950103-26-019066": [
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-07",
+    "filed": "2026-12-09",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 837.0,
+    "price": 638.48,
+    "value": 534407.76,
+    "direction": "sell",
+    "owned_after": 8342.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-07",
+    "filed": "2026-12-09",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 638.48,
+    "value": 52355.36,
+    "direction": "sell",
+    "owned_after": 5096.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-07",
+    "filed": "2026-12-09",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 57.0,
+    "price": 638.48,
+    "value": 36393.36,
+    "direction": "sell",
+    "owned_after": 548.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-07",
+    "filed": "2026-12-09",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 638.48,
+    "value": 52355.36,
+    "direction": "sell",
+    "owned_after": 5096.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-07",
+    "filed": "2026-12-09",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 408.0,
+    "price": 638.48,
+    "value": 260499.84,
+    "direction": "sell",
+    "owned_after": 72949.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+   }
   ]
  },
  "ptr": {
@@ -9134,6 +9252,195 @@
    "doc_id": "20037987",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
    "status": "unparsed",
+   "txns": []
+  },
+  "20037975": {
+   "last": "Cohen",
+   "first": "Steve",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN09",
+   "year": "2026",
+   "filed": "2026-12-08",
+   "doc_id": "20037975",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037974": {
+   "last": "McGuire",
+   "first": "John J Mr",
+   "prefix": "Hon.",
+   "suffix": "III",
+   "type": "P",
+   "state_dst": "VA05",
+   "year": "2026",
+   "filed": "2026-12-08",
+   "doc_id": "20037974",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037940": {
+   "last": "Salazar",
+   "first": "Maria Elvira",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "FL27",
+   "year": "2026",
+   "filed": "2026-12-08",
+   "doc_id": "20037940",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS Brokerage Account Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-05",
+     "notified": "2026-12-01",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: UBS IRA Account Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-05",
+     "notified": "2026-12-01",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "9116425": {
+   "last": "Wied",
+   "first": "Tony",
+   "prefix": "",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "WI08",
+   "year": "2026",
+   "filed": "2026-12-04",
+   "doc_id": "9116425",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116421": {
+   "last": "Rogers",
+   "first": "Harold Dallas",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "KY05",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "9116421",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116422": {
+   "last": "Rogers",
+   "first": "Harold Dallas",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "KY05",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "9116422",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116423": {
+   "last": "Rogers",
+   "first": "Harold Dallas",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "KY05",
+   "year": "2026",
+   "filed": "2026-12-03",
+   "doc_id": "9116423",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116426": {
+   "last": "Liccardo",
+   "first": "Sam T.",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "CA16",
+   "year": "2026",
+   "filed": "2026-11-30",
+   "doc_id": "9116426",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116427": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-11-23",
+   "doc_id": "9116427",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116428": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-11-23",
+   "doc_id": "9116428",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116429": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-11-23",
+   "doc_id": "9116429",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116430": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-11-23",
+   "doc_id": "9116430",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+   "status": "scanned",
    "txns": []
   }
  },
@@ -22465,6 +22772,81 @@
    "sic": "2836",
    "desc": "Biological Products, (No Diagnostic Substances)",
    "name": "BIOGEN INC."
+  },
+  "1045942": {
+   "sic": "3669",
+   "desc": "Communications Equipment, NEC",
+   "name": "Track Group, Inc."
+  },
+  "1013871": {
+   "sic": "4911",
+   "desc": "Electric Services",
+   "name": "NRG ENERGY, INC."
+  },
+  "1769256": {
+   "sic": "6411",
+   "desc": "Insurance Agents, Brokers & Service",
+   "name": "XChange TEC.INC"
+  },
+  "1368622": {
+   "sic": "3721",
+   "desc": "Aircraft",
+   "name": "AeroVironment Inc"
+  },
+  "1766502": {
+   "sic": "5961",
+   "desc": "Retail-Catalog & Mail-Order Houses",
+   "name": "Chewy, Inc."
+  },
+  "1776111": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "MBX Biosciences, Inc."
+  },
+  "1576427": {
+   "sic": "7311",
+   "desc": "Services-Advertising Agencies",
+   "name": "Criteo S.A."
+  },
+  "1793659": {
+   "sic": "7990",
+   "desc": "Services-Miscellaneous Amusement & Recreation",
+   "name": "Rush Street Interactive, Inc."
+  },
+  "858877": {
+   "sic": "3576",
+   "desc": "Computer Communications Equipment",
+   "name": "CISCO SYSTEMS, INC."
+  },
+  "926282": {
+   "sic": "3661",
+   "desc": "Telephone & Telegraph Apparatus",
+   "name": "ADTRAN Holdings, Inc."
+  },
+  "12659": {
+   "sic": "7200",
+   "desc": "Services-Personal Services",
+   "name": "H&R BLOCK INC"
+  },
+  "1341766": {
+   "sic": "2086",
+   "desc": "Bottled & Canned Soft Drinks & Carbonated Waters",
+   "name": "Celsius Holdings, Inc."
+  },
+  "1549107": {
+   "sic": "7900",
+   "desc": "Services-Amusement & Recreation Services",
+   "name": "Manchester United plc"
+  },
+  "1117297": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "QUINSTREET, INC"
+  },
+  "1639723": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Navan, Inc."
   }
  }
 }

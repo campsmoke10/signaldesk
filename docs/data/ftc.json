@@ -1,6 +1,23 @@
 {
- "generated": "2026-12-09T12:55:35+00:00",
+ "generated": "2026-12-10T12:52:53+00:00",
  "watch": [
+  {
+   "id": "00838ab626fd9979",
+   "title": "FTC Order Will Help Preserve Competition in Markets for Retina Specialists",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+   "date": "2026-12-09",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "COR",
+     "company": "Cencora, Inc.",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
   {
    "id": "3de050df6c05dce8",
    "title": "20270270: Enel S.p.A.; Canadian Solar Inc.",
@@ -33,6 +50,24 @@
      "company": "Bold Eagle Acquisition Corp.",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "cce6c8246112b56b",
+   "title": "20270371: LS Power Equity Partners VI, L.P.; NRG Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270371",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "NRG",
+     "company": "NRG ENERGY, INC.",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -419,8 +454,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     },
     {
@@ -429,8 +464,8 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     }
    ],
@@ -659,14 +694,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }
@@ -851,6 +886,23 @@
  ],
  "all": [
   {
+   "id": "00838ab626fd9979",
+   "title": "FTC Order Will Help Preserve Competition in Markets for Retina Specialists",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+   "date": "2026-12-09",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "COR",
+     "company": "Cencora, Inc.",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "3de050df6c05dce8",
    "title": "20270270: Enel S.p.A.; Canadian Solar Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270270",
@@ -882,6 +934,24 @@
      "company": "Bold Eagle Acquisition Corp.",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "cce6c8246112b56b",
+   "title": "20270371: LS Power Equity Partners VI, L.P.; NRG Energy, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270371",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "NRG",
+     "company": "NRG ENERGY, INC.",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -1010,6 +1080,17 @@
      "role": "target"
     }
    ],
+   "crypto": false
+  },
+  {
+   "id": "31159632724def91",
+   "title": "20270276: Enel S.p.A.; energyRe Holdings, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270276",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
    "crypto": false
   },
   {
@@ -1147,9 +1228,31 @@
    "crypto": false
   },
   {
+   "id": "ea56d5f8351de271",
+   "title": "20270283: Accel-KKR Capital Partners V CV Feeder, LP; Accel-KKR Capital Partners V, LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270283",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "3f81c936280ffd25",
    "title": "20270286: Sita Group Foundation; CAE Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270286",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "073488db195f17d3",
+   "title": "20270287: Societe Internationale de Telecommunications Aeronautiques; CAE Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270287",
    "date": "2026-12-04",
    "action": "hsr_early",
    "action_label": "Merger cleared early (HSR)",
@@ -1444,8 +1547,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     },
     {
@@ -1454,8 +1557,8 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     }
    ],
@@ -1860,14 +1963,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }
