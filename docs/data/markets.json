@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:48:35+00:00",
+ "generated": "2026-12-11T12:42:03+00:00",
  "instruments": [
   {
    "id": "gold",
@@ -7,11 +7,12 @@
    "unit": "$/troy oz",
    "group": "Precious metals",
    "note": null,
-   "price": 3777.51,
-   "as_of": "2026-12-09",
+   "price": 3723.77,
+   "as_of": "2026-12-11T12:44:24Z",
    "source": "gold-api.com spot",
    "source_url": "https://api.gold-api.com/price/XAU",
-   "stale": true,
+   "provider": "gold_api",
+   "stale": false,
    "history": [
     [
      "2026-11-29",
@@ -56,10 +57,14 @@
     [
      "2026-12-09",
      3777.51
+    ],
+    [
+     "2026-12-11",
+     3723.77
     ]
    ],
-   "chg_1d": 0.19,
-   "chg_7d": 3.62,
+   "chg_1d": -1.42,
+   "chg_7d": 2.06,
    "chg_30d": null,
    "chg_365d": null
   },
@@ -69,11 +74,12 @@
    "unit": "$/troy oz",
    "group": "Precious metals",
    "note": null,
-   "price": 45.4,
-   "as_of": "2026-12-09",
+   "price": 43.99,
+   "as_of": "2026-12-11T12:44:24Z",
    "source": "gold-api.com spot",
    "source_url": "https://api.gold-api.com/price/XAG",
-   "stale": true,
+   "provider": "gold_api",
+   "stale": false,
    "history": [
     [
      "2026-11-29",
@@ -118,10 +124,14 @@
     [
      "2026-12-09",
      45.4
+    ],
+    [
+     "2026-12-11",
+     43.99
     ]
    ],
-   "chg_1d": -0.31,
-   "chg_7d": 3.56,
+   "chg_1d": -3.11,
+   "chg_7d": 0.5,
    "chg_30d": null,
    "chg_365d": null
   },
@@ -131,11 +141,12 @@
    "unit": "$/troy oz",
    "group": "Precious metals",
    "note": null,
-   "price": 1358.27,
-   "as_of": "2026-12-09",
+   "price": 1317.51,
+   "as_of": "2026-12-11T12:44:27Z",
    "source": "gold-api.com spot",
    "source_url": "https://api.gold-api.com/price/XPT",
-   "stale": true,
+   "provider": "gold_api",
+   "stale": false,
    "history": [
     [
      "2026-11-29",
@@ -180,10 +191,14 @@
     [
      "2026-12-09",
      1358.27
+    ],
+    [
+     "2026-12-11",
+     1317.51
     ]
    ],
-   "chg_1d": 0.23,
-   "chg_7d": 3.12,
+   "chg_1d": -3.0,
+   "chg_7d": -1.14,
    "chg_30d": null,
    "chg_365d": null
   },
@@ -193,11 +208,12 @@
    "unit": "$/troy oz",
    "group": "Precious metals",
    "note": null,
-   "price": 938.75,
-   "as_of": "2026-12-09",
+   "price": 915.75,
+   "as_of": "2026-12-11T12:44:26Z",
    "source": "gold-api.com spot",
    "source_url": "https://api.gold-api.com/price/XPD",
-   "stale": true,
+   "provider": "gold_api",
+   "stale": false,
    "history": [
     [
      "2026-11-29",
@@ -242,10 +258,14 @@
     [
      "2026-12-09",
      938.75
+    ],
+    [
+     "2026-12-11",
+     915.75
     ]
    ],
-   "chg_1d": 0.64,
-   "chg_7d": 0.91,
+   "chg_1d": -2.45,
+   "chg_7d": -1.37,
    "chg_30d": null,
    "chg_365d": null
   },
@@ -3677,16 +3697,12 @@
    "group": "Rates",
    "note": null,
    "price": 3.89,
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "FRED (St. Louis Fed)",
    "source_url": "https://fred.stlouisfed.org/series/DFF",
    "provider": "fred_csv",
    "stale": false,
    "history": [
-    [
-     "2025-11-04",
-     3.87
-    ],
     [
      "2025-11-05",
      3.87
@@ -5282,6 +5298,10 @@
     [
      "2026-12-08",
      3.89
+    ],
+    [
+     "2026-12-09",
+     3.89
     ]
    ],
    "chg_1d": 0.0,
@@ -5295,8 +5315,8 @@
    "unit": "%",
    "group": "Rates",
    "note": null,
-   "price": 5.01,
-   "as_of": "2026-12-08",
+   "price": 4.92,
+   "as_of": "2026-12-09",
    "source": "FRED (St. Louis Fed)",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "provider": "fred_csv",
@@ -6417,12 +6437,16 @@
     [
      "2026-12-08",
      5.01
+    ],
+    [
+     "2026-12-09",
+     4.92
     ]
    ],
-   "chg_1d": 0.0,
-   "chg_7d": -0.99,
-   "chg_30d": 3.09,
-   "chg_365d": 20.14
+   "chg_1d": -1.8,
+   "chg_7d": -2.96,
+   "chg_30d": 0.82,
+   "chg_365d": 17.7
   },
   {
    "id": "sp500",
@@ -6431,16 +6455,16 @@
    "group": "Stock indexes",
    "note": null,
    "price": null,
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "FRED (St. Louis Fed)",
    "source_url": "https://fred.stlouisfed.org/series/SP500",
    "provider": "fred_csv",
    "stale": false,
    "history": [],
-   "chg_1d": 0.48,
-   "chg_7d": -1.99,
-   "chg_30d": -1.62,
-   "chg_365d": 6.0,
+   "chg_1d": 0.01,
+   "chg_7d": -1.93,
+   "chg_30d": -3.87,
+   "chg_365d": 6.1,
    "pct_only": true
   },
   {
@@ -6450,16 +6474,16 @@
    "group": "Stock indexes",
    "note": null,
    "price": null,
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "FRED (St. Louis Fed)",
    "source_url": "https://fred.stlouisfed.org/series/DJIA",
    "provider": "fred_csv",
    "stale": false,
    "history": [],
-   "chg_1d": -0.01,
-   "chg_7d": -1.02,
-   "chg_30d": -3.16,
-   "chg_365d": 6.68,
+   "chg_1d": -3.13,
+   "chg_7d": -3.93,
+   "chg_30d": -5.9,
+   "chg_365d": 2.27,
    "pct_only": true
   },
   {
@@ -6469,16 +6493,16 @@
    "group": "Stock indexes",
    "note": null,
    "price": null,
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "FRED (St. Louis Fed)",
    "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
    "provider": "fred_csv",
    "stale": false,
    "history": [],
-   "chg_1d": 0.16,
-   "chg_7d": -2.53,
-   "chg_30d": -4.71,
-   "chg_365d": 2.07,
+   "chg_1d": -3.03,
+   "chg_7d": -5.81,
+   "chg_30d": -6.91,
+   "chg_365d": -1.35,
    "pct_only": true
   }
  ],
@@ -6982,14 +7006,14 @@
     "symbol": "BTC",
     "name": "Bitcoin",
     "function": "Digital money and store of value",
-    "price": 48230.513579231854,
-    "market_cap": 970546531426,
-    "volume_24h": 28942445282.755966,
-    "chg_24h": -3,
-    "chg_7d": -8.149999618530273,
-    "chg_30d": -34.7599983215332,
-    "chg_1y": -46.56999969482422,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 46712.34453308018,
+    "market_cap": 939996292739,
+    "volume_24h": 18211229921.610786,
+    "chg_24h": -2.6600000858306885,
+    "chg_7d": -10.850000381469727,
+    "chg_30d": -35.650001525878906,
+    "chg_1y": -49.2599983215332,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7038,6 +7062,10 @@
      [
       "2026-12-10",
       48230.513579231854
+     ],
+     [
+      "2026-12-11",
+      46712.34453308018
      ]
     ],
     "url": "https://coinpaprika.com/coin/btc-bitcoin/"
@@ -7048,14 +7076,14 @@
     "symbol": "ETH",
     "name": "Ethereum",
     "function": "Smart-contract platform",
-    "price": 1473.9614592742325,
-    "market_cap": 180251771257,
-    "volume_24h": 9253579924.054855,
-    "chg_24h": -0.27000001072883606,
-    "chg_7d": -4.809999942779541,
-    "chg_30d": -28.389999389648438,
-    "chg_1y": -53.91999816894531,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 1449.058686225529,
+    "market_cap": 177210677251,
+    "volume_24h": 5923972781.429829,
+    "chg_24h": -1.340000033378601,
+    "chg_7d": -8.829999923706055,
+    "chg_30d": -27.84000015258789,
+    "chg_1y": -55.02000045776367,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7104,6 +7132,10 @@
      [
       "2026-12-10",
       1473.9614592742325
+     ],
+     [
+      "2026-12-11",
+      1449.058686225529
      ]
     ],
     "url": "https://coinpaprika.com/coin/eth-ethereum/"
@@ -7114,14 +7146,14 @@
     "symbol": "USDT",
     "name": "Tether",
     "function": "Stablecoin (dollar-pegged)",
-    "price": 0.9998389263673311,
-    "market_cap": 171865628511,
-    "volume_24h": 38847233048.649124,
-    "chg_24h": 0.019999999552965164,
+    "price": 0.999567863425576,
+    "market_cap": 171819034603,
+    "volume_24h": 26690042202.235695,
+    "chg_24h": 0.029999999329447746,
     "chg_7d": 0.20000000298023224,
-    "chg_30d": 0.019999999552965164,
-    "chg_1y": -0.07000000029802322,
-    "as_of": "2026-12-10T12:51:05Z",
+    "chg_30d": 0.009999999776482582,
+    "chg_1y": -0.09000000357627869,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7170,6 +7202,10 @@
      [
       "2026-12-10",
       0.9998389263673311
+     ],
+     [
+      "2026-12-11",
+      0.999567863425576
      ]
     ],
     "url": "https://coinpaprika.com/coin/usdt-tether/"
@@ -7180,14 +7216,14 @@
     "symbol": "USDC",
     "name": "USDC",
     "function": "Stablecoin (dollar-pegged)",
-    "price": 1.00020003120879,
-    "market_cap": 69859560750,
-    "volume_24h": 15878187834.905024,
-    "chg_24h": 0.029999999329447746,
-    "chg_7d": 0.05000000074505806,
-    "chg_30d": -0.019999999552965164,
-    "chg_1y": -0.009999999776482582,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 1.0002560198970802,
+    "market_cap": 69773460926,
+    "volume_24h": 11208654144.038673,
+    "chg_24h": 0.05000000074505806,
+    "chg_7d": 0.14000000059604645,
+    "chg_30d": -0.029999999329447746,
+    "chg_1y": 0.009999999776482582,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7236,6 +7272,10 @@
      [
       "2026-12-10",
       1.00020003120879
+     ],
+     [
+      "2026-12-11",
+      1.0002560198970802
      ]
     ],
     "url": "https://coinpaprika.com/coin/usdc-usd-coin/"
@@ -7246,14 +7286,14 @@
     "symbol": "BNB",
     "name": "BNB",
     "function": "Exchange ecosystem",
-    "price": 447.6802737185085,
-    "market_cap": 58873905429,
-    "volume_24h": 507592877.24715406,
-    "chg_24h": -2.1600000858306885,
-    "chg_7d": -12.380000114440918,
-    "chg_30d": -34.36000061035156,
-    "chg_1y": -48.439998626708984,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 440.57957170828394,
+    "market_cap": 57940070072,
+    "volume_24h": 327718639.2501914,
+    "chg_24h": -1.5499999523162842,
+    "chg_7d": -13.65999984741211,
+    "chg_30d": -33.310001373291016,
+    "chg_1y": -50.0099983215332,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7302,6 +7342,10 @@
      [
       "2026-12-10",
       447.6802737185085
+     ],
+     [
+      "2026-12-11",
+      440.57957170828394
      ]
     ],
     "url": "https://coinpaprika.com/coin/bnb-binance-coin/"
@@ -7312,14 +7356,14 @@
     "symbol": "XRP",
     "name": "XRP",
     "function": "Payments and settlement",
-    "price": 0.8003457732283628,
-    "market_cap": 51019333669,
-    "volume_24h": 1534405739.6339824,
-    "chg_24h": -1.159999966621399,
-    "chg_7d": -7.699999809265137,
-    "chg_30d": -24.030000686645508,
-    "chg_1y": -60.0099983215332,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 0.7764567541261435,
+    "market_cap": 49496489572,
+    "volume_24h": 916593633.9908314,
+    "chg_24h": -3.259999990463257,
+    "chg_7d": -6.440000057220459,
+    "chg_30d": -24.81999969482422,
+    "chg_1y": -61.779998779296875,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7368,6 +7412,10 @@
      [
       "2026-12-10",
       0.8003457732283628
+     ],
+     [
+      "2026-12-11",
+      0.7764567541261435
      ]
     ],
     "url": "https://coinpaprika.com/coin/xrp-xrp/"
@@ -7378,14 +7426,14 @@
     "symbol": "SOL",
     "name": "Solana",
     "function": "Smart-contract platform",
-    "price": 59.986093200118276,
-    "market_cap": 35626990981,
-    "volume_24h": 2322238495.862278,
-    "chg_24h": -3.630000114440918,
-    "chg_7d": -7.889999866485596,
-    "chg_30d": -28.520000457763672,
-    "chg_1y": -54.220001220703125,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 57.22790555637821,
+    "market_cap": 34003718127,
+    "volume_24h": 1548853479.0590003,
+    "chg_24h": -4.75,
+    "chg_7d": -13.890000343322754,
+    "chg_30d": -30.290000915527344,
+    "chg_1y": -58.599998474121094,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7434,6 +7482,10 @@
      [
       "2026-12-10",
       59.986093200118276
+     ],
+     [
+      "2026-12-11",
+      57.22790555637821
      ]
     ],
     "url": "https://coinpaprika.com/coin/sol-solana/"
@@ -7444,14 +7496,14 @@
     "symbol": "TRX",
     "name": "TRON",
     "function": "Smart-contract platform",
-    "price": 0.27134249945270217,
-    "market_cap": 25799364982,
-    "volume_24h": 282791115.03348374,
-    "chg_24h": 0.6100000143051147,
-    "chg_7d": -4.239999771118164,
-    "chg_30d": -14.510000228881836,
-    "chg_1y": -3.2200000286102295,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 0.2695597876539966,
+    "market_cap": 25630253112,
+    "volume_24h": 289010285.4356619,
+    "chg_24h": -0.5,
+    "chg_7d": -5.190000057220459,
+    "chg_30d": -14.6899995803833,
+    "chg_1y": -2.8299999237060547,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7500,24 +7552,28 @@
      [
       "2026-12-10",
       0.27134249945270217
+     ],
+     [
+      "2026-12-11",
+      0.2695597876539966
      ]
     ],
     "url": "https://coinpaprika.com/coin/trx-tron/"
    },
    {
     "id": "hype-hyperliquid",
-    "rank": 9,
+    "rank": 10,
     "symbol": "HYPE",
     "name": "Hyperliquid",
     "function": "Exchange ecosystem",
-    "price": 64.05565573718091,
-    "market_cap": 15216992909,
-    "volume_24h": 340977672.1322913,
-    "chg_24h": -0.2199999988079071,
-    "chg_7d": 6.650000095367432,
-    "chg_30d": -12.029999732971191,
-    "chg_1y": 133.47999572753906,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 59.02252897225629,
+    "market_cap": 14021086718,
+    "volume_24h": 212132234.5366178,
+    "chg_24h": -7.400000095367432,
+    "chg_7d": -8.119999885559082,
+    "chg_30d": -16.649999618530273,
+    "chg_1y": 97.4800033569336,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7566,6 +7622,10 @@
      [
       "2026-12-10",
       64.05565573718091
+     ],
+     [
+      "2026-12-11",
+      59.02252897225629
      ]
     ],
     "url": "https://coinpaprika.com/coin/hype-hyperliquid/"
@@ -7576,14 +7636,14 @@
     "symbol": "ZEC",
     "name": "Zcash",
     "function": "Privacy payments",
-    "price": 788.3689070335718,
-    "market_cap": 12872699585,
-    "volume_24h": 966041911.5245318,
-    "chg_24h": -0.2800000011920929,
-    "chg_7d": 3.5999999046325684,
-    "chg_30d": -19.40999984741211,
-    "chg_1y": 84.06999969482422,
-    "as_of": "2026-12-10T12:51:05Z",
+    "price": 722.9573898938003,
+    "market_cap": 11804642737,
+    "volume_24h": 594912411.089953,
+    "chg_24h": -8.550000190734863,
+    "chg_7d": -22.389999389648438,
+    "chg_30d": -25.8700008392334,
+    "chg_1y": 58.41999816894531,
+    "as_of": "2026-12-11T12:43:05Z",
     "history": [
      [
       "2026-11-29",
@@ -7632,6 +7692,10 @@
      [
       "2026-12-10",
       788.3689070335718
+     ],
+     [
+      "2026-12-11",
+      722.9573898938003
      ]
     ],
     "url": "https://coinpaprika.com/coin/zec-zcash/"
@@ -7642,6 +7706,6 @@
   ],
   "source": "CoinPaprika",
   "source_url": "https://coinpaprika.com",
-  "generated": "2026-12-10T12:48:35+00:00"
+  "generated": "2026-12-11T12:42:03+00:00"
  }
 }

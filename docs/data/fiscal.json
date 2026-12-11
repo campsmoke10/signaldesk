@@ -1,17 +1,13 @@
 {
- "generated": "2026-12-10T12:48:35+00:00",
+ "generated": "2026-12-11T12:42:03+00:00",
  "debt": {
-  "as_of": "2026-12-08",
-  "total": 40826500329547.18,
-  "held_by_public": 33040067186826.02,
-  "intragovernmental": 7786433142721.16,
-  "change_30d": 273749310454.5703,
-  "change_365d": 2430544190135.8984,
+  "as_of": "2026-12-09",
+  "total": 40789040836956.48,
+  "held_by_public": 33038535206902.97,
+  "intragovernmental": 7750505630053.51,
+  "change_30d": 229244247713.10938,
+  "change_365d": 2411930365086.8203,
   "history": [
-   [
-    "2025-05-05",
-    36212710389147.45
-   ],
    [
     "2025-05-06",
     36213602874250.21
@@ -1607,227 +1603,231 @@
    [
     "2026-12-08",
     40826500329547.18
+   ],
+   [
+    "2026-12-09",
+    40789040836956.48
    ]
   ],
   "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
  },
  "mts": {
-  "record_date": "2026-10-31",
+  "record_date": "2026-11-30",
   "fiscal_year": 2027,
-  "through_month": "October",
+  "through_month": "November",
   "receipts": [
    {
     "name": "Individual Income Taxes",
-    "month": 186376346288.16,
-    "fytd": 186376346288.16,
-    "prior_fytd": 216953161554.12,
-    "change_pct": -14.1
+    "month": 179598175687.1,
+    "fytd": 365974521975.26,
+    "prior_fytd": 363910603342.52,
+    "change_pct": 0.6
    },
    {
     "name": "Corporation Income Taxes",
-    "month": 18042284142.96,
-    "fytd": 18042284142.96,
-    "prior_fytd": 15068062395.53,
-    "change_pct": 19.7
+    "month": -1388685815.84,
+    "fytd": 16653598327.12,
+    "prior_fytd": 22237249287.94,
+    "change_pct": -25.1
    },
    {
     "name": "Employment and General Retirement",
-    "month": 128626348038.47,
-    "fytd": 128626348038.47,
-    "prior_fytd": 123852222037.74,
+    "month": 139520509895.07,
+    "fytd": 268146857933.54,
+    "prior_fytd": 258140153985.49,
     "change_pct": 3.9
    },
    {
     "name": "Unemployment Insurance",
-    "month": 2150345587.93,
-    "fytd": 2150345587.93,
-    "prior_fytd": 3400559375.67,
-    "change_pct": -36.8
+    "month": 4517164562.22,
+    "fytd": 6667510150.15,
+    "prior_fytd": 6162239908.39,
+    "change_pct": 8.2
    },
    {
     "name": "Other Retirement",
-    "month": 697439823.09,
-    "fytd": 697439823.09,
-    "prior_fytd": 538948761.95,
-    "change_pct": 29.4
+    "month": 666840594.44,
+    "fytd": 1364280417.53,
+    "prior_fytd": 1277733378.2,
+    "change_pct": 6.8
    },
    {
     "name": "Excise Taxes",
-    "month": 5929495055.21,
-    "fytd": 5929495055.21,
-    "prior_fytd": 5982720469.83,
-    "change_pct": -0.9
+    "month": 8585643792.08,
+    "fytd": 14515138847.29,
+    "prior_fytd": 14436481544.39,
+    "change_pct": 0.5
    },
    {
     "name": "Estate and Gift Taxes",
-    "month": 3765792152.82,
-    "fytd": 3765792152.82,
-    "prior_fytd": 3720699518.42,
-    "change_pct": 1.2
+    "month": 2339468808.73,
+    "fytd": 6105260961.55,
+    "prior_fytd": 6713566620.91,
+    "change_pct": -9.1
    },
    {
     "name": "Customs Duties",
-    "month": 19217228460.18,
-    "fytd": 19217228460.18,
-    "prior_fytd": 31353501081.11,
-    "change_pct": -38.7
+    "month": 19903224272.34,
+    "fytd": 39120452732.52,
+    "prior_fytd": 62109453102.17,
+    "change_pct": -37.0
    },
    {
     "name": "Miscellaneous Receipts",
-    "month": 4134839053.95,
-    "fytd": 4134839053.95,
-    "prior_fytd": 3501473779.33,
-    "change_pct": 18.1
+    "month": 3357125449.77,
+    "fytd": 7491964503.72,
+    "prior_fytd": 5385587960.67,
+    "change_pct": 39.1
    }
   ],
   "outlays": [
    {
     "name": "National Defense",
-    "month": 128878982148.27,
-    "fytd": 128878982148.27,
-    "prior_fytd": 99943953334.96,
-    "change_pct": 29.0
+    "month": 76769967729.65,
+    "fytd": 205648949877.92,
+    "prior_fytd": 165414199565.54,
+    "change_pct": 24.3
    },
    {
     "name": "International Affairs",
-    "month": 4478544602.39,
-    "fytd": 4478544602.39,
-    "prior_fytd": 1949819535.46,
-    "change_pct": 129.7
+    "month": 3494454056.6,
+    "fytd": 7972998658.99,
+    "prior_fytd": 24920777027.84,
+    "change_pct": -68.0
    },
    {
     "name": "General Science, Space, and Technology",
-    "month": 3313779291.48,
-    "fytd": 3313779291.48,
-    "prior_fytd": 3206540211.58,
-    "change_pct": 3.3
+    "month": 3470378145.26,
+    "fytd": 6784157436.74,
+    "prior_fytd": 6770018926.4,
+    "change_pct": 0.2
    },
    {
     "name": "Energy",
-    "month": 1875689497.98,
-    "fytd": 1875689497.98,
-    "prior_fytd": 2346520594.6,
-    "change_pct": -20.1
+    "month": 2185946183.22,
+    "fytd": 4061635681.2,
+    "prior_fytd": 2744383693.42,
+    "change_pct": 48.0
    },
    {
     "name": "Natural Resources and Environment",
-    "month": 5451587841.93,
-    "fytd": 5451587841.93,
-    "prior_fytd": 4512260154.33,
-    "change_pct": 20.8
+    "month": 5864806409.76,
+    "fytd": 11316394251.69,
+    "prior_fytd": 9921255449.42,
+    "change_pct": 14.1
    },
    {
     "name": "Agriculture",
-    "month": 17597908130.98,
-    "fytd": 17597908130.98,
-    "prior_fytd": 4797587950.06,
-    "change_pct": 266.8
+    "month": 5468095228.7,
+    "fytd": 23066003359.68,
+    "prior_fytd": 12387819884.22,
+    "change_pct": 86.2
    },
    {
     "name": "Commerce and Housing Credit",
-    "month": 457491731.71,
-    "fytd": 457491731.71,
-    "prior_fytd": 973256074.62,
-    "change_pct": -53.0
+    "month": 2508349530.19,
+    "fytd": 2965841261.9,
+    "prior_fytd": 1831614116.3,
+    "change_pct": 61.9
    },
    {
     "name": "Transportation",
-    "month": 12984923519.61,
-    "fytd": 12984923519.61,
-    "prior_fytd": 10926073765.58,
-    "change_pct": 18.8
+    "month": 11547747571.83,
+    "fytd": 24532671091.44,
+    "prior_fytd": 21456273092.95,
+    "change_pct": 14.3
    },
    {
     "name": "Community and Regional Development",
-    "month": 3595707793.74,
-    "fytd": 3595707793.74,
-    "prior_fytd": 3764377866.79,
+    "month": 3393773122.3,
+    "fytd": 6989480916.04,
+    "prior_fytd": 7316147807.52,
     "change_pct": -4.5
    },
    {
     "name": "Education, Training, Employment, and Social Services",
-    "month": 13717884894.65,
-    "fytd": 13717884894.65,
-    "prior_fytd": 21168510358.05,
-    "change_pct": -35.2
+    "month": 9007877286.21,
+    "fytd": 22725762180.86,
+    "prior_fytd": 30140978821.84,
+    "change_pct": -24.6
    },
    {
     "name": "Health",
-    "month": 93528269732.7,
-    "fytd": 93528269732.7,
-    "prior_fytd": 88107681578.0,
-    "change_pct": 6.2
+    "month": 79497017492.3,
+    "fytd": 173025287225.0,
+    "prior_fytd": 169524317340.25,
+    "change_pct": 2.1
    },
    {
     "name": "Medicare",
-    "month": 170045487303.15,
-    "fytd": 170045487303.15,
-    "prior_fytd": 150556873730.66,
-    "change_pct": 12.9
+    "month": 31095191251.59,
+    "fytd": 201140678554.74,
+    "prior_fytd": 175654024412.03,
+    "change_pct": 14.5
    },
    {
     "name": "Income Security",
-    "month": 58482931628.59,
-    "fytd": 58482931628.59,
-    "prior_fytd": 62166085935.48,
-    "change_pct": -5.9
+    "month": 38187458644.4,
+    "fytd": 96670390272.99,
+    "prior_fytd": 100450063903.06,
+    "change_pct": -3.8
    },
    {
     "name": "Social Security",
-    "month": 142687221456.78,
-    "fytd": 142687221456.78,
-    "prior_fytd": 134135351988.81,
-    "change_pct": 6.4
+    "month": 142122164705.83,
+    "fytd": 284809386162.61,
+    "prior_fytd": 268107396908.06,
+    "change_pct": 6.2
    },
    {
     "name": "Veterans Benefits and Services",
-    "month": 54298485848.95,
-    "fytd": 54298485848.95,
-    "prior_fytd": 49742717997.75,
-    "change_pct": 9.2
+    "month": 16646455138.76,
+    "fytd": 70944940987.71,
+    "prior_fytd": 63983385152.35,
+    "change_pct": 10.9
    },
    {
     "name": "Administration of Justice",
-    "month": 8723223119.63,
-    "fytd": 8723223119.63,
-    "prior_fytd": 4698712647.86,
-    "change_pct": 85.7
+    "month": 8435575494.91,
+    "fytd": 17158798614.54,
+    "prior_fytd": 14530122898.41,
+    "change_pct": 18.1
    },
    {
     "name": "General Government",
-    "month": 5004583094.96,
-    "fytd": 5004583094.96,
-    "prior_fytd": 731899996.42,
-    "change_pct": 583.8
+    "month": 2076998725.13,
+    "fytd": 7081581820.09,
+    "prior_fytd": 188324727.75,
+    "change_pct": 3660.3
    },
    {
     "name": "Net Interest",
-    "month": 103076056306.27,
-    "fytd": 103076056306.27,
-    "prior_fytd": 90870884147.88,
-    "change_pct": 13.4
+    "month": 107122909496.87,
+    "fytd": 210198965803.14,
+    "prior_fytd": 178723733498.12,
+    "change_pct": 17.6
    },
    {
     "name": "Undistributed Offsetting Receipts",
-    "month": -55195091463.41,
-    "fytd": -55195091463.41,
-    "prior_fytd": -45895014896.82,
+    "month": -9218000490.68,
+    "fytd": -64413091954.09,
+    "prior_fytd": -56081848973.51,
     "change_pct": null
    }
   ],
   "totals": {
    "receipts": {
-    "month": 368940118602.77,
-    "fytd": 368940118602.77,
-    "prior_fytd": 404371348973.7
+    "month": 357099467245.91,
+    "fytd": 726039585848.68,
+    "prior_fytd": 740373069130.68
    },
    "outlays": {
-    "month": 773003666480.36,
-    "fytd": 773003666480.36,
-    "prior_fytd": 688704092972.07
+    "month": 539677165722.83,
+    "fytd": 1312680832203.19,
+    "prior_fytd": 1197982988251.97
    },
-   "deficit_fytd": 404063547877.58997,
-   "prior_deficit_fytd": 284332743998.36993
+   "deficit_fytd": 586641246354.5099,
+   "prior_deficit_fytd": 457609919121.2899
   },
   "source_url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/"
  },

@@ -5625,6 +5625,151 @@
     "security": "Class A Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
    }
+  ],
+  "0001140361-26-047716": [
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 2398.0,
+    "price": 350.37,
+    "value": 840187.26,
+    "direction": "sell",
+    "owned_after": 18006.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/form4.xml"
+   }
+  ],
+  "0001243821-26-000009": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "GAWEL SCOTT",
+    "role": "Principal Accounting Officer",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 2214.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 58791.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/wk-form4_1796940724.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "GAWEL SCOTT",
+    "role": "Principal Accounting Officer",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 72160.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 130951.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/wk-form4_1796940724.xml"
+   }
+  ],
+  "0001696841-26-000018": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Teter Timothy S.",
+    "role": "EVP, General Counsel and Sec",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 89977.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 358215.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/wk-form4_1796940679.xml"
+   }
+  ],
+  "0001283854-26-000012": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Shoquist Debora",
+    "role": "EVP, Operations",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 89977.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 389405.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/wk-form4_1796940636.xml"
+   }
+  ],
+  "0002152188-26-000009": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Parker Nicholas P.",
+    "role": "Chief Commercial Officer",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 89977.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 250395.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/wk-form4_1796940574.xml"
+   }
+  ],
+  "0001588670-26-000016": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Kress Colette",
+    "role": "EVP & Chief Financial Officer",
+    "date": "2026-12-08",
+    "filed": "2026-12-10",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 209946.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 3037269.0,
+    "plan_10b5_1": false,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/wk-form4_1796940517.xml"
+   }
   ]
  },
  "ptr": {
@@ -22847,6 +22992,71 @@
    "sic": "7372",
    "desc": "Services-Prepackaged Software",
    "name": "Navan, Inc."
+  },
+  "1543151": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "Uber Technologies, Inc"
+  },
+  "1509745": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "CYPHERPUNK TECHNOLOGIES INC."
+  },
+  "1793497": {
+   "sic": "6221",
+   "desc": "Commodity Contracts Brokers & Dealers",
+   "name": "VS Trust"
+  },
+  "1347178": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Vanda Pharmaceuticals Inc."
+  },
+  "1415311": {
+   "sic": "6221",
+   "desc": "Commodity Contracts Brokers & Dealers",
+   "name": "ProShares Trust II"
+  },
+  "1585608": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Jaguar Health, Inc."
+  },
+  "39020": {
+   "sic": "3825",
+   "desc": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+   "name": "FREQUENCY ELECTRONICS INC"
+  },
+  "312070": {
+   "sic": "6029",
+   "desc": "Commercial Banks, NEC",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "1872195": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Bullish"
+  },
+  "1856437": {
+   "sic": "5621",
+   "desc": "Retail-Women's Clothing Stores",
+   "name": "Victoria's Secret & Co."
+  },
+  "63296": {
+   "sic": "3360",
+   "desc": "Nonferrous Foundries (Castings)",
+   "name": "MATTHEWS INTERNATIONAL CORP"
+  },
+  "1113809": {
+   "sic": "5945",
+   "desc": "Retail-Hobby, Toy & Game Shops",
+   "name": "BUILD-A-BEAR WORKSHOP INC"
+  },
+  "900075": {
+   "sic": "5500",
+   "desc": "Retail-Auto Dealers & Gasoline Stations",
+   "name": "COPART INC"
   }
  }
 }

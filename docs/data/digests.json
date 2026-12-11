@@ -17350,16 +17350,6 @@
   },
   "rules": "40cc0502e4"
  },
- "b6a35719eb401a25": {
-  "at": "2026-12-03T13:29:56+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 90,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "ca0aadb44b4c54f8": {
   "at": "2026-12-03T13:29:56+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-116hhrg56466/html/CHRG-116hhrg56466.htm",
@@ -23233,6 +23223,933 @@
    "speakers": [],
    "flags": [],
    "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-18/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d40dfd3f3f80b537": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64075/html/CHRG-119hhrg64075.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 18481,
+   "about": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 109,
+     "per_10k_words": 59.0
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 20,
+     "per_10k_words": 10.8
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 19,
+     "per_10k_words": 10.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. CARTER",
+     "turns": 101
+    },
+    {
+     "name": "Chairman WILLIAMS",
+     "turns": 26
+    },
+    {
+     "name": "Ms. SIMON",
+     "turns": 14
+    },
+    {
+     "name": "Ms. SCHOLTEN",
+     "turns": 13
+    },
+    {
+     "name": "Ms. MEJIA",
+     "turns": 12
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 93
+    },
+    {
+     "term": "sbic program",
+     "count": 17
+    },
+    {
+     "term": "great state",
+     "count": 15
+    },
+    {
+     "term": "sbir program",
+     "count": 12
+    },
+    {
+     "term": "investment and innovation",
+     "count": 11
+    },
+    {
+     "term": "office of investment",
+     "count": 10
+    },
+    {
+     "term": "private capital",
+     "count": 8
+    },
+    {
+     "term": "critical minerals",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "In fiscal year 2025, the SBIC program closed with a record $53 billion in combined private capital and SBA leverage.",
+    "Last year, the SBIC program reached a record $53 billion in total assets, the largest in its history and a reflection of unprecedented levels of private capital being mobilized through public private partnerships.",
+    "These reforms strengthen the SBIC program and position it to mobilize capital at greater scale for the next generation of American small businesses."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 3,
+     "word": "data center*",
+     "quote": "He talks all the time about how there are 15 different data centers spread throughout the SBA that he is trying to rationalize and reconcile."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 11
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "SBA",
+    "SBIR",
+    "You",
+    "SBIC",
+    "America",
+    "OII",
+    "They",
+    "American",
+    "Congress",
+    "Committee",
+    "Administrator Loeffler",
+    "All",
+    "Yeah",
+    "Well",
+    "What",
+    "There",
+    "Right",
+    "STTR",
+    "Office",
+    "Innovation",
+    "FAST",
+    "California",
+    "These",
+    "Administrator",
+    "R&D",
+    "Like",
+    "Investment",
+    "Investing",
+    "Okay",
+    "Ranking Member",
+    "Now",
+    "President Trump",
+    "President",
+    "How",
+    "RIC",
+    "Department",
+    "Georgia",
+    "Mrs",
+    "New Jersey"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64075/html/CHRG-119hhrg64075.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "3bda9f64ade6c2bd": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg65592/html/CHRG-118shrg65592.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17963,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 318,
+     "per_10k_words": 177.0
+    },
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 26,
+     "per_10k_words": 14.5
+    },
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 24,
+     "per_10k_words": 13.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Crapo",
+     "turns": 9
+    },
+    {
+     "name": "Mr. Guider",
+     "turns": 9
+    },
+    {
+     "name": "Mr. Arbeit",
+     "turns": 8
+    },
+    {
+     "name": "Ms. Fung",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "tax court",
+     "count": 155
+    },
+    {
+     "term": "states tax court",
+     "count": 46
+    },
+    {
+     "term": "provide details",
+     "count": 21
+    },
+    {
+     "term": "tax code",
+     "count": 16
+    },
+    {
+     "term": "current and former",
+     "count": 15
+    },
+    {
+     "term": "tax law",
+     "count": 14
+    },
+    {
+     "term": "tax credit",
+     "count": 14
+    },
+    {
+     "term": "new orleans",
+     "count": 14
+    }
+   ],
+   "key_lines": [
+    "I also have tax controversy and litigation experience in representing both sophisticated corporations and unrepresented taxpayers, as well as the Federal Government, and I understand the tax lawyer's and the Tax Court's role in the efficient resolution of tax disputes.",
+    "The Tax Court plays a vital role in the maintenance of our tax laws, and the judges nominated to these positions must be prepared to carry out their duties with the highest degree of skill and integrity.",
+    "Jeffrey Arbeit clerked on the Tax Court and served for nearly a decade as Legislative Counsel over at the Joint Committee on Taxation."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 3,
+     "word": "pandemic",
+     "quote": "While there are fewer Tax Court judges now, which your nominations presumably aim to resolve, the Tax Court experienced a significant uptick in new filings after the pandemic, and there is still a case backlog."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 16
+    }
+   ],
+   "orgs": [
+    "Tax Court",
+    "Answer",
+    "United States Tax Court",
+    "Yes",
+    "Question",
+    "IRS",
+    "Court",
+    "None",
+    "Thank",
+    "Hon",
+    "Have",
+    "Senate",
+    "Taxation",
+    "Joint Committee",
+    "American Bar Association",
+    "Federal",
+    "Questions Submitted",
+    "For",
+    "Congress",
+    "Dates",
+    "May",
+    "New Orleans",
+    "Member",
+    "JUDGE OF THE UNITED",
+    "STATES TAX COURT",
+    "During",
+    "Ranking Member Crapo",
+    "Finance Committee",
+    "State",
+    "While",
+    "Could",
+    "Benjamin",
+    "IRS Office",
+    "Chief Counsel",
+    "American",
+    "June",
+    "Position",
+    "Taxpayers",
+    "Ben",
+    "Longwell Riess"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg65592/html/CHRG-118shrg65592.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4f240131beb3795f": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63985/html/CHRG-119jhrg63985.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 19776,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 27,
+     "per_10k_words": 13.7
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 24,
+     "per_10k_words": 12.1
+    },
+    {
+     "id": "inflation_prices",
+     "label": "Inflation and prices",
+     "mentions": 20,
+     "per_10k_words": 10.1
+    }
+   ],
+   "witnesses": [
+    {
+     "name": "Mr. Brooks Tingle",
+     "role": "CEO, John Hancock Financial"
+    },
+    {
+     "name": "Ed Clarke",
+     "role": "MD, Vice President, Chief Medical Officer of the Insurance Division, Banner Health"
+    },
+    {
+     "name": "Mr. Avik Roy",
+     "role": "Co-Founder and Chairman, The Foundation for Research on Equal Opportunity"
+    },
+    {
+     "name": "Mr. Matthew Fiedler",
+     "role": "Senior Fellow, Brookings Institution Center on Health Policy"
+    }
+   ],
+   "speakers": [
+    {
+     "name": "Chairman Schweikert",
+     "turns": 33
+    },
+    {
+     "name": "Mr. Roy",
+     "turns": 21
+    },
+    {
+     "name": "Dr. Fiedler",
+     "turns": 12
+    },
+    {
+     "name": "Dr. Clarke",
+     "turns": 11
+    },
+    {
+     "name": "Mr. Tingle",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "health care",
+     "count": 94
+    },
+    {
+     "term": "member hassan",
+     "count": 17
+    },
+    {
+     "term": "primary care",
+     "count": 17
+    },
+    {
+     "term": "health insurance",
+     "count": 16
+    },
+    {
+     "term": "medicare advantage",
+     "count": 13
+    },
+    {
+     "term": "public option",
+     "count": 12
+    },
+    {
+     "term": "joint economic committee",
+     "count": 11
+    },
+    {
+     "term": "early detection",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "Two years ago the Joint Economic Committee Republicans issued a report that showed even though obesity can be a complex issue, but substantially preventable condition, we calculate that it is an additional $9.1 trillion in health care spending over a ten year period.",
+    "The single biggest driver of high U.S. health care costs, the original sin of U.S. health care, turns out to be the decision in the mid-20th century to exclude the value of employer-based health insurance from all taxation.",
+    "So on the public option in particular I think, you know, one of the challenges, as I talked about, is that the prices we pay for health care are quite high."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "What about artificial intelligence?"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 8
+    }
+   ],
+   "orgs": [
+    "Medicare",
+    "Thank",
+    "You",
+    "ACA",
+    "What",
+    "Americans",
+    "Ranking Member Hassan",
+    "There",
+    "Congress",
+    "Obamacare",
+    "Medicaid",
+    "Okay",
+    "One",
+    "Medicare Advantage",
+    "Swiss",
+    "Well",
+    "American",
+    "Switzerland",
+    "Because",
+    "Arizona",
+    "They",
+    "Now",
+    "Committee",
+    "How",
+    "Representative Moore",
+    "Senate",
+    "Let",
+    "Yes",
+    "Marketplace",
+    "Representative Casten",
+    "Banner Health",
+    "Joint Economic Committee",
+    "Just",
+    "Vice Chairman Schmitt",
+    "Can",
+    "Yeah",
+    "Affordable Care Act",
+    "Like",
+    "Brooks Tingle",
+    "CEO"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63985/html/CHRG-119jhrg63985.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "9903047b3d46edb1": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt836/html/CRPT-119hrpt836.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 6797,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 15,
+     "per_10k_words": 22.1
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 12,
+     "per_10k_words": 17.7
+    },
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 11,
+     "per_10k_words": 16.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "written consent",
+     "count": 26
+    },
+    {
+     "term": "sensitive information",
+     "count": 13
+    },
+    {
+     "term": "prior written consent",
+     "count": 13
+    },
+    {
+     "term": "school climate",
+     "count": 12
+    },
+    {
+     "term": "parents opt-in protection",
+     "count": 10
+    },
+    {
+     "term": "survey analysis",
+     "count": 9
+    },
+    {
+     "term": "consent requirements",
+     "count": 9
+    },
+    {
+     "term": "parents' rights",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "Parents Opt-in Protection Act amends PPRA to require school districts to receive prior written consent from parents, or from students if the student is an adult or emancipated minor, before administering such a survey.",
+    "Finally, in addition to strengthening the written consent provisions, H.R. 4986 clarifies that prior written consent must be obtained each time a survey requesting sensitive information is administered.",
+    "The bill aligns written consent requirements for parents and certain students and requires that consent be obtained for each specific collection of sensitive information."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "Earmark Statement H.R. 4986 does not contain any congressional earmarks, limited tax benefits, or limited tariff benefits as defined in clause 9 of House Rule XXI."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 4,
+     "word": "illegal",
+     "quote": "This information includes topics such as political affiliation or beliefs; mental or psychological problems; sex behavior or attitudes; illegal, anti-social, self-incriminating, or demeaning behavior; and religious practices, affiliations, or beliefs."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "PPRA",
+    "Committee",
+    "Education",
+    "House",
+    "Representatives",
+    "Parents Opt-in Protection Act",
+    "Rules",
+    "State",
+    "XIII",
+    "July",
+    "Department",
+    "Sec",
+    "Disease Control",
+    "However",
+    "Congress",
+    "General Education Provisions Act",
+    "Elementary",
+    "Office",
+    "For",
+    "Prevention",
+    "Ctrs",
+    "Workforce",
+    "Protection",
+    "FERPA",
+    "SPPO",
+    "GEPA",
+    "LEA",
+    "Rep",
+    "Safe",
+    "Youth Risk Behavior Surveillance",
+    "Pupil Rights Amendment",
+    "Subcommittee",
+    "Secondary Education",
+    "Director",
+    "R-TX",
+    "ED-funded",
+    "Parental",
+    "Pub",
+    "Members",
+    "Secretary"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt836/html/CRPT-119hrpt836.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "7d8d200867b0cf49": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt835/html/CRPT-119hrpt835.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 1753,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 25,
+     "per_10k_words": 142.6
+    },
+    {
+     "id": "labor_market",
+     "label": "Labor market",
+     "mentions": 5,
+     "per_10k_words": 28.5
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 3,
+     "per_10k_words": 17.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "educational institution",
+     "count": 12
+    },
+    {
+     "term": "clause of rule",
+     "count": 9
+    },
+    {
+     "term": "existing law",
+     "count": 8
+    },
+    {
+     "term": "program of education",
+     "count": 8
+    },
+    {
+     "term": "withholding transcript",
+     "count": 7
+    },
+    {
+     "term": "rule xiii",
+     "count": 7
+    },
+    {
+     "term": "cost estimate",
+     "count": 6
+    },
+    {
+     "term": "end transcript withholding",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "Prohibition of withholding transcripts ``An educational institution may not withhold the transcript of an individual who attended a course or program of education at such educational institution using educational assistance under this chapter solely because such individual owes a debt to such educational institution.''.",
+    "Purpose and Summary H.R. 5436, the ``End Transcript Withholding for Veterans Act,'' was introduced by Representative John W.",
+    "The bill, as amended, would prohibit educational institutions from withholding a transcript of an individual utilizing their Post-9/11 G.I."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "semiconductor*",
+     "quote": "Larry Smith, Semiconductor Industry Expert, Ms."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Amendment........................................................ 1 Purpose and Summary.............................................. 2 Background and Need for Legislation.............................. 2 Hearings......................................................... 3 Subcommittee Consideration....................................... 3 Committee Consideration.......................................... 3 Committee Votes.................................................. 3 Committee Oversight Findings..................................... 4 Statement of General Performance Goals and Objectives............ 4 Earmarks and Tax …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Committee",
+    "House",
+    "Bill",
+    "Representatives",
+    "Rules",
+    "Post-",
+    "XIII",
+    "Veterans",
+    "End Transcript Withholding",
+    "Veterans Act",
+    "Prohibition",
+    "Department",
+    "Congressional Budget Office",
+    "Statement",
+    "Veterans Affairs",
+    "Changes",
+    "Existing Law Made",
+    "Sec",
+    "Section",
+    "CBO",
+    "Congress",
+    "September",
+    "Affairs",
+    "United States Code",
+    "Purpose",
+    "Summary",
+    "Background",
+    "Need",
+    "Legislation",
+    "General Performance Goals",
+    "Earmarks",
+    "Tax",
+    "Tariff Benefits",
+    "Budget Authority",
+    "Applicability",
+    "Duplication",
+    "Section-by-Section Analysis",
+    "Legislation Section",
+    "Short",
+    "IHL"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt835/html/CRPT-119hrpt835.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "608226d3a52f75b9": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt145/html/CRPT-119srpt145.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 47942,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 716,
+     "per_10k_words": 149.3
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 257,
+     "per_10k_words": 53.6
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 56,
+     "per_10k_words": 11.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "tax court",
+     "count": 215
+    },
+    {
+     "term": "present law",
+     "count": 119
+    },
+    {
+     "term": "date of enactment",
+     "count": 93
+    },
+    {
+     "term": "committee believes",
+     "count": 77
+    },
+    {
+     "term": "bill and sec",
+     "count": 76
+    },
+    {
+     "term": "effective date",
+     "count": 67
+    },
+    {
+     "term": "explanation of provision",
+     "count": 65
+    },
+    {
+     "term": "sec sec",
+     "count": 62
+    }
+   ],
+   "key_lines": [
+    "Whistleblower privacy protections (sec. 703 of the bill and sec. 7623 of the Code) PRESENT LAW Proceedings in Tax Court are expected to proceed in open court.\\304\\ Whistleblower proceedings in Tax Court may be conducted anonymously, if the Court finds it appropriate to do so.",
+    "EFFECTIVE DATE The provision is effective for Tax Court cases pending on or after the date of enactment. 8.",
+    "Authority for redisclosure of certain tax information related to education loans to the Congressional Budget Office (sec. 1001 of the bill and sec. 6103(l)(13) of the Code) PRESENT LAW Returns and return information are confidential and cannot be disclosed except as authorized by Title 26."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "sanction*",
+     "quote": "In addition, serious violations are subject to criminal prosecution, potentially resulting in both monetary penalties and imprisonment.\\64\\ Civil and criminal sanctions are not mutually exclusive. --------------------------------------------------------------------------- \\61\\31 U.S.C. sec. 5321(a)(5)(C). 31 U.S.C. sec. 1010.821 (Penalty adjustment and table). \\62\\31 U.S.C. …"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 8,
+     "word": "subpoena*",
+     "quote": "Authorization of subpoenas before hearings to facilitate settlements (sec. 301 of the bill and sec. 7456 of the Code)........................... 34 2."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "IRS",
+    "Sec",
+    "Tax Court",
+    "Code",
+    "Secretary",
+    "Committee",
+    "Appeals",
+    "Federal",
+    "Commissioner",
+    "EFFECTIVE DATE The",
+    "REASONS FOR CHANGE The",
+    "EXPLANATION OF PROVISION The",
+    "See",
+    "Reg",
+    "Treas",
+    "United States",
+    "For",
+    "NTA",
+    "Court",
+    "Office",
+    "Congress",
+    "Treasury",
+    "Secs",
+    "Pub",
+    "Under",
+    "Chief Counsel",
+    "Department",
+    "State",
+    "TAO",
+    "Section",
+    "FBAR",
+    "Taxpayer Advocate",
+    "Authorization",
+    "January",
+    "EFIN",
+    "Present",
+    "These",
+    "Federal Claims",
+    "Education",
+    "However"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt145/html/CRPT-119srpt145.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e0d13ecb57a0a64d": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-06-25/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 105,
+   "about": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 3,
+     "per_10k_words": 40.4
+    }
+   ],
+   "topics": [
+    "HONORING THE DALE CITY VOLUNTEER FIRE & RESCUE VALOR AWARD RECIPIENTS",
+    "HONORING THE PRINCE WILLIAM COUNTY DEPARMENT OF PUBLIC SAFETY COMMUNICATIONS VALOR AWARD RECIPIENTS",
+    "HONORING THE PRINCE WILLIAM COUNTY FIRE & RESCUE DEPARTMENT VALOR AWARD RECIPIENTS",
+    "HOUSING AFFORDABILITY",
+    "LAWFUL PERMANENT RESIDENCY FOR UKRAINIANS",
+    "PROMOTING FINANCIAL STABILITY",
+    "JANET MELLO FRAUD AMENDMENT",
+    "TRUMP HOUSING CRISIS",
+    "PUBLIC BILLS AND RESOLUTIONS",
+    "DELETIONS OF SPONSORS FROM PUBLIC BILLS AND RESOLUTIONS"
+   ],
+   "speakers": [
+    {
+     "name": "Eugene Simon Vindman",
+     "turns": 8
+    },
+    {
+     "name": "Pablo Jose Hernandez",
+     "turns": 5
+    },
+    {
+     "name": "Bennie G. Thompson",
+     "turns": 2
+    },
+    {
+     "name": "Ann Wagner",
+     "turns": 2
+    },
+    {
+     "name": "Paul A. Gosar",
+     "turns": 1
+    },
+    {
+     "name": "David G. Valadao",
+     "turns": 1
+    }
+   ],
+   "flags": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "quote": "IMPEACHMENT OF SECRETARY McMAHON"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-06-25/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b6a35719eb401a25": {
+  "at": "2026-12-11T12:42:03+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 90,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm"
   },
   "rules": "40cc0502e4"
  }

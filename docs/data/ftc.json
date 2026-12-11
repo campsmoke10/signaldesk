@@ -1,6 +1,24 @@
 {
- "generated": "2026-12-10T12:52:53+00:00",
+ "generated": "2026-12-11T12:46:19+00:00",
  "watch": [
+  {
+   "id": "6342ca43ba738f0f",
+   "title": "20270108: Uber Technologies, Inc.; ezCater, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270108",
+   "date": "2026-12-10",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "UBER",
+     "company": "Uber Technologies, Inc",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
   {
    "id": "00838ab626fd9979",
    "title": "FTC Order Will Help Preserve Competition in Markets for Retina Specialists",
@@ -454,6 +472,11 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
+     "how": "name"
+    },
+    {
      "ticker": "UNF",
      "company": "UNIFIRST CORP",
      "how": "name"
@@ -461,11 +484,6 @@
     {
      "ticker": "XYZ",
      "company": "Block, Inc.",
-     "how": "name"
-    },
-    {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
      "how": "name"
     }
    ],
@@ -886,6 +904,35 @@
  ],
  "all": [
   {
+   "id": "e6c5e4fc66c2e342",
+   "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+   "date": "2026-12-10",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "6342ca43ba738f0f",
+   "title": "20270108: Uber Technologies, Inc.; ezCater, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270108",
+   "date": "2026-12-10",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "UBER",
+     "company": "Uber Technologies, Inc",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "00838ab626fd9979",
    "title": "FTC Order Will Help Preserve Competition in Markets for Retina Specialists",
    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
@@ -1272,6 +1319,17 @@
    "crypto": false
   },
   {
+   "id": "e9125affec13f485",
+   "title": "20270298: CVC Capital Partners VIII (A) L.P.; LDI, Ltd.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270298",
+   "date": "2026-12-04",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "5c8697793b6e0e30",
    "title": "20270304: KKR Global Impact Fund II SCSp; Hoerbiger Stiftung",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270304",
@@ -1547,6 +1605,11 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
+     "how": "name"
+    },
+    {
      "ticker": "UNF",
      "company": "UNIFIRST CORP",
      "how": "name"
@@ -1554,11 +1617,6 @@
     {
      "ticker": "XYZ",
      "company": "Block, Inc.",
-     "how": "name"
-    },
-    {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
      "how": "name"
     }
    ],
