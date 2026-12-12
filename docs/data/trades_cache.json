@@ -5770,6 +5770,178 @@
     "security": "Common",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/wk-form4_1796940517.xml"
    }
+  ],
+  "0000789019-26-000286": [],
+  "0000789019-26-000285": [],
+  "0000789019-26-000284": [],
+  "0000789019-26-000283": [],
+  "0000789019-26-000282": [],
+  "0000789019-26-000281": [],
+  "0000789019-26-000280": [],
+  "0000789019-26-000279": [],
+  "0000789019-26-000278": [],
+  "0000789019-26-000277": [],
+  "0001243821-26-000011": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "GAWEL SCOTT",
+    "role": "Principal Accounting Officer",
+    "date": "2026-12-09",
+    "filed": "2026-12-11",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 2933.0,
+    "price": 129.86,
+    "value": 380879.38,
+    "direction": "sell",
+    "owned_after": 128018.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/wk-form4_1797026742.xml"
+   }
+  ],
+  "0001588670-26-000018": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Kress Colette",
+    "role": "EVP & Chief Financial Officer",
+    "date": "2026-12-09",
+    "filed": "2026-12-11",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 40740.0,
+    "price": 129.86,
+    "value": 5290496.4,
+    "direction": "sell",
+    "owned_after": 2996529.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Kress Colette",
+    "role": "EVP & Chief Financial Officer",
+    "date": "2026-12-10",
+    "filed": "2026-12-11",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 861.0,
+    "price": 130.8437,
+    "value": 112656.43,
+    "direction": "sell",
+    "owned_after": 2995668.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Kress Colette",
+    "role": "EVP & Chief Financial Officer",
+    "date": "2026-12-10",
+    "filed": "2026-12-11",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 5691.0,
+    "price": 131.6692,
+    "value": 749329.42,
+    "direction": "sell",
+    "owned_after": 2989977.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Kress Colette",
+    "role": "EVP & Chief Financial Officer",
+    "date": "2026-12-10",
+    "filed": "2026-12-11",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 899.0,
+    "price": 132.2792,
+    "value": 118919.0,
+    "direction": "sell",
+    "owned_after": 2989078.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml"
+   }
+  ],
+  "0002152188-26-000012": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Parker Nicholas P.",
+    "role": "Chief Commercial Officer",
+    "date": "2026-12-09",
+    "filed": "2026-12-11",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 7954.0,
+    "price": 129.86,
+    "value": 1032906.44,
+    "direction": "sell",
+    "owned_after": 242441.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/wk-form4_1797026626.xml"
+   }
+  ],
+  "0001283854-26-000014": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Shoquist Debora",
+    "role": "EVP, Operations",
+    "date": "2026-12-09",
+    "filed": "2026-12-11",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 35012.0,
+    "price": 129.86,
+    "value": 4546658.32,
+    "direction": "sell",
+    "owned_after": 354393.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/wk-form4_1797026567.xml"
+   }
+  ],
+  "0001696841-26-000020": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "Teter Timothy S.",
+    "role": "EVP, General Counsel and Sec",
+    "date": "2026-12-09",
+    "filed": "2026-12-11",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 35742.0,
+    "price": 129.86,
+    "value": 4641456.12,
+    "direction": "sell",
+    "owned_after": 322473.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/wk-form4_1797026527.xml"
+   }
   ]
  },
  "ptr": {
@@ -9587,6 +9759,69 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
    "status": "scanned",
    "txns": []
+  },
+  "20036867": {
+   "last": "Auchincloss",
+   "first": "Jake",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "MA04",
+   "year": "2026",
+   "filed": "2026-12-10",
+   "doc_id": "20036867",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "9116437": {
+   "last": "Khanna",
+   "first": "Rohit",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "CA17",
+   "year": "2026",
+   "filed": "2026-12-10",
+   "doc_id": "9116437",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "20038015": {
+   "last": "Taylor",
+   "first": "David J.",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "OH02",
+   "year": "2026",
+   "filed": "2026-12-10",
+   "doc_id": "20038015",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-09",
+     "notified": "2026-12-10",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-09",
+     "notified": "2026-12-10",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
   }
  },
  "ticker_cik": {
@@ -23057,6 +23292,71 @@
    "sic": "5500",
    "desc": "Retail-Auto Dealers & Gasoline Stations",
    "name": "COPART INC"
+  },
+  "1788882": {
+   "sic": "6331",
+   "desc": "Fire, Marine & Casualty Insurance",
+   "name": "Root, Inc."
+  },
+  "886986": {
+   "sic": "1400",
+   "desc": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "name": "TECK RESOURCES LTD"
+  },
+  "1898496": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "Getty Images Holdings, Inc."
+  },
+  "1629019": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Merchants Bancorp"
+  },
+  "1287098": {
+   "sic": "8731",
+   "desc": "Services-Commercial Physical & Biological Research",
+   "name": "MAXCYTE, INC."
+  },
+  "1108524": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Salesforce, Inc."
+  },
+  "1099219": {
+   "sic": "6311",
+   "desc": "Life Insurance",
+   "name": "METLIFE INC"
+  },
+  "2074973": {
+   "sic": "3569",
+   "desc": "General Industrial Machinery & Equipment, NEC",
+   "name": "Agility Robotics, Inc."
+  },
+  "1495153": {
+   "sic": "4700",
+   "desc": "Transportation Services",
+   "name": "MakeMyTrip Ltd"
+  },
+  "1751008": {
+   "sic": "7370",
+   "desc": "Services-Computer Programming, Data Processing, Etc.",
+   "name": "AppLovin Corp"
+  },
+  "1524358": {
+   "sic": "6531",
+   "desc": "Real Estate Agents & Managers (For Others)",
+   "name": "MARRIOTT VACATIONS WORLDWIDE Corp"
+  },
+  "1594805": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "SHOPIFY INC."
+  },
+  "1842827": {
+   "sic": "7370",
+   "desc": "Services-Computer Programming, Data Processing, Etc.",
+   "name": "Kanzhun Ltd"
   }
  }
 }

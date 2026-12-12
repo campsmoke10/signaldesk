@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:42:03+00:00",
+ "updated": "2026-12-12T12:21:46+00:00",
  "events": [
   {
    "date": "2026-12-15",
@@ -9,6 +9,15 @@
    "why": "Prices businesses pay; often leads CPI.",
    "source": "Bureau of Labor Statistics",
    "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "2:00 PM ET",
+   "kind": "fed",
+   "title": "Fed rate decision",
+   "why": "The FOMC sets the overnight rate; the statement and press conference move stocks, bonds, the dollar and crypto.",
+   "source": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   }
  ],
  "next_fed": {
@@ -22,13 +31,13 @@
   "projections": true
  },
  "fed_expectation": {
-  "fed_rate": 3.89,
-  "bill_3m": 4.38,
+  "fed_rate": 4.14,
+  "bill_3m": 4.36,
   "two_year": 4.78,
-  "gap": 0.49,
+  "gap": 0.22,
   "lean": "a hike",
-  "change_90d": 0.26,
-  "as_of": "2026-12-09",
+  "change_90d": 0.51,
+  "as_of": "2026-12-10",
   "rule": "* My rough read: 3-month Treasury bill yield minus the Fed's current overnight rate. +0.15 or more = traders lean toward a hike; -0.15 or less = toward a cut; between = hold. Bills can drift from the Fed rate for other reasons (supply, quarter-ends), so check the market's odds at CME FedWatch before relying on it.",
   "fedwatch_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
  },
