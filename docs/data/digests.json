@@ -18789,56 +18789,6 @@
   },
   "rules": "40cc0502e4"
  },
- "4d9f733a517f011e": {
-  "at": "2026-12-06T12:01:57+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 84,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "219854e5badcb01c": {
-  "at": "2026-12-06T12:01:57+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 160,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "596e608f39e91d6f": {
-  "at": "2026-12-06T12:01:57+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 106,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "053c59a4ffabc61c": {
-  "at": "2026-12-06T12:01:57+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 82,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "589060d1f1e1b39e": {
-  "at": "2026-12-06T12:01:57+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 52,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "bd47e306562c02c3": {
   "at": "2026-12-06T12:01:57+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt820/html/CRPT-119hrpt820.htm",
@@ -24043,6 +23993,261 @@
    "kind": "stub",
    "words": 90,
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4d9f733a517f011e": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 84,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "219854e5badcb01c": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 160,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64678/html/CHRG-119hhrg64678.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "596e608f39e91d6f": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 106,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/html/CHRG-119shrg60279.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "053c59a4ffabc61c": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 82,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/html/CHRG-119hhrg64650.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "f1181a152665bd2b": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt795/html/CRPT-119hrpt795.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 65801,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 92,
+     "per_10k_words": 14.0
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 55,
+     "per_10k_words": 8.4
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 49,
+     "per_10k_words": 7.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "water resources development",
+     "count": 523
+    },
+    {
+     "term": "resources development act",
+     "count": 415
+    },
+    {
+     "term": "stat stat",
+     "count": 355
+    },
+    {
+     "term": "act of stat",
+     "count": 272
+    },
+    {
+     "term": "stat stat stat",
+     "count": 194
+    },
+    {
+     "term": "flood risk management",
+     "count": 176
+    },
+    {
+     "term": "water and wastewater",
+     "count": 174
+    },
+    {
+     "term": "water supply",
+     "count": 170
+    }
+   ],
+   "key_lines": [
+    "(21) Project for flood risk management, water supply, ecosystem restoration, recreation, and related purposes, Lake Istokpoga, Florida, authorized pursuant to section 8214 of the Water Resources Development Act of 2022 (136 Stat. 3759).",
+    "(iii) Assist and provide guidance to States and non-Federal interests on accessing programs, services, and other technical and financial assistance made available by the Corps of Engineers related to water supply, water conservation, and drought resiliency efforts related to water resources development projects.",
+    "``(18) The feasibility study for the project for flood risk management, including riverbank stabilization and bluff stabilization, Columbus and Hickman, Kentucky, authorized by section 8201(a)(28) of the Water Resources Development Act of 2022 (136 Stat. 3746) (as modified by this Act)."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Purpose of Legislation........................................... 91 Background and Need for Legislation.............................. 91 Congressional Direction.......................................... 101 Hearings......................................................... 110 Legislative History and Consideration............................ 111 Committee Votes.................................................. 123 Committee Oversight Findings and Recommendations................. 125 New Budget Authority and Tax Expenditures........................ 125 Congressional Budget …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Stat",
+    "Secretary",
+    "Water Resources Development Act",
+    "Corps",
+    "Federal",
+    "Section",
+    "Act",
+    "Project",
+    "Committee",
+    "Engineers",
+    "SEC",
+    "Sec",
+    "Congress",
+    "California",
+    "House",
+    "Representatives",
+    "Not",
+    "Transportation",
+    "Florida",
+    "Infrastructure",
+    "Page",
+    "State",
+    "Environment",
+    "Public Works",
+    "Senate",
+    "United States",
+    "New York",
+    "New Jersey",
+    "WRDA",
+    "Texas",
+    "June",
+    "City",
+    "Report",
+    "General",
+    "Chief",
+    "Pennsylvania",
+    "Flood Control Act",
+    "Washington",
+    "Modifications",
+    "Office"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt795/html/CRPT-119hrpt795.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "589060d1f1e1b39e": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 52,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg64365/html/CHRG-119jhrg64365.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "0b053aceccc220e4": {
+  "at": "2026-12-13T12:17:51+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-16/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 238,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 4,
+     "per_10k_words": 22.3
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 3,
+     "per_10k_words": 16.7
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 3,
+     "per_10k_words": 16.7
+    }
+   ],
+   "topics": [
+    "CALLING FOR REAL PROTECTIONS FROM DATA CENTERS",
+    "NATIONAL FRAUD ENFORCEMENT DIVISION ACT OF 2026",
+    "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE RULE ISSUED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO THE \"CALIFORNIA STATE NONROAD ENGINE POLLUTION CONTROL STANDARDS; COMMERCIAL HARBOR",
+    "RECOGNIZING COMMUNITY SERVICES EMPLOYMENT TRAINING",
+    "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION SEXUAL HARASSMENT AND ASSAULT PREVENTION IMPROVEMENTS ACT OF 2025",
+    "COST ESTIMATE OF H.R. 2571, SELF-INSURANCE PROTECTION ACT",
+    "RECOGNIZING MAURA DRUMM AS A RECIPIENT OF THE 2026 IRISH ECHO LABOR AWARD",
+    "COST ESTIMATE OF H.R. 1320, MODERN WORKER SECURITY ACT",
+    "HONORING OFFICER ANDREW DILBECK AS A RECIPIENT OF THE 2026 STATE OF TEXAS COMMISSION ON LAW ENFORCEMENT'S PROFESSIONAL ACHIEVEMENT AWARD",
+    "COST ESTIMATE OF H.R. 2528, ASSOCIATION HEALTH PLANS ACT"
+   ],
+   "speakers": [
+    {
+     "name": "Brittany Pettersen",
+     "turns": 10
+    },
+    {
+     "name": "Tim Walberg",
+     "turns": 7
+    },
+    {
+     "name": "Seth Magaziner",
+     "turns": 7
+    },
+    {
+     "name": "Craig A. Goldman",
+     "turns": 6
+    },
+    {
+     "name": "James Comer",
+     "turns": 6
+    },
+    {
+     "name": "Mike Levin",
+     "turns": 5
+    }
+   ],
+   "flags": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "quote": "RECOMMENDING THAT THE HOUSE OF REPRESENTATIVES FIND LEON D. BLACK IN CONTEMPT OF CONGRESS FOR REFUSAL TO COMPLY WITH SUBPOENAS DULY ISSUED BY THE COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "quote": "ARTIFICIAL INTELLIGENCE THREATENS OUR SAFETY AND SECURITY"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-16/mods.xml"
   },
   "rules": "40cc0502e4"
  }

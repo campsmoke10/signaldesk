@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:21:46+00:00",
+ "updated": "2026-12-13T12:17:51+00:00",
  "board": [
   {
    "ticker": "MOBI",
@@ -530,6 +530,13 @@
       "date": "2026-12-01",
       "url": "https://www.usaspending.gov/award/CONT_AWD_205AE927F00010_2050_2032H523D00007_2050",
       "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION"
+     },
+     {
+      "text": "$36M from Department of State: Si spark",
+      "amount": 35783585.17,
+      "date": "2026-10-23",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27C0056_1900_-NONE-_-NONE-",
+      "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION"
      }
     ],
     "trend": [
@@ -1032,11 +1039,6 @@
       "text": "FTC: FTC Order Will Help Preserve Competition in Markets for Retina Specialists",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
       "date": "2026-12-09"
-     },
-     {
-      "text": "FTC: FTC Sues to Block Veterinary Supplies Distributor Covetrus’s $3.5 Billion Acquisition of Rival MWI",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-sues-block-veterinary-supplies-distributor-covetruss-35-billion-acquisition-rival-mwi",
-      "date": "2026-11-13"
      }
     ],
     "trend": [
@@ -1975,13 +1977,6 @@
       "date": "2026-11-18",
       "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044",
       "recipient": "STONEX FINANCIAL LTD"
-     },
-     {
-      "text": "$28M from United States Mint: Silver raw material mint mac silver bullion",
-      "amount": 28127882.58,
-      "date": "2026-11-12",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56096_2044_2031JG21D00023_2044",
-      "recipient": "STONEX FINANCIAL LTD"
      }
     ],
     "insiders": [
@@ -2220,11 +2215,11 @@
    "median_5d": -2.1,
    "breadth_pct": 67,
    "themes": [],
-   "gov_money_m": 39,
+   "gov_money_m": 75,
    "players": [
     "IBM"
    ],
-   "rank_score": -0.2
+   "rank_score": -0.0
   },
   {
    "sector": "Real estate & REITs",
@@ -2310,12 +2305,12 @@
    "median_5d": -3.5,
    "breadth_pct": 42,
    "themes": [],
-   "gov_money_m": 63,
+   "gov_money_m": 34,
    "players": [
     "NDAQ",
     "SNEX"
    ],
-   "rank_score": -4.0
+   "rank_score": -4.2
   }
  ],
  "movers": [
@@ -2690,6 +2685,19 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000008_7014_70B01C26D00000025_7014"
   },
   {
+   "recipient": "SMITHCO CONSTRUCTION INC",
+   "ticker": null,
+   "amount": 49201000.0,
+   "agency": "Departmental Offices",
+   "start": "2026-12-08",
+   "naics": {
+    "code": "237110",
+    "description": "WATER AND SEWER LINE AND RELATED STRUCTURES CONSTRUCTION"
+   },
+   "description": "Band 266697 - construction rehabilitate underground utilities",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140PP027C0022_1406_-NONE-_-NONE-"
+  },
+  {
    "recipient": "NW CONSTRUCTION, INC",
    "ticker": null,
    "amount": 49123167.0,
@@ -2755,6 +2763,19 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC27F0004_7530_HHSM500201700012I_7530"
   },
   {
+   "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "ticker": "IBM",
+   "amount": 35783585.17,
+   "agency": "Department of State",
+   "start": "2026-10-23",
+   "naics": {
+    "code": "541511",
+    "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+   },
+   "description": "Si spark",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27C0056_1900_-NONE-_-NONE-"
+  },
+  {
    "recipient": "STONEX FINANCIAL LTD",
    "ticker": "SNEX",
    "amount": 34457385.24,
@@ -2766,19 +2787,6 @@
    },
    "description": "Silver raw material mint mac silver bullion",
    "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044"
-  },
-  {
-   "recipient": "STONEX FINANCIAL LTD",
-   "ticker": "SNEX",
-   "amount": 28127882.58,
-   "agency": "United States Mint",
-   "start": "2026-11-12",
-   "naics": {
-    "code": "331410",
-    "description": "NONFERROUS METAL (EXCEPT ALUMINUM) SMELTING AND REFINING"
-   },
-   "description": "Silver raw material mint mac silver bullion",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F56096_2044_2031JG21D00023_2044"
   },
   {
    "recipient": "CHANGE HEALTHCARE OPERATIONS, LLC",
@@ -3279,7 +3287,7 @@
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3293,7 +3301,7 @@
     "vol": 22,
     "worst_drop": -18,
     "trend": "down",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3307,7 +3315,7 @@
     "vol": 14,
     "worst_drop": -11,
     "trend": "down",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3399,9 +3407,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": 14.8,
-    "m1": -31.2,
-    "y1": -47.3,
+    "d7": 2.2,
+    "m1": -29.1,
+    "y1": -46.7,
     "source": "CoinPaprika"
    },
    {
@@ -3409,9 +3417,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 15.0,
-    "m1": -25.2,
-    "y1": -53.1,
+    "d7": 2.8,
+    "m1": -22.8,
+    "y1": -52.2,
     "source": "CoinPaprika"
    },
    {
@@ -3451,7 +3459,7 @@
    "days_added": 5,
    "days_held": 83
   },
-  "contracts": "22 new awards (started in 90 days) of $25M+, 4 matched to listed companies",
+  "contracts": "23 new awards (started in 90 days) of $25M+, 4 matched to listed companies",
   "insiders": "2921 open-market purchases in 60 days, all companies",
   "sector_coverage": "347 of 3474 liquid stocks have a sector code so far"
  },
