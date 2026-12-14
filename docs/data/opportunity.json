@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:17:51+00:00",
+ "updated": "2026-12-14T13:00:00+00:00",
  "board": [
   {
    "ticker": "MOBI",
@@ -3287,7 +3287,7 @@
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3301,7 +3301,7 @@
     "vol": 22,
     "worst_drop": -18,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3315,7 +3315,7 @@
     "vol": 14,
     "worst_drop": -11,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3407,9 +3407,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": 2.2,
-    "m1": -29.1,
-    "y1": -46.7,
+    "d7": 0.4,
+    "m1": -28.3,
+    "y1": -47.7,
     "source": "CoinPaprika"
    },
    {
@@ -3417,9 +3417,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 2.8,
-    "m1": -22.8,
-    "y1": -52.2,
+    "d7": -0.3,
+    "m1": -20.5,
+    "y1": -54.0,
     "source": "CoinPaprika"
    },
    {
@@ -3455,9 +3455,9 @@
  },
  "notes": {
   "prices": {
-   "calls": 5,
-   "days_added": 5,
-   "days_held": 83
+   "calls": 4,
+   "days_added": 4,
+   "days_held": 82
   },
   "contracts": "23 new awards (started in 90 days) of $25M+, 4 matched to listed companies",
   "insiders": "2921 open-market purchases in 60 days, all companies",

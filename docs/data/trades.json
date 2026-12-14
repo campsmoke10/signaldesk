@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:17:51+00:00",
+ "generated": "2026-12-14T13:00:00+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -3971,44 +3971,6 @@
    "plan_10b5_1": false,
    "security": "Common Stock",
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526445930/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "AAPL",
-   "company": "Apple Inc.",
-   "insider": "Newstead Jennifer",
-   "role": "SVP, GC and Government Affairs",
-   "date": "2026-10-27",
-   "filed": "2026-10-29",
-   "code": "S",
-   "code_label": "Open-market sale",
-   "shares": 2399.0,
-   "price": 343.36,
-   "value": 823720.64,
-   "direction": "sell",
-   "owned_after": 32396.0,
-   "plan_10b5_1": true,
-   "security": "Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126041201/form4.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "DVA",
-   "company": "DAVITA INC.",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-10-27",
-   "filed": "2026-10-29",
-   "code": "S",
-   "code_label": "Open-market sale",
-   "shares": 382563.0,
-   "price": 180.4305,
-   "value": 69026033.37,
-   "direction": "sell",
-   "owned_after": 28314666.0,
-   "plan_10b5_1": false,
-   "security": "Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526438090/ownership.xml"
   }
  ],
  "clusters": {},
@@ -12889,101 +12851,6 @@
    ],
    "filed": "2026-09-15",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Suzan K. DelBene",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "WA01",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "filed": "2026-09-14",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035400.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Josh Gottheimer",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "NJ05",
-   "committees": [
-    {
-     "id": "HLIG",
-     "name": "House Permanent Select Committee on Intelligence"
-    },
-    {
-     "id": "HSBA",
-     "name": "House Committee on Financial Services"
-    }
-   ],
-   "filed": "2026-09-14",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "August Pfluger",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "TX11",
-   "committees": [
-    {
-     "id": "HSHM",
-     "name": "House Committee on Homeland Security"
-    },
-    {
-     "id": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "filed": "2026-09-14",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035432.pdf",
    "report_status": "unparsed",
    "company": null,
    "sic": null,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:21:16+00:00",
+ "generated": "2026-12-14T13:03:38+00:00",
  "watch": [
   {
    "id": "72eb04b0e7663959",
@@ -31,6 +31,24 @@
     {
      "ticker": "TECK",
      "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "637bf084a1b9d713",
+   "title": "20270358: Koch, Inc.; Getty Images Holdings, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270358",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "GETYQ",
+     "company": "Getty Images Holdings, Inc.",
      "how": "name",
      "role": "target"
     }
@@ -93,24 +111,6 @@
      "company": "Salesforce, Inc.",
      "how": "name",
      "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "637bf084a1b9d713",
-   "title": "20270358: Koch, Inc.; Getty Images Holdings, Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270358",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "GETYQ",
-     "company": "Getty Images Holdings, Inc.",
-     "how": "name",
-     "role": "target"
     }
    ],
    "crypto": false
@@ -604,13 +604,13 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
      "how": "name"
     },
     {
-     "ticker": "XYZ",
-     "company": "Block, Inc.",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     },
     {
@@ -1094,6 +1094,35 @@
    "crypto": false
   },
   {
+   "id": "2dd0b78e6d895cdd",
+   "title": "20270330: PAI Partners VIII-1 SCSp; Reinold Geiger",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270330",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "637bf084a1b9d713",
+   "title": "20270358: Koch, Inc.; Getty Images Holdings, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270358",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "GETYQ",
+     "company": "Getty Images Holdings, Inc.",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "888d4c3c265ea355",
    "title": "20270377: Merchants Bancorp; VIUM Capital, LLC",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270377",
@@ -1162,35 +1191,6 @@
    "action_label": "Merger cleared early (HSR)",
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [],
-   "crypto": false
-  },
-  {
-   "id": "2dd0b78e6d895cdd",
-   "title": "20270330: PAI Partners VIII-1 SCSp; Reinold Geiger",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270330",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [],
-   "crypto": false
-  },
-  {
-   "id": "637bf084a1b9d713",
-   "title": "20270358: Koch, Inc.; Getty Images Holdings, Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270358",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "GETYQ",
-     "company": "Getty Images Holdings, Inc.",
-     "how": "name",
-     "role": "target"
-    }
-   ],
    "crypto": false
   },
   {
@@ -1913,13 +1913,13 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
      "how": "name"
     },
     {
-     "ticker": "XYZ",
-     "company": "Block, Inc.",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     },
     {
