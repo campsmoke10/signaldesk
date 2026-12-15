@@ -9822,6 +9822,31 @@
      "amount": "$1,001 - $15,000"
     }
    ]
+  },
+  "20037991": {
+   "last": "Pelosi",
+   "first": "Nancy",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "CA11",
+   "year": "2026",
+   "filed": "2026-12-11",
+   "doc_id": "20037991",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Spouse",
+     "asset": "1635 Chestnut Street",
+     "ticker": null,
+     "asset_type": "OT",
+     "type": "Purchase",
+     "date": "2026-11-16",
+     "notified": "2026-11-16",
+     "amount": "$1,000,001 - $5,000,000"
+    }
+   ]
   }
  },
  "ticker_cik": {
@@ -23357,6 +23382,271 @@
    "sic": "7370",
    "desc": "Services-Computer Programming, Data Processing, Etc.",
    "name": "Kanzhun Ltd"
+  },
+  "1104038": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "OpenWorld, Inc."
+  },
+  "1289340": {
+   "sic": "3845",
+   "desc": "Electromedical & Electrotherapeutic Apparatus",
+   "name": "Stereotaxis, Inc."
+  },
+  "13156": {
+   "sic": "7900",
+   "desc": "Services-Amusement & Recreation Services",
+   "name": "Galaxy Gaming, Inc."
+  },
+  "1013272": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "NORWOOD FINANCIAL CORP"
+  },
+  "1559053": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "PROTHENA CORP PUBLIC LTD CO"
+  },
+  "2064307": {
+   "sic": "1400",
+   "desc": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "name": "ContextLogic Holdings Inc."
+  },
+  "1129928": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "ONCOLYTICS BIOTECH INC"
+  },
+  "1138723": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "ACCURAY INC"
+  },
+  "721994": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "LAKELAND FINANCIAL CORP"
+  },
+  "3197": {
+   "sic": "3564",
+   "desc": "Industrial & Commercial Fans & Blowers & Air Purifing Equip",
+   "name": "CECO ENVIRONMENTAL CORP"
+  },
+  "1837240": {
+   "sic": "3569",
+   "desc": "General Industrial Machinery & Equipment, NEC",
+   "name": "Symbotic Inc."
+  },
+  "1415921": {
+   "sic": "4412",
+   "desc": "Deep Sea Foreign Transportation of  Freight",
+   "name": "Navios Maritime Partners L.P."
+  },
+  "1315399": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "PARKE BANCORP, INC."
+  },
+  "1379785": {
+   "sic": "",
+   "desc": "",
+   "name": "Barings BDC, Inc."
+  },
+  "1521404": {
+   "sic": "",
+   "desc": "",
+   "name": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND"
+  },
+  "1370755": {
+   "sic": "",
+   "desc": "",
+   "name": "BlackRock TCP Capital Corp."
+  },
+  "1392380": {
+   "sic": "2860",
+   "desc": "Industrial Organic Chemicals",
+   "name": "Gevo, Inc."
+  },
+  "948320": {
+   "sic": "8011",
+   "desc": "Services-Offices & Clinics of  Doctors of  Medicine",
+   "name": "LifeMD, Inc."
+  },
+  "1430162": {
+   "sic": "5500",
+   "desc": "Retail-Auto Dealers & Gasoline Stations",
+   "name": "Cosan S.A."
+  },
+  "1476034": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Metropolitan Bank Holding Corp."
+  },
+  "1816431": {
+   "sic": "3829",
+   "desc": "Measuring & Controlling Devices, NEC",
+   "name": "Quantum-Si Inc"
+  },
+  "1865506": {
+   "sic": "1700",
+   "desc": "Construction - Special Trade Contractors",
+   "name": "Zeo Energy Corp."
+  },
+  "744825": {
+   "sic": "8071",
+   "desc": "Services-Medical Laboratories",
+   "name": "AMERICAN SHARED HOSPITAL SERVICES"
+  },
+  "1647639": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Upstart Holdings, Inc."
+  },
+  "1662684": {
+   "sic": "3670",
+   "desc": "Electronic Components & Accessories",
+   "name": "KULR Technology Group, Inc."
+  },
+  "1680581": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Fulcrum Therapeutics, Inc."
+  },
+  "1708259": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "LexinFintech Holdings Ltd."
+  },
+  "1901637": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "USCB FINANCIAL HOLDINGS, INC."
+  },
+  "1772921": {
+   "sic": "5531",
+   "desc": "Retail-Auto & Home Supply Stores",
+   "name": "OneWater Marine Inc."
+  },
+  "1861974": {
+   "sic": "7373",
+   "desc": "Services-Computer Integrated Systems Design",
+   "name": "ECARX Holdings Inc."
+  },
+  "912595": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "MID AMERICA APARTMENT COMMUNITIES INC."
+  },
+  "1071236": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "RED RIVER BANCSHARES INC"
+  },
+  "720672": {
+   "sic": "6211",
+   "desc": "Security Brokers, Dealers & Flotation Companies",
+   "name": "STIFEL FINANCIAL CORP"
+  },
+  "1334933": {
+   "sic": "1090",
+   "desc": "Miscellaneous Metal Ores",
+   "name": "URANIUM ENERGY CORP"
+  },
+  "1795091": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "OS Therapies Inc"
+  },
+  "906465": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "QCR HOLDINGS INC"
+  },
+  "859796": {
+   "sic": "0000",
+   "desc": "",
+   "name": "JAPAN SMALLER CAPITALIZATION FUND INC"
+  },
+  "1714562": {
+   "sic": "7900",
+   "desc": "Services-Amusement & Recreation Services",
+   "name": "GameSquare Holdings, Inc."
+  },
+  "2128626": {
+   "sic": "0100",
+   "desc": "Agricultural Production-Crops",
+   "name": "Vylor Inc."
+  },
+  "1621672": {
+   "sic": "7373",
+   "desc": "Services-Computer Integrated Systems Design",
+   "name": "Superplanet, Inc."
+  },
+  "1261654": {
+   "sic": "8200",
+   "desc": "Services-Educational Services",
+   "name": "UNIVERSAL TECHNICAL INSTITUTE INC"
+  },
+  "1741530": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Qfin Holdings, Inc."
+  },
+  "2040127": {
+   "sic": "3728",
+   "desc": "Aircraft Parts & Auxiliary Equipment, NEC",
+   "name": "Karman Holdings Inc."
+  },
+  "31235": {
+   "sic": "3861",
+   "desc": "Photographic Equipment & Supplies",
+   "name": "EASTMAN KODAK CO"
+  },
+  "1800315": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Damora Therapeutics, Inc."
+  },
+  "2088896": {
+   "sic": "3443",
+   "desc": "Fabricated Plate Work (Boiler Shops)",
+   "name": "X-Energy, Inc."
+  },
+  "1981599": {
+   "sic": "4923",
+   "desc": "Natural Gas Transmisison & Distribution",
+   "name": "Centuri Holdings, Inc."
+  },
+  "1762303": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "AVITA Medical, Inc."
+  },
+  "1810997": {
+   "sic": "3711",
+   "desc": "Motor Vehicles & Passenger Car Bodies",
+   "name": "XPENG INC."
+  },
+  "1490281": {
+   "sic": "7311",
+   "desc": "Services-Advertising Agencies",
+   "name": "Groupon, Inc."
+  },
+  "883241": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "SYNOPSYS INC"
+  },
+  "1777393": {
+   "sic": "3690",
+   "desc": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "name": "ChargePoint Holdings, Inc."
+  },
+  "2141406": {
+   "sic": "3620",
+   "desc": "Electrical Industrial Apparatus",
+   "name": "Accelevation Holdings Corp."
   }
  }
 }

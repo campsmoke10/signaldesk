@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:03:38+00:00",
+ "generated": "2026-12-15T12:52:37+00:00",
  "watch": [
   {
    "id": "72eb04b0e7663959",
@@ -33,6 +33,42 @@
      "company": "TECK RESOURCES LTD",
      "how": "name",
      "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "cdb85842a9ce15c8",
+   "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CRM",
+     "company": "Salesforce, Inc.",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -75,42 +111,6 @@
      "company": "Bancorp, Inc.",
      "how": "name",
      "role": null
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "cdb85842a9ce15c8",
-   "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "CRM",
-     "company": "Salesforce, Inc.",
-     "how": "name",
-     "role": "buyer"
     }
    ],
    "crypto": false
@@ -844,14 +844,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }
@@ -1094,6 +1094,53 @@
    "crypto": false
   },
   {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "cdb85842a9ce15c8",
+   "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CRM",
+     "company": "Salesforce, Inc.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "0473747a3f452aec",
+   "title": "20270315: H.I.G. Advantage Buyout Fund II, L.P.; Health and Wellness Partners Holdings, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270315",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "2dd0b78e6d895cdd",
    "title": "20270330: PAI Partners VIII-1 SCSp; Reinold Geiger",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270330",
@@ -1144,53 +1191,6 @@
      "role": null
     }
    ],
-   "crypto": false
-  },
-  {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "cdb85842a9ce15c8",
-   "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "CRM",
-     "company": "Salesforce, Inc.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "0473747a3f452aec",
-   "title": "20270315: H.I.G. Advantage Buyout Fund II, L.P.; Health and Wellness Partners Holdings, LLC",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270315",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [],
    "crypto": false
   },
   {
@@ -2329,14 +2329,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:00:00+00:00",
+ "generated": "2026-12-15T12:48:42+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -3975,6 +3975,37 @@
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Nancy Pelosi",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA11",
+   "committees": [],
+   "filed": "2026-12-11",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "1635 Chestnut Street",
+   "ticker": null,
+   "asset_type": "OT",
+   "type": "Purchase",
+   "date": "2026-11-16",
+   "amount": "$1,000,001 - $5,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 25,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",
@@ -12818,39 +12849,6 @@
    ],
    "filed": "2026-09-17",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035471.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Byron Donalds",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "FL19",
-   "committees": [
-    {
-     "id": "HSBA",
-     "name": "House Committee on Financial Services"
-    },
-    {
-     "id": "HSGO",
-     "name": "House Committee on Oversight and Government Reform"
-    }
-   ],
-   "filed": "2026-09-15",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf",
    "report_status": "unparsed",
    "company": null,
    "sic": null,
