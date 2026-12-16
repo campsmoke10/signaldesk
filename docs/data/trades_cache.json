@@ -5942,6 +5942,69 @@
     "security": "Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/wk-form4_1797026527.xml"
    }
+  ],
+  "0000789019-26-000292": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "Jolla Alice L.",
+    "role": "Chief Accounting Officer",
+    "date": "2026-12-15",
+    "filed": "2026-12-15",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 123.166,
+    "price": 428.19,
+    "value": 52738.45,
+    "direction": "sell",
+    "owned_after": 80553.5486,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+   }
+  ],
+  "0000789019-26-000291": [
+   {
+    "kind": "insider",
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "insider": "Coleman Amy",
+    "role": "EVP, Chief Human Resources Off",
+    "date": "2026-12-15",
+    "filed": "2026-12-15",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 35.943,
+    "price": 428.19,
+    "value": 15390.43,
+    "direction": "sell",
+    "owned_after": 50351.2151,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/form4.xml"
+   }
+  ],
+  "0001104659-26-137459": [
+   {
+    "kind": "insider",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "insider": "DENHOLM ROBYN M",
+    "role": "Director",
+    "date": "2026-12-11",
+    "filed": "2026-12-15",
+    "code": "M",
+    "code_label": "Option exercise",
+    "shares": 49387.0,
+    "price": 125.81,
+    "value": 6213378.47,
+    "direction": "buy",
+    "owned_after": 134387.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/tm2631875-1_4seq1.xml"
+   }
   ]
  },
  "ptr": {
@@ -9847,6 +9910,48 @@
      "amount": "$1,000,001 - $5,000,000"
     }
    ]
+  },
+  "20037982": {
+   "last": "DelBene",
+   "first": "Suzan K.",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "WA01",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "20037982",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037936": {
+   "last": "Jackson",
+   "first": "Jonathan",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "IL01",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "20037936",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20038041": {
+   "last": "Yakym",
+   "first": "Rudy C.",
+   "prefix": "Hon.",
+   "suffix": "III",
+   "type": "P",
+   "state_dst": "IN02",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "20038041",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
+   "status": "unparsed",
+   "txns": []
   }
  },
  "ticker_cik": {
@@ -23647,6 +23752,246 @@
    "sic": "3620",
    "desc": "Electrical Industrial Apparatus",
    "name": "Accelevation Holdings Corp."
+  },
+  "1449794": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Embassy Bancorp, Inc."
+  },
+  "27367": {
+   "sic": "3845",
+   "desc": "Electromedical & Electrotherapeutic Apparatus",
+   "name": "DAXOR CORP"
+  },
+  "2063863": {
+   "sic": "4899",
+   "desc": "Communications Services, NEC",
+   "name": "Elauwit Connection, Inc."
+  },
+  "1227500": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "EQUITY BANCSHARES INC"
+  },
+  "1868640": {
+   "sic": "6411",
+   "desc": "Insurance Agents, Brokers & Service",
+   "name": "Roadzen Inc."
+  },
+  "1460329": {
+   "sic": "7310",
+   "desc": "Services-Advertising",
+   "name": "Fluent, Inc."
+  },
+  "2047235": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "Winchester Bancorp, Inc./MD/"
+  },
+  "1701758": {
+   "sic": "5712",
+   "desc": "Retail-Furniture Stores",
+   "name": "Lovesac Co"
+  },
+  "1043961": {
+   "sic": "3826",
+   "desc": "Laboratory Analytical Instruments",
+   "name": "Precipio, Inc."
+  },
+  "910073": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION"
+  },
+  "1996810": {
+   "sic": "3600",
+   "desc": "Electronic & Other Electrical Equipment (No Computer Equip)",
+   "name": "GE Vernova Inc."
+  },
+  "1212545": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "WESTERN ALLIANCE BANCORPORATION"
+  },
+  "1263364": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "Idaho Copper Corp"
+  },
+  "1850270": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "PROKIDNEY CORP."
+  },
+  "1452477": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Seven Hills Realty Trust"
+  },
+  "1717307": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Industrial Logistics Properties Trust"
+  },
+  "1290900": {
+   "sic": "3714",
+   "desc": "Motor Vehicle Parts & Accessories",
+   "name": "Commercial Vehicle Group, Inc."
+  },
+  "1539638": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "Triumph Financial, Inc."
+  },
+  "1432133": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "KALTURA INC"
+  },
+  "1433607": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "InspireMD, Inc."
+  },
+  "1538849": {
+   "sic": "5172",
+   "desc": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
+   "name": "CrossAmerica Partners LP"
+  },
+  "1577670": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Ladder Capital Corp"
+  },
+  "798528": {
+   "sic": "4400",
+   "desc": "Water Transportation",
+   "name": "ODYSSEY MARINE EXPLORATION INC"
+  },
+  "1589526": {
+   "sic": "3713",
+   "desc": "Truck & Bus Bodies",
+   "name": "Blue Bird Corp"
+  },
+  "924719": {
+   "sic": "3272",
+   "desc": "Concrete Products, Except Block & Brick",
+   "name": "SMITH MIDLAND CORP"
+  },
+  "1691421": {
+   "sic": "6331",
+   "desc": "Fire, Marine & Casualty Insurance",
+   "name": "Lemonade, Inc."
+  },
+  "1734713": {
+   "sic": "0700",
+   "desc": "Agricultural Services",
+   "name": "BrightView Holdings, Inc."
+  },
+  "1699039": {
+   "sic": "1389",
+   "desc": "Oil & Gas Field Services, NEC",
+   "name": "Ranger Energy Services, Inc."
+  },
+  "763563": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "CHEMUNG FINANCIAL CORP"
+  },
+  "315709": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "INTERNATIONAL BANCSHARES CORP"
+  },
+  "803164": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "CHOICEONE FINANCIAL SERVICES INC"
+  },
+  "1835385": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "Marathon Bancorp, Inc. /MD/"
+  },
+  "1861657": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Canton Strategic Holdings, Inc."
+  },
+  "1903784": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Vogenx, Inc."
+  },
+  "7789": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "ASSOCIATED BANC-CORP"
+  },
+  "915779": {
+   "sic": "3990",
+   "desc": "Miscellaneous Manufacturing Industries",
+   "name": "DAKTRONICS INC /SD/"
+  },
+  "2073153": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "Hoyne Bancorp, Inc."
+  },
+  "2003292": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Klarna Group plc"
+  },
+  "1043277": {
+   "sic": "4731",
+   "desc": "Arrangement of  Transportation of  Freight & Cargo",
+   "name": "C. H. ROBINSON WORLDWIDE, INC."
+  },
+  "50863": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "INTEL CORP"
+  },
+  "1026785": {
+   "sic": "3490",
+   "desc": "Miscellaneous Fabricated Metal Products",
+   "name": "HIGHWAY HOLDINGS LTD"
+  },
+  "1948294": {
+   "sic": "2400",
+   "desc": "Lumber & Wood Products (No Furniture)",
+   "name": "CL Workshop Group Ltd"
+  },
+  "1812364": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "Relay Therapeutics, Inc."
+  },
+  "1755237": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Korsana Biosciences, Inc."
+  },
+  "1092796": {
+   "sic": "3480",
+   "desc": "Ordnance & Accessories, (No Vehicles/Guided Missiles)",
+   "name": "SMITH & WESSON BRANDS, INC."
+  },
+  "1861737": {
+   "sic": "3569",
+   "desc": "General Industrial Machinery & Equipment, NEC",
+   "name": "Hesai Group"
+  },
+  "1662774": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "IRulya Therapeutics Inc."
+  },
+  "1827635": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Veradermics, Inc"
   }
  }
 }

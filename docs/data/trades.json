@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-15T12:48:42+00:00",
+ "generated": "2026-12-16T11:57:49+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "MSFT",
+   "company": "MICROSOFT CORP",
+   "insider": "Jolla Alice L.",
+   "role": "Chief Accounting Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 123.166,
+   "price": 428.19,
+   "value": 52738.45,
+   "direction": "sell",
+   "owned_after": 80553.5486,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "MSFT",
+   "company": "MICROSOFT CORP",
+   "insider": "Coleman Amy",
+   "role": "EVP, Chief Human Resources Off",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 35.943,
+   "price": 428.19,
+   "value": 15390.43,
+   "direction": "sell",
+   "owned_after": 50351.2151,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "TSLA",
+   "company": "Tesla, Inc.",
+   "insider": "DENHOLM ROBYN M",
+   "role": "Director",
+   "date": "2026-12-11",
+   "filed": "2026-12-15",
+   "code": "M",
+   "code_label": "Option exercise",
+   "shares": 49387.0,
+   "price": 125.81,
+   "value": 6213378.47,
+   "direction": "buy",
+   "owned_after": 134387.0,
+   "plan_10b5_1": false,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/tm2631875-1_4seq1.xml"
+  },
   {
    "kind": "insider",
    "ticker": "NVDA",
@@ -3975,6 +4032,97 @@
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Suzan K. DelBene",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "WA01",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Jonathan L. Jackson",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "IL01",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Rudy Yakym III",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "IN02",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",

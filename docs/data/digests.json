@@ -13957,56 +13957,6 @@
   },
   "rules": "40cc0502e4"
  },
- "a989b28cc1047c71": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-17/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 31,
-   "about": [],
-   "topics": [
-    "CONGRATULATING JAMES HENSEL, 2026 FMI STORE MANAGER AWARDS GRAND PRIZE WINNER",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "HONORING THE LIFE OF NATHAN MATTHEWS",
-    "HONORING THE LIFE, SERVICE, AND LEGACY OF WORLD WAR II NAVY VETERAN AND USS INDIANAPOLIS SURVIVOR ROBERT P. GAUSE",
-    "RECOGNIZING THE 50TH ANNIVERSARY OF THE MINNESOTA VALLEY NATIONAL WILDLIFE REFUGE",
-    "HONORING THE 50TH ANNIVERSARY OF SHERIFF FREDERICK W. BROWN'S CAREER IN LAW ENFORCEMENT",
-    "CELEBRATING SHANTANU NARAYEN'S ESTEEMED CAREER",
-    "REMEMBERING THE LIFE AND LEGACY OF REPRESENTATIVE KAY GRANGER",
-    "RECOGNIZING PRIME MINISTER NIKOL PASHINYAN AND THE ENDURING AMERICAN- ARMENIAN PARTNERSHIP"
-   ],
-   "speakers": [
-    {
-     "name": "Lloyd Smucker",
-     "turns": 3
-    },
-    {
-     "name": "Jeff Hurd",
-     "turns": 2
-    },
-    {
-     "name": "Kelly Morrison",
-     "turns": 2
-    },
-    {
-     "name": "Gus M. Bilirakis",
-     "turns": 1
-    },
-    {
-     "name": "Thomas H. Kean, Jr.",
-     "turns": 1
-    },
-    {
-     "name": "Zoe Lofgren",
-     "turns": 1
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-17/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -25130,6 +25080,1018 @@
     "Over"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-116hhrg34955/html/CHRG-116hhrg34955.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "40fddca685aef986": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63519/html/CHRG-119hhrg63519.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12555,
+   "about": [
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 13,
+     "per_10k_words": 10.4
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 7,
+     "per_10k_words": 5.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. SHIMKAT",
+     "turns": 68
+    },
+    {
+     "name": "Chairman WILLIAMS",
+     "turns": 17
+    },
+    {
+     "name": "Mr. STAUBER",
+     "turns": 12
+    },
+    {
+     "name": "Ms. GOODLANDER",
+     "turns": 12
+    },
+    {
+     "name": "Ms. VELAZQUEZ",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 89
+    },
+    {
+     "term": "field operations",
+     "count": 31
+    },
+    {
+     "term": "office of field",
+     "count": 28
+    },
+    {
+     "term": "district offices",
+     "count": 16
+    },
+    {
+     "term": "field office",
+     "count": 16
+    },
+    {
+     "term": "resource partners",
+     "count": 15
+    },
+    {
+     "term": "sba field",
+     "count": 11
+    },
+    {
+     "term": "field offices",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "In 2025, the SBA field offices hosted 683 Made in America events, where you and other SBA representatives engaged directly with main street.",
+    "Through this robust nationwide network, SBA field offices remain deeply engaged with the lending community, small businesses, and other stakeholders under Administrator Loeffler's leadership.",
+    "Through its network of 68 district offices, and 10 regional offices, the Office of Field Operations connects entrepreneurs with counseling, contracting opportunities, and access to capital."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "unconstitutional",
+     "quote": "What I hear from my small businesses, number one, the President's unconstitutional tariffs have been one of the biggest impediments to success."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 8
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "SBA",
+    "Thank",
+    "Office",
+    "Field Operations",
+    "State",
+    "What",
+    "Minnesota",
+    "Administrator",
+    "Administrator Loeffler",
+    "Absolutely",
+    "Committee",
+    "America",
+    "American",
+    "Associate Administrator Shimkat",
+    "You",
+    "United States",
+    "Okay",
+    "Can",
+    "They",
+    "Trump",
+    "How",
+    "Congress",
+    "Members",
+    "Mrs",
+    "New Hampshire",
+    "SCORE",
+    "Well",
+    "Chair",
+    "With",
+    "Ranking Member",
+    "Our",
+    "Now",
+    "Washington",
+    "Small",
+    "SBDC",
+    "New Jersey",
+    "Once",
+    "Guam",
+    "Pennsylvania",
+    "First"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63519/html/CHRG-119hhrg63519.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e155f072f025c789": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65760/html/CHRG-119hhrg65760.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 13470,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 25,
+     "per_10k_words": 18.6
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 23,
+     "per_10k_words": 17.1
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 20,
+     "per_10k_words": 14.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Jordan",
+     "turns": 63
+    },
+    {
+     "name": "Mr. Rogers",
+     "turns": 29
+    },
+    {
+     "name": "Ms. Meng",
+     "turns": 11
+    },
+    {
+     "name": "Mr. Mrvan",
+     "turns": 11
+    },
+    {
+     "name": "Ms. Dean",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "national weather service",
+     "count": 48
+    },
+    {
+     "term": "weather forecast",
+     "count": 39
+    },
+    {
+     "term": "weather forecast offices",
+     "count": 23
+    },
+    {
+     "term": "severe weather",
+     "count": 17
+    },
+    {
+     "term": "new jersey",
+     "count": 14
+    },
+    {
+     "term": "weather model",
+     "count": 13
+    },
+    {
+     "term": "local weather forecast",
+     "count": 12
+    },
+    {
+     "term": "weather events",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "In Fiscal Year 2026, Congress provided the National Weather Service with over $1.45 billion to fulfill its mission, ensuring local weather forecast offices are staffed for operations, and leveraging technology in the private sector to cover data gaps and improve weather forecasts.",
+    "The vital work of the local weather forecast offices would not be possible without the critical research and infrastructure that underpinned the forecaster's understanding and capacity to respond to extreme weather events.",
+    "As you have heard even from our Chairman, inadequate staffing, especially at our local weather forecast offices, and the uncertainty, affected and could have had a very negative effect on public safety, including the loss of lives."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "We have also embraced artificial intelligence (AI)."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "outbreak",
+     "quote": "Last April, the State of Indiana experienced its worst single day tornado outbreak in the State's history."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "National Weather Service",
+    "NOAA",
+    "What",
+    "Congress",
+    "They",
+    "Fiscal Year",
+    "Weather Service",
+    "State",
+    "You",
+    "DOGE",
+    "Federal",
+    "Department",
+    "These",
+    "For",
+    "Yes",
+    "Commerce",
+    "Assistant Secretary Jordan",
+    "Trump Administration",
+    "When",
+    "New Jersey",
+    "Kentucky",
+    "Oklahoma",
+    "With",
+    "Okay",
+    "Americans",
+    "Texas",
+    "There",
+    "Ranking Member Meng",
+    "University",
+    "Agency",
+    "How",
+    "Can",
+    "NASA",
+    "Alabama",
+    "March",
+    "Justice",
+    "Office",
+    "American",
+    "All"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65760/html/CHRG-119hhrg65760.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "bc28c743f7818606": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64064/html/CHRG-119shrg64064.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 24165,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 24,
+     "per_10k_words": 9.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Chamberlain",
+     "turns": 40
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 35
+    },
+    {
+     "name": "Senator Whitehouse",
+     "turns": 23
+    },
+    {
+     "name": "Senator Lee",
+     "turns": 17
+    },
+    {
+     "name": "Senator Welch",
+     "turns": 17
+    }
+   ],
+   "terms": [
+    {
+     "term": "supreme court",
+     "count": 33
+    },
+    {
+     "term": "jack smith",
+     "count": 28
+    },
+    {
+     "term": "federal judges",
+     "count": 25
+    },
+    {
+     "term": "president trump",
+     "count": 25
+    },
+    {
+     "term": "cruz continuing",
+     "count": 24
+    },
+    {
+     "term": "department of justice",
+     "count": 19
+    },
+    {
+     "term": "article iii",
+     "count": 17
+    },
+    {
+     "term": "chief justice",
+     "count": 16
+    }
+   ],
+   "key_lines": [
+    "I understand my Republican colleagues are upset that Special Counsel Jack Smith issued subpoenas for the phone records of several Republican Senators who President Trump tried to enlist in his conspiracy to overturn the results of the 2020 election.",
+    "We saw the Department of Justice refused to enforce the law when violent protesters were outside the homes of Supreme Court Justices.",
+    "Judge Boasberg approved these subpoenas at the same time the Department of Justice was driving a politically charged prosecution of President Trump, an effort the voters themselves repudiated in last year's election."
+   ],
+   "side_topics": [],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 144
+    }
+   ],
+   "orgs": [
+    "Chair Cruz",
+    "Judge Boasberg",
+    "Federal",
+    "Professor Luther",
+    "Thank",
+    "Professor Vladeck",
+    "You",
+    "Congress",
+    "Jack Smith",
+    "Committee",
+    "Judge Boardman",
+    "Democrat",
+    "Yes",
+    "Members",
+    "President Trump",
+    "They",
+    "Senators",
+    "Trump",
+    "President",
+    "Senate",
+    "Now",
+    "Well",
+    "There",
+    "Justice",
+    "Roske",
+    "Chief Judge Boasberg",
+    "DOJ",
+    "Constitution",
+    "United States",
+    "Government",
+    "Department",
+    "Subcommittee",
+    "Supreme Court Justice",
+    "Poster",
+    "What",
+    "House",
+    "When",
+    "Special Counsel",
+    "Supreme Court",
+    "January"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64064/html/CHRG-119shrg64064.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "7ac2ca2fab60c80e": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt842/html/CRPT-119hrpt842.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 8883,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 153,
+     "per_10k_words": 172.2
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 45,
+     "per_10k_words": 50.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "planning and budget",
+     "count": 47
+    },
+    {
+     "term": "chief financial officer",
+     "count": 31
+    },
+    {
+     "term": "deputy assistant",
+     "count": 30
+    },
+    {
+     "term": "congressional budget",
+     "count": 27
+    },
+    {
+     "term": "lcbi office",
+     "count": 25
+    },
+    {
+     "term": "budget information",
+     "count": 23
+    },
+    {
+     "term": "office of planning",
+     "count": 22
+    },
+    {
+     "term": "committee believes",
+     "count": 17
+    }
+   ],
+   "key_lines": [
+    "``(e) Legislative and Congressional Budget Information Office.--(1) There is within the Office of Planning and Budget a Legislative and Congressional Budget Information Office (in this section referred to as the `LCBI Office').",
+    "In addition, the provision would establish an Office of Planning and Budget within the Department, create a congressional budget information office within that office, and clarify the reporting structure for certain VA financial officials.",
+    "Englebaum's goals by restricting the number of political appointees within the Legislative and Congressional Budget Information (LCBI) office that is established in H.R. 7683."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Amendment........................................................ 2 Purpose and Summary.............................................. 3 Background and Need for Legislation.............................. 3 Hearings......................................................... 8 Subcommittee Consideration....................................... 9 Committee Consideration.......................................... 9 Committee Votes.................................................. 10 Committee Oversight Findings..................................... 15 Statement of General Performance Goals and Objectives............ 15 Earmarks and Tax …"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "conflict of interest",
+     "quote": "This power consolidation creates a serious conflict of interest pertaining to the oversight and award of large sums of VA funding to outside entities."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Department",
+    "Budget",
+    "Planning",
+    "Congress",
+    "Office",
+    "Assistant Secretary",
+    "Chief Financial Officer",
+    "Secretary",
+    "CFO",
+    "LCBI Office",
+    "Committee",
+    "Management",
+    "Deputy Assistant Secretary",
+    "Veterans Affairs",
+    "Sec",
+    "Legislative",
+    "Congressional Budget Information Office",
+    "Deputy Assistant Secretaries",
+    "There",
+    "House",
+    "Congressional",
+    "Representatives",
+    "Section",
+    "OIG",
+    "CBO",
+    "Rules",
+    "Fiscal Management Modernization Act",
+    "Legislative Affairs",
+    "Administration",
+    "January",
+    "XIII",
+    "Veterans",
+    "Antideficiency Act",
+    "Oversight",
+    "Medicaid",
+    "President",
+    "Affairs",
+    "Financial Operations",
+    "Internal Controls",
+    "Senior Executive Service"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt842/html/CRPT-119hrpt842.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "42ca4b6d1e42d5da": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt840/html/CRPT-119hrpt840.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 4638,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 22,
+     "per_10k_words": 47.4
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 5,
+     "per_10k_words": 10.8
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 4,
+     "per_10k_words": 8.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "factors contributing",
+     "count": 11
+    },
+    {
+     "term": "annual report",
+     "count": 10
+    },
+    {
+     "term": "untimely disposition",
+     "count": 10
+    },
+    {
+     "term": "veterans appeals",
+     "count": 9
+    },
+    {
+     "term": "veterans' appeals",
+     "count": 9
+    },
+    {
+     "term": "board of veterans'",
+     "count": 9
+    },
+    {
+     "term": "timely manner",
+     "count": 8
+    },
+    {
+     "term": "clause of rule",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "Sec. 7101(d) to require the Board to publish an annual report and require the Board Chairman to identify factors contributing to the untimely disposition of appeals during that year.",
+    "The bill, as amended, would require the Department of Veterans Affairs (VA) Board of Veterans' Appeals (Board) to inform Congress of the specific factors contributing to delayed decisions and similar reporting on remand decisions for veterans' disability claims.",
+    "This Act may be cited as the ``Board of Veterans Appeals Annual Report Transparency Act of 2025''."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Amendment........................................................ 2 Purpose and Summary.............................................. 2 Background and Need for Legislation.............................. 2 Hearings......................................................... 4 Subcommittee Consideration....................................... 5 Committee Consideration.......................................... 5 Committee Votes.................................................. 6 Committee Oversight Findings..................................... 6 Statement of General Performance Goals and Objectives............ 6 Earmarks and Tax …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Board",
+    "House",
+    "Representatives",
+    "Veterans",
+    "Department",
+    "Committee",
+    "Congress",
+    "Appeals",
+    "Secretary",
+    "America",
+    "Rules",
+    "Section",
+    "Veterans Affairs",
+    "XIII",
+    "Statement",
+    "Each",
+    "BVA",
+    "President",
+    "Cases",
+    "Affairs",
+    "Congressional Budget Office",
+    "Veterans Appeals Annual Report",
+    "Transparency Act",
+    "Veterans Claims",
+    "Memorial Affairs",
+    "Sec",
+    "United States Code",
+    "Public Law",
+    "United States Court",
+    "Texas",
+    "Disability Assistance",
+    "Board Chairman",
+    "March",
+    "Paralyzed Veterans",
+    "Veterans Benefits Administration",
+    "Any",
+    "Vice Chairman",
+    "Such",
+    "Upon",
+    "Purpose"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt840/html/CRPT-119hrpt840.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ddc5a77d278bf4e1": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt834/html/CRPT-119hrpt834.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 5282,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 54,
+     "per_10k_words": 102.2
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 9,
+     "per_10k_words": 17.0
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 3,
+     "per_10k_words": 5.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "sterile processing",
+     "count": 33
+    },
+    {
+     "term": "sterile processing technicians",
+     "count": 13
+    },
+    {
+     "term": "direct spending",
+     "count": 12
+    },
+    {
+     "term": "congressional budget",
+     "count": 9
+    },
+    {
+     "term": "existing law",
+     "count": 9
+    },
+    {
+     "term": "veterans affairs",
+     "count": 9
+    },
+    {
+     "term": "clause of rule",
+     "count": 9
+    },
+    {
+     "term": "cbo estimates",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "Provisions that affect direct spending and spending subject to appropriation: H.R. 8052 would require VA to provide scholarships to currently employed sterile processing technicians who do not possess professional certification from an accredited institution.",
+    "This bill would require sterile processing technicians (SPTs) at the Department of Veterans Affairs (VA) to acquire the necessary certifications.",
+    "In total, CBO estimates that enacting H.R. 8052 would decrease net direct spending by $19 million over the 2026-2036 period (see Table 2)."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Amendment........................................................ 2 Purpose and Summary.............................................. 2 Background and Need for Legislation.............................. 2 Hearings......................................................... 4 Subcommittee Consideration....................................... 5 Committee Consideration.......................................... 5 Committee Votes.................................................. 5 Committee Oversight Findings..................................... 5 Statement of General Performance Goals and Objectives............ 5 Earmarks and Tax …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Department",
+    "Committee",
+    "September",
+    "CBO",
+    "House",
+    "Secretary",
+    "Veterans Affairs",
+    "Representatives",
+    "Medicaid",
+    "For",
+    "Rules",
+    "Veterans",
+    "Section",
+    "SPTs",
+    "SSIs",
+    "XIII",
+    "GS-",
+    "Center",
+    "SPT",
+    "Oversight",
+    "Estimated Outlays",
+    "TEF",
+    "Affairs",
+    "Congressional Budget Office",
+    "Veterans Health Administration",
+    "Statement",
+    "Bill",
+    "January",
+    "March",
+    "Office",
+    "Investigations",
+    "State",
+    "United States Code",
+    "Applicability",
+    "Changes",
+    "Existing Law Made",
+    "Veteran Infection Prevention Act",
+    "Act",
+    "Notwithstanding",
+    "These"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt834/html/CRPT-119hrpt834.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "14b943c693a8b2b4": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-22/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 67,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 3,
+     "per_10k_words": 70.9
+    }
+   ],
+   "topics": [
+    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
+    "UKRAINE",
+    "BUDGET RECONCILIATION",
+    "RECOGNIZING BENTONVILLE STUDENTS' STEM COMPETITION PERFORMANCE",
+    "SUBMISSION OF CONCURRENT AND SENATE RESOLUTIONS",
+    "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+    "APPOINTMENTS",
+    "RESOLUTIONS SUBMITTED TODAY",
+    "LEGISLATIVE SESSION",
+    "PROVIDING CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"CALIFORNIA STATE MOTOR VEHICLE AND"
+   ],
+   "speakers": [
+    {
+     "name": "John Thune",
+     "turns": 16
+    },
+    {
+     "name": "James Lankford",
+     "turns": 11
+    },
+    {
+     "name": "John Barrasso",
+     "turns": 7
+    },
+    {
+     "name": "James E. Risch",
+     "turns": 7
+    },
+    {
+     "name": "Lisa Blunt Rochester",
+     "turns": 6
+    },
+    {
+     "name": "Charles E. Schumer",
+     "turns": 5
+    }
+   ],
+   "flags": [],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-22/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d80c2744900d37c5": {
+  "at": "2026-12-16T11:57:49+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-116shrg63841/html/CHRG-116shrg63841.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 15773,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 148,
+     "per_10k_words": 93.8
+    },
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 111,
+     "per_10k_words": 70.4
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 23,
+     "per_10k_words": 14.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Cornyn",
+     "turns": 23
+    },
+    {
+     "name": "Mr. Chu",
+     "turns": 13
+    },
+    {
+     "name": "Senator Durbin",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Law",
+     "turns": 7
+    },
+    {
+     "name": "Ms. Siu",
+     "turns": 6
+    }
+   ],
+   "terms": [
+    {
+     "term": "hong kong",
+     "count": 250
+    },
+    {
+     "term": "national security",
+     "count": 39
+    },
+    {
+     "term": "safe harbor",
+     "count": 25
+    },
+    {
+     "term": "communist party",
+     "count": 24
+    },
+    {
+     "term": "chinese communist",
+     "count": 23
+    },
+    {
+     "term": "hong kong's",
+     "count": 20
+    },
+    {
+     "term": "human rights",
+     "count": 16
+    },
+    {
+     "term": "chinese communist party",
+     "count": 16
+    }
+   ],
+   "key_lines": [
+    "The national security law imposed on Hong Kong by the Chinese Communist Party has enabled the ruthless abuse of protesters, political leaders, journalists, and teachers.",
+    "We've worked on a lot of legislation together, particularly to counter the threats posed by the Chinese Communist Party, including most recently introducing the Hong Kong Safe Harbor Act, which we'll talk about today.",
+    "The Chinese Communist Party has tried for years to silence Apple Daily, one of Hong Kong's few remaining media outlets that still publish pro-democracy pieces instead of the pro-Beijing propaganda."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "After 4 months of detention, these 12 young people were formally charged earlier today with illegal border crossing."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 6
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Hong Kong",
+    "Thank",
+    "United States",
+    "Hongkongers",
+    "China",
+    "Congress",
+    "America",
+    "Chinese Communist Party",
+    "Chinese",
+    "Beijing",
+    "Act",
+    "Professor Ku",
+    "Committee",
+    "Legislative Council",
+    "Government",
+    "American",
+    "Canada",
+    "Members",
+    "Hong Kong Safe Harbor",
+    "They",
+    "Australia",
+    "Communist Party",
+    "Americans",
+    "Last",
+    "Chinese Government",
+    "House",
+    "Choice Act",
+    "For",
+    "Well",
+    "Nathan",
+    "Subcommittee",
+    "Freedom",
+    "Tiananmen Square",
+    "There",
+    "Mainland China",
+    "Jimmy Lai",
+    "Our",
+    "Hong Kong People",
+    "President",
+    "Ranking Member Durbin"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-116shrg63841/html/CHRG-116shrg63841.htm"
   },
   "rules": "40cc0502e4"
  }

@@ -1,6 +1,41 @@
 {
- "generated": "2026-12-15T12:52:37+00:00",
+ "generated": "2026-12-16T12:02:07+00:00",
  "watch": [
+  {
+   "id": "b9ff0fe394f77c84",
+   "title": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+   "date": "2026-12-15",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [
+    {
+     "ticker": "KLAR",
+     "company": "Klarna Group plc",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "9b7d65097123c56a",
+   "title": "20270121: C.H. Robinson Worldwide, Inc.; RXO, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270121",
+   "date": "2026-12-15",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CHRW",
+     "company": "C. H. ROBINSON WORLDWIDE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
   {
    "id": "72eb04b0e7663959",
    "title": "20270396: State Oil Company of the Azerbaijan Republic Arkoma Drilling, L.P.; Comstock Oil & Gas - Louisiana, LLC",
@@ -33,42 +68,6 @@
      "company": "TECK RESOURCES LTD",
      "how": "name",
      "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "cdb85842a9ce15c8",
-   "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "CRM",
-     "company": "Salesforce, Inc.",
-     "how": "name",
-     "role": "buyer"
     }
    ],
    "crypto": false
@@ -111,6 +110,42 @@
      "company": "Bancorp, Inc.",
      "how": "name",
      "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "cdb85842a9ce15c8",
+   "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CRM",
+     "company": "Salesforce, Inc.",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -604,8 +639,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "XYZ",
-     "company": "Block, Inc.",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     },
     {
@@ -614,8 +649,8 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
      "how": "name"
     }
    ],
@@ -844,14 +879,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     }
@@ -1036,6 +1071,52 @@
  ],
  "all": [
   {
+   "id": "87398a6135e392b1",
+   "title": "FTC Gives Final Approval to Order Requiring FleetCor to Pay $100 Million for Charging Unauthorized Fees",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+   "date": "2026-12-15",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "b9ff0fe394f77c84",
+   "title": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+   "date": "2026-12-15",
+   "action": "settlement",
+   "action_label": "Settlement or penalty",
+   "why": "A payment or conduct order. It usually removes uncertainty; the size of the payment and any business restrictions are what to check.",
+   "companies": [
+    {
+     "ticker": "KLAR",
+     "company": "Klarna Group plc",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "9b7d65097123c56a",
+   "title": "20270121: C.H. Robinson Worldwide, Inc.; RXO, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270121",
+   "date": "2026-12-15",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CHRW",
+     "company": "C. H. ROBINSON WORLDWIDE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "72eb04b0e7663959",
    "title": "20270396: State Oil Company of the Azerbaijan Republic Arkoma Drilling, L.P.; Comstock Oil & Gas - Louisiana, LLC",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270396",
@@ -1089,6 +1170,48 @@
      "company": "TECK RESOURCES LTD",
      "how": "name",
      "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "637bf084a1b9d713",
+   "title": "20270358: Koch, Inc.; Getty Images Holdings, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270358",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "GETYQ",
+     "company": "Getty Images Holdings, Inc.",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "888d4c3c265ea355",
+   "title": "20270377: Merchants Bancorp; VIUM Capital, LLC",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270377",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MBIN",
+     "company": "Merchants Bancorp",
+     "how": "name",
+     "role": "buyer"
+    },
+    {
+     "ticker": "TBBK",
+     "company": "Bancorp, Inc.",
+     "how": "name",
+     "role": null
     }
    ],
    "crypto": false
@@ -1149,48 +1272,6 @@
    "action_label": "Merger cleared early (HSR)",
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [],
-   "crypto": false
-  },
-  {
-   "id": "637bf084a1b9d713",
-   "title": "20270358: Koch, Inc.; Getty Images Holdings, Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270358",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "GETYQ",
-     "company": "Getty Images Holdings, Inc.",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "888d4c3c265ea355",
-   "title": "20270377: Merchants Bancorp; VIUM Capital, LLC",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270377",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MBIN",
-     "company": "Merchants Bancorp",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
-     "ticker": "TBBK",
-     "company": "Bancorp, Inc.",
-     "how": "name",
-     "role": null
-    }
-   ],
    "crypto": false
   },
   {
@@ -1913,8 +1994,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "XYZ",
-     "company": "Block, Inc.",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     },
     {
@@ -1923,8 +2004,8 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
      "how": "name"
     }
    ],
@@ -2329,14 +2410,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     }
