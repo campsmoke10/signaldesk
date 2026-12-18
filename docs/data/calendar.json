@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:53:04+00:00",
+ "updated": "2026-12-18T11:53:13+00:00",
  "events": [
   {
    "date": "2027-01-26",
@@ -33,11 +33,11 @@
  "fed_expectation": {
   "fed_rate": 4.14,
   "bill_3m": 4.39,
-  "two_year": 4.67,
+  "two_year": 4.71,
   "gap": 0.25,
   "lean": "a hike",
   "change_90d": 0.26,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "rule": "* My rough read: 3-month Treasury bill yield minus the Fed's current overnight rate. +0.15 or more = traders lean toward a hike; -0.15 or less = toward a cut; between = hold. Bills can drift from the Fed rate for other reasons (supply, quarter-ends), so check the market's odds at CME FedWatch before relying on it.",
   "fedwatch_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
  },

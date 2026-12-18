@@ -1,6 +1,120 @@
 {
- "generated": "2026-12-17T11:53:04+00:00",
+ "generated": "2026-12-18T11:53:13+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Borders Ben",
+   "role": "Principal Accounting Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 114.0,
+   "price": 326.64,
+   "value": 37236.96,
+   "direction": "sell",
+   "owned_after": 38288.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Borders Ben",
+   "role": "Principal Accounting Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "code": "M",
+   "code_label": "Option exercise",
+   "shares": 239.0,
+   "price": null,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 38527.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Borders Ben",
+   "role": "Principal Accounting Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 125.0,
+   "price": 327.68,
+   "value": 40960.0,
+   "direction": "sell",
+   "owned_after": 38402.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 2398.0,
+   "price": 332.42,
+   "value": 797143.16,
+   "direction": "sell",
+   "owned_after": 15608.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "code": "M",
+   "code_label": "Option exercise",
+   "shares": 30104.0,
+   "price": null,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 45712.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "code": "F",
+   "code_label": "Tax withholding",
+   "shares": 16216.0,
+   "price": 327.68,
+   "value": 5313658.88,
+   "direction": "sell",
+   "owned_after": 29496.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+  },
   {
    "kind": "insider",
    "ticker": "MSFT",
@@ -38,6 +152,158 @@
    "plan_10b5_1": false,
    "security": "Common Stock",
    "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "ARNOLD FRANCES",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 0.4,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 419.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "ARNOLD FRANCES",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 1.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 781.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "ARNOLD FRANCES",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 1.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 1308.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "ARNOLD FRANCES",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 1.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 879.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Shriram Kavitark Ram",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 0.4,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 419.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Shriram Kavitark Ram",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 1.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 781.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Shriram Kavitark Ram",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 1.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 1308.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "insider": "Shriram Kavitark Ram",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-17",
+   "code": "A",
+   "code_label": "Grant or award",
+   "shares": 1.0,
+   "price": 0.0,
+   "value": null,
+   "direction": "buy",
+   "owned_after": 879.0,
+   "plan_10b5_1": false,
+   "security": "Class C Google Stock Units",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
   },
   {
    "kind": "insider",
@@ -703,120 +969,6 @@
    "plan_10b5_1": false,
    "security": "Class C Google Stock Units",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499949/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Ashkenazi Anat",
-   "role": "SVP, Chief Financial Officer",
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "code": "A",
-   "code_label": "Grant or award",
-   "shares": 7.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 8307.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Ashkenazi Anat",
-   "role": "SVP, Chief Financial Officer",
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "code": "A",
-   "code_label": "Grant or award",
-   "shares": 36.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 42818.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Ashkenazi Anat",
-   "role": "SVP, Chief Financial Officer",
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "code": "A",
-   "code_label": "Grant or award",
-   "shares": 40.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 48389.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Schindler Philipp",
-   "role": "SVP, Chief Business Officer",
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "code": "A",
-   "code_label": "Grant or award",
-   "shares": 10.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 12198.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Schindler Philipp",
-   "role": "SVP, Chief Business Officer",
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "code": "A",
-   "code_label": "Grant or award",
-   "shares": 45.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 54086.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/ownership.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc.",
-   "insider": "Schindler Philipp",
-   "role": "SVP, Chief Business Officer",
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "code": "A",
-   "code_label": "Grant or award",
-   "shares": 52.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 62308.0,
-   "plan_10b5_1": false,
-   "security": "Class C Google Stock Units",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/ownership.xml"
   },
   {
    "kind": "insider",
@@ -4013,6 +4165,331 @@
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-11-23",
+   "amount": "$100,001 - $250,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 23,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Mark B. Messmer",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "IN08",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "SVB&T CORP (SVBT)",
+   "ticker": "SVBT",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "amount": "$1,001 - $15,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 26,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "report_status": "parsed",
+   "owner": "Spouse",
+   "asset": "Fairfield-Suisun CA SCH",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 26,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Santa Rosa CA Wtr Util",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-11-19",
+   "amount": "$250,001 - $500,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 27,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-11-09",
+   "amount": "$100,001 - $250,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 37,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Los Angeles CNTY EXCISE",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Sale",
+   "date": "2026-11-06",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 40,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Scott H. Peters",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "CA50",
+   "committees": [
+    {
+     "id": "HSBU",
+     "name": "House Committee on the Budget"
+    },
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+   "ticker": null,
+   "asset_type": "GS",
+   "type": "Purchase",
+   "date": "2026-11-02",
+   "amount": "$50,001 - $100,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 44,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSBU"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Grace Meng",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "NY06",
+   "committees": [
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",
@@ -13073,39 +13550,6 @@
      "HSBU"
     ],
     "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Pete Sessions",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "TX17",
-   "committees": [
-    {
-     "id": "HSBA",
-     "name": "House Committee on Financial Services"
-    },
-    {
-     "id": "HSGO",
-     "name": "House Committee on Oversight and Government Reform"
-    }
-   ],
-   "filed": "2026-09-18",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
    }
   }
  ]

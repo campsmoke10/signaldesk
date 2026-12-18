@@ -22903,16 +22903,6 @@
   },
   "rules": "40cc0502e4"
  },
- "116b310a8cd92b88": {
-  "at": "2026-12-10T12:48:35+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt837/html/CRPT-119hrpt837.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 212,
-   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt837/html/CRPT-119hrpt837.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "4247e9c3b0b6a359": {
   "at": "2026-12-10T12:48:35+00:00",
   "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-21/mods.xml",
@@ -27194,6 +27184,950 @@
    ],
    "flags": [],
    "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-01/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "de1c535f96b2794b": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63528/html/CHRG-119shrg63528.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 20101,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 99,
+     "per_10k_words": 49.3
+    },
+    {
+     "id": "inflation_prices",
+     "label": "Inflation and prices",
+     "mentions": 37,
+     "per_10k_words": 18.4
+    },
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 29,
+     "per_10k_words": 14.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Gordon",
+     "turns": 34
+    },
+    {
+     "name": "Ms. Pyska",
+     "turns": 26
+    },
+    {
+     "name": "Chairman Scott",
+     "turns": 20
+    },
+    {
+     "name": "Senator Warren",
+     "turns": 17
+    },
+    {
+     "name": "Mr. Epstein",
+     "turns": 17
+    }
+   ],
+   "terms": [
+    {
+     "term": "insurance costs",
+     "count": 26
+    },
+    {
+     "term": "climate change",
+     "count": 19
+    },
+    {
+     "term": "natural disasters",
+     "count": 18
+    },
+    {
+     "term": "insurance rates",
+     "count": 16
+    },
+    {
+     "term": "property insurance",
+     "count": 16
+    },
+    {
+     "term": "home insurance",
+     "count": 15
+    },
+    {
+     "term": "president trump",
+     "count": 12
+    },
+    {
+     "term": "disaster mitigation",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "President Trump wants to ignore the impact of climate change, which causes more hurricanes, more floods, and more wildfires--all of which drive up the price of insurance.",
+    "Our home insurance rates in Massachusetts went up 16 percent just last year alone.",
+    "Insurance costs are rising all over the country, in California, after the devastating wildfires in Los Angeles, in Florida, and all over the Southeast after devastating hurricanes, floods, and other natural disasters."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "It's yet another example of criminal illegal gangs stealing resources from American workers."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "rate hike*",
+     "quote": "So how do we make sure insurers are truly following that rule, and what oversight is in place to protect homeowners from excessive rate hikes, especially as we have consolidation in the insurance market?"
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "So the real question is if you look at the impacts of COVID-19 pandemic, inflation, rising input costs, and legal system abuse, they have all manifested in higher costs for the insurance carriers with frankly fewer options for the American …"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 3,
+     "word": "artificial intelligence",
+     "quote": "Insurers are trying to use artificial intelligence to better detect fraud patterns, but we're very worried because some of the surveys show up to 23 percent of young people say they would commit insurance fraud, and nearly a third do …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 17
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "California",
+    "State",
+    "Federal",
+    "States",
+    "FEMA",
+    "Committee",
+    "You",
+    "They",
+    "Americans",
+    "BRIC",
+    "Yeah",
+    "American",
+    "Now",
+    "Nebraska",
+    "President Trump",
+    "Trump",
+    "NFIP",
+    "Government",
+    "Florida",
+    "One",
+    "Can",
+    "What",
+    "North Carolina",
+    "Insurance",
+    "Administration",
+    "National Flood Insurance Program",
+    "Federal Government",
+    "Maryland",
+    "Ohio",
+    "Nation",
+    "Ranking Member Warren",
+    "Just",
+    "Members",
+    "FAIR",
+    "Insurers",
+    "Supervisor Pyska",
+    "Yes",
+    "Massachusetts",
+    "Let"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63528/html/CHRG-119shrg63528.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "14dd86a69d599e7d": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62424/html/CHRG-119hhrg62424.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 34731,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 92,
+     "per_10k_words": 26.5
+    },
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 19,
+     "per_10k_words": 5.5
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 18,
+     "per_10k_words": 5.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Toomey",
+     "turns": 148
+    },
+    {
+     "name": "Mr. Patel",
+     "turns": 125
+    },
+    {
+     "name": "Mr. Rogers",
+     "turns": 67
+    },
+    {
+     "name": "Mr. Alford",
+     "turns": 43
+    },
+    {
+     "name": "Mr. Mrvan",
+     "turns": 41
+    }
+   ],
+   "terms": [
+    {
+     "term": "law enforcement",
+     "count": 26
+    },
+    {
+     "term": "corrections officers",
+     "count": 20
+    },
+    {
+     "term": "first step act",
+     "count": 19
+    },
+    {
+     "term": "task force",
+     "count": 18
+    },
+    {
+     "term": "violent crime",
+     "count": 15
+    },
+    {
+     "term": "prison system",
+     "count": 14
+    },
+    {
+     "term": "bureau of prisons",
+     "count": 14
+    },
+    {
+     "term": "federal bureau",
+     "count": 13
+    }
+   ],
+   "key_lines": [
+    "We must do better not only in protecting the life and safety of our corrections officers and the inmates at the 120 BOP facilities, but also in terms of ensuring the success of the First Step Act.",
+    "Over 12,000 corrections officers go to work in our Federal prison system every day.",
+    "And of critical importance to this subcommittee, this plan could require hundreds of millions of dollars to house another 6,000 migrants in BOP facilities, further straining all aspects of the prison system."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "artificial intelligence",
+     "quote": "The constant advancements in technology and artificial intelligence are a double-edged sword, providing new opportunities for economic development in our communities but also creating new risks for our hospitals, our banks, our educational institutions, and even putting our children in …"
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 3,
+     "word": "bombing",
+     "quote": "With the great work occurring in Huntsville, I want to highlight the interagency collaboration between the FBI, ATF, DHS, to address bombing instances and the use of explosives."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 7,
+     "word": "indict*",
+     "quote": "Do these people get indicted and retried for the additional offenses they committed in prison?"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "FBI",
+    "Thank",
+    "BOP",
+    "Bureau",
+    "You",
+    "Congressman",
+    "Okay",
+    "What",
+    "Yes",
+    "Federal",
+    "President",
+    "Congress",
+    "They",
+    "Department",
+    "American",
+    "Director Patel",
+    "There",
+    "Washington",
+    "How",
+    "First Step Act",
+    "Americans",
+    "Constitution",
+    "ICE",
+    "Are",
+    "President Trump",
+    "Well",
+    "Can",
+    "DHS",
+    "All",
+    "America",
+    "Justice",
+    "Huntsville",
+    "With",
+    "United States",
+    "Because",
+    "State",
+    "Yeah",
+    "Director",
+    "CJIS",
+    "Prisons"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62424/html/CHRG-119hhrg62424.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ad7908293a510929": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66167/html/CHRG-119hhrg66167.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17414,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 81,
+     "per_10k_words": 46.5
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 15,
+     "per_10k_words": 8.6
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 13,
+     "per_10k_words": 7.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman WILLIAMS",
+     "turns": 30
+    },
+    {
+     "name": "Ms. PATTON",
+     "turns": 25
+    },
+    {
+     "name": "Mr. WATTS",
+     "turns": 21
+    },
+    {
+     "name": "Mr. FAZACKERLEY",
+     "turns": 16
+    },
+    {
+     "name": "Mr. HUANG",
+     "turns": 15
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 42
+    },
+    {
+     "term": "intellectual property",
+     "count": 40
+    },
+    {
+     "term": "great state",
+     "count": 12
+    },
+    {
+     "term": "small business owners",
+     "count": 12
+    },
+    {
+     "term": "fakes act",
+     "count": 9
+    },
+    {
+     "term": "bad actors",
+     "count": 8
+    },
+    {
+     "term": "social media",
+     "count": 8
+    },
+    {
+     "term": "president trump",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "Counterfeiters use illicit marketplaces, social media, payment channels, logistic networks, and other intermediaries to target customers at scale and to steal the intellectual property of our small business owners.",
+    "Independent artists and songwriters are the smallest of small businesses, and our success is entirely dependent on our intellectual property, the songs we create for you to you enjoy.",
+    "AI has also supercharged the ability of bad actors to commit fraud on streaming platforms by using AI-generated tracks and bot accounts to dilute and siphon off the royalties due to artists like me."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "I am proud, too, of the laws we enacted to protect small businesses at the height of the pandemic and our hard work to create the Women-Owned Small Business Contracting program."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "And, while small businesses get illegal tariffs and a paperwork maze, the wealthy and well-connected, like Nvidia CEO Jensen Huang, gets a phone call soliciting a $25 million donation for a ballroom followed by handshake deals that facilitate the export …"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 4,
+     "word": "tariff*",
+     "quote": "Owners tell us the Trump tariffs forced them to take out loans and freeze hiring."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 8
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "Congress",
+    "Committee",
+    "They",
+    "Well",
+    "You",
+    "American",
+    "What",
+    "State",
+    "Yes",
+    "Right",
+    "For",
+    "There",
+    "Our",
+    "Chamber",
+    "IPEC",
+    "America",
+    "FAKES Act",
+    "Amazon",
+    "APEX",
+    "Ranking Member Velazquez",
+    "Okay",
+    "She",
+    "ProRata",
+    "When",
+    "All",
+    "How",
+    "USPTO",
+    "Ranking Member",
+    "Members",
+    "Now",
+    "Patent",
+    "Lay-n-Go",
+    "One",
+    "CBP",
+    "Constitution",
+    "Trump",
+    "President Trump",
+    "Trademark Office",
+    "With"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66167/html/CHRG-119hhrg66167.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "75cb3f1ba133f1ab": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66037/html/CHRG-119hhrg66037.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11591,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 24,
+     "per_10k_words": 20.7
+    },
+    {
+     "id": "labor_market",
+     "label": "Labor market",
+     "mentions": 14,
+     "per_10k_words": 12.1
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 8,
+     "per_10k_words": 6.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Mackenzie",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Scott",
+     "turns": 14
+    },
+    {
+     "name": "Ms. Shaw",
+     "turns": 13
+    },
+    {
+     "name": "Mr. Grothman",
+     "turns": 9
+    },
+    {
+     "name": "Ms. Schweer",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "paid leave",
+     "count": 100
+    },
+    {
+     "term": "paid family",
+     "count": 44
+    },
+    {
+     "term": "medical leave",
+     "count": 26
+    },
+    {
+     "term": "paid family leave",
+     "count": 25
+    },
+    {
+     "term": "family and medical",
+     "count": 13
+    },
+    {
+     "term": "leave programs",
+     "count": 12
+    },
+    {
+     "term": "parental leave",
+     "count": 12
+    },
+    {
+     "term": "working families",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "In the working families tax cut, Republicans and President Trump led the way by making permanent a tax credit to employers who voluntarily offer at least 2 weeks of paid family and medical leave to their employees.",
+    "We did so in the working families tax cut by including the 45(s) paid family leave tax credit, which was made permanent in that legislation, and that is a positive development.",
+    "Together with policies like paid family leave and medical leave tax credits for employers, which was made permanent through the working family's tax cuts, these policies offer a common-sense roadmap for Federal action on the issue."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "Expanded an employer tax credit and made that tax credit permanent, helped provide emergency paid leave during the pandemic and increased workplace accommodations for pregnant women."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "State",
+    "Federal",
+    "They",
+    "Congress",
+    "Committee",
+    "What",
+    "Florida",
+    "There",
+    "While",
+    "Yes",
+    "Subcommittee",
+    "FMLA",
+    "Labor",
+    "When",
+    "Director",
+    "Americans",
+    "I-PLAN",
+    "You",
+    "Department",
+    "NASWA",
+    "Bureau",
+    "With",
+    "Ranking Member Scott",
+    "Next",
+    "Women",
+    "Well",
+    "Washington",
+    "Columbia",
+    "One",
+    "Last",
+    "Ranking Member",
+    "Federal Government",
+    "Republicans",
+    "Minnesota",
+    "Again",
+    "Now",
+    "For",
+    "Additional",
+    "District"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66037/html/CHRG-119hhrg66037.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "116b310a8cd92b88": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt837/html/CRPT-119hrpt837.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 212,
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt837/html/CRPT-119hrpt837.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b0bc0064e5fa180d": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-08/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 151,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 6,
+     "per_10k_words": 54.7
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 4,
+     "per_10k_words": 36.5
+    }
+   ],
+   "topics": [
+    "RECOGNIZING RHIENNA McCLAIN FOR RECEIVING THE ATHENA INTERNATIONAL LEADERSHIP AWARD",
+    "RECOGNIZING THE CRYSTAL LAKE STRIKERS FOR RECEIVING THE CARL E. WEHDE AWARD",
+    "RECOGNIZING HANNAH DICKINSON, GOLD AWARD",
+    "RECOGNIZING NANCY MERKLING FOR RECEIVING THE ROBERT O. COVEY BUSINESS OF THE YEAR AWARD",
+    "RECOGNIZING HARD WORKERS DRIVING OUR ECONOMY",
+    "PROTECTING AMERICANS FROM HARMFUL CRYPTO PRACTICES",
+    "ENROLLED JOINT RESOLUTION SIGNED",
+    "PUBLIC BILLS AND RESOLUTIONS",
+    "DELETIONS OF SPONSORS FROM PUBLIC BILLS AND RESOLUTIONS",
+    "GUIDING AND ESTABLISHING NATIONAL INNOVATION FOR U.S. STABLECOINS ACT-- Motion to Proceed"
+   ],
+   "speakers": [
+    {
+     "name": "John Thune",
+     "turns": 24
+    },
+    {
+     "name": "Richard J. Durbin",
+     "turns": 5
+    },
+    {
+     "name": "John Barrasso",
+     "turns": 4
+    },
+    {
+     "name": "Jack Reed",
+     "turns": 4
+    },
+    {
+     "name": "John Boozman",
+     "turns": 4
+    },
+    {
+     "name": "Bill Foster",
+     "turns": 3
+    }
+   ],
+   "flags": [
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 1,
+     "quote": "CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO YEMEN--MESSAGE FROM THE PRESIDENT OF THE UNITED STATES (H. DOC. NO. 119-50)"
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 2,
+     "quote": "PROTECTING AMERICANS FROM HARMFUL CRYPTO PRACTICES"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "quote": "ILLEGAL FIRINGS COULD DEVASTATE OREGON"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-08/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ce4d1d961b29047d": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-05/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 117,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 5,
+     "per_10k_words": 62.3
+    }
+   ],
+   "topics": [
+    "SOLIDIFY IRAN SANCTIONS ACT OF 2025",
+    "APPOINTMENT OF INDIVIDUAL TO ELECTION ASSISTANCE COMMISSION BOARD OF ADVISORS",
+    "VETERAN FRAUD REIMBURSEMENT ACT OF 2025",
+    "MAINTAINING AMERICAN SUPERIORITY BY IMPROVING EXPORT CONTROL TRANSPARENCY ACT",
+    "SKINNY BUDGET FOR 2026",
+    "REPUBLICAN TAX CUTS",
+    "JOINT RESOLUTIONS PRESENTED TO THE PRESIDENT",
+    "PUBLIC BILLS AND RESOLUTIONS",
+    "RESOLUTIONS SUBMITTED TODAY",
+    "ENROLLED JOINT RESOLUTIONS PRESENTED"
+   ],
+   "speakers": [
+    {
+     "name": "Gus M. Bilirakis",
+     "turns": 10
+    },
+    {
+     "name": "Brian J. Mast",
+     "turns": 9
+    },
+    {
+     "name": "Johnny Olszewski, Jr.",
+     "turns": 9
+    },
+    {
+     "name": "John Thune",
+     "turns": 7
+    },
+    {
+     "name": "Richard J. Durbin",
+     "turns": 4
+    },
+    {
+     "name": "Charles E. Schumer",
+     "turns": 3
+    }
+   ],
+   "flags": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "quote": "MAINTAINING AMERICAN SUPERIORITY BY IMPROVING EXPORT CONTROL TRANSPARENCY ACT"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-05/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ab847e3da7528575": {
+  "at": "2026-12-18T11:53:13+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-108jhrg21115/html/CHRG-108jhrg21115.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 41152,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 349,
+     "per_10k_words": 84.8
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 46,
+     "per_10k_words": 11.2
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 23,
+     "per_10k_words": 5.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Everson",
+     "turns": 33
+    },
+    {
+     "name": "Mr. Houghton",
+     "turns": 21
+    },
+    {
+     "name": "Mr. Tierney",
+     "turns": 14
+    },
+    {
+     "name": "Senator Sununu",
+     "turns": 9
+    },
+    {
+     "name": "Senator Bennett",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "customer service",
+     "count": 58
+    },
+    {
+     "term": "oversight board",
+     "count": 31
+    },
+    {
+     "term": "tax administration",
+     "count": 31
+    },
+    {
+     "term": "taxpayer advocate",
+     "count": 29
+    },
+    {
+     "term": "taxpayer rights",
+     "count": 23
+    },
+    {
+     "term": "filing season",
+     "count": 21
+    },
+    {
+     "term": "tax law",
+     "count": 21
+    },
+    {
+     "term": "human capital",
+     "count": 20
+    }
+   ],
+   "key_lines": [
+    "An effective tax administration system requires a balance between enforcement, taxpayer rights and customer service.",
+    "No. 105-174, Sec. 1001. --------------------------------------------------------------------------- The IRS Restructuring and Reform Act of 1998 required the IRS to realign its method of measuring its employees' performance so that an even-handed approach to tax administration is encouraged and achieved.",
+    "The Commissioner is challenged with continuing the IRS' reinvention efforts in modernizing its computer systems, protecting taxpayer rights and privacy, ensuring tax law compliance and providing improved customer service."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "This proposal will reduce employee anxiety resulting from unduly harsh discipline or unfounded allegations, while still subjecting violations to appropriate sanctions that may include termination."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "conflict of interest",
+     "quote": "This counsel should report directly to the National Taxpayer Advocate (NTA) in order to avoid any conflict of interest where the Counsel's advice might differ from the position advocated by the Office of Chief Counsel."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "IRS",
+    "EITC",
+    "Service",
+    "RRA",
+    "Thank",
+    "For",
+    "Congress",
+    "These",
+    "Commissioner",
+    "However",
+    "CADE",
+    "There",
+    "Administration",
+    "CDP",
+    "Appeals",
+    "Representative Houghton",
+    "While",
+    "Oversight Board",
+    "What",
+    "Taxpayers",
+    "You",
+    "Board",
+    "Reform Act",
+    "Well",
+    "GAO",
+    "With",
+    "Office",
+    "Answer",
+    "First",
+    "Now",
+    "President",
+    "One",
+    "All",
+    "They",
+    "Mrs",
+    "April",
+    "PCAs",
+    "OIC",
+    "PRIME",
+    "National Taxpayer Advocate"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-108jhrg21115/html/CHRG-108jhrg21115.htm"
   },
   "rules": "40cc0502e4"
  }

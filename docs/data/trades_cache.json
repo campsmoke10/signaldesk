@@ -6962,6 +6962,280 @@
     "security": "Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/tm2632077-1_4seq1.xml"
    }
+  ],
+  "0001140361-26-048649": [
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Borders Ben",
+    "role": "Principal Accounting Officer",
+    "date": "2026-12-15",
+    "filed": "2026-12-17",
+    "code": "M",
+    "code_label": "Option exercise",
+    "shares": 239.0,
+    "price": null,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 38527.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Borders Ben",
+    "role": "Principal Accounting Officer",
+    "date": "2026-12-15",
+    "filed": "2026-12-17",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 125.0,
+    "price": 327.68,
+    "value": 40960.0,
+    "direction": "sell",
+    "owned_after": 38402.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Borders Ben",
+    "role": "Principal Accounting Officer",
+    "date": "2026-12-16",
+    "filed": "2026-12-17",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 114.0,
+    "price": 326.64,
+    "value": 37236.96,
+    "direction": "sell",
+    "owned_after": 38288.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+   }
+  ],
+  "0001140361-26-048647": [
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-15",
+    "filed": "2026-12-17",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 2398.0,
+    "price": 332.42,
+    "value": 797143.16,
+    "direction": "sell",
+    "owned_after": 15608.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-15",
+    "filed": "2026-12-17",
+    "code": "M",
+    "code_label": "Option exercise",
+    "shares": 30104.0,
+    "price": null,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 45712.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-15",
+    "filed": "2026-12-17",
+    "code": "F",
+    "code_label": "Tax withholding",
+    "shares": 16216.0,
+    "price": 327.68,
+    "value": 5313658.88,
+    "direction": "sell",
+    "owned_after": 29496.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+   }
+  ],
+  "0001193125-26-501737": [
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 0.4,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 419.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 1.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 781.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 1.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 1308.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 1.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 879.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/ownership.xml"
+   }
+  ],
+  "0001193125-26-501733": [
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Shriram Kavitark Ram",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 0.4,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 419.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Shriram Kavitark Ram",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 1.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 781.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Shriram Kavitark Ram",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 1.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 1308.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "Shriram Kavitark Ram",
+    "role": "Director",
+    "date": "2026-12-14",
+    "filed": "2026-12-17",
+    "code": "A",
+    "code_label": "Grant or award",
+    "shares": 1.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "buy",
+    "owned_after": 879.0,
+    "plan_10b5_1": false,
+    "security": "Class C Google Stock Units",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/ownership.xml"
+   }
   ]
  },
  "ptr": {
@@ -11003,6 +11277,120 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
    "status": "unparsed",
    "txns": []
+  },
+  "20021826": {
+   "last": "Meng",
+   "first": "Grace",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "NY06",
+   "year": "2026",
+   "filed": "2026-12-16",
+   "doc_id": "20021826",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20037968": {
+   "last": "Messmer",
+   "first": "Mark",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "IN08",
+   "year": "2026",
+   "filed": "2026-12-16",
+   "doc_id": "20037968",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "SVB&T CORP (SVBT)",
+     "ticker": "SVBT",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-20",
+     "notified": "2026-11-20",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "20038024": {
+   "last": "Peters",
+   "first": "Scott H.",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "CA50",
+   "year": "2026",
+   "filed": "2026-12-16",
+   "doc_id": "20038024",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Spouse",
+     "asset": "Fairfield-Suisun CA SCH",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Sale",
+     "date": "2026-11-20",
+     "notified": "2026-11-30",
+     "amount": "$500,001 - $1,000,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Los Angeles CNTY EXCISE",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Sale",
+     "date": "2026-11-06",
+     "notified": "2026-11-30",
+     "amount": "$500,001 - $1,000,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP Santa Rosa CA Wtr Util",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2026-11-19",
+     "notified": "2026-11-30",
+     "amount": "$250,001 - $500,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2026-11-23",
+     "notified": "2026-11-30",
+     "amount": "$100,001 - $250,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2026-11-02",
+     "notified": "2026-11-30",
+     "amount": "$50,001 - $100,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New SP U.S. Treasury Bill",
+     "ticker": null,
+     "asset_type": "GS",
+     "type": "Purchase",
+     "date": "2026-11-09",
+     "notified": "2026-11-30",
+     "amount": "$100,001 - $250,000"
+    }
+   ]
   }
  },
  "ticker_cik": {
@@ -25293,6 +25681,216 @@
    "sic": "3826",
    "desc": "Laboratory Analytical Instruments",
    "name": "Alamar Biosciences, Inc."
+  },
+  "1529113": {
+   "sic": "7371",
+   "desc": "Services-Computer Programming Services",
+   "name": "XTI Aerospace, Inc."
+  },
+  "1781730": {
+   "sic": "6036",
+   "desc": "Savings Institutions, Not Federally Chartered",
+   "name": "Third Coast Bancshares, Inc."
+  },
+  "1520358": {
+   "sic": "2013",
+   "desc": "Sausages & Other Prepared Meat Products",
+   "name": "Mama's Creations, Inc."
+  },
+  "1866175": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Crescent Energy Co"
+  },
+  "1196298": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "NEPHROS INC"
+  },
+  "720500": {
+   "sic": "3559",
+   "desc": "Special Industry Machinery, NEC",
+   "name": "AMTECH SYSTEMS INC"
+  },
+  "939930": {
+   "sic": "5150",
+   "desc": "Wholesale-Farm Product Raw Materials",
+   "name": "PYXUS INTERNATIONAL, INC."
+  },
+  "1320760": {
+   "sic": "8742",
+   "desc": "Services-Management Consulting Services",
+   "name": "TSS, Inc."
+  },
+  "1381668": {
+   "sic": "6035",
+   "desc": "Savings Institution, Federally Chartered",
+   "name": "TFS Financial CORP"
+  },
+  "1712463": {
+   "sic": "2670",
+   "desc": "Converted Paper & Paperboard Prods (No Contaners/Boxes)",
+   "name": "Ranpak Holdings Corp."
+  },
+  "1568194": {
+   "sic": "",
+   "desc": "",
+   "name": "FS Credit Opportunities Corp."
+  },
+  "1970622": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "USA Rare Earth, Inc."
+  },
+  "1805833": {
+   "sic": "7370",
+   "desc": "Services-Computer Programming, Data Processing, Etc.",
+   "name": "System1, Inc."
+  },
+  "1841330": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Pasithea Therapeutics Corp."
+  },
+  "1581760": {
+   "sic": "7374",
+   "desc": "Services-Computer Processing & Data Preparation",
+   "name": "Life360, Inc."
+  },
+  "2126198": {
+   "sic": "1389",
+   "desc": "Oil & Gas Field Services, NEC",
+   "name": "Expro Ltd"
+  },
+  "1756708": {
+   "sic": "5961",
+   "desc": "Retail-Catalog & Mail-Order Houses",
+   "name": "Jumia Technologies AG"
+  },
+  "1878313": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "MAIA Biotechnology, Inc."
+  },
+  "1879016": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "Ivanhoe Electric Inc."
+  },
+  "2023153": {
+   "sic": "5712",
+   "desc": "Retail-Furniture Stores",
+   "name": "HomesToLife Ltd"
+  },
+  "23194": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "COMSTOCK RESOURCES INC"
+  },
+  "2087398": {
+   "sic": "1040",
+   "desc": "Gold and Silver Ores",
+   "name": "Metals Royalty Co Inc."
+  },
+  "875657": {
+   "sic": "3690",
+   "desc": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "name": "ULTRALIFE CORP"
+  },
+  "65270": {
+   "sic": "3678",
+   "desc": "Electronic Connectors",
+   "name": "METHODE ELECTRONICS INC"
+  },
+  "895419": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "WOLFSPEED, INC."
+  },
+  "1816590": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "COMPASS Pathways plc"
+  },
+  "1652535": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "ICHOR HOLDINGS, LTD."
+  },
+  "1736297": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Astera Labs, Inc."
+  },
+  "866374": {
+   "sic": "3672",
+   "desc": "Printed Circuit Boards",
+   "name": "FLEX LTD."
+  },
+  "1451809": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "SITIME Corp"
+  },
+  "1288469": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "MAXLINEAR, INC"
+  },
+  "106040": {
+   "sic": "3572",
+   "desc": "Computer Storage Devices",
+   "name": "WESTERN DIGITAL CORP"
+  },
+  "895447": {
+   "sic": "5661",
+   "desc": "Retail-Shoe Stores",
+   "name": "SHOE STATION GROUP INC"
+  },
+  "2028336": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "New ERA Energy & Digital, Inc."
+  },
+  "1973239": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "ARM HOLDINGS PLC /UK"
+  },
+  "1633978": {
+   "sic": "3669",
+   "desc": "Communications Equipment, NEC",
+   "name": "Lumentum Holdings Inc."
+  },
+  "1754195": {
+   "sic": "2833",
+   "desc": "Medicinal Chemicals & Botanical Products",
+   "name": "Trulieve Cannabis Corp."
+  },
+  "1275014": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Ultra Clean Holdings, Inc."
+  },
+  "1137789": {
+   "sic": "3572",
+   "desc": "Computer Storage Devices",
+   "name": "Seagate Technology Holdings plc"
+  },
+  "1493594": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "MACOM Technology Solutions Holdings, Inc."
+  },
+  "2488": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "ADVANCED MICRO DEVICES INC"
+  },
+  "88941": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "SEMTECH CORP"
   }
  }
 }
