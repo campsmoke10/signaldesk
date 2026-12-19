@@ -13907,56 +13907,6 @@
   },
   "rules": "40cc0502e4"
  },
- "f1733f837bb971ea": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-20/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 61,
-   "about": [],
-   "topics": [
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "HONORING CARLOS AND ELIZABETH MUNOZ",
-    "CELEBRATING THE 60TH ANNIVERSARY OF THE BUFFALO CHORAL ARTS SOCIETY",
-    "HONORING NEW BALTIMORE 2026 CITIZEN OF THE YEAR JOHN J. DAILEY",
-    "HONORING THE LIFE OF MAJOR JEFFREY \"JEFF\" O'BRIEN",
-    "CELEBRATING THE 50TH ANNIVERSARY OF THE SOUTH BUFFALO DANCE ACADEMY",
-    "HONORING QUEEN MOTHER DR. KATHLEEN HARMON",
-    "CELEBRATING THE 50TH ANNIVERSARY OF THE BERLIN TOWNSHIP FIRE DEPARTMENT",
-    "HONORING THE LIFE OF SERGEANT DECLAN COADY"
-   ],
-   "speakers": [
-    {
-     "name": "Timothy M. Kennedy",
-     "turns": 10
-    },
-    {
-     "name": "Juan Vargas",
-     "turns": 4
-    },
-    {
-     "name": "Lisa C. McClain",
-     "turns": 3
-    },
-    {
-     "name": "Zachary Nunn",
-     "turns": 3
-    },
-    {
-     "name": "Brittany Pettersen",
-     "turns": 3
-    },
-    {
-     "name": "Scott Perry",
-     "turns": 1
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-20/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -23886,16 +23836,6 @@
   },
   "rules": "40cc0502e4"
  },
- "b6a35719eb401a25": {
-  "at": "2026-12-11T12:42:03+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 90,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "4d9f733a517f011e": {
   "at": "2026-12-13T12:17:51+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg63983/html/CHRG-119jhrg63983.htm",
@@ -28128,6 +28068,854 @@
     "National Taxpayer Advocate"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-108jhrg21115/html/CHRG-108jhrg21115.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "64f10589f587fe96": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg57660/html/CHRG-118shrg57660.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 13415,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 12,
+     "per_10k_words": 8.9
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 11,
+     "per_10k_words": 8.2
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 7,
+     "per_10k_words": 5.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Ali",
+     "turns": 46
+    },
+    {
+     "name": "Senator Graham",
+     "turns": 25
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 24
+    },
+    {
+     "name": "Senator Hawley",
+     "turns": 18
+    },
+    {
+     "name": "Senator Blackburn",
+     "turns": 11
+    }
+   ],
+   "terms": [
+    {
+     "term": "district court",
+     "count": 28
+    },
+    {
+     "term": "rhode island",
+     "count": 24
+    },
+    {
+     "term": "law enforcement",
+     "count": 14
+    },
+    {
+     "term": "law school",
+     "count": 14
+    },
+    {
+     "term": "eastern district",
+     "count": 10
+    },
+    {
+     "term": "western district",
+     "count": 10
+    },
+    {
+     "term": "federal bench",
+     "count": 10
+    },
+    {
+     "term": "public service",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "In particular, I practiced civil rights law in the Eastern District and Western District of Virginia for 18 years, and so the quality of the Federal bench in Virginia is something that we're really devoted to.",
+    "In 2019, then-Governor Gina Raimondo, now Secretary of Congress Gina Raimondo appointed her to the State-level Rhode Island District Court.",
+    "Together, Senator Whitehouse and I, we're proud to recommend her to President Biden for this appointment to serve on the Federal bench."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "conflicts of interest",
+     "quote": "I'm interested in your view of the ethics challenges facing corporate America today, and whether you think that Federal authorities are doing enough to set guardrails and safeguards against conflicts of interest, violations of Federal law by the corporate leaders …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Judge DuBose",
+    "Federal",
+    "Chair Durbin",
+    "Okay",
+    "Committee",
+    "She",
+    "Marxist",
+    "Virginia",
+    "Well",
+    "You",
+    "Center",
+    "State",
+    "Rhode Island",
+    "Let",
+    "Michigan",
+    "Judge Harjani",
+    "American",
+    "United States",
+    "Yes",
+    "Members",
+    "When",
+    "They",
+    "SENATOR FROM THE STATE",
+    "District Court",
+    "Western District",
+    "President Biden",
+    "Thanks",
+    "UVA",
+    "District",
+    "Eastern District",
+    "STATEMENT OF HON",
+    "All",
+    "Senators",
+    "Katie",
+    "Have",
+    "Illinois",
+    "First",
+    "Amy",
+    "Office"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg57660/html/CHRG-118shrg57660.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "481fa52e4b76fca5": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60592/html/CHRG-119hhrg60592.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 24883,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 53,
+     "per_10k_words": 21.3
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 45,
+     "per_10k_words": 18.1
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 41,
+     "per_10k_words": 16.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. LOEFFLER",
+     "turns": 201
+    },
+    {
+     "name": "Ms. VELAZQUEZ",
+     "turns": 26
+    },
+    {
+     "name": "Mrs. MCIVER",
+     "turns": 26
+    },
+    {
+     "name": "Chairman WILLIAMS",
+     "turns": 25
+    },
+    {
+     "name": "Mr. MCGARVEY",
+     "turns": 22
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 203
+    },
+    {
+     "term": "main street",
+     "count": 31
+    },
+    {
+     "term": "biden administration",
+     "count": 27
+    },
+    {
+     "term": "president trump",
+     "count": 22
+    },
+    {
+     "term": "small business owners",
+     "count": 22
+    },
+    {
+     "term": "great state",
+     "count": 21
+    },
+    {
+     "term": "president trump's",
+     "count": 15
+    },
+    {
+     "term": "new york",
+     "count": 13
+    }
+   ],
+   "key_lines": [
+    "President Trump's budget request makes a historic course correction by delivering over $163 billion in spending cuts, fueling American manufacturing and realigning the government to better meet the needs of our nation's biggest job creators.",
+    "We have restored the underwriting standards, we have right sized the agency, and as a result, our loan volume is up 80 percent in President Trump's first 100 days compared to the last administration and up 20 percent from the end of the Biden administration.",
+    "This bill makes many of the pro-small business provisions found in President Trump's 2017 Tax Cuts and Jobs Act permanent."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "data center*",
+     "quote": "We have 11 data centers that we don't need."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 3,
+     "word": "recession",
+     "quote": "Sixty-six percent of small businesses believe tariffs are having a negative impact, 51 percent anticipate a recession, and a staggering 59 percent list economic uncertainty as their top challenge."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 4,
+     "word": "pandemic",
+     "quote": "Turning to fraud, you have been quick to criticize the Biden administration's handling of the pandemic programs while conveniently ignoring the fact that the vast majority of that fraud occurred under the first Trump administration watch."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 38
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "SBA",
+    "Thank",
+    "You",
+    "America",
+    "Administrator",
+    "President Trump",
+    "Administrator Loeffler",
+    "Well",
+    "Congressman",
+    "American",
+    "What",
+    "Mrs",
+    "They",
+    "Biden",
+    "Yes",
+    "Committee",
+    "DOGE",
+    "Made",
+    "Congresswoman",
+    "President",
+    "Senate",
+    "Trump",
+    "Members",
+    "Okay",
+    "How",
+    "Will",
+    "VAN DUYNE",
+    "Ranking Member",
+    "Small",
+    "Yeah",
+    "Small Business Administration",
+    "Texas",
+    "Washington",
+    "With",
+    "Congress",
+    "Our",
+    "When",
+    "Medicaid",
+    "Gentleman",
+    "New Hampshire"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60592/html/CHRG-119hhrg60592.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "04c914f6ac1f89ba": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63446/html/CHRG-119shrg63446.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 23039,
+   "about": [
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 121,
+     "per_10k_words": 52.5
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 67,
+     "per_10k_words": 29.1
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 53,
+     "per_10k_words": 23.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. McKernan",
+     "turns": 67
+    },
+    {
+     "name": "Mr. Pulte",
+     "turns": 44
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 28
+    },
+    {
+     "name": "Chairman Scott",
+     "turns": 26
+    },
+    {
+     "name": "Senator Tillis",
+     "turns": 18
+    }
+   ],
+   "terms": [
+    {
+     "term": "president trump",
+     "count": 26
+    },
+    {
+     "term": "export controls",
+     "count": 24
+    },
+    {
+     "term": "national security",
+     "count": 21
+    },
+    {
+     "term": "elon musk",
+     "count": 20
+    },
+    {
+     "term": "housing finance",
+     "count": 17
+    },
+    {
+     "term": "consumer financial",
+     "count": 17
+    },
+    {
+     "term": "american families",
+     "count": 11
+    },
+    {
+     "term": "consumer protection",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "I've got some real concerns that President Trump's plans for our housing finance system will raise housing costs for American families and that Mr.",
+    "Beyond export controls, BIS is also charged with administering other national security laws, including the Information and Communications Technology Services rule and the associated regulations, Section 232 of the Trade Expansion Act of 1962, and parts of the Defense Production Act.",
+    "With only one round of questions, you've given us an average of 75 seconds per nominee for positions that have critical responsibilities over housing, consumer protection, and our economic and national security."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 4,
+     "word": "pandemic",
+     "quote": "Economists too often disregard national security without pausing to consider that our ability to import would become limited should a war or even something like a pandemic break out."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 4,
+     "word": "bailout*",
+     "quote": "During COVID, I launched Bailout Humans, part of Twitter philanthropy, to deliver real relief to families at risk of losing their home."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 37
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 8
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 7
+    }
+   ],
+   "orgs": [
+    "CFPB",
+    "Thank",
+    "American",
+    "President Trump",
+    "You",
+    "FHFA",
+    "Yes",
+    "Americans",
+    "BIS",
+    "Well",
+    "China",
+    "Elon Musk",
+    "President",
+    "Now",
+    "Congress",
+    "America",
+    "United States",
+    "Federal",
+    "Van Hollen",
+    "FDIC",
+    "Let",
+    "Biden",
+    "Administration",
+    "Russia",
+    "Committee",
+    "They",
+    "Nation",
+    "HUD",
+    "Commerce",
+    "Freddie Mac",
+    "How",
+    "Bureau",
+    "With",
+    "Donald Trump",
+    "Trump",
+    "Fannie Mae",
+    "Government",
+    "Ranking Member",
+    "All",
+    "Again"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63446/html/CHRG-119shrg63446.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d7adefeef86604df": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66074/html/CHRG-119hhrg66074.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 10443,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 50,
+     "per_10k_words": 47.9
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 27,
+     "per_10k_words": 25.9
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 13,
+     "per_10k_words": 12.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman WIED",
+     "turns": 21
+    },
+    {
+     "name": "Mr. LATTIE",
+     "turns": 16
+    },
+    {
+     "name": "Mr. DIMLICH",
+     "turns": 14
+    },
+    {
+     "name": "Ms. GIDDENS",
+     "turns": 13
+    },
+    {
+     "name": "Mr. MEUSER",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 50
+    },
+    {
+     "term": "supply chain",
+     "count": 12
+    },
+    {
+     "term": "defense industrial base",
+     "count": 12
+    },
+    {
+     "term": "department of war",
+     "count": 11
+    },
+    {
+     "term": "green bay",
+     "count": 7
+    },
+    {
+     "term": "small manufacturers",
+     "count": 6
+    },
+    {
+     "term": "machine shop",
+     "count": 6
+    },
+    {
+     "term": "communist party",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "They are pulling the rug out from under small businesses who invested in cybersecurity and supply chain compliance while opportunities to compete continue to disappear to much larger companies without competition.",
+    "I think one of the greatest entry points for an adversary like the Communist Party of China are small suppliers that are in the defense industrial base.",
+    "Second, we must ensure that the Department of War's Cybersecurity Maturity Model Certification, or CMMC, provides clear guidelines and considers the limited resources of our nation's small businesses."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "nvidia",
+     "quote": "I do believe some of that is bad actors from foreign countries that want to get access to technology like NVIDIA's GPUs."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "CUI",
+    "CMMC",
+    "Thank",
+    "Department",
+    "War",
+    "They",
+    "SBA",
+    "When",
+    "There",
+    "Yeah",
+    "Committee",
+    "Congress",
+    "SmartCert",
+    "Okay",
+    "Phase",
+    "Well",
+    "Georgia",
+    "Subcommittee",
+    "Win-Tech",
+    "You",
+    "For",
+    "Level",
+    "China",
+    "DOD",
+    "Pentagon",
+    "DIB",
+    "Ranking Member Cisneros",
+    "Members",
+    "ISO",
+    "DOW",
+    "MFA",
+    "First",
+    "However",
+    "Ranking Member",
+    "Administration",
+    "Wisconsin",
+    "Green Bay",
+    "Our",
+    "President",
+    "CMMC Level"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66074/html/CHRG-119hhrg66074.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "659cfe2b05c6b50d": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-15/mods.xml",
+  "digest": {
+   "kind": "record",
+   "sections": 220,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 8,
+     "per_10k_words": 52.3
+    }
+   ],
+   "topics": [
+    "AI Chips (Executive Session)",
+    "NOAA CONTRIBUTES TO OUR ECONOMY AND WELL-BEING",
+    "PUERTO RICO'S ENERGY CRISIS",
+    "MAKE REFUGEE POLICY SAME FOR ALL",
+    "ELIMINATING FRAUD, WASTE, AND ABUSE IN MEDICAID",
+    "GAZA NEEDS IMMEDIATE HUMANITARIAN AID",
+    "ENROLLED JOINT RESOLUTION SIGNED",
+    "PUBLIC BILLS AND RESOLUTIONS",
+    "DELETIONS OF SPONSORS FROM PUBLIC BILLS AND RESOLUTIONS",
+    "Tariffs (Executive Session)"
+   ],
+   "speakers": [
+    {
+     "name": "Timothy M. Kennedy",
+     "turns": 9
+    },
+    {
+     "name": "John Thune",
+     "turns": 7
+    },
+    {
+     "name": "John Barrasso",
+     "turns": 7
+    },
+    {
+     "name": "Gerald E. Connolly",
+     "turns": 6
+    },
+    {
+     "name": "Charles E. Schumer",
+     "turns": 6
+    },
+    {
+     "name": "Sanford D. Bishop, Jr.",
+     "turns": 3
+    }
+   ],
+   "flags": [
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 1,
+     "quote": "THREAT TO SUSPEND HABEAS CORPUS"
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "quote": "GUIDING AND ESTABLISHING NATIONAL INNOVATION FOR U.S. STABLECOINS ACT-- Motion to Proceed"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "quote": "Tariffs (Executive Session)"
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "quote": "AI Chips (Executive Session)"
+    }
+   ],
+   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-15/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "7b9ecde4bd189326": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg58689/html/CHRG-117shrg58689.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 23052,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 26,
+     "per_10k_words": 11.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Abudu",
+     "turns": 104
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 50
+    },
+    {
+     "name": "Ms. Choudhury",
+     "turns": 24
+    },
+    {
+     "name": "Senator Booker",
+     "turns": 21
+    },
+    {
+     "name": "Senator Lee",
+     "turns": 20
+    }
+   ],
+   "terms": [
+    {
+     "term": "supreme court",
+     "count": 24
+    },
+    {
+     "term": "southern poverty law",
+     "count": 23
+    },
+    {
+     "term": "south carolina",
+     "count": 20
+    },
+    {
+     "term": "new york",
+     "count": 19
+    },
+    {
+     "term": "poverty law center",
+     "count": 19
+    },
+    {
+     "term": "voting rights",
+     "count": 18
+    },
+    {
+     "term": "civil rights",
+     "count": 17
+    },
+    {
+     "term": "criminal justice",
+     "count": 16
+    }
+   ],
+   "key_lines": [
+    "Abudu has worked at the Southern Poverty Law Center, helping to establish their voting rights practice group.",
+    "You've criticized the criminal justice system, and our institutions for suffering from, your term, and I'm quoting you, ``systemic sexism and structural racism.'' And yet, that organization, the Southern Poverty Law Center, has been embroiled in a racism and sexism scandal for years.",
+    "Now you said at this Committee repeatedly that all you do at the Southern Poverty Law Center is voting rights."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "Much of her work has been dedicated to protecting the constitutional right to vote through challenging discriminatory voting laws, including challenging a ban on the use of curbside voting during the 2020 election, which was critical to keeping people safe …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "You",
+    "Chair Durbin",
+    "Federal",
+    "Committee",
+    "She",
+    "SPLC",
+    "Judge Childs",
+    "America",
+    "Alba",
+    "Judge",
+    "State",
+    "Southern Poverty Law Center",
+    "Supreme Court",
+    "What",
+    "Well",
+    "There",
+    "Okay",
+    "Yes",
+    "South Carolina",
+    "Black",
+    "Let",
+    "New York",
+    "Eastern District",
+    "First Amendment",
+    "Center",
+    "ACLU",
+    "United States",
+    "Because",
+    "California",
+    "Ranking Member Grassley",
+    "President Biden",
+    "Family Research Council",
+    "Department",
+    "Congressman Clyburn",
+    "Americans",
+    "Members",
+    "Chicago",
+    "Thanks",
+    "How"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg58689/html/CHRG-117shrg58689.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b6a35719eb401a25": {
+  "at": "2026-12-19T11:45:34+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 90,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg66029/html/CHRG-111hhrg66029.htm"
   },
   "rules": "40cc0502e4"
  }

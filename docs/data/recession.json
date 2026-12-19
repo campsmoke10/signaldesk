@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:53:13+00:00",
+ "updated": "2026-12-19T11:45:34+00:00",
  "overall": "warning",
  "counts": {
   "clear": 5,
@@ -444,7 +444,8 @@
      30
     ],
     "fmt": ".1f"
-   }
+   },
+   "stale": true
   },
   {
    "id": "t10y3m",
@@ -900,7 +901,8 @@
    },
    "m": {
     "inverted_days_2y": 86
-   }
+   },
+   "stale": true
   },
   {
    "id": "t10y2y",
@@ -1356,7 +1358,8 @@
    },
    "m": {
     "inverted_days_2y": 0
-   }
+   },
+   "stale": true
   },
   {
    "id": "cpi",
@@ -1519,7 +1522,8 @@
      4
     ],
     "fmt": ".1f"
-   }
+   },
+   "stale": true
   },
   {
    "id": "sentiment",
@@ -1825,7 +1829,8 @@
      80
     ],
     "fmt": ".0f"
-   }
+   },
+   "stale": true
   },
   {
    "id": "sahm",
@@ -2035,7 +2040,8 @@
      0.5
     ],
     "fmt": ".2f"
-   }
+   },
+   "stale": true
   },
   {
    "id": "claims",
@@ -2460,7 +2466,8 @@
    },
    "m": {
     "rise_pct": 0.0
-   }
+   },
+   "stale": true
   },
   {
    "id": "ai_capex",
@@ -2565,7 +2572,8 @@
    },
    "m": {
     "peak_2y": 24.5
-   }
+   },
+   "stale": true
   },
   {
    "id": "datacenters",
@@ -3069,7 +3077,8 @@
    },
    "m": {
     "yoy": -9.7
-   }
+   },
+   "stale": true
   },
   {
    "id": "temp_help",
@@ -3238,7 +3247,8 @@
    },
    "m": {
     "yoy": 1.8
-   }
+   },
+   "stale": true
   },
   {
    "id": "fed",
@@ -3700,7 +3710,8 @@
    "m": {
     "chg_6m": 0.51,
     "trend": "hiking"
-   }
+   },
+   "stale": true
   },
   {
    "id": "tech_sp500",
@@ -4146,7 +4157,8 @@
     "percent_b": -0.01,
     "band_width_pct": 14.4,
     "squeeze": false
-   }
+   },
+   "stale": true
   },
   {
    "id": "tech_nasdaqcom",
@@ -4592,7 +4604,8 @@
     "percent_b": 0.26,
     "band_width_pct": 20.2,
     "squeeze": false
-   }
+   },
+   "stale": true
   },
   {
    "id": "tech_djia",
@@ -5038,56 +5051,27 @@
     "percent_b": 0.07,
     "band_width_pct": 12.2,
     "squeeze": false
-   }
+   },
+   "stale": true
   }
  ],
- "errors": [],
+ "errors": [
+  "vix: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXC",
+  "t10y3m: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y",
+  "t10y2y: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y",
+  "cpi: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIA",
+  "sentiment: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCS",
+  "sahm: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHM",
+  "claims: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
+  "ai_capex: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A679",
+  "housing: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUS",
+  "temp_help: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=TEMP",
+  "fed: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&",
+  "tech_sp500: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP50",
+  "tech_nasdaqcom: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASD",
+  "tech_djia: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA"
+ ],
  "inferences": [
-  {
-   "id": "uninversion",
-   "if": "IF the curve turns positive again after a long inversion",
-   "then": "THEN the recession-risk window is open: historically the downturn arrived soon after the un-inversion, not during the inversion.",
-   "history": "Bianco Research measured an average of 334 days from first inversion to recession, but only about 66 days from un-inversion to recession (2001, 2007 and 2020 all followed this pattern).",
-   "caveat": "This cycle the curve first un-inverted in late 2024 and no recession had been declared as of mid-2026, so the 66-day average has already failed once this cycle.",
-   "state": "on",
-   "evidence": "positive at +0.59 pts after 86 trading days inverted in the last 2 years"
-  },
-  {
-   "id": "fed_boxed",
-   "if": "IF inflation is above 4% while the curve is flat or inverted",
-   "then": "THEN the Fed is boxed in: cutting risks more inflation, holding risks a slowdown. Expect fewer or slower cuts than the curve alone suggests.",
-   "history": "1970s stop-go policy, and 2022–23, when the Fed kept hiking despite an inverted curve.",
-   "caveat": "Core inflation (no food or energy) matters more to the Fed; a spike in energy prices alone often fades.",
-   "state": "near",
-   "evidence": "CPI 3.7%, curve +0.59 pts"
-  },
-  {
-   "id": "stagflation",
-   "if": "IF prices are rising fast (CPI over 4%) AND households feel poor (sentiment under 60)",
-   "then": "THEN stagflation risk: people cut spending because their money buys less, which slows growth while prices stay high, the worst mix for stocks and bonds at once.",
-   "history": "1974–75 and 1980 combined high inflation and collapsing sentiment with recessions.",
-   "caveat": "Sentiment has been very low since 2022 without a recession; people complain about prices but keep spending while they have jobs. Watch jobless claims to see if mood becomes behavior.",
-   "state": "near",
-   "evidence": "CPI 3.7%, sentiment 48"
-  },
-  {
-   "id": "fear_trend",
-   "if": "IF the VIX is above 30 AND the index is in a weekly downtrend",
-   "then": "THEN the market is in a stress selloff. Spikes above 30 have usually faded within weeks to months; the ones that lasted came with recessions.",
-   "history": "Short spikes: 2011, 2015, 2018, 2022. Long stretches above 30: 2008–09 and 2020.",
-   "caveat": "Whether it fades depends on the jobs data. Check the Sahm and claims lights before reading a spike as the start of something bigger.",
-   "state": "near",
-   "evidence": "VIX 23.8; Nasdaq weekly light: warning"
-  },
-  {
-   "id": "curve_cuts",
-   "if": "IF the 10-year Treasury yields less than the 3-month bill (inverted)",
-   "then": "THEN bond traders are betting on Fed rate cuts ahead, and the Fed has usually started cutting within about two years.",
-   "history": "First cut after the 10y–3m curve first inverted: about 6 months (mid-2000 → Jan 2001), about 20 months (Jan 2006 → Sep 2007), about 4 months (Mar 2019 → Jul 2019), about 23 months (Oct 2022 → Sep 2024).",
-   "caveat": "The curve shows what traders expect, not what the Fed must do. If inflation stays high the Fed can hold rates up anyway, as it did through 2023.",
-   "state": "off",
-   "evidence": "10y–3m is +0.59 pts; the Fed is hiking"
-  },
   {
    "id": "ai_bust",
    "if": "IF AI build-out spending (tech investment or data center construction) stops growing and starts shrinking",
@@ -5095,25 +5079,7 @@
    "history": "The 2001 recession came as the late-1990s tech and telecom investment boom reversed; business investment fell while consumers kept spending.",
    "caveat": "A slowdown from +90% to +20% is still growth. The warning is shrinking, not slowing; companies can also shift spending to chips and servers, which the construction number does not count.",
    "state": "off",
-   "evidence": "tech investment +24.5%/yr (2-yr peak +24%); data centers +94%/yr (2-yr peak +94%)"
-  },
-  {
-   "id": "jobs_crack",
-   "if": "IF the Sahm rule hits 0.50 (and layoff claims are climbing)",
-   "then": "THEN a recession has probably already started; this signal confirms, it does not predict far ahead.",
-   "history": "The Sahm rule reached 0.50 early in every US recession since 1970.",
-   "caveat": "It tripped in August 2024 with no recession following at the time, partly because more people were joining the workforce, not because of layoffs.",
-   "state": "off",
-   "evidence": "Sahm -0.03; claims +0% off their 52-week low"
-  },
-  {
-   "id": "early_movers",
-   "if": "IF housing starts AND temp-agency jobs are both falling",
-   "then": "THEN the rate-sensitive and easiest-to-cut corners of the economy are already contracting; the broader job market tends to follow within months.",
-   "history": "Both turned down ahead of the 1990, 2001 and 2008 recessions.",
-   "caveat": "Both also fell in 2022–23 without a recession, and temp jobs have been sliding since 2022 partly for structural reasons.",
-   "state": "off",
-   "evidence": "housing starts -10%/yr, temp jobs +1.8%/yr"
+   "evidence": "data centers +94%/yr (2-yr peak +94%)"
   }
  ]
 }
