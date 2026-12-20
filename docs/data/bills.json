@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:45:34+00:00",
+ "generated": "2026-12-20T11:46:04+00:00",
  "congress": 119,
  "count": 400,
  "stages": {
@@ -10,6 +10,480 @@
   "5": "Law"
  },
  "bills": [
+  {
+   "id": "119-hr-6207",
+   "label": "H.R. 6207",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
+   "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr6207rds",
+     "item_id": "a3fa9c0454918f44",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-16T04:15:07+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr6207eh",
+     "item_id": "3ddad1e50bcbb8f0",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-7031",
+   "label": "H.R. 7031",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
+   "title": "Making National Parks Safer Act",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031rds",
+     "item_id": "9cac4d5b82c264da",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-11T03:10:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031eh",
+     "item_id": "9aa86744b0d55901",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-10T05:55:10+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031rh",
+     "item_id": "a8e7d77729283d79",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    },
+    {
+     "date": "2026-11-23T16:32:00+00:00",
+     "what": "H.R. 7031, Making National Parks Safer Act",
+     "source": "Congressional Budget Office publications",
+     "org": "CBO",
+     "url": "https://www.cbo.gov/publication/62928",
+     "item_id": "8f5cd3234f43d017",
+     "quiet": false,
+     "doc_type": "release"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-831",
+   "label": "H.R. 831",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/831",
+   "title": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr831rds",
+     "item_id": "d33023e5680e1c55",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-9785",
+   "label": "H.R. 9785",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9785",
+   "title": "South Dakota Water Feasibility Studies Act",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr9785rds",
+     "item_id": "8f2f7f2afc68d76d",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-11519",
+   "label": "H.R. 11519",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11519",
+   "title": "Tax Credit for Student Parents Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11519ih",
+     "item_id": "6fda724725ab131c",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11515",
+   "label": "H.R. 11515",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11515",
+   "title": "ICE and CBP Offices of Professional Responsibility Transparency Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11515ih",
+     "item_id": "1f3a89e5b4f6453a",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11521",
+   "label": "H.R. 11521",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11521",
+   "title": "Alternative Education Opportunity Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-20T06:01:00+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11521ih",
+     "item_id": "9f536a9bf26eaec5",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-20T06:01:00+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-2805",
+   "label": "H.R. 2805",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
+   "title": "Proper Leadership to Align Networks for Broadband Act",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T05:48:00+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805rds",
+     "item_id": "5ec5144857290ce0",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-16T04:15:07+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805eh",
+     "item_id": "ac8131dd87e1c6e2",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:48:00+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-1116",
+   "label": "S. 1116",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1116",
+   "title": "Ensuring Veterans’ Final Resting Place Act of 2026",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-20T05:48:00+00:00",
+     "what": "Reported in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s1116rs",
+     "item_id": "390931bd9141d479",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:48:00+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-s-2333",
+   "label": "S. 2333",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2333",
+   "title": "Health Records Enhancement Act",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-20T05:48:00+00:00",
+     "what": "Reported in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s2333rs",
+     "item_id": "1578a8400cb8d2f4",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:48:00+00:00",
+   "stage_label": "Committee action"
+  },
+  {
+   "id": "119-sjres-222",
+   "label": "S.J.Res. 222",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/222",
+   "title": "Providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O’Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:02+00:00",
+     "what": "Considered and passed Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119sjres222cps",
+     "item_id": "7d12f5f956e397c4",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-17T05:49:00+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119sjres222es",
+     "item_id": "e7c8221853bbcda8",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:46:02+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-3334",
+   "label": "H.R. 3334",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
+   "title": "USCP Empowerment Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:02+00:00",
+     "what": "Referred in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr3334rfs",
+     "item_id": "b9d115a96418c0da",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    },
+    {
+     "date": "2026-12-18T06:35:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr3334eh",
+     "item_id": "d0ea4f9f9789e35c",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:46:02+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-7254",
+   "label": "H.R. 7254",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7254",
+   "title": "An Act To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:02+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7254rds",
+     "item_id": "ba22b0281763e93e",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-11T03:11:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7254eh",
+     "item_id": "dc038d2596493dd7",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:46:02+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-8409",
+   "label": "H.R. 8409",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
+   "title": "Post-Disaster Protection Act",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:02+00:00",
+     "what": "Referred in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409rfs",
+     "item_id": "ffd82f69f7c04a2c",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    },
+    {
+     "date": "2026-12-11T03:12:00+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409eh",
+     "item_id": "9e250b2e7bdcb5e3",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-10T05:55:08+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409rh",
+     "item_id": "caeb2f7722c1541c",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:46:02+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-sres-1002",
+   "label": "S.Res. 1002",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1002",
+   "title": "Congratulating the Oregon State University men’s soccer team for winning its first National Collegiate Athletic Association Division I Men’s Soccer National Championship.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:02+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119sres1002is",
+     "item_id": "72cfc5f31939de01",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-20T05:46:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-sres-1003",
+   "label": "S.Res. 1003",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1003",
+   "title": "Recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:02+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119sres1003is",
+     "item_id": "698622e78fa913a8",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-20T05:46:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-2309",
+   "label": "S. 2309",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2309",
+   "title": "Veteran Burial Timeliness and Death Certificate Accountability Act",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-20T05:46:01+00:00",
+     "what": "Reported in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s2309rs",
+     "item_id": "0a65534f1f29a63e",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T05:46:01+00:00",
+   "stage_label": "Committee action"
+  },
   {
    "id": "119-hr-3937",
    "label": "H.R. 3937",
@@ -2291,28 +2765,6 @@
    "stage_label": "Introduced"
   },
   {
-   "id": "119-hr-3334",
-   "label": "H.R. 3334",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
-   "title": "USCP Empowerment Act of 2026",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-18T06:35:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr3334eh",
-     "item_id": "d0ea4f9f9789e35c",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-18T06:35:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
    "id": "119-hr-11506",
    "label": "H.R. 11506",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11506",
@@ -4501,28 +4953,6 @@
    "stage_label": "Passed one chamber"
   },
   {
-   "id": "119-sjres-222",
-   "label": "S.J.Res. 222",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/222",
-   "title": "Providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O’Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-17T05:49:00+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119sjres222es",
-     "item_id": "e7c8221853bbcda8",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-17T05:49:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
    "id": "119-sres-954",
    "label": "S.Res. 954",
    "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/954",
@@ -5455,28 +5885,6 @@
    "stage_label": "Introduced"
   },
   {
-   "id": "119-hr-6207",
-   "label": "H.R. 6207",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
-   "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-16T04:15:07+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr6207eh",
-     "item_id": "3ddad1e50bcbb8f0",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-16T04:15:07+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
    "id": "119-hr-11333",
    "label": "H.R. 11333",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11333",
@@ -5502,28 +5910,6 @@
      "item_id": "fb61fc3ef8715156",
      "quiet": false,
      "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-16T04:15:07+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-2805",
-   "label": "H.R. 2805",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
-   "title": "Proper Leadership to Align Networks for Broadband Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-16T04:15:07+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805eh",
-     "item_id": "ac8131dd87e1c6e2",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
     }
    ],
    "quiet": true,
@@ -9432,412 +9818,6 @@
    ],
    "quiet": true,
    "last_activity": "2026-12-11T03:15:01+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-s-14",
-   "label": "S. 14",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/14",
-   "title": "Methods Ensuring Transparent History on Data and Statistics Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:15:01+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s14is",
-     "item_id": "49fc428821948364",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:15:01+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5871",
-   "label": "S. 5871",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5871",
-   "title": "Farm Transitions Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:15:01+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5871is",
-     "item_id": "9ac49d95980191d1",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:15:01+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-15",
-   "label": "S. 15",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/15",
-   "title": "Study and Assessment of Future Ecosystems for Manatees Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:15:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s15is",
-     "item_id": "6f73c4c97b467345",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:15:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5870",
-   "label": "S. 5870",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5870",
-   "title": "Veteran Farmer and Rancher Support Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:15:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5870is",
-     "item_id": "32f8a05f6d952789",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:15:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-9148",
-   "label": "H.R. 9148",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9148",
-   "title": "Scipio Jones House Assessment Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:14:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr9148eh",
-     "item_id": "c8d4c9dc4c0c1af0",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:09+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr9148rh",
-     "item_id": "d53f3f05597b85b0",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:14:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-s-13",
-   "label": "S. 13",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/13",
-   "title": "Protecting Private Job Creators Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:14:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s13is",
-     "item_id": "cab0a641c21a5341",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:14:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-8674",
-   "label": "H.R. 8674",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8674",
-   "title": "Geese House Site Conveyance Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:13:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8674eh",
-     "item_id": "180ebc402f0ab15a",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:08+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8674rh",
-     "item_id": "f034f9b20a00739d",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    },
-    {
-     "date": "2026-11-23T20:06:00+00:00",
-     "what": "H.R. 8674, Geese House Site Conveyance Act",
-     "source": "Congressional Budget Office publications",
-     "org": "CBO",
-     "url": "https://www.cbo.gov/publication/62929",
-     "item_id": "8f3cb90dc03f29ce",
-     "quiet": false,
-     "doc_type": "release"
-    },
-    {
-     "date": "2026-10-07T18:20:21+00:00",
-     "what": "House Natural Resources: Legislative Hearing on: H.R. 7269 (Rep. Randall), \"Helping Out People Act of 2026\" and H.R. 8674 (Rep. Begich), \"Geese House Site Conveyance Act\"",
-     "source": "House committee hearings and markups",
-     "org": "US House",
-     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119508",
-     "item_id": "25ad1e1790c8ca26",
-     "quiet": false,
-     "doc_type": "house_hearing"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:13:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-7882",
-   "label": "H.R. 7882",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7882",
-   "title": "An Act To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:12:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7882eh",
-     "item_id": "a94494d23e5ecded",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:09+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7882rh",
-     "item_id": "04faed4ac0c353b2",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:12:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-8409",
-   "label": "H.R. 8409",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
-   "title": "Post-Disaster Protection Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:12:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409eh",
-     "item_id": "9e250b2e7bdcb5e3",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:08+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409rh",
-     "item_id": "caeb2f7722c1541c",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:12:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-8735",
-   "label": "H.R. 8735",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8735",
-   "title": "American Sovereignty and Monterey Historic Military Site Study Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:12:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8735eh",
-     "item_id": "4056840490201885",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:08+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8735rh",
-     "item_id": "7152071405f8152f",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    },
-    {
-     "date": "2026-11-30T19:51:00+00:00",
-     "what": "H.R. 8735, American Sovereignty and Monterey Historic Military Site Study Act",
-     "source": "Congressional Budget Office publications",
-     "org": "CBO",
-     "url": "https://www.cbo.gov/publication/62936",
-     "item_id": "e5e1596a29b54a27",
-     "quiet": false,
-     "doc_type": "release"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:12:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-7254",
-   "label": "H.R. 7254",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7254",
-   "title": "An Act To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:11:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7254eh",
-     "item_id": "dc038d2596493dd7",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:11:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-8276",
-   "label": "H.R. 8276",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8276",
-   "title": "Quindaro Townsite National Historic Landmark Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:11:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8276eh",
-     "item_id": "2f3bfe91edbecc91",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:07+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr8276rh",
-     "item_id": "6aea9dda104f23e0",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    },
-    {
-     "date": "2026-11-30T19:54:00+00:00",
-     "what": "H.R. 8276, Quindaro Townsite National Historic Landmark Act",
-     "source": "Congressional Budget Office publications",
-     "org": "CBO",
-     "url": "https://www.cbo.gov/publication/62937",
-     "item_id": "b3207408801504ea",
-     "quiet": false,
-     "doc_type": "release"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:11:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-7031",
-   "label": "H.R. 7031",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
-   "title": "Making National Parks Safer Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:10:00+00:00",
-     "what": "Passed House (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031eh",
-     "item_id": "9aa86744b0d55901",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-10T05:55:10+00:00",
-     "what": "Reported in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031rh",
-     "item_id": "a8e7d77729283d79",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    },
-    {
-     "date": "2026-11-23T16:32:00+00:00",
-     "what": "H.R. 7031, Making National Parks Safer Act",
-     "source": "Congressional Budget Office publications",
-     "org": "CBO",
-     "url": "https://www.cbo.gov/publication/62928",
-     "item_id": "8f5cd3234f43d017",
-     "quiet": false,
-     "doc_type": "release"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:10:00+00:00",
    "stage_label": "Passed one chamber"
   }
  ]

@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T11:45:34+00:00",
+ "generated": "2026-12-20T11:46:04+00:00",
  "counts": {
-  "ok": 46,
-  "failing": 1,
+  "ok": 44,
+  "failing": 2,
   "needs_key": 1,
-  "degraded": 2
+  "degraded": 3
  },
  "sources": [
   {
@@ -17,10 +17,10 @@
    "message": "Primary method working.",
    "strategy": "sec_api",
    "url_used": "11/11 companies",
-   "items_found": 13,
+   "items_found": 11,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-16T11:57:49+00:00",
    "usual_items": 15,
    "attempts": [
@@ -76,13 +76,13 @@
      "strategy": "sec_api",
      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
      "result": "ok",
-     "detail": "Berkshire Hathaway: 1 8-Ks"
+     "detail": "Berkshire Hathaway: 0 8-Ks"
     },
     {
      "strategy": "sec_api",
      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
      "result": "ok",
-     "detail": "Walmart: 1 8-Ks"
+     "detail": "Walmart: 0 8-Ks"
     },
     {
      "strategy": "sec_api",
@@ -98,22 +98,22 @@
    "org": "ARPA-E",
    "group": "energy",
    "type": "table",
-   "status": "ok",
-   "message": "Primary method working.",
-   "strategy": "rendered",
-   "url_used": "https://arpa-e.energy.gov/investor-hub",
-   "items_found": 26,
+   "status": "failing",
+   "message": "Every strategy failed (1 run(s) in a row).",
+   "strategy": null,
+   "url_used": null,
+   "items_found": 0,
    "new_items": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_success": "2026-12-19T11:45:34+00:00",
    "last_new_item": "2026-11-29T01:18:33+00:00",
-   "usual_items": 26,
+   "usual_items": 26.0,
    "attempts": [
     {
      "strategy": "rendered",
      "url": "https://arpa-e.energy.gov/investor-hub",
-     "result": "ok",
-     "detail": "26 items"
+     "result": "render_error",
+     "detail": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://arpa-e.energy.gov/investor-hub\", waiting until \"domcontentloaded\"\n"
     }
    ]
   },
@@ -130,8 +130,8 @@
    "items_found": 15,
    "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 15,
    "attempts": [
     {
@@ -163,7 +163,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-04T12:20:44+00:00",
    "usual_items": 10,
    "attempts": [
@@ -188,7 +188,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 10,
    "attempts": [
@@ -217,10 +217,10 @@
    "strategy": "feed",
    "url_used": "https://www.energy.gov/feed/",
    "items_found": 10,
-   "new_items": 0,
+   "new_items": 3,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-18T11:53:13+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -246,17 +246,17 @@
    "status": "ok",
    "message": "Primary method working.",
    "strategy": "osti_api",
-   "url_used": "https://www.osti.gov/api/v1/records?entry_date_start=12/12/2026&sort=entry_date&order=desc&rows=100",
+   "url_used": "https://www.osti.gov/api/v1/records?entry_date_start=12/13/2026&sort=entry_date&order=desc&rows=100",
    "items_found": 40,
-   "new_items": 14,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "osti_api",
-     "url": "https://www.osti.gov/api/v1/records?entry_date_start=12/12/2026&sort=entry_date&order=desc&rows=100",
+     "url": "https://www.osti.gov/api/v1/records?entry_date_start=12/13/2026&sort=entry_date&order=desc&rows=100",
      "result": "ok",
      "detail": "100 items"
     }
@@ -275,9 +275,9 @@
    "items_found": 7,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-18T11:53:13+00:00",
-   "usual_items": 5,
+   "usual_items": 6,
    "attempts": [
     {
      "strategy": "feed",
@@ -300,7 +300,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-18T11:53:13+00:00",
    "usual_items": 40,
    "attempts": [
@@ -325,7 +325,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-18T11:53:13+00:00",
    "usual_items": 40,
    "attempts": [
@@ -348,9 +348,9 @@
    "strategy": "feed",
    "url_used": "https://www.ecb.europa.eu/rss/press.html",
    "items_found": 15,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 15,
    "attempts": [
@@ -373,10 +373,10 @@
    "strategy": "feed",
    "url_used": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "items_found": 30,
-   "new_items": 4,
+   "new_items": 3,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 30,
    "attempts": [
     {
@@ -400,7 +400,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 30,
    "attempts": [
@@ -423,9 +423,9 @@
    "strategy": "feed",
    "url_used": "https://press.un.org/en/rss.xml",
    "items_found": 10,
-   "new_items": 7,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 10,
    "attempts": [
@@ -473,10 +473,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/bills.xml",
    "items_found": 100,
-   "new_items": 84,
+   "new_items": 17,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 100,
    "attempts": [
     {
@@ -500,8 +500,8 @@
    "items_found": 40,
    "new_items": 5,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -523,9 +523,9 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/chrg.xml",
    "items_found": 100,
-   "new_items": 5,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 100,
    "attempts": [
@@ -550,7 +550,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-17T11:53:04+00:00",
    "usual_items": 40,
    "attempts": [
@@ -575,15 +575,15 @@
    "items_found": 40,
    "new_items": 16,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 40,
    "attempts": [
     {
      "strategy": "feed",
      "url": "https://www.govinfo.gov/rss/crec.xml",
      "result": "ok",
-     "detail": "99 items"
+     "detail": "100 items"
     }
    ]
   },
@@ -598,9 +598,9 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/bills-enr.xml",
    "items_found": 40,
-   "new_items": 13,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 40,
    "attempts": [
@@ -625,8 +625,8 @@
    "items_found": 285,
    "new_items": 107,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 285,
    "attempts": [
     {
@@ -714,10 +714,10 @@
    "strategy": "feed",
    "url_used": "https://www.govinfo.gov/rss/plaw.xml",
    "items_found": 40,
-   "new_items": 23,
+   "new_items": 25,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -735,12 +735,12 @@
    "group": "legislative",
    "type": "senate_hearings",
    "status": "failing",
-   "message": "Every strategy failed (2 run(s) in a row).",
+   "message": "Every strategy failed (3 run(s) in a row).",
    "strategy": null,
    "url_used": null,
    "items_found": 0,
    "new_items": 0,
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_success": "2026-12-17T11:53:04+00:00",
    "last_new_item": "2026-12-12T12:21:46+00:00",
    "usual_items": 14.0,
@@ -762,7 +762,7 @@
    "items_found": 2,
    "new_items": 0,
    "message": "2 events in 45 days",
-   "last_checked": "2026-12-18T11:53:13+00:00"
+   "last_checked": "2026-12-19T11:45:34+00:00"
   },
   {
    "id": "calendar",
@@ -773,7 +773,7 @@
    "items_found": 2,
    "new_items": 0,
    "message": "2 events in 45 days",
-   "last_checked": "2026-12-19T11:45:34+00:00"
+   "last_checked": "2026-12-20T11:46:04+00:00"
   },
   {
    "id": "crypto",
@@ -788,7 +788,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -804,12 +804,12 @@
    "id": "recession",
    "name": "Economic health indicators",
    "group": "markets",
-   "status": "ok",
+   "status": "degraded",
    "strategy": "fred_csv+census+economist",
    "items_found": 15,
    "new_items": 0,
-   "message": "15 indicators, 4 red / 5 yellow",
-   "last_checked": "2026-12-18T11:53:13+00:00"
+   "message": "15 indicators, 4 red / 5 yellow; errors: vix: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXC; t10y3m: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y; t10y2y: http_error: HTT",
+   "last_checked": "2026-12-19T11:45:34+00:00"
   },
   {
    "id": "recession",
@@ -820,7 +820,7 @@
    "items_found": 15,
    "new_items": 0,
    "message": "15 indicators, 4 red / 5 yellow; errors: vix: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXC; t10y3m: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y; t10y2y: http_error: HTT",
-   "last_checked": "2026-12-19T11:45:34+00:00"
+   "last_checked": "2026-12-20T11:46:04+00:00"
   },
   {
    "id": "trades",
@@ -835,7 +835,7 @@
    "items_found": 472,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -915,7 +915,7 @@
      "strategy": "house_ptr_pdf",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{year}/{docid}.pdf",
      "result": "ok",
-     "detail": "2 new reports read, 128 in window"
+     "detail": "0 new reports read, 128 in window"
     }
    ]
   },
@@ -926,21 +926,39 @@
    "group": "markets",
    "type": "markets",
    "status": "degraded",
-   "message": "Not updated this run: wti, brent, henryhub, fedfunds, ust10, sp500, dow, nasdaq.",
+   "message": "Not updated this run: wti, brent, henryhub, dow, nasdaq.",
    "strategy": "providers",
    "url_used": null,
-   "items_found": 4,
+   "items_found": 7,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
     {
+     "strategy": "gold_api",
+     "url": "https://api.gold-api.com/price/XPD",
+     "result": "ok",
+     "detail": "palladium: 924.5"
+    },
+    {
+     "strategy": "fred_csv",
+     "url": "wti",
+     "result": "error",
+     "detail": "wti: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2025-11-15"
+    },
+    {
+     "strategy": "fred_api",
+     "url": "wti",
+     "result": "error",
+     "detail": "wti: FRED_API_KEY not set"
+    },
+    {
      "strategy": "fred_csv",
      "url": "brent",
      "result": "error",
-     "detail": "brent: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2025-11-14"
+     "detail": "brent: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2025-11-15"
     },
     {
      "strategy": "fred_api",
@@ -952,7 +970,7 @@
      "strategy": "fred_csv",
      "url": "henryhub",
      "result": "error",
-     "detail": "henryhub: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP&cosd=2025-11-14"
+     "detail": "henryhub: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP&cosd=2025-11-15"
     },
     {
      "strategy": "fred_api",
@@ -962,45 +980,27 @@
     },
     {
      "strategy": "fred_csv",
-     "url": "fedfunds",
-     "result": "error",
-     "detail": "fedfunds: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2025-11-14"
-    },
-    {
-     "strategy": "fred_api",
-     "url": "fedfunds",
-     "result": "error",
-     "detail": "fedfunds: FRED_API_KEY not set"
+     "url": "https://fred.stlouisfed.org/series/DFF",
+     "result": "ok",
+     "detail": "fedfunds: 4.14"
     },
     {
      "strategy": "fred_csv",
-     "url": "ust10",
-     "result": "error",
-     "detail": "ust10: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-11-14"
-    },
-    {
-     "strategy": "fred_api",
-     "url": "ust10",
-     "result": "error",
-     "detail": "ust10: FRED_API_KEY not set"
+     "url": "https://fred.stlouisfed.org/series/DGS10",
+     "result": "ok",
+     "detail": "ust10: 4.99"
     },
     {
      "strategy": "fred_csv",
-     "url": "sp500",
-     "result": "error",
-     "detail": "sp500: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2025-11-14"
-    },
-    {
-     "strategy": "fred_api",
-     "url": "sp500",
-     "result": "error",
-     "detail": "sp500: FRED_API_KEY not set"
+     "url": "https://fred.stlouisfed.org/series/SP500",
+     "result": "ok",
+     "detail": "sp500: 7196.6"
     },
     {
      "strategy": "fred_csv",
      "url": "dow",
      "result": "error",
-     "detail": "dow: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA&cosd=2025-11-14"
+     "detail": "dow: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA&cosd=2025-11-15"
     },
     {
      "strategy": "fred_api",
@@ -1012,7 +1012,7 @@
      "strategy": "fred_csv",
      "url": "nasdaq",
      "result": "error",
-     "detail": "nasdaq: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-11-14"
+     "detail": "nasdaq: http_error: HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-11-15"
     },
     {
      "strategy": "fred_api",
@@ -1028,10 +1028,10 @@
    "group": "markets",
    "status": "ok",
    "strategy": "usaspending+sec_form4+massive",
-   "items_found": 68,
+   "items_found": 75,
    "new_items": 0,
-   "message": "68 converging names, 22 sectors, 20 movers",
-   "last_checked": "2026-12-18T11:53:13+00:00"
+   "message": "75 converging names, 22 sectors, 16 movers",
+   "last_checked": "2026-12-19T11:45:34+00:00"
   },
   {
    "id": "opportunity",
@@ -1039,10 +1039,10 @@
    "group": "markets",
    "status": "ok",
    "strategy": "usaspending+sec_form4+massive",
-   "items_found": 75,
+   "items_found": 73,
    "new_items": 0,
-   "message": "75 converging names, 22 sectors, 16 movers",
-   "last_checked": "2026-12-19T11:45:34+00:00"
+   "message": "73 converging names, 22 sectors, 16 movers",
+   "last_checked": "2026-12-20T11:46:04+00:00"
   },
   {
    "id": "bls-latest",
@@ -1057,7 +1057,7 @@
    "items_found": 1,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-11-29T00:19:09+00:00",
    "usual_items": 1,
    "attempts": [
@@ -1080,9 +1080,9 @@
    "strategy": "feed",
    "url_used": "https://www.cbo.gov/publications/all/rss.xml",
    "items_found": 30,
-   "new_items": 3,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 30,
    "attempts": [
@@ -1107,8 +1107,8 @@
    "items_found": 10,
    "new_items": 10,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 10,
    "attempts": [
     {
@@ -1132,7 +1132,7 @@
    "items_found": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-18T11:53:13+00:00",
    "usual_items": 20,
    "attempts": [
@@ -1157,7 +1157,7 @@
    "items_found": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-18T11:53:13+00:00",
    "usual_items": 10,
    "attempts": [
@@ -1180,9 +1180,9 @@
    "strategy": "fr_api",
    "url_used": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions[type][]=RULE&conditions[agencies][]=treasury-department&conditions[agencies][]=commerce-department&conditions[agencies][]=energy-department",
    "items_found": 40,
-   "new_items": 5,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 40,
    "attempts": [
@@ -1207,7 +1207,7 @@
    "items_found": 40,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-17T11:53:04+00:00",
    "usual_items": 40,
    "attempts": [
@@ -1232,7 +1232,7 @@
    "items_found": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-18T11:53:13+00:00",
    "usual_items": 20,
    "attempts": [
@@ -1255,9 +1255,9 @@
    "strategy": "feed",
    "url_used": "https://www.federalreserve.gov/feeds/speeches.xml",
    "items_found": 15,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 15,
    "attempts": [
@@ -1280,9 +1280,9 @@
    "strategy": "feed",
    "url_used": "https://www.sec.gov/news/pressreleases.rss",
    "items_found": 25,
-   "new_items": 2,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 25,
    "attempts": [
@@ -1305,10 +1305,10 @@
    "strategy": "feed",
    "url_used": "https://fredblog.stlouisfed.org/feed/",
    "items_found": 40,
-   "new_items": 8,
+   "new_items": 9,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1332,8 +1332,8 @@
    "items_found": 40,
    "new_items": 31,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 40,
    "attempts": [
     {
@@ -1355,9 +1355,9 @@
    "strategy": "heuristic",
    "url_used": "https://home.treasury.gov/news/press-releases",
    "items_found": 10,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 10,
    "attempts": [
@@ -1390,7 +1390,7 @@
    "items_found": 4,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": null,
    "usual_items": null,
    "attempts": [
@@ -1431,9 +1431,9 @@
    "strategy": "feed",
    "url_used": "https://www.whitehouse.gov/briefings-statements/feed/",
    "items_found": 30,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-19T11:45:34+00:00",
    "usual_items": 30,
    "attempts": [
@@ -1456,10 +1456,10 @@
    "strategy": "feed",
    "url_used": "https://www.whitehouse.gov/news/feed/",
    "items_found": 30,
-   "new_items": 3,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
-   "last_new_item": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
+   "last_new_item": "2026-12-20T11:46:04+00:00",
    "usual_items": 30,
    "attempts": [
     {
@@ -1483,7 +1483,7 @@
    "items_found": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "last_success": "2026-12-19T11:45:34+00:00",
+   "last_success": "2026-12-20T11:46:04+00:00",
    "last_new_item": "2026-12-16T11:57:49+00:00",
    "usual_items": 30,
    "attempts": [

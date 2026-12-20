@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:45:34+00:00",
+ "updated": "2026-12-20T11:46:04+00:00",
  "board": [
   {
    "ticker": "COHR",
@@ -1048,72 +1048,6 @@
    }
   },
   {
-   "ticker": "APC",
-   "company": "ARKO Petroleum Corp.",
-   "sector": "Retail & consumer",
-   "industry": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "FRIEDMAN AVRAM Z (Director) bought $97,200 on 2026-11-19",
-      "value": 97200.0,
-      "who": "FRIEDMAN AVRAM Z",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1391844/0001193125-26-472323.txt"
-     },
-     {
-      "text": "Bricks Maury (General Counsel and Secretary) bought $25,840 on 2026-11-20",
-      "value": 25840.0,
-      "who": "Bricks Maury",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1836518/0001193125-26-472324.txt"
-     },
-     {
-      "text": "FRIEDMAN AVRAM Z (Director) bought $97,200 on 2026-11-19",
-      "value": 97200.0,
-      "who": "FRIEDMAN AVRAM Z",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/2080921/0001193125-26-472323.txt"
-     },
-     {
-      "text": "Bricks Maury (General Counsel and Secretary) bought $25,840 on 2026-11-20",
-      "value": 25840.0,
-      "who": "Bricks Maury",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2080921/0001193125-26-472324.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 60"
-     }
-    ]
-   },
-   "tech": {
-    "close": 16.25,
-    "chg_5d": 2.6,
-    "chg_20d": 25.5,
-    "rsi": 60,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 12.82,
-    "high_20d": 16.46,
-    "atr_pct": 4.5,
-    "typical_10d_move_pct": 6.6,
-    "vol_ratio": 1.1,
-    "dollar_vol_20d_m": 2.9,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
    "ticker": "PYXS",
    "company": "Pyxis Oncology, Inc.",
    "sector": "Pharma & biotech",
@@ -1479,20 +1413,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $311,841 on 2026-11-19",
-      "value": 311840.73,
-      "who": "BIGLARI, SARDAR",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
-     },
-     {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $3,581,838 on 2026-11-19",
-      "value": 3581837.82,
-      "who": "BIGLARI, SARDAR",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
-     },
-     {
       "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $1,149,062 on 2026-11-20",
       "value": 1149062.4,
       "who": "BIGLARI, SARDAR",
@@ -1505,6 +1425,20 @@
       "who": "BIGLARI, SARDAR",
       "date": "2026-11-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
+     },
+     {
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $2,914,380 on 2026-11-23",
+      "value": 2914380.36,
+      "who": "BIGLARI, SARDAR",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
+     },
+     {
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $1,149,062 on 2026-11-20",
+      "value": 1149062.4,
+      "who": "BIGLARI, SARDAR",
+      "date": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334429/0000921895-26-003247.txt"
      }
     ],
     "trend": [
@@ -2065,58 +1999,6 @@
    }
   },
   {
-   "ticker": "ENOV",
-   "company": "Enovis CORP",
-   "sector": "Medical devices",
-   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Kelly Liam (Director) bought $98,708 on 2026-11-19",
-      "value": 98707.5,
-      "who": "Kelly Liam",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1420800/0001193125-26-472902.txt"
-     },
-     {
-      "text": "Kelly Liam (Director) bought $98,708 on 2026-11-19",
-      "value": 98707.5,
-      "who": "Kelly Liam",
-      "date": "2026-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1552476/0001193125-26-472902.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 56"
-     }
-    ]
-   },
-   "tech": {
-    "close": 28.4,
-    "chg_5d": 1.4,
-    "chg_20d": 8.3,
-    "rsi": 56,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 25.38,
-    "high_20d": 29.64,
-    "atr_pct": 4.7,
-    "typical_10d_move_pct": 6.2,
-    "vol_ratio": 1.21,
-    "dollar_vol_20d_m": 28.6,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
    "ticker": "INFU",
    "company": "InfuSystem Holdings, Inc",
    "sector": "Medical devices",
@@ -2303,6 +2185,97 @@
     "uptrend": true,
     "volume_surge": false
    }
+  },
+  {
+   "ticker": "DG",
+   "company": "DOLLAR GENERAL CORP",
+   "sector": "Retail & consumer",
+   "industry": "Retail-Variety Stores",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
+      "date": "2026-11-20"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 59"
+     }
+    ]
+   },
+   "tech": {
+    "close": 141.21,
+    "chg_5d": 2.1,
+    "chg_20d": 5.8,
+    "rsi": 59,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 126.71,
+    "high_20d": 143.54,
+    "atr_pct": 3.3,
+    "typical_10d_move_pct": 2.8,
+    "vol_ratio": 0.94,
+    "dollar_vol_20d_m": 416.3,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "TSLA",
+   "company": "Tesla, Inc.",
+   "sector": "Autos & transport equipment",
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "SEC EDGAR: Tesla, Inc. (TSLA) 8-K: Other events",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "date": "2026-12-07"
+     },
+     {
+      "text": "SEC EDGAR: Tesla, Inc. (TSLA) 8-K: Shareholder vote results",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+      "date": "2026-12-04"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 55"
+     }
+    ]
+   },
+   "tech": {
+    "close": 393.33,
+    "chg_5d": 12.6,
+    "chg_20d": 5.1,
+    "rsi": 55,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 343.6,
+    "high_20d": 430.5,
+    "atr_pct": 4.6,
+    "typical_10d_move_pct": 3.5,
+    "vol_ratio": 0.99,
+    "dollar_vol_20d_m": 14299.4,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
   }
  ],
  "sectors": [
@@ -2362,7 +2335,6 @@
    "themes": [],
    "gov_money_m": 0,
    "players": [
-    "ENOV",
     "INFU"
    ],
    "rank_score": 9.3
@@ -2661,19 +2633,6 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014"
   },
   {
-   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
-   "ticker": null,
-   "amount": 111000000.0,
-   "agency": "U.S. Customs and Border Protection",
-   "start": "2026-11-19",
-   "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
-   },
-   "description": "Design-build a border patrol checkpoint located in kingsville, tx",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000007_7014_70B01C26D00000025_7014"
-  },
-  {
    "recipient": "CHRISTMAN COMPANY, THE",
    "ticker": null,
    "amount": 89806545.0,
@@ -2700,17 +2659,17 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_36C10X27K0129_3600_36C10X23D0032_3600"
   },
   {
-   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
+   "recipient": "SALIENT CRGT, INC.",
    "ticker": null,
-   "amount": 68000000.0,
-   "agency": "U.S. Customs and Border Protection",
-   "start": "2026-11-19",
+   "amount": 83628476.6,
+   "agency": "Federal Emergency Management Agency",
+   "start": "2026-12-11",
    "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+    "code": "541512",
+    "description": "COMPUTER SYSTEMS DESIGN SERVICES"
    },
-   "description": "Design-build a border patrol checkpoint located in indio california state route 86 (sr86)",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000010_7014_70B01C26D00000025_7014"
+   "description": "Nfip it business platform (nibp) pivot operations & maintenance",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FA3127F00000002_7022_70FA3126A00000002_7022"
   },
   {
    "recipient": "WALSH FEDERAL LLC",
@@ -2752,17 +2711,17 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_70ZS0827F43000001_7008_70Z04723DPCNI0007_7008"
   },
   {
-   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
+   "recipient": "DELL MARKETING L.P.",
    "ticker": null,
-   "amount": 56000000.0,
-   "agency": "U.S. Customs and Border Protection",
-   "start": "2026-11-19",
+   "amount": 52111811.13,
+   "agency": "Social Security Administration",
+   "start": "2026-12-18",
    "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
+    "code": "511210",
+    "description": "SOFTWARE PUBLISHERS"
    },
-   "description": "Design-build a border patrol checkpoint located in eagle pass, tx.",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000008_7014_70B01C26D00000025_7014"
+   "description": "Microsoft enterprise agreement (ea) bpa - call order for subscription and maintenance on microsoft ea bpa software.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_28321327FA0010017_2800_28321327A00040002_2800"
   },
   {
    "recipient": "SMITHCO CONSTRUCTION INC",
@@ -2789,19 +2748,6 @@
    },
    "description": "Dk heart butte dam safety modification",
    "url": "https://www.usaspending.gov/award/CONT_AWD_140RR027C0003_1406_-NONE-_-NONE-"
-  },
-  {
-   "recipient": "SOUTHWEST VALLEY CONSTRUCTORS CO",
-   "ticker": null,
-   "amount": 48000000.0,
-   "agency": "U.S. Customs and Border Protection",
-   "start": "2026-11-19",
-   "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
-   },
-   "description": "Design build border patrol checkpoint in carrizo springs, tx",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C27F00000009_7014_70B01C26D00000025_7014"
   },
   {
    "recipient": "THE HASKELL COMPANY",
@@ -3489,9 +3435,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": -0.9,
-    "m1": -24.0,
-    "y1": -46.6,
+    "d7": -2.5,
+    "m1": -20.0,
+    "y1": -47.7,
     "source": "CoinPaprika"
    },
    {
@@ -3499,9 +3445,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 7.1,
-    "m1": -10.7,
-    "y1": -47.4,
+    "d7": 5.3,
+    "m1": -5.7,
+    "y1": -48.4,
     "source": "CoinPaprika"
    },
    {
@@ -3537,8 +3483,8 @@
    "days_added": 5,
    "days_held": 83
   },
-  "contracts": "24 new awards (started in 90 days) of $25M+, 3 matched to listed companies",
-  "insiders": "4644 open-market purchases in 60 days, all companies",
+  "contracts": "22 new awards (started in 90 days) of $25M+, 3 matched to listed companies",
+  "insiders": "4625 open-market purchases in 60 days, all companies",
   "sector_coverage": "451 of 3529 liquid stocks have a sector code so far"
  },
  "errors": [],
