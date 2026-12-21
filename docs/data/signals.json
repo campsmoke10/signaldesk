@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T11:46:04+00:00",
+ "generated": "2026-12-21T11:57:50+00:00",
  "tracking_since": "2026-11-29T00:19:09+00:00",
- "tracked_days": 21,
+ "tracked_days": 22,
  "provisional": true,
  "version": 1,
  "params": {
@@ -72,7 +72,6 @@
     "845592852c866690"
    ],
    "daily": [
-    0,
     4.95,
     11.88,
     0,
@@ -106,15 +105,16 @@
     146.75,
     105.05,
     18.9,
+    0,
     0
    ]
   },
   {
    "id": "monetary_policy",
    "label": "Monetary policy and rates",
-   "heat": 83.9,
-   "baseline_per_window": 47.38,
-   "momentum": 1.77,
+   "heat": 94.7,
+   "baseline_per_window": 44.88,
+   "momentum": 2.11,
    "breadth": 5,
    "convergence": 3,
    "groups": [
@@ -122,13 +122,13 @@
     "international",
     "us_federal"
    ],
-   "items_in_window": 9,
+   "items_in_window": 10,
    "flagged": false,
    "early_signal": true,
    "top_phrases": [
     [
      "monetary policy",
-     6
+     7
     ],
     [
      "bank rate",
@@ -152,18 +152,17 @@
     ]
    ],
    "lean": {
-    "neutral": 9
+    "neutral": 10
    },
    "top_items": [
     "1064fcc43b54d1f9",
     "f0086642953c661a",
     "9994e62c25772897",
     "6585452dab66c965",
-    "54c3785e94d8715d",
-    "0cd1d90b49fba0ba"
+    "c438aed445cd4222",
+    "54c3785e94d8715d"
    ],
    "daily": [
-    10.0,
     10.8,
     12.6,
     16.4,
@@ -197,15 +196,16 @@
     46.9,
     25.0,
     0,
-    0
+    0,
+    10.8
    ]
   },
   {
    "id": "sanctions_geopolitics",
    "label": "Sanctions, security and geopolitics",
    "heat": 253.26,
-   "baseline_per_window": 286.87,
-   "momentum": 0.88,
+   "baseline_per_window": 290.17,
+   "momentum": 0.87,
    "breadth": 6,
    "convergence": 3,
    "groups": [
@@ -257,10 +257,9 @@
    ],
    "daily": [
     0,
-    0,
     30.26,
     60.05,
-    347.94,
+    361.14,
     0,
     6.0,
     68.4,
@@ -290,6 +289,7 @@
     32.4,
     42.45,
     15.4,
+    0,
     0
    ]
   },
@@ -297,7 +297,7 @@
    "id": "tech_ai_semis",
    "label": "Technology, AI and semiconductors",
    "heat": 248.65,
-   "baseline_per_window": 188.13,
+   "baseline_per_window": 188.43,
    "momentum": 1.32,
    "breadth": 5,
    "convergence": 3,
@@ -348,11 +348,10 @@
     "347cfc5294a9df52"
    ],
    "daily": [
-    25.97,
     0,
     30.94,
     32.24,
-    231.5,
+    244.7,
     8.1,
     0,
     37.0,
@@ -382,29 +381,30 @@
     43.75,
     38.6,
     15.0,
-    7.8
+    7.8,
+    0
    ]
   },
   {
    "id": "energy_commodities",
    "label": "Energy and commodities",
-   "heat": 237.47,
+   "heat": 243.41,
    "baseline_per_window": 276.94,
-   "momentum": 0.86,
-   "breadth": 9,
+   "momentum": 0.88,
+   "breadth": 10,
    "convergence": 3,
    "groups": [
     "energy",
     "legislative",
     "us_federal"
    ],
-   "items_in_window": 34,
+   "items_in_window": 35,
    "flagged": false,
    "early_signal": false,
    "top_phrases": [
     [
      "energy",
-     25
+     26
     ],
     [
      "electricity",
@@ -428,7 +428,7 @@
     ]
    ],
    "lean": {
-    "neutral": 33,
+    "neutral": 34,
     "easing": 1
    },
    "top_items": [
@@ -440,7 +440,6 @@
     "dc104f5fb5db85c7"
    ],
    "daily": [
-    11.88,
     16.9,
     14.5,
     32.3,
@@ -474,7 +473,8 @@
     39.85,
     47.4,
     30.8,
-    0
+    0,
+    5.94
    ]
   },
   {
@@ -532,7 +532,6 @@
     "f762de0467d5e985"
    ],
    "daily": [
-    11.88,
     18.1,
     13.0,
     16.43,
@@ -566,94 +565,7 @@
     42.5,
     49.65,
     42.6,
-    0
-   ]
-  },
-  {
-   "id": "banking_financial_stability",
-   "label": "Banking, capital rules and financial stability",
-   "heat": 144.7,
-   "baseline_per_window": 135.68,
-   "momentum": 1.07,
-   "breadth": 12,
-   "convergence": 3,
-   "groups": [
-    "international",
-    "legislative",
-    "us_federal"
-   ],
-   "items_in_window": 21,
-   "flagged": false,
-   "early_signal": false,
-   "top_phrases": [
-    [
-     "bank*",
-     20
-    ],
-    [
-     "financial stability",
-     3
-    ],
-    [
-     "enforcement action",
-     2
-    ],
-    [
-     "basel",
-     1
-    ],
-    [
-     "supervision",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 20,
-    "tightening": 1
-   },
-   "top_items": [
-    "0696aae906ab80ba",
-    "b195c7a14a9c238b",
-    "1c193128a486de4c",
-    "6dbe18518fe25ebf",
-    "9994e62c25772897",
-    "6585452dab66c965"
-   ],
-   "daily": [
-    26.4,
-    25.2,
-    34.0,
-    30.4,
-    88.25,
     0,
-    0,
-    52.1,
-    11.0,
-    40.65,
-    21.45,
-    13.2,
-    0,
-    0,
-    6.9,
-    25.15,
-    12.9,
-    13.0,
-    9.9,
-    18.0,
-    9.0,
-    3.3,
-    32.8,
-    12.0,
-    42.1,
-    15.0,
-    0,
-    0,
-    18.8,
-    17.2,
-    1.1,
-    85.5,
-    18.2,
-    3.9,
     0
    ]
   },
@@ -661,8 +573,8 @@
    "id": "fiscal_budget",
    "label": "Fiscal policy, budget and debt",
    "heat": 144.45,
-   "baseline_per_window": 205.38,
-   "momentum": 0.7,
+   "baseline_per_window": 208.68,
+   "momentum": 0.69,
    "breadth": 4,
    "convergence": 2,
    "groups": [
@@ -710,11 +622,10 @@
     "e155f072f025c789"
    ],
    "daily": [
-    27.82,
     0,
     8.58,
     12.54,
-    444.69,
+    457.89,
     0,
     0,
     18.0,
@@ -744,7 +655,96 @@
     40.45,
     29.5,
     6.0,
-    2.7
+    2.7,
+    0
+   ]
+  },
+  {
+   "id": "banking_financial_stability",
+   "label": "Banking, capital rules and financial stability",
+   "heat": 142.3,
+   "baseline_per_window": 134.18,
+   "momentum": 1.06,
+   "breadth": 11,
+   "convergence": 3,
+   "groups": [
+    "international",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 20,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "bank*",
+     19
+    ],
+    [
+     "financial stability",
+     3
+    ],
+    [
+     "enforcement action",
+     2
+    ],
+    [
+     "basel",
+     1
+    ],
+    [
+     "supervision",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 19,
+    "tightening": 1
+   },
+   "top_items": [
+    "0696aae906ab80ba",
+    "b195c7a14a9c238b",
+    "1c193128a486de4c",
+    "6dbe18518fe25ebf",
+    "9994e62c25772897",
+    "6585452dab66c965"
+   ],
+   "daily": [
+    25.2,
+    34.0,
+    30.4,
+    88.25,
+    0,
+    0,
+    52.1,
+    11.0,
+    40.65,
+    21.45,
+    13.2,
+    0,
+    0,
+    6.9,
+    25.15,
+    12.9,
+    13.0,
+    9.9,
+    18.0,
+    9.0,
+    3.3,
+    32.8,
+    12.0,
+    42.1,
+    15.0,
+    0,
+    0,
+    18.8,
+    17.2,
+    1.1,
+    85.5,
+    18.2,
+    3.9,
+    0,
+    3.6
    ]
   },
   {
@@ -799,7 +799,6 @@
     "6dbe18518fe25ebf"
    ],
    "daily": [
-    10.0,
     12.0,
     0,
     25.0,
@@ -833,6 +832,99 @@
     70.2,
     11.0,
     0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "trade_tariffs",
+   "label": "Trade and tariffs",
+   "heat": 118.3,
+   "baseline_per_window": 97.05,
+   "momentum": 1.22,
+   "breadth": 5,
+   "convergence": 3,
+   "groups": [
+    "energy",
+    "legislative",
+    "us_federal"
+   ],
+   "items_in_window": 15,
+   "flagged": false,
+   "early_signal": false,
+   "top_phrases": [
+    [
+     "supply chain*",
+     6
+    ],
+    [
+     "tariff*",
+     5
+    ],
+    [
+     "export control*",
+     2
+    ],
+    [
+     "exporter*",
+     1
+    ],
+    [
+     "trade deal",
+     1
+    ],
+    [
+     "section 232",
+     1
+    ]
+   ],
+   "lean": {
+    "neutral": 12,
+    "tightening": 3
+   },
+   "top_items": [
+    "ceb393cf066890bf",
+    "988acffaff2f558f",
+    "93bde7c7a37cc5cb",
+    "e29515c156f84957",
+    "04c914f6ac1f89ba",
+    "481fa52e4b76fca5"
+   ],
+   "daily": [
+    0,
+    0,
+    18.0,
+    187.38,
+    0,
+    0,
+    28.5,
+    12.0,
+    14.3,
+    0,
+    0,
+    0,
+    0,
+    19.8,
+    13.0,
+    37.0,
+    0,
+    0,
+    0,
+    0,
+    9.0,
+    9.9,
+    15.0,
+    4.05,
+    14.4,
+    5.85,
+    0,
+    9.0,
+    14.5,
+    15.6,
+    29.9,
+    34.0,
+    3.6,
+    11.7,
     0
    ]
   },
@@ -840,8 +932,8 @@
    "id": "corporate_actions",
    "label": "Corporate actions (deals, earnings, leadership)",
    "heat": 117.55,
-   "baseline_per_window": 125.69,
-   "momentum": 0.94,
+   "baseline_per_window": 122.99,
+   "momentum": 0.96,
    "breadth": 9,
    "convergence": 4,
    "groups": [
@@ -892,7 +984,6 @@
     "7d12f5f956e397c4"
    ],
    "daily": [
-    10.8,
     24.84,
     5.75,
     41.18,
@@ -926,98 +1017,7 @@
     26.45,
     41.4,
     1.4,
-    5.85
-   ]
-  },
-  {
-   "id": "trade_tariffs",
-   "label": "Trade and tariffs",
-   "heat": 106.6,
-   "baseline_per_window": 97.05,
-   "momentum": 1.1,
-   "breadth": 5,
-   "convergence": 3,
-   "groups": [
-    "energy",
-    "legislative",
-    "us_federal"
-   ],
-   "items_in_window": 14,
-   "flagged": false,
-   "early_signal": false,
-   "top_phrases": [
-    [
-     "supply chain*",
-     6
-    ],
-    [
-     "tariff*",
-     5
-    ],
-    [
-     "export control*",
-     1
-    ],
-    [
-     "exporter*",
-     1
-    ],
-    [
-     "trade deal",
-     1
-    ],
-    [
-     "section 232",
-     1
-    ]
-   ],
-   "lean": {
-    "neutral": 11,
-    "tightening": 3
-   },
-   "top_items": [
-    "ceb393cf066890bf",
-    "988acffaff2f558f",
-    "e29515c156f84957",
-    "04c914f6ac1f89ba",
-    "481fa52e4b76fca5",
-    "d7adefeef86604df"
-   ],
-   "daily": [
-    0,
-    0,
-    0,
-    18.0,
-    187.38,
-    0,
-    0,
-    28.5,
-    12.0,
-    14.3,
-    0,
-    0,
-    0,
-    0,
-    19.8,
-    13.0,
-    37.0,
-    0,
-    0,
-    0,
-    0,
-    9.0,
-    9.9,
-    15.0,
-    4.05,
-    14.4,
     5.85,
-    0,
-    9.0,
-    14.5,
-    15.6,
-    29.9,
-    34.0,
-    3.6,
     0
    ]
   },
@@ -1025,8 +1025,8 @@
    "id": "macro_outlook",
    "label": "Growth and economic outlook",
    "heat": 100.0,
-   "baseline_per_window": 75.17,
-   "momentum": 1.33,
+   "baseline_per_window": 70.42,
+   "momentum": 1.42,
    "breadth": 7,
    "convergence": 3,
    "groups": [
@@ -1069,7 +1069,6 @@
     "603b4dbe40d99b9a"
    ],
    "daily": [
-    22.6,
     0,
     8.58,
     0,
@@ -1103,6 +1102,7 @@
     32.15,
     29.5,
     0,
+    0,
     0
    ]
   },
@@ -1110,8 +1110,8 @@
    "id": "climate_environment",
    "label": "Climate and environment",
    "heat": 78.15,
-   "baseline_per_window": 94.2,
-   "momentum": 0.83,
+   "baseline_per_window": 92.25,
+   "momentum": 0.85,
    "breadth": 5,
    "convergence": 4,
    "groups": [
@@ -1157,7 +1157,6 @@
     "e443746961d769be"
    ],
    "daily": [
-    18.8,
     0,
     15.05,
     11.0,
@@ -1191,6 +1190,7 @@
     7.0,
     29.9,
     5.95,
+    0,
     0
    ]
   },
@@ -1238,7 +1238,6 @@
     0,
     0,
     0,
-    0,
     102.0,
     0,
     0,
@@ -1269,6 +1268,7 @@
     18.0,
     18.0,
     5.4,
+    0,
     0
    ]
   },
@@ -1322,7 +1322,6 @@
     0,
     0,
     0,
-    0,
     222.78,
     8.1,
     0,
@@ -1353,6 +1352,7 @@
     28.6,
     3.15,
     4.1,
+    0,
     0
    ]
   },
@@ -1400,7 +1400,6 @@
     "b9ff0fe394f77c84"
    ],
    "daily": [
-    0,
     12.0,
     25.85,
     0,
@@ -1434,6 +1433,7 @@
     24.0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -1441,8 +1441,8 @@
    "id": "inflation_prices",
    "label": "Inflation and prices",
    "heat": 52.6,
-   "baseline_per_window": 55.73,
-   "momentum": 0.94,
+   "baseline_per_window": 50.98,
+   "momentum": 1.03,
    "breadth": 6,
    "convergence": 4,
    "groups": [
@@ -1485,7 +1485,6 @@
     "1ec106a52d84513f"
    ],
    "daily": [
-    19.0,
     0,
     0,
     22.0,
@@ -1518,6 +1517,7 @@
     1.1,
     26.0,
     9.0,
+    0,
     0,
     0
    ]
@@ -1560,7 +1560,6 @@
     "bbfa54be56749725"
    ],
    "daily": [
-    9.0,
     0,
     0,
     0,
@@ -1592,6 +1591,7 @@
     3.6,
     9.0,
     4.5,
+    0,
     0,
     0,
     0
@@ -1628,7 +1628,6 @@
     "cb352c0760c8b58b"
    ],
    "daily": [
-    0,
     10.2,
     0,
     13.97,
@@ -1660,6 +1659,7 @@
     0,
     0,
     9.0,
+    0,
     0,
     0,
     0
@@ -1868,7 +1868,7 @@
      ]
     },
     {
-     "term": "aamodt litigation",
+     "term": "extension certain",
      "kind": "topic",
      "recent": 3,
      "baseline": 0,
@@ -1976,7 +1976,7 @@
      ]
     },
     {
-     "term": "matter detector",
+     "term": "lux-zeplin dark",
      "kind": "topic",
      "recent": 2,
      "baseline": 0,
@@ -1989,7 +1989,7 @@
      ]
     },
     {
-     "term": "lux-zeplin dark",
+     "term": "matter detector",
      "kind": "topic",
      "recent": 2,
      "baseline": 0,
@@ -2098,38 +2098,10 @@
     {
      "term": "Security Council",
      "kind": "name",
-     "recent": 48,
-     "baseline": 20,
-     "lift": 9.5,
-     "score": 36.83,
-     "new": false,
-     "examples": [
-      "42e82572e6b6c344",
-      "24092be71aae6865",
-      "53915c41d023889a"
-     ]
-    },
-    {
-     "term": "security",
-     "kind": "topic",
-     "recent": 50,
-     "baseline": 20,
-     "lift": 9.9,
-     "score": 23.25,
-     "new": false,
-     "examples": [
-      "42e82572e6b6c344",
-      "24092be71aae6865",
-      "53915c41d023889a"
-     ]
-    },
-    {
-     "term": "council",
-     "kind": "topic",
-     "recent": 50,
-     "baseline": 20,
-     "lift": 9.9,
-     "score": 23.25,
+     "recent": 47,
+     "baseline": 21,
+     "lift": 8.8,
+     "score": 34.21,
      "new": false,
      "examples": [
       "42e82572e6b6c344",
@@ -2278,6 +2250,32 @@
      "examples": [
       "7bf1f1e530038889",
       "5b5545fe096fa420"
+     ]
+    },
+    {
+     "term": "republic congo",
+     "kind": "topic",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "42e82572e6b6c344",
+      "654ece077c660640"
+     ]
+    },
+    {
+     "term": "council renews",
+     "kind": "topic",
+     "recent": 2,
+     "baseline": 0,
+     "lift": 20.0,
+     "score": 21.97,
+     "new": true,
+     "examples": [
+      "42e82572e6b6c344",
+      "78497afb8847a1df"
      ]
     }
    ],
@@ -2451,7 +2449,7 @@
      ]
     },
     {
-     "term": "aamodt litigation",
+     "term": "extension certain",
      "kind": "topic",
      "recent": 3,
      "baseline": 0,
@@ -2465,7 +2463,7 @@
      ]
     },
     {
-     "term": "extension certain",
+     "term": "aamodt litigation",
      "kind": "topic",
      "recent": 3,
      "baseline": 0,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:46:04+00:00",
+ "generated": "2026-12-21T11:57:50+00:00",
  "congress": 119,
  "count": 400,
  "stages": {
@@ -10,6 +10,138 @@
   "5": "Law"
  },
  "bills": [
+  {
+   "id": "119-hr-9600",
+   "label": "H.R. 9600",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9600",
+   "title": "An Act to approve the location of a commemorative work for Thomas Paine, America’s indispensable and unsung Founding Father.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T22:49:01+00:00",
+     "what": "Senate amendment to House bill",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr9600eas",
+     "item_id": "3cefb599a7954199",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T22:49:01+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-1316",
+   "label": "S. 1316",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+   "title": "Strong Communities Act of 2025",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T22:49:01+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s1316es",
+     "item_id": "8af64de78a3e9738",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T22:49:01+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-2019",
+   "label": "S. 2019",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2019",
+   "title": "Taskforce for Recognizing and Averting Payment Scams Act",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T22:49:01+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s2019es",
+     "item_id": "d0338cbe80671d07",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T22:49:01+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-8",
+   "label": "S. 8",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/8",
+   "title": "American Glove Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T22:48:04+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s8es",
+     "item_id": "927cef509347b34a",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T22:48:04+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-6088",
+   "label": "S. 6088",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "title": "Export Controls Modernization Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T22:48:03+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6088es",
+     "item_id": "93bde7c7a37cc5cb",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T22:48:03+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-s-1874",
+   "label": "S. 1874",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1874",
+   "title": "Title VIII Nursing Workforce Reauthorization Act of 2026",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-20T22:48:03+00:00",
+     "what": "Passed Senate (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s1874es",
+     "item_id": "51b31f8318c82c47",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-20T22:48:03+00:00",
+   "stage_label": "Passed one chamber"
+  },
   {
    "id": "119-hr-6207",
    "label": "H.R. 6207",
@@ -9677,148 +9809,6 @@
    "quiet": false,
    "last_activity": "2026-12-11T03:57:00+00:00",
    "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11281",
-   "label": "H.R. 11281",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11281",
-   "title": "EXIM Speed for Small Business Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:57:00+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11281ih",
-     "item_id": "deb4b0c35dfe483f",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:57:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11282",
-   "label": "H.R. 11282",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11282",
-   "title": "CTEP Reauthorization and PPE Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:57:00+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11282ih",
-     "item_id": "908b3defd76ceb69",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:57:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11283",
-   "label": "H.R. 11283",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11283",
-   "title": "EXIM Support For Small Business Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-11T03:57:00+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11283ih",
-     "item_id": "a1be99c01b39486a",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-11T03:57:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5224",
-   "label": "S. 5224",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5224",
-   "title": "Runway Surface Awareness and Focused, Effective Training and Technology Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:17:00+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5224es",
-     "item_id": "cd4cd30170d04460",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-05T06:29:01+00:00",
-     "what": "Reported in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5224rs",
-     "item_id": "175d566eb27d9ec7",
-     "quiet": true,
-     "doc_type": "bill:committee"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:17:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-s-2378",
-   "label": "S. 2378",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2378",
-   "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:15:01+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s2378es",
-     "item_id": "1cc62c7441627f8c",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:15:01+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-s-380",
-   "label": "S. 380",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
-   "title": "Rural Obstetrics Readiness Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-11T03:15:01+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s380es",
-     "item_id": "98b6e5d2046a60f2",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-11T03:15:01+00:00",
-   "stage_label": "Passed one chamber"
   }
  ]
 }

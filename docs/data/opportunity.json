@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:46:04+00:00",
+ "updated": "2026-12-21T11:57:50+00:00",
  "board": [
   {
    "ticker": "COHR",
@@ -261,136 +261,6 @@
    }
   },
   {
-   "ticker": "OIG",
-   "company": "Orion180 Insurance Group Inc.",
-   "sector": "Insurance",
-   "industry": "Insurance Agents, Brokers & Service",
-   "score": 3,
-   "families": [
-    "insiders",
-    "trend",
-    "volume"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "DEUTSCH ROBERT V (Director) bought $149,594 on 2026-11-20",
-      "value": 149593.69,
-      "who": "DEUTSCH ROBERT V",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1101998/0001493152-26-053773.txt"
-     },
-     {
-      "text": "DEUTSCH ROBERT V (Director) bought $149,594 on 2026-11-20",
-      "value": 149593.69,
-      "who": "DEUTSCH ROBERT V",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2124472/0001493152-26-053773.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 52"
-     }
-    ],
-    "volume": [
-     {
-      "text": "volume 2.26x its 20-day average"
-     }
-    ]
-   },
-   "tech": {
-    "close": 10.19,
-    "chg_5d": 3.0,
-    "chg_20d": -0.9,
-    "rsi": 52,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 9.47,
-    "high_20d": 10.97,
-    "atr_pct": 5.9,
-    "typical_10d_move_pct": 4.4,
-    "vol_ratio": 2.26,
-    "dollar_vol_20d_m": 3.0,
-    "days": 65,
-    "uptrend": true,
-    "volume_surge": true
-   }
-  },
-  {
-   "ticker": "CCAP",
-   "company": "Crescent Capital BDC, Inc.",
-   "sector": null,
-   "industry": "",
-   "score": 3,
-   "families": [
-    "insiders",
-    "trend",
-    "volume"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Chung Henry (Director, President) bought $88,380 on 2026-11-20",
-      "value": 88380.0,
-      "who": "Chung Henry",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1633336/0001193125-26-472359.txt"
-     },
-     {
-      "text": "Barrios Erik G (Chief Compliance Officer) bought $24,775 on 2026-11-23",
-      "value": 24775.0,
-      "who": "Barrios Erik G",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1633336/0001193125-26-472364.txt"
-     },
-     {
-      "text": "Barrios Erik G (Chief Compliance Officer) bought $24,775 on 2026-11-23",
-      "value": 24775.0,
-      "who": "Barrios Erik G",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1732974/0001193125-26-472364.txt"
-     },
-     {
-      "text": "Chung Henry (Director, President) bought $88,380 on 2026-11-20",
-      "value": 88380.0,
-      "who": "Chung Henry",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2010011/0001193125-26-472359.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 53"
-     }
-    ],
-    "volume": [
-     {
-      "text": "volume 1.86x its 20-day average"
-     }
-    ]
-   },
-   "tech": {
-    "close": 9.84,
-    "chg_5d": 1.4,
-    "chg_20d": -1.3,
-    "rsi": 53,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 9.37,
-    "high_20d": 10.25,
-    "atr_pct": 2.7,
-    "typical_10d_move_pct": 4.5,
-    "vol_ratio": 1.86,
-    "dollar_vol_20d_m": 2.5,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": true
-   }
-  },
-  {
    "ticker": "PUSA",
    "company": "Powerus Corp",
    "sector": null,
@@ -644,18 +514,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-075874.txt"
      },
      {
-      "text": "Troim Tor Olav (Director) bought $30,451,500 on 2026-11-20",
-      "value": 30451500.0,
+      "text": "Troim Tor Olav (Director) bought $2,087,850 on 2026-11-27",
+      "value": 2087850.0,
       "who": "Troim Tor Olav",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1709630/0001628280-26-075382.txt"
+      "date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709630/0001628280-26-076150.txt"
      },
      {
-      "text": "Troim Tor Olav (Director) bought $30,451,500 on 2026-11-20",
-      "value": 30451500.0,
+      "text": "Troim Tor Olav (Director) bought $2,087,850 on 2026-11-27",
+      "value": 2087850.0,
       "who": "Troim Tor Olav",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-075382.txt"
+      "date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-076150.txt"
      }
     ],
     "trend": [
@@ -748,13 +618,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "HAWKINS JAMES B (Director) bought $104,700 on 2026-11-20",
-      "value": 104700.0,
-      "who": "HAWKINS JAMES B",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1362190/0000898243-26-000031.txt"
-     },
-     {
       "text": "HAWKINS JAMES B (Director) bought $57,500 on 2026-11-23",
       "value": 57500.0,
       "who": "HAWKINS JAMES B",
@@ -762,18 +625,25 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1362190/0000898243-26-000031.txt"
      },
      {
-      "text": "HAWKINS JAMES B (Director) bought $104,700 on 2026-11-20",
-      "value": 104700.0,
-      "who": "HAWKINS JAMES B",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/898243/0000898243-26-000031.txt"
-     },
-     {
       "text": "HAWKINS JAMES B (Director) bought $57,500 on 2026-11-23",
       "value": 57500.0,
       "who": "HAWKINS JAMES B",
       "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/898243/0000898243-26-000031.txt"
+     },
+     {
+      "text": "HAWKINS JAMES B (Director) bought $76,520 on 2026-12-11",
+      "value": 76519.8,
+      "who": "HAWKINS JAMES B",
+      "date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1362190/0000898243-26-000036.txt"
+     },
+     {
+      "text": "HAWKINS JAMES B (Director) bought $25,400 on 2026-12-16",
+      "value": 25400.0,
+      "who": "HAWKINS JAMES B",
+      "date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1362190/0000898243-26-000042.txt"
      }
     ],
     "trend": [
@@ -949,11 +819,6 @@
       "text": "SEC: SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
       "date": "2026-12-04"
-     },
-     {
-      "text": "GovInfo: S. Hrg. 119-192 - THE FREEDOM OF INFORMATION ACT: PERSPECTIVES FROM PUBLIC REQUESTERS",
-      "url": "https://www.govinfo.gov/app/details/CHRG-119shrg61881",
-      "date": "2026-11-20"
      }
     ],
     "trend": [
@@ -994,13 +859,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "Simanovsky Michael (Director, 10% owner) bought $3,162,130 on 2026-11-20",
-      "value": 3162130.0,
-      "who": "Simanovsky Michael",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1043000/0000895345-26-000505.txt"
-     },
-     {
       "text": "Simanovsky Michael (Director, 10% owner) bought $1,391,370 on 2026-11-23",
       "value": 1391370.02,
       "who": "Simanovsky Michael",
@@ -1015,10 +873,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1043000/0000895345-26-000505.txt"
      },
      {
-      "text": "Simanovsky Michael (Director, 10% owner) bought $3,162,130 on 2026-11-20",
-      "value": 3162130.0,
+      "text": "Simanovsky Michael (Director, 10% owner) bought $1,391,370 on 2026-11-23",
+      "value": 1391370.02,
       "who": "Simanovsky Michael",
-      "date": "2026-11-20",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596522/0000895345-26-000505.txt"
+     },
+     {
+      "text": "Simanovsky Michael (Director, 10% owner) bought $496,050 on 2026-11-24",
+      "value": 496050.0,
+      "who": "Simanovsky Michael",
+      "date": "2026-11-24",
       "url": "https://www.sec.gov/Archives/edgar/data/1596522/0000895345-26-000505.txt"
      }
     ],
@@ -1413,20 +1278,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $1,149,062 on 2026-11-20",
-      "value": 1149062.4,
-      "who": "BIGLARI, SARDAR",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
-     },
-     {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $4,849,914 on 2026-11-20",
-      "value": 4849914.1,
-      "who": "BIGLARI, SARDAR",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
-     },
-     {
       "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $2,914,380 on 2026-11-23",
       "value": 2914380.36,
       "who": "BIGLARI, SARDAR",
@@ -1434,11 +1285,25 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003247.txt"
      },
      {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $1,149,062 on 2026-11-20",
-      "value": 1149062.4,
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $2,914,380 on 2026-11-23",
+      "value": 2914380.36,
       "who": "BIGLARI, SARDAR",
-      "date": "2026-11-20",
+      "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/1334429/0000921895-26-003247.txt"
+     },
+     {
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $2,914,380 on 2026-11-23",
+      "value": 2914380.36,
+      "who": "BIGLARI, SARDAR",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334430/0000921895-26-003247.txt"
+     },
+     {
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $2,914,380 on 2026-11-23",
+      "value": 2914380.36,
+      "who": "BIGLARI, SARDAR",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726173/0000921895-26-003247.txt"
      }
     ],
     "trend": [
@@ -1549,72 +1414,6 @@
     "typical_10d_move_pct": 6.6,
     "vol_ratio": 1.01,
     "dollar_vol_20d_m": 390.1,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "CSQR",
-   "company": "Csquare, Inc.",
-   "sector": "Software & IT services",
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "BROOKFIELD Corp /ON/ (10% owner) bought $4,299,980 on 2026-11-20",
-      "value": 4299980.22,
-      "who": "BROOKFIELD Corp /ON/",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1001085/0000950142-26-003149.txt"
-     },
-     {
-      "text": "BROOKFIELD Corp /ON/ (10% owner) bought $4,299,980 on 2026-11-20",
-      "value": 4299980.22,
-      "who": "BROOKFIELD Corp /ON/",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2105398/0000950142-26-003149.txt"
-     },
-     {
-      "text": "BROOKFIELD Corp /ON/ (10% owner) bought $4,299,980 on 2026-11-20",
-      "value": 4299980.22,
-      "who": "BROOKFIELD Corp /ON/",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2143338/0000950142-26-003149.txt"
-     },
-     {
-      "text": "BROOKFIELD Corp /ON/ (10% owner) bought $4,299,980 on 2026-11-20",
-      "value": 4299980.22,
-      "who": "BROOKFIELD Corp /ON/",
-      "date": "2026-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2143874/0000950142-26-003149.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 59"
-     }
-    ]
-   },
-   "tech": {
-    "close": 17.1,
-    "chg_5d": 12.9,
-    "chg_20d": 12.6,
-    "rsi": 59,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 13.86,
-    "high_20d": 17.31,
-    "atr_pct": 5.3,
-    "typical_10d_move_pct": 7.3,
-    "vol_ratio": 0.81,
-    "dollar_vol_20d_m": 24.2,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -2187,49 +1986,6 @@
    }
   },
   {
-   "ticker": "DG",
-   "company": "DOLLAR GENERAL CORP",
-   "sector": "Retail & consumer",
-   "industry": "Retail-Variety Stores",
-   "score": 2,
-   "families": [
-    "gov_mention",
-    "trend"
-   ],
-   "evidence": {
-    "gov_mention": [
-     {
-      "text": "FTC: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
-      "date": "2026-11-20"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 59"
-     }
-    ]
-   },
-   "tech": {
-    "close": 141.21,
-    "chg_5d": 2.1,
-    "chg_20d": 5.8,
-    "rsi": 59,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 126.71,
-    "high_20d": 143.54,
-    "atr_pct": 3.3,
-    "typical_10d_move_pct": 2.8,
-    "vol_ratio": 0.94,
-    "dollar_vol_20d_m": 416.3,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
    "ticker": "TSLA",
    "company": "Tesla, Inc.",
    "sector": "Autos & transport equipment",
@@ -2272,6 +2028,194 @@
     "typical_10d_move_pct": 3.5,
     "vol_ratio": 0.99,
     "dollar_vol_20d_m": 14299.4,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "PERI",
+   "company": "Perion Network Ltd.",
+   "sector": "Software & IT services",
+   "industry": "Services-Computer Programming Services",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "volume"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270333: Anuj Khanna Sohum; Perion Network Ltd.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270333",
+      "date": "2026-12-04"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 2.19x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 11.64,
+    "chg_5d": 3.0,
+    "chg_20d": 5.1,
+    "rsi": 73,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 11.03,
+    "high_20d": 11.78,
+    "atr_pct": 0.8,
+    "typical_10d_move_pct": 3.1,
+    "vol_ratio": 2.19,
+    "dollar_vol_20d_m": 11.5,
+    "days": 78,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "PG",
+   "company": "PROCTER & GAMBLE Co",
+   "sector": "Chemicals & materials",
+   "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "score": 2,
+   "families": [
+    "politicians",
+    "trend"
+   ],
+   "evidence": {
+    "politicians": [
+     {
+      "text": "Lloyd Doggett (D-TX37) bought $1,001 - $15,000 on 2026-11-16",
+      "date": "2026-11-16",
+      "who": "Lloyd Doggett",
+      "overlap": 0,
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+     },
+     {
+      "text": "Maria Elvira Salazar (R-FL27) bought $1,001 - $15,000 on 2026-10-23",
+      "date": "2026-10-23",
+      "who": "Maria Elvira Salazar",
+      "overlap": 0,
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
+     },
+     {
+      "text": "Maria Elvira Salazar (R-FL27) bought $1,001 - $15,000 on 2026-10-23",
+      "date": "2026-10-23",
+      "who": "Maria Elvira Salazar",
+      "overlap": 0,
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 59"
+     }
+    ]
+   },
+   "tech": {
+    "close": 174.28,
+    "chg_5d": 0.7,
+    "chg_20d": 3.8,
+    "rsi": 59,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 167.49,
+    "high_20d": 178.24,
+    "atr_pct": 1.5,
+    "typical_10d_move_pct": 2.3,
+    "vol_ratio": 1.33,
+    "dollar_vol_20d_m": 1694.0,
+    "days": 78,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "LNG",
+   "company": "Cheniere Energy, Inc.",
+   "sector": "Utilities & power",
+   "industry": "Natural Gas Distribution",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "volume"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "Dept. of Energy: Energy Department Approves Additional LNG Exports from Corpus Christi LNG",
+      "url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+      "date": "2026-12-01"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 2.54x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 306.63,
+    "chg_5d": -0.8,
+    "chg_20d": 3.8,
+    "rsi": 49,
+    "above_sma20": false,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 291,
+    "high_20d": 329.94,
+    "atr_pct": 2.7,
+    "typical_10d_move_pct": 4.3,
+    "vol_ratio": 2.54,
+    "dollar_vol_20d_m": 1538.3,
+    "days": 78,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "CHRW",
+   "company": "C. H. ROBINSON WORLDWIDE, INC.",
+   "sector": "Transportation & logistics",
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270121: C.H. Robinson Worldwide, Inc.; RXO, Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270121",
+      "date": "2026-12-15"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 52"
+     }
+    ]
+   },
+   "tech": {
+    "close": 143.14,
+    "chg_5d": 0.1,
+    "chg_20d": 3.8,
+    "rsi": 52,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 133.21,
+    "high_20d": 149.49,
+    "atr_pct": 4.1,
+    "typical_10d_move_pct": 5.2,
+    "vol_ratio": 1.31,
+    "dollar_vol_20d_m": 310.5,
     "days": 78,
     "uptrend": true,
     "volume_surge": false
@@ -2349,8 +2293,8 @@
    "players": [
     "KDK",
     "AEYE",
-    "CSQR",
-    "PERI"
+    "PERI",
+    "ECX"
    ],
    "rank_score": 8.6
   },
@@ -2427,7 +2371,6 @@
    "gov_money_m": 0,
    "players": [
     "ILPT",
-    "TRTX",
     "BFS"
    ],
    "rank_score": 2.8
@@ -3435,9 +3378,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": -2.5,
-    "m1": -20.0,
-    "y1": -47.7,
+    "d7": -3.5,
+    "m1": -25.8,
+    "y1": -49.7,
     "source": "CoinPaprika"
    },
    {
@@ -3445,9 +3388,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 5.3,
-    "m1": -5.7,
-    "y1": -48.4,
+    "d7": 3.2,
+    "m1": -12.7,
+    "y1": -51.0,
     "source": "CoinPaprika"
    },
    {
@@ -3479,12 +3422,12 @@
  },
  "notes": {
   "prices": {
-   "calls": 5,
-   "days_added": 5,
-   "days_held": 83
+   "calls": 4,
+   "days_added": 4,
+   "days_held": 82
   },
   "contracts": "22 new awards (started in 90 days) of $25M+, 3 matched to listed companies",
-  "insiders": "4625 open-market purchases in 60 days, all companies",
+  "insiders": "4621 open-market purchases in 60 days, all companies",
   "sector_coverage": "451 of 3529 liquid stocks have a sector code so far"
  },
  "errors": [],

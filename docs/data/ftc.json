@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:49:58+00:00",
+ "generated": "2026-12-21T12:02:17+00:00",
  "watch": [
   {
    "id": "df726a3ad253257f",
@@ -282,24 +282,6 @@
    "crypto": false
   },
   {
-   "id": "e549c1060acee29a",
-   "title": "20270486: Anglo American plc; Teck Resources Limited",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "TECK",
-     "company": "TECK RESOURCES LTD",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
    "id": "cdb85842a9ce15c8",
    "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
@@ -373,6 +355,24 @@
      "company": "MAXCYTE, INC.",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e549c1060acee29a",
+   "title": "20270486: Anglo American plc; Teck Resources Limited",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TECK",
+     "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -871,13 +871,13 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
      "how": "name"
     },
     {
-     "ticker": "XYZ",
-     "company": "Block, Inc.",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -1106,14 +1106,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }
@@ -1548,24 +1548,6 @@
    "crypto": false
   },
   {
-   "id": "e549c1060acee29a",
-   "title": "20270486: Anglo American plc; Teck Resources Limited",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "TECK",
-     "company": "TECK RESOURCES LTD",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
    "id": "cdb85842a9ce15c8",
    "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
@@ -1661,6 +1643,24 @@
      "company": "MAXCYTE, INC.",
      "how": "name",
      "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e549c1060acee29a",
+   "title": "20270486: Anglo American plc; Teck Resources Limited",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TECK",
+     "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -2390,13 +2390,13 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "XYZ",
+     "company": "Block, Inc.",
      "how": "name"
     },
     {
-     "ticker": "XYZ",
-     "company": "Block, Inc.",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -2801,14 +2801,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }
