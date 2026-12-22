@@ -24041,26 +24041,6 @@
   },
   "rules": "40cc0502e4"
  },
- "fbbef876bb212a46": {
-  "at": "2026-12-14T13:00:00+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 212,
-   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "4f52cd14d467017d": {
-  "at": "2026-12-14T13:00:00+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 212,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "33e34d79725936fb": {
   "at": "2026-12-15T12:48:42+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg57725/html/CHRG-118shrg57725.htm",
@@ -29115,6 +29095,314 @@
     }
    ],
    "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2025-05-20/mods.xml"
+  },
+  "rules": "40cc0502e4"
+ },
+ "1d2e1e724c3c63b9": {
+  "at": "2026-12-22T11:56:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65790/html/CHRG-119hhrg65790.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 15810,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 229,
+     "per_10k_words": 144.8
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 37,
+     "per_10k_words": 23.4
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 10,
+     "per_10k_words": 6.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Kiley",
+     "turns": 26
+    },
+    {
+     "name": "Ms. Knox",
+     "turns": 16
+    },
+    {
+     "name": "Ms. Bonamici",
+     "turns": 13
+    },
+    {
+     "name": "Ms. Blatt",
+     "turns": 11
+    },
+    {
+     "name": "Mr. Sohoni",
+     "turns": 11
+    }
+   ],
+   "terms": [
+    {
+     "term": "professional development",
+     "count": 23
+    },
+    {
+     "term": "critical thinking",
+     "count": 21
+    },
+    {
+     "term": "west virginia",
+     "count": 11
+    },
+    {
+     "term": "department of education",
+     "count": 11
+    },
+    {
+     "term": "special education",
+     "count": 8
+    },
+    {
+     "term": "lesson plans",
+     "count": 7
+    },
+    {
+     "term": "student achievement",
+     "count": 7
+    },
+    {
+     "term": "teachers need",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "According to a report from the Center for Democracy and Technology, 86 percent of students and teachers used AI in the last school year, but less than half of teachers and students received either professional development on AI or guidance for its use in schools.",
+    "The Department of Education should play a pivotal role in helping to close achievement gaps so all students can have access to high-quality public education, and that includes funding professional development.",
+    "There must be caution in implementing AI in our children's education, and to minimize risks the students and teachers need appropriate tools and resources to educate responsibly in a world increasingly driven by technology."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 4,
+     "word": "artificial intelligence",
+     "quote": "Artificial intelligence has unprecedented potential to aid teachers and enrich education, but that potential must be analyzed soberly, with a clear view of the potential risks."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "There",
+    "What",
+    "You",
+    "Yes",
+    "Education",
+    "Microsoft",
+    "They",
+    "State",
+    "Our",
+    "America",
+    "Department",
+    "Mrs",
+    "Without",
+    "Well",
+    "How",
+    "Then",
+    "Teachers",
+    "Committee",
+    "Ranking Member Bonamici",
+    "Teach",
+    "One",
+    "Subcommittee",
+    "Right",
+    "West Virginia",
+    "Okay",
+    "When",
+    "For",
+    "With",
+    "Congress",
+    "Office",
+    "First",
+    "ICE",
+    "According",
+    "However",
+    "Let",
+    "Technology",
+    "Ranking Member",
+    "Federal",
+    "OET"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65790/html/CHRG-119hhrg65790.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "465c5afa97442158": {
+  "at": "2026-12-22T11:56:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66046/html/CHRG-119hhrg66046.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17729,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 56,
+     "per_10k_words": 31.6
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 29,
+     "per_10k_words": 16.4
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 9,
+     "per_10k_words": 5.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Stroup",
+     "turns": 33
+    },
+    {
+     "name": "Mr. Goel",
+     "turns": 31
+    },
+    {
+     "name": "Mr. Hudson",
+     "turns": 26
+    },
+    {
+     "name": "Ms. Azocar",
+     "turns": 26
+    },
+    {
+     "name": "Mrs. Cammack",
+     "turns": 12
+    }
+   ],
+   "terms": [
+    {
+     "term": "streamlining act",
+     "count": 22
+    },
+    {
+     "term": "licensing process",
+     "count": 17
+    },
+    {
+     "term": "satellite industry",
+     "count": 14
+    },
+    {
+     "term": "space economy",
+     "count": 13
+    },
+    {
+     "term": "sat streamlining act",
+     "count": 13
+    },
+    {
+     "term": "carter of louisiana",
+     "count": 12
+    },
+    {
+     "term": "national security",
+     "count": 11
+    },
+    {
+     "term": "satellite technology",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "Since the first version of the SAT Streamlining Act was introduced a few short years ago, the FCC has undertaken several initiatives to modernize space, including a notice of proposed rulemaking currently under consideration at the Commission that aims to modernize the licensing process.",
+    "The SAT Streamlining Act does just that by clarifying the FCC's role in space and strengthening its statutory authority in reviewing satellite and Earth station applications, ensuring a more efficient, predictable, and timely licensing process.",
+    "As a citizen and as a participant in the satellite industry, funding for satellites and for advancement of space infrastructure is critical to the future of the U.S. space economy."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 4,
+     "word": "data center*",
+     "quote": "We are also hearing more about space-based enterprise communication services and orbital data centers."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "FCC",
+    "Iridium",
+    "China",
+    "United States",
+    "They",
+    "Mrs",
+    "Federal",
+    "Congress",
+    "Carter",
+    "Louisiana",
+    "You",
+    "Earth",
+    "American",
+    "What",
+    "SAT Streamlining Act",
+    "There",
+    "Well",
+    "Yes",
+    "Americans",
+    "Congressman",
+    "Yeah",
+    "How",
+    "Members",
+    "GPS",
+    "Ranking Member Pallone",
+    "Congresswoman",
+    "When",
+    "While",
+    "Government",
+    "Satellite",
+    "With",
+    "Chinese",
+    "NTIA",
+    "These",
+    "Goil",
+    "Communications",
+    "Technology",
+    "Satellites",
+    "California"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66046/html/CHRG-119hhrg66046.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "fbbef876bb212a46": {
+  "at": "2026-12-22T11:56:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 212,
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt816/html/CRPT-119hrpt816.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4f52cd14d467017d": {
+  "at": "2026-12-22T11:56:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 212,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
   },
   "rules": "40cc0502e4"
  }

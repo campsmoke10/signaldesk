@@ -11609,6 +11609,135 @@
      "amount": "$1,001 - $15,000"
     }
    ]
+  },
+  "20036884": {
+   "last": "James",
+   "first": "John",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "MI10",
+   "year": "2026",
+   "filed": "2026-12-18",
+   "doc_id": "20036884",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20038037": {
+   "last": "Newhouse",
+   "first": "Dan",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "WA04",
+   "year": "2026",
+   "filed": "2026-12-18",
+   "doc_id": "20038037",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Edward Jones IRA SP Evergy, Inc. (EVRG)",
+     "ticker": "EVRG",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-11",
+     "notified": "2026-12-11",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Edward Jones IRA SP Nike, Inc. Common Stock (NKE)",
+     "ticker": "NKE",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-11",
+     "notified": "2026-12-11",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Edward Jones IRA SP Palo Alto Networks, Inc. (PANW)",
+     "ticker": "PANW",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-12-11",
+     "notified": "2026-12-11",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "9116452": {
+   "last": "Kustoff",
+   "first": "David",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN08",
+   "year": "2026",
+   "filed": "2026-12-16",
+   "doc_id": "9116452",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116446": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "9116446",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116447": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "9116447",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116448": {
+   "last": "Harshbarger",
+   "first": "Diana",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "TN01",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "9116448",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+   "status": "scanned",
+   "txns": []
+  },
+  "9116449": {
+   "last": "Malliotakis",
+   "first": "Nicole",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "NY11",
+   "year": "2026",
+   "filed": "2026-12-14",
+   "doc_id": "9116449",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+   "status": "scanned",
+   "txns": []
   }
  },
  "ticker_cik": {
@@ -26264,6 +26393,126 @@
    "sic": "2834",
    "desc": "Pharmaceutical Preparations",
    "name": "MARAVAI LIFESCIENCES HOLDINGS, INC."
+  },
+  "1711269": {
+   "sic": "4931",
+   "desc": "Electric & Other Services Combined",
+   "name": "Evergy, Inc."
+  },
+  "1901215": {
+   "sic": "3433",
+   "desc": "Heating Equipment, Except Electric & Warm Air Furnaces",
+   "name": "BRENX LTD."
+  },
+  "717538": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "ARROW FINANCIAL CORP"
+  },
+  "811589": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "FIRST BANCORP /NC/"
+  },
+  "2065812": {
+   "sic": "",
+   "desc": "",
+   "name": "FS Specialty Lending Fund"
+  },
+  "1680873": {
+   "sic": "5140",
+   "desc": "Wholesale-Groceries & Related Products",
+   "name": "HF Foods Group Inc."
+  },
+  "1021860": {
+   "sic": "3533",
+   "desc": "Oil & Gas Field Machinery & Equipment",
+   "name": "NOV Inc."
+  },
+  "1156041": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "ABUNDIA GLOBAL IMPACT GROUP, INC."
+  },
+  "881787": {
+   "sic": "6792",
+   "desc": "Oil Royalty Traders",
+   "name": "CROSS TIMBERS ROYALTY TRUST"
+  },
+  "827054": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "MICROCHIP TECHNOLOGY INC"
+  },
+  "1702780": {
+   "sic": "4841",
+   "desc": "Cable & Other Pay Television Services",
+   "name": "Optimum Communications, Inc."
+  },
+  "1258602": {
+   "sic": "6141",
+   "desc": "Personal Credit Institutions",
+   "name": "NELNET INC"
+  },
+  "1495320": {
+   "sic": "3100",
+   "desc": "Leather & Leather Products",
+   "name": "Vera Bradley, Inc."
+  },
+  "1564180": {
+   "sic": "4400",
+   "desc": "Water Transportation",
+   "name": "KNOT Offshore Partners LP"
+  },
+  "1958777": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "FibroBiologics, Inc."
+  },
+  "849395": {
+   "sic": "3241",
+   "desc": "Cement, Hydraulic",
+   "name": "CRH PUBLIC LTD CO"
+  },
+  "801961": {
+   "sic": "",
+   "desc": "",
+   "name": "ABERDEEN MUNICIPAL INCOME FUND"
+  },
+  "771856": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "CHAMPIONS ONCOLOGY, INC."
+  },
+  "1646188": {
+   "sic": "3663",
+   "desc": "Radio & Tv Broadcasting & Communications Equipment",
+   "name": "Ondas Inc."
+  },
+  "709283": {
+   "sic": "3572",
+   "desc": "Computer Storage Devices",
+   "name": "QUANTUM CORP /DE/"
+  },
+  "1277866": {
+   "sic": "1040",
+   "desc": "Gold and Silver Ores",
+   "name": "ENDEAVOUR SILVER CORP"
+  },
+  "1500412": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Ambiq Micro, Inc."
+  },
+  "1717115": {
+   "sic": "7370",
+   "desc": "Services-Computer Programming, Data Processing, Etc.",
+   "name": "Tempus AI, Inc."
+  },
+  "1683606": {
+   "sic": "7374",
+   "desc": "Services-Computer Processing & Data Preparation",
+   "name": "Cars.com Inc."
   }
  }
 }

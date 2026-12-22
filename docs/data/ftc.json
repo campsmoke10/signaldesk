@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:02:17+00:00",
+ "generated": "2026-12-22T12:00:27+00:00",
  "watch": [
   {
    "id": "df726a3ad253257f",
@@ -11,16 +11,16 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "ENS",
-     "company": "EnerSys",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
      "ticker": "ULBI",
      "company": "ULTRALIFE CORP",
      "how": "name",
      "role": "target"
+    },
+    {
+     "ticker": "ENS",
+     "company": "EnerSys",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -282,6 +282,60 @@
    "crypto": false
   },
   {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e549c1060acee29a",
+   "title": "20270486: Anglo American plc; Teck Resources Limited",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TECK",
+     "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "1c2ba72b3b58e30a",
+   "title": "20270135: Mass General Brigham Incorporated; Fallon Community Health Plan, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270135",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CYH",
+     "company": "COMMUNITY HEALTH SYSTEMS INC",
+     "how": "name",
+     "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "cdb85842a9ce15c8",
    "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
@@ -335,60 +389,6 @@
     {
      "ticker": "TBBK",
      "company": "Bancorp, Inc.",
-     "how": "name",
-     "role": null
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "e549c1060acee29a",
-   "title": "20270486: Anglo American plc; Teck Resources Limited",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "TECK",
-     "company": "TECK RESOURCES LTD",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "1c2ba72b3b58e30a",
-   "title": "20270135: Mass General Brigham Incorporated; Fallon Community Health Plan, Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270135",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "CYH",
-     "company": "COMMUNITY HEALTH SYSTEMS INC",
      "how": "name",
      "role": null
     }
@@ -866,8 +866,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     },
     {
@@ -876,8 +876,8 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     }
    ],
@@ -1147,6 +1147,17 @@
  ],
  "all": [
   {
+   "id": "047ffa72a2a2929c",
+   "title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+   "date": "2026-12-21",
+   "action": "other",
+   "action_label": "Other FTC news",
+   "why": "",
+   "companies": [],
+   "crypto": false
+  },
+  {
    "id": "5ebee6e73f8710ff",
    "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
@@ -1178,16 +1189,16 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "ENS",
-     "company": "EnerSys",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
      "ticker": "ULBI",
      "company": "ULTRALIFE CORP",
      "how": "name",
      "role": "target"
+    },
+    {
+     "ticker": "ENS",
+     "company": "EnerSys",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -1548,6 +1559,60 @@
    "crypto": false
   },
   {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e549c1060acee29a",
+   "title": "20270486: Anglo American plc; Teck Resources Limited",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TECK",
+     "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "1c2ba72b3b58e30a",
+   "title": "20270135: Mass General Brigham Incorporated; Fallon Community Health Plan, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270135",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "CYH",
+     "company": "COMMUNITY HEALTH SYSTEMS INC",
+     "how": "name",
+     "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
    "id": "cdb85842a9ce15c8",
    "title": "20270291: Salesforce, Inc.; Cresta Intelligence Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270291",
@@ -1623,60 +1688,6 @@
     {
      "ticker": "TBBK",
      "company": "Bancorp, Inc.",
-     "how": "name",
-     "role": null
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "e549c1060acee29a",
-   "title": "20270486: Anglo American plc; Teck Resources Limited",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "TECK",
-     "company": "TECK RESOURCES LTD",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "1c2ba72b3b58e30a",
-   "title": "20270135: Mass General Brigham Incorporated; Fallon Community Health Plan, Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270135",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "CYH",
-     "company": "COMMUNITY HEALTH SYSTEMS INC",
      "how": "name",
      "role": null
     }
@@ -2385,8 +2396,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     },
     {
@@ -2395,8 +2406,8 @@
      "how": "name"
     },
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     }
    ],

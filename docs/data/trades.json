@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:57:50+00:00",
+ "generated": "2026-12-22T11:56:10+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -4187,6 +4187,173 @@
   {
    "kind": "congress",
    "chamber": "House",
+   "member": "Dan Newhouse",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WA04",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    },
+    {
+     "id": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "filed": "2026-12-18",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Edward Jones IRA SP Evergy, Inc. (EVRG)",
+   "ticker": "EVRG",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "amount": "$1,001 - $15,000",
+   "company": "Evergy, Inc.",
+   "sic": "4931",
+   "sic_desc": "Electric & Other Services Combined",
+   "days_to_file": 7,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Electric, gas and water utilities",
+    "committees": [],
+    "broad": [
+     "HSAP"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Dan Newhouse",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WA04",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    },
+    {
+     "id": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "filed": "2026-12-18",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Edward Jones IRA SP Nike, Inc. Common Stock (NKE)",
+   "ticker": "NKE",
+   "asset_type": "ST",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "amount": "$1,001 - $15,000",
+   "company": "NIKE, Inc.",
+   "sic": "3021",
+   "sic_desc": "Rubber & Plastics Footwear",
+   "days_to_file": 7,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [
+     "HSAP"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Dan Newhouse",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "WA04",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSAP",
+     "name": "House Committee on Appropriations"
+    },
+    {
+     "id": "HSZS",
+     "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party"
+    }
+   ],
+   "filed": "2026-12-18",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Edward Jones IRA SP Palo Alto Networks, Inc. (PANW)",
+   "ticker": "PANW",
+   "asset_type": "ST",
+   "type": "Partial sale",
+   "date": "2026-12-11",
+   "amount": "$1,001 - $15,000",
+   "company": "Palo Alto Networks Inc",
+   "sic": "3577",
+   "sic_desc": "Computer Peripheral Equipment, NEC",
+   "days_to_file": 7,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Computers and office equipment",
+    "committees": [],
+    "broad": [
+     "HSAP"
+    ],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "John James",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "MI10",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-18",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+   "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
    "member": "Thomas H. Kean, Jr.",
    "matched": true,
    "party": "Republican",
@@ -4558,6 +4725,35 @@
   {
    "kind": "congress",
    "chamber": "House",
+   "member": "David Kustoff",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN08",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "filed": "2026-12-16",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
    "member": "Grace Meng",
    "matched": true,
    "party": "Democrat",
@@ -4849,6 +5045,93 @@
   {
    "kind": "congress",
    "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Diana Harshbarger",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "TN01",
+   "committees": [
+    {
+     "id": "HSIF",
+     "name": "House Committee on Energy and Commerce"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+   "report_status": "scanned",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
    "member": "Jonathan L. Jackson",
    "matched": true,
    "party": "Democrat",
@@ -4866,6 +5149,39 @@
    "filed": "2026-12-14",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
    "report_status": "unparsed",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": null,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "committees": [],
+    "broad": [],
+    "meetings": [],
+    "industry": null
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Nicole Malliotakis",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "NY11",
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    },
+    {
+     "id": "JSEC",
+     "name": "Joint Economic Committee"
+    }
+   ],
+   "filed": "2026-12-14",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+   "report_status": "scanned",
    "company": null,
    "sic": null,
    "sic_desc": null,
@@ -12849,160 +13165,6 @@
    "filed": "2026-09-23",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116342.pdf",
    "report_status": "scanned",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Sheri Biggs",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "SC03",
-   "committees": [
-    {
-     "id": "HSFA",
-     "name": "House Committee on Foreign Affairs"
-    },
-    {
-     "id": "HSHM",
-     "name": "House Committee on Homeland Security"
-    },
-    {
-     "id": "HSSY",
-     "name": "House Committee on Science, Space, and Technology"
-    }
-   ],
-   "filed": "2026-09-22",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035489.pdf",
-   "report_status": "parsed",
-   "owner": "Spouse",
-   "asset": "Bank of Nova Scotia",
-   "ticker": null,
-   "asset_type": "CS",
-   "type": "Purchase",
-   "date": "2026-09-01",
-   "amount": "$500,001 - $1,000,000",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": 21,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Sheri Biggs",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "SC03",
-   "committees": [
-    {
-     "id": "HSFA",
-     "name": "House Committee on Foreign Affairs"
-    },
-    {
-     "id": "HSHM",
-     "name": "House Committee on Homeland Security"
-    },
-    {
-     "id": "HSSY",
-     "name": "House Committee on Science, Space, and Technology"
-    }
-   ],
-   "filed": "2026-09-22",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035489.pdf",
-   "report_status": "parsed",
-   "owner": "Spouse",
-   "asset": "Bank of Nova Scotia",
-   "ticker": null,
-   "asset_type": "CS",
-   "type": "Sale",
-   "date": "2026-08-19",
-   "amount": "$500,001 - $1,000,000",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": 34,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Rick W. Allen",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "GA12",
-   "committees": [
-    {
-     "id": "HSED",
-     "name": "House Committee on Education and Workforce"
-    },
-    {
-     "id": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "filed": "2026-09-22",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035492.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Pete Sessions",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "TX17",
-   "committees": [
-    {
-     "id": "HSBA",
-     "name": "House Committee on Financial Services"
-    },
-    {
-     "id": "HSGO",
-     "name": "House Committee on Oversight and Government Reform"
-    }
-   ],
-   "filed": "2026-09-22",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035499.pdf",
-   "report_status": "unparsed",
    "company": null,
    "sic": null,
    "sic_desc": null,
