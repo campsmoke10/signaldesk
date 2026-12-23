@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:56:10+00:00",
+ "generated": "2026-12-23T11:55:10+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -4184,6 +4184,182 @@
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Jared Moskowitz",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "FL23",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    },
+    {
+     "id": "HSQJ",
+     "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    }
+   ],
+   "filed": "2026-12-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Morgan Stanley Active Assets (5) DC Coca-Cola Company (KO)",
+   "ticker": "KO",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "amount": "$1,001 - $15,000",
+   "company": "COCA COLA CO",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 24,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Jared Moskowitz",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "FL23",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    },
+    {
+     "id": "HSQJ",
+     "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    }
+   ],
+   "filed": "2026-12-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Morgan Stanley Active Assets (1) DC Palo Alto Networks, Inc. (PANW)",
+   "ticker": "PANW",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "amount": "$1,001 - $15,000",
+   "company": "Palo Alto Networks Inc",
+   "sic": "3577",
+   "sic_desc": "Computer Peripheral Equipment, NEC",
+   "days_to_file": 24,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Computers and office equipment",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Jared Moskowitz",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "FL23",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    },
+    {
+     "id": "HSQJ",
+     "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    }
+   ],
+   "filed": "2026-12-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Morgan Stanley Active Assets (6) DC Palo Alto Networks, Inc. (PANW)",
+   "ticker": "PANW",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "amount": "$1,001 - $15,000",
+   "company": "Palo Alto Networks Inc",
+   "sic": "3577",
+   "sic_desc": "Computer Peripheral Equipment, NEC",
+   "days_to_file": 24,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Computers and office equipment",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Jared Moskowitz",
+   "matched": true,
+   "party": "Democrat",
+   "state_dst": "FL23",
+   "committees": [
+    {
+     "id": "HSFA",
+     "name": "House Committee on Foreign Affairs"
+    },
+    {
+     "id": "HSJU",
+     "name": "House Committee on the Judiciary"
+    },
+    {
+     "id": "HSQJ",
+     "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    }
+   ],
+   "filed": "2026-12-21",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "report_status": "parsed",
+   "owner": "Dependent child",
+   "asset": "Coca-Cola Company (KO)",
+   "ticker": "KO",
+   "asset_type": "ST",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "amount": "$1,001 - $15,000",
+   "company": "COCA COLA CO",
+   "sic": "2080",
+   "sic_desc": "Beverages",
+   "days_to_file": 31,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": "Food products",
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",
@@ -13147,35 +13323,6 @@
     "committees": [],
     "broad": [],
     "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Harold Rogers",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "KY05",
-   "committees": [
-    {
-     "id": "HSAP",
-     "name": "House Committee on Appropriations"
-    }
-   ],
-   "filed": "2026-09-23",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116342.pdf",
-   "report_status": "scanned",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
    }
   }
  ]

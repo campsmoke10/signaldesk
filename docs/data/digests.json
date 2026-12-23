@@ -13857,56 +13857,6 @@
   },
   "rules": "40cc0502e4"
  },
- "b12a2cfd5b082695": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-24/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 26,
-   "about": [],
-   "topics": [
-    "COST ESTIMATE OF H.R. 2870, WORKING FAMILIES FLEXIBILITY ACT OF 2025",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "PRIVATE BILLS AND RESOLUTIONS",
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "HONORING FIRE CHIEF LATOSHA CLEMONS",
-    "HONORING THE LIFE OF DAWN MARSONOSKI",
-    "HONORING AND PAYING TRIBUTE TO DANIEL FORD HOLLINGSWORTH",
-    "HONORING THE REVEREND RONALD G. TONEY UPON HIS RETIREMENT AFTER FIFTY YEARS IN THE GOSPEL MINISTRY",
-    "HONORING THE LIFE AND MEMORY OF IAN FRANK TORTORICI",
-    "HONORING THE OLD GLORY RETIREMENT FOUNDATION AND RECOGNIZING SEPTEMBER 12 AS OLD GLORY RETIREMENT FOUNDATION DAY"
-   ],
-   "speakers": [
-    {
-     "name": "Brian K. Fitzpatrick",
-     "turns": 3
-    },
-    {
-     "name": "Lois Frankel",
-     "turns": 1
-    },
-    {
-     "name": "Ken Calvert",
-     "turns": 1
-    },
-    {
-     "name": "Sanford D. Bishop, Jr.",
-     "turns": 1
-    },
-    {
-     "name": "Tim Walberg",
-     "turns": 1
-    },
-    {
-     "name": "Greg Landsman",
-     "turns": 1
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-24/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -29403,6 +29353,5954 @@
    "kind": "stub",
    "words": 212,
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "bbaf3d830086eeb3": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64625/html/CHRG-119hhrg64625.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11788,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 37,
+     "per_10k_words": 31.4
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 17,
+     "per_10k_words": 14.4
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 15,
+     "per_10k_words": 12.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Issa",
+     "turns": 44
+    },
+    {
+     "name": "Mr. Rapp",
+     "turns": 43
+    },
+    {
+     "name": "Mr. Johnson",
+     "turns": 25
+    },
+    {
+     "name": "Mr. Smith",
+     "turns": 21
+    },
+    {
+     "name": "Mr. Bell",
+     "turns": 18
+    }
+   ],
+   "terms": [
+    {
+     "term": "international criminal court",
+     "count": 14
+    },
+    {
+     "term": "war crime",
+     "count": 12
+    },
+    {
+     "term": "international law",
+     "count": 10
+    },
+    {
+     "term": "donald trump",
+     "count": 7
+    },
+    {
+     "term": "prime minister",
+     "count": 5
+    },
+    {
+     "term": "war crimes",
+     "count": 5
+    },
+    {
+     "term": "due process",
+     "count": 5
+    },
+    {
+     "term": "arrest warrants",
+     "count": 5
+    }
+   ],
+   "key_lines": [
+    "I base this on my long experience as an international prosecutor and my six years representing U.S. interests at the ICC as Ambassador-at-Large for War Crimes Issues and Global Criminal Justice during 2009-2015.",
+    "Even then, the ICC is a threat to Russia only if Russia commits war crimes and human rights violations.",
+    "International law can be two countries or the entire United Nations, which represents the vast and greatest single treaty organization."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "epidemic",
+     "quote": "We saw what happened to the World Health Organization during the COVID epidemic, when they were co-opted by China and would not say-- even though it's the World Health Organization, would not say that COVID originated in China."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 3,
+     "word": "crypto*",
+     "quote": "We're talking about a President who has now made, by his own accounting, more than $2 billion--and, by some accounting, it's more than $4 billion--from crypto in his first year in office as the money pours in anonymously from foreign …"
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 4,
+     "word": "nuclear weapon*",
+     "quote": "This manufactured attack on international cooperation comes at a crucial time, when the world faces threats no one could solve alone--no country can solve alone: Nuclear weapons proliferation."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 8
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 8
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 5
+    }
+   ],
+   "orgs": [
+    "ICC",
+    "United States",
+    "DSA",
+    "American",
+    "Well",
+    "Chair",
+    "Thank",
+    "State",
+    "They",
+    "Yes",
+    "President",
+    "You",
+    "International Criminal Court",
+    "America",
+    "Ambassador Rapp",
+    "Congress",
+    "There",
+    "Professor Bell",
+    "Would",
+    "Assad",
+    "Subcommittee",
+    "Israel",
+    "Ranking Member",
+    "Donald Trump",
+    "With",
+    "Committee",
+    "Russia",
+    "Constitution",
+    "These",
+    "China",
+    "Professor",
+    "Gaza",
+    "All",
+    "Israeli",
+    "Ambassador",
+    "Because",
+    "Americans",
+    "What",
+    "Just",
+    "States"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64625/html/CHRG-119hhrg64625.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "51ccec4dfc5253b8": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64595/html/CHRG-119hhrg64595.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12533,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 47,
+     "per_10k_words": 37.5
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 32,
+     "per_10k_words": 25.5
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 20,
+     "per_10k_words": 16.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Blase",
+     "turns": 61
+    },
+    {
+     "name": "Mr. Onder",
+     "turns": 31
+    },
+    {
+     "name": "Mr. Fry",
+     "turns": 30
+    },
+    {
+     "name": "Mr. Fitzgerald",
+     "turns": 27
+    },
+    {
+     "name": "Dr. Miller",
+     "turns": 11
+    }
+   ],
+   "terms": [
+    {
+     "term": "north carolina",
+     "count": 39
+    },
+    {
+     "term": "federal government",
+     "count": 17
+    },
+    {
+     "term": "physician-owned hospitals",
+     "count": 9
+    },
+    {
+     "term": "certificate-of-need laws",
+     "count": 7
+    },
+    {
+     "term": "medicaid expansion",
+     "count": 7
+    },
+    {
+     "term": "health insurance",
+     "count": 7
+    },
+    {
+     "term": "expanded medicaid",
+     "count": 7
+    },
+    {
+     "term": "healthcare system",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "The UNC System, which includes 16 public universities, a major academic healthcare system, two medical schools, and 12 nursing schools, is North Carolina's key producer of healthcare professionals.",
+    "For the ObamaCare expansion population, the Federal Government covers 90 percent of the cost, so a State, if it reduces $10 of fraud, would need to send $9 back to the Federal Government.",
+    "Basically, the exchanges have--and the Medicaid expansion, to some degree, reduces the incentive for employers to offer health insurance."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "During the pandemic, Congress dramatically increased subsidies."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "illegal",
+     "quote": "We've also made competition illegal unless the government gives you permission."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "State",
+    "Medicaid",
+    "States",
+    "North Carolina",
+    "Thank",
+    "ObamaCare",
+    "Federal",
+    "Yes",
+    "There",
+    "What",
+    "They",
+    "Federal Government",
+    "Well",
+    "You",
+    "Chair",
+    "One",
+    "Congress",
+    "Medicare",
+    "Right",
+    "PBMs",
+    "Members",
+    "For",
+    "CMS",
+    "PBM",
+    "American",
+    "Because",
+    "Let",
+    "Mission",
+    "First",
+    "ACA",
+    "How",
+    "Very",
+    "Wyoming",
+    "These",
+    "Then",
+    "Second",
+    "Now",
+    "Subcommittee",
+    "South Carolina",
+    "Missouri"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64595/html/CHRG-119hhrg64595.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "8898d1ec55a16250": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65732/html/CHRG-119shrg65732.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 27200,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 302,
+     "per_10k_words": 111.0
+    },
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 16,
+     "per_10k_words": 5.9
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 15,
+     "per_10k_words": 5.5
+    }
+   ],
+   "witnesses": [
+    {
+     "name": "Hon. James P. McGovern",
+     "role": "a Representative from Massachusetts"
+    },
+    {
+     "name": "Ezra Jin Mingri",
+     "role": "founder and pastor, Zion Church"
+    },
+    {
+     "name": "Rushan Abbas",
+     "role": "founder and Executive Director, Campaign for Uyghurs, and Chairwoman of the World Uyghur Congress Executive Committee"
+    },
+    {
+     "name": "Erping Zhang",
+     "role": "spokesperson for Falun Gong"
+    },
+    {
+     "name": "Tim Hunt",
+     "role": "brother of detained American citizen Dawn Michelle Hunt"
+    },
+    {
+     "name": "Hon. Suhas Subramanyam",
+     "role": "a Representative from Virginia"
+    }
+   ],
+   "speakers": [
+    {
+     "name": "Mr. Jin",
+     "turns": 4
+    },
+    {
+     "name": "Mr. Hunt",
+     "turns": 3
+    },
+    {
+     "name": "Mr. Wells",
+     "turns": 2
+    },
+    {
+     "name": "Ms. Abbas",
+     "turns": 1
+    },
+    {
+     "name": "Mr. Zhang",
+     "turns": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "falun gong",
+     "count": 116
+    },
+    {
+     "term": "transnational repression",
+     "count": 50
+    },
+    {
+     "term": "human rights",
+     "count": 38
+    },
+    {
+     "term": "faluninfo net",
+     "count": 34
+    },
+    {
+     "term": "falun gong practitioners",
+     "count": 33
+    },
+    {
+     "term": "president trump",
+     "count": 32
+    },
+    {
+     "term": "shen yun",
+     "count": 20
+    },
+    {
+     "term": "forced organ harvesting",
+     "count": 20
+    }
+   ],
+   "key_lines": [
+    "What Falun Gong practitioners face remains one of the most severe and longest-running human rights atrocities in modern Chinese history.",
+    "Urge Xi to end the transnational repression of Falun Gong practitioners and members of other religious and ethnic minority groups on U.S. soil.",
+    "Include Falun Gong in relevant congressional and government reporting, including the Commission's annual report and Political Prisoner Data base, the State Department's human rights and religious freedom reports, and Federal reporting on transnational repression."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "After the pandemic began, the church started using Zoom and other online means to hold worship, teaching, and prayer meetings."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 11
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 7
+    }
+   ],
+   "orgs": [
+    "China",
+    "Falun Gong",
+    "American",
+    "Chinese",
+    "United States",
+    "CCP",
+    "Nelson",
+    "Dawn",
+    "Beijing",
+    "Uyghurs",
+    "Americans",
+    "Congress",
+    "She",
+    "Uyghur",
+    "Commission",
+    "They",
+    "President Trump",
+    "Thank",
+    "Jinping",
+    "Nelson Wells",
+    "For",
+    "Pastor Jin",
+    "Chair Smith",
+    "His",
+    "Shen Yun",
+    "There",
+    "Her",
+    "America",
+    "September",
+    "Chinese Communist Party",
+    "President",
+    "Government",
+    "President Xi",
+    "Our",
+    "July",
+    "You",
+    "Department",
+    "State Department",
+    "Zion Church",
+    "Please"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65732/html/CHRG-119shrg65732.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "37fee3f090caa231": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65590/html/CHRG-119hhrg65590.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 16072,
+   "about": [],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Kiley",
+     "turns": 35
+    },
+    {
+     "name": "Mr. Rothschild",
+     "turns": 33
+    },
+    {
+     "name": "Ms. Parshall Perry",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Scott",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Baxter",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "supreme court",
+     "count": 38
+    },
+    {
+     "term": "public schools",
+     "count": 28
+    },
+    {
+     "term": "religious liberty",
+     "count": 25
+    },
+    {
+     "term": "montgomery county",
+     "count": 21
+    },
+    {
+     "term": "religious beliefs",
+     "count": 16
+    },
+    {
+     "term": "public education",
+     "count": 16
+    },
+    {
+     "term": "school board",
+     "count": 15
+    },
+    {
+     "term": "parental rights",
+     "count": 14
+    }
+   ],
+   "key_lines": [
+    "I was pleased that the Supreme Court decided to let parents make important decisions about what their children are exposed to in public schools, especially when involves ideology that violates their family's religious beliefs.",
+    "One of the worst examples is Maryland's Montgomery County Public Schools, which introduced curriculum promoting gender ideology for children as young as kindergarten during the 2022-2023 school year.",
+    "Instead of having a meaningful discussion about how to improve education or conducting oversight on what is left of the Trump Department of Educ-- Trump Administration's Department of Education, Republicans are using parental rights as another means to undermine public education."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "When parents voice concerns about what their children were being taught during the pandemic, Joe Biden's Department of Justice labeled them as domestic terrorists."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 4,
+     "word": "unconstitutional",
+     "quote": "Well, to the extent that Congress is contemplating any legislation in the aftermath of Mahmoud, which itself would, I mean somewhat be unconstitutional unless it is authorized by the Supreme Court, in other words, unless the Supreme Court has interpreted …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Mahmoud",
+    "Thank",
+    "Supreme Court",
+    "They",
+    "Court",
+    "You",
+    "Committee",
+    "Parshall Perry",
+    "State",
+    "Montgomery County",
+    "What",
+    "Well",
+    "Education",
+    "Yes",
+    "Congress",
+    "Department",
+    "Parents",
+    "These",
+    "Taylor",
+    "Maryland",
+    "American",
+    "Federal",
+    "Our",
+    "There",
+    "For",
+    "Yoder",
+    "Justice Alito",
+    "Barnett",
+    "Can",
+    "Ranking Member Bonamici",
+    "Again",
+    "Now",
+    "Chair",
+    "Constitution",
+    "LGBTQ",
+    "Schools",
+    "Then",
+    "Subcommittee",
+    "Without",
+    "One"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65590/html/CHRG-119hhrg65590.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "387642e36e822444": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64606/html/CHRG-119shrg64606.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 13678,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 21,
+     "per_10k_words": 15.4
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 14,
+     "per_10k_words": 10.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Erdman",
+     "turns": 52
+    },
+    {
+     "name": "Chairman Paul",
+     "turns": 21
+    },
+    {
+     "name": "Senator Johnson",
+     "turns": 18
+    },
+    {
+     "name": "Senator Hawley",
+     "turns": 15
+    },
+    {
+     "name": "Senator Ernst",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "lab leak",
+     "count": 17
+    },
+    {
+     "term": "national intelligence",
+     "count": 15
+    },
+    {
+     "term": "public health",
+     "count": 15
+    },
+    {
+     "term": "anthony fauci",
+     "count": 14
+    },
+    {
+     "term": "intelligence community",
+     "count": 12
+    },
+    {
+     "term": "five pages",
+     "count": 11
+    },
+    {
+     "term": "national security",
+     "count": 6
+    },
+    {
+     "term": "covid origins",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "He had a longstanding relationship with the national security and intelligence apparatus on biological threats, dangerous pathogens, classified life sciences researches, pandemic preparedness, and COVID origins.",
+    "Again and again, documents show him being brought into national security discussions far beyond ordinary public health messaging.",
+    "Since 2006, the BSEG consulted part-time on biodefense issues for the IC while conducting government-funded research and holding academia positions, as well as maintaining roles in public health institutions and serving as members in the National Academy of Science (NAS)."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "government shutdown",
+     "quote": "It appeared to be bureaucratic slow rolling until the government shutdown happened."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 18
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 17
+    }
+   ],
+   "orgs": [
+    "CIA",
+    "They",
+    "COVID",
+    "You",
+    "Thank",
+    "American",
+    "There",
+    "What",
+    "Anthony Fauci",
+    "Fauci",
+    "Committee",
+    "Congress",
+    "DIG",
+    "One",
+    "Wuhan",
+    "COVID-",
+    "Director",
+    "Government",
+    "Yes",
+    "Why",
+    "Americans",
+    "NIC",
+    "For",
+    "BSEG",
+    "Again",
+    "WMD",
+    "When",
+    "Now",
+    "Florida",
+    "OPENING STATEMENT OF SENATOR",
+    "National Intelligence",
+    "China",
+    "Department",
+    "State",
+    "SARS-CoV-",
+    "National Academy",
+    "DNI",
+    "Director Gabbard",
+    "Church Committee",
+    "June"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64606/html/CHRG-119shrg64606.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "3cb089823684db3c": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65591/html/CHRG-119hhrg65591.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 10163,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 106,
+     "per_10k_words": 104.3
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 10,
+     "per_10k_words": 9.8
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 9,
+     "per_10k_words": 8.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Land",
+     "turns": 28
+    },
+    {
+     "name": "Mr. Casar",
+     "turns": 19
+    },
+    {
+     "name": "Mr. Walberg",
+     "turns": 11
+    },
+    {
+     "name": "Mr. Grothman",
+     "turns": 10
+    },
+    {
+     "name": "Chairman Mackenzie",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "distribution center",
+     "count": 14
+    },
+    {
+     "term": "workplace safety",
+     "count": 9
+    },
+    {
+     "term": "new technology",
+     "count": 7
+    },
+    {
+     "term": "artificial intelligence",
+     "count": 7
+    },
+    {
+     "term": "distribution centers",
+     "count": 7
+    },
+    {
+     "term": "health and safety",
+     "count": 6
+    },
+    {
+     "term": "job sites",
+     "count": 5
+    },
+    {
+     "term": "external bracing",
+     "count": 5
+    }
+   ],
+   "key_lines": [
+    "They do not have a lot of capital to spend on artificial intelligence, and so do not make it harder for them to deploy that technology that can make their distribution centers safe.",
+    "While the public conversation around artificial intelligence has focused largely on call it generative text or office productivity, the most consequential impact of AI is happening far away from the desks.",
+    "I appreciate the opportunity to be here today to testify on how artificial intelligence and other emerging technologies are affecting worker health and safety."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "In my own State, in August of last year, perhaps had AI been involved, an illegal immigrant from India would not have made an illegal U-turn in the middle of the highway and killed three people."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 9
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "They",
+    "You",
+    "Yes",
+    "America",
+    "These",
+    "What",
+    "Committee",
+    "OSHA",
+    "AI-powered",
+    "How",
+    "State",
+    "Now",
+    "There",
+    "Ranking Member Omar",
+    "Okay",
+    "With",
+    "Our",
+    "For",
+    "AI-enabled",
+    "Subcommittee",
+    "Congress",
+    "Technology",
+    "Can",
+    "Next",
+    "Well",
+    "One",
+    "CEO",
+    "Director",
+    "Without",
+    "Samsara",
+    "Welcome",
+    "Americans",
+    "Then",
+    "Again",
+    "When",
+    "Professional Staff Member",
+    "Minority Director",
+    "Automation",
+    "American"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65591/html/CHRG-119hhrg65591.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "843f658554d6a3f9": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64459/html/CHRG-119hhrg64459.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 31662,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 377,
+     "per_10k_words": 119.1
+    },
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 42,
+     "per_10k_words": 13.3
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 39,
+     "per_10k_words": 12.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Young",
+     "turns": 40
+    },
+    {
+     "name": "Senator Lankford",
+     "turns": 31
+    },
+    {
+     "name": "Mr. Diaz-Balart",
+     "turns": 29
+    },
+    {
+     "name": "Mr. McClintock",
+     "turns": 24
+    },
+    {
+     "name": "Mrs. Watson Coleman",
+     "turns": 14
+    }
+   ],
+   "terms": [
+    {
+     "term": "appropriations process",
+     "count": 25
+    },
+    {
+     "term": "federal workers",
+     "count": 20
+    },
+    {
+     "term": "government shutdowns",
+     "count": 19
+    },
+    {
+     "term": "appropriations committee",
+     "count": 17
+    },
+    {
+     "term": "appropriations bills",
+     "count": 16
+    },
+    {
+     "term": "budget act",
+     "count": 16
+    },
+    {
+     "term": "white house",
+     "count": 15
+    },
+    {
+     "term": "continuing resolutions",
+     "count": 14
+    }
+   ],
+   "key_lines": [
+    "The process that we put into place in the 1974 Budget Act has the Appropriations Committee working through all of the discretionary spending once they are given a budget resolution with those limits by the Budget Committee--which very rarely gets done, too.",
+    "The appropriations process and appropriations bills are something that the Federal government has a constitutional responsibility to do.",
+    "Even without fulfilling the budget process as envisioned by the Budget Act, the Appropriations Committee, this committee, has still established--or received--302 budget instructions, marked to those instructions, sent those bills on."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "unconstitutional",
+     "quote": "This is--in my opinion, it was completely unconstitutional."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "We have seen disease, Ebola, COVID outbreaks, where we have had to invest more in global health and pandemic response."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 14
+    }
+   ],
+   "orgs": [
+    "Congress",
+    "Thank",
+    "President",
+    "Senate",
+    "Members",
+    "Federal",
+    "You",
+    "They",
+    "OMB",
+    "House",
+    "Well",
+    "Mrs",
+    "There",
+    "Let",
+    "CRs",
+    "What",
+    "American",
+    "Now",
+    "When",
+    "Because",
+    "Yeah",
+    "Watson Coleman",
+    "Again",
+    "Constitution",
+    "White House",
+    "Budget Act",
+    "September",
+    "How",
+    "Article",
+    "With",
+    "Appropriations Committee",
+    "Budget",
+    "Department",
+    "Member",
+    "OMB Director",
+    "TSA",
+    "Senators",
+    "Director Young",
+    "For",
+    "Congressman McClintock"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64459/html/CHRG-119hhrg64459.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "82ffda45bfc8255c": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64516/html/CHRG-119hhrg64516.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12042,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 289,
+     "per_10k_words": 240.0
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 202,
+     "per_10k_words": 167.7
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 36,
+     "per_10k_words": 29.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman ELLZEY",
+     "turns": 26
+    },
+    {
+     "name": "Mr. ELLIS",
+     "turns": 15
+    },
+    {
+     "name": "Mr. HARRIS",
+     "turns": 13
+    },
+    {
+     "name": "Mr. HIGGINS",
+     "turns": 10
+    },
+    {
+     "name": "Ms. MORRISON",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "data centers",
+     "count": 22
+    },
+    {
+     "term": "small businesses",
+     "count": 20
+    },
+    {
+     "term": "clean energy",
+     "count": 12
+    },
+    {
+     "term": "federal government",
+     "count": 10
+    },
+    {
+     "term": "natural gas",
+     "count": 9
+    },
+    {
+     "term": "water infrastructure",
+     "count": 8
+    },
+    {
+     "term": "energy costs",
+     "count": 8
+    },
+    {
+     "term": "produced water",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "Currently planned off grid data center development could consume about 18 percent, as much natural gas as the entire power sector does today, which would drive up fuel prices for home heating and cooking industry and power plants.",
+    "You mentioned small modular reactors, which not everybody might know what they are, but in Texas, we are really excited about the prospect of sticking an SMR at every data center so that it further reinforces the grid.",
+    "Additionally, surging demand from data centers powering artificial intelligence, as well as anticipated demand for future data centers are driving up energy prices."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "war with",
+     "quote": "Higgins, in February, the President, as we noted, launched a war with Iran."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 3,
+     "word": "interest rate*",
+     "quote": "And fourth, the war of choice in Iran has damaged energy security and increased prices for Americans, costing more than $1,200 per household as a result of higher energy prices, grocery bills and interest rates."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 4,
+     "word": "tariff*",
+     "quote": "The President's 50 percent tariffs on steel, aluminum and copper made transformers, turbines and wires significantly more expensive."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 26
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "Texas",
+    "American",
+    "They",
+    "Congress",
+    "You",
+    "Energy",
+    "United States",
+    "America",
+    "There",
+    "President",
+    "What",
+    "SMRs",
+    "Now",
+    "Our",
+    "Minnesota",
+    "Congressman",
+    "Okay",
+    "With",
+    "These",
+    "Representative Harris",
+    "When",
+    "Those",
+    "Iran",
+    "Americans",
+    "While",
+    "Small",
+    "Since",
+    "American Progress",
+    "SMR",
+    "Well",
+    "All",
+    "Florida",
+    "Subcommittee",
+    "Without",
+    "Chair",
+    "Ranking Member",
+    "Their",
+    "One Big Beautiful Bill",
+    "February"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64516/html/CHRG-119hhrg64516.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "8312efa9f6d6b437": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65543/html/CHRG-119shrg65543.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 15130,
+   "about": [
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 45,
+     "per_10k_words": 29.7
+    },
+    {
+     "id": "inflation_prices",
+     "label": "Inflation and prices",
+     "mentions": 21,
+     "per_10k_words": 13.9
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 20,
+     "per_10k_words": 13.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Hawley",
+     "turns": 47
+    },
+    {
+     "name": "Mr. Virnig",
+     "turns": 33
+    },
+    {
+     "name": "Mr. Meyer",
+     "turns": 26
+    },
+    {
+     "name": "Senator Kim",
+     "turns": 25
+    },
+    {
+     "name": "Senator Warren",
+     "turns": 17
+    }
+   ],
+   "terms": [
+    {
+     "term": "rev group",
+     "count": 32
+    },
+    {
+     "term": "fire trucks",
+     "count": 30
+    },
+    {
+     "term": "fire apparatus",
+     "count": 29
+    },
+    {
+     "term": "chief rubin",
+     "count": 21
+    },
+    {
+     "term": "fire departments",
+     "count": 18
+    },
+    {
+     "term": "private equity",
+     "count": 14
+    },
+    {
+     "term": "delivery times",
+     "count": 9
+    },
+    {
+     "term": "men and women",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "First, the Federal Trade Commission (FTC) and the Justice Department (DOJ) should promptly take all appropriate action to restrain REV Group and Pierce from engaging in monopolistic conduct and to restore free and fair competition to the fire apparatus industry.",
+    "Since 2020, prices for fire trucks have doubled, and delivery times have, in some cases, quadrupled.",
+    "In 2008, a private equity bought up a fire truck manufacturer, and over the next decade rolled up six or seven more fire truck brands in what today is known as the REV Group."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "We do a lot of work on Big Tech and artificial intelligence (AI) and antitrust issues affecting new technology."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 3,
+     "word": "pandemic",
+     "quote": "Prior to COVID pandemic, that began in March 2020, the average price of a pumper purchased by our community was $627,000."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Pierce",
+    "Thank",
+    "REV Group",
+    "You",
+    "They",
+    "Chief Rubin",
+    "FTC",
+    "There",
+    "Where",
+    "Yes",
+    "Our",
+    "Sir",
+    "Chair",
+    "Subcommittee",
+    "American",
+    "What",
+    "Let",
+    "When",
+    "CEO",
+    "Now",
+    "Kansas",
+    "Your",
+    "America",
+    "Ranking Member Kim",
+    "Today",
+    "Appendix",
+    "Chair Hawley",
+    "With",
+    "Kansas City",
+    "Without",
+    "Members",
+    "United States",
+    "These",
+    "President Kelly",
+    "Why",
+    "Would",
+    "Committee",
+    "Finally",
+    "Watertown",
+    "Isn"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65543/html/CHRG-119shrg65543.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c74d2a53e301395f": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61441/html/CHRG-119shrg61441.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11469,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 6,
+     "per_10k_words": 5.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Lankford",
+     "turns": 33
+    },
+    {
+     "name": "Ms. Schwartz",
+     "turns": 17
+    },
+    {
+     "name": "Dr. Dudley",
+     "turns": 10
+    },
+    {
+     "name": "Dr. Squitieri",
+     "turns": 9
+    },
+    {
+     "name": "Senator Fetterman",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "loper bright",
+     "count": 32
+    },
+    {
+     "term": "supreme court",
+     "count": 10
+    },
+    {
+     "term": "bipartisan policy",
+     "count": 9
+    },
+    {
+     "term": "come back",
+     "count": 8
+    },
+    {
+     "term": "regulatory affairs",
+     "count": 7
+    },
+    {
+     "term": "administrative law",
+     "count": 6
+    },
+    {
+     "term": "bipartisan policy center",
+     "count": 6
+    },
+    {
+     "term": "conclusions of law",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "She currently serves as the co- chair of the Bipartisan Policy Center's (BPC), Health Housing Task Force, and served on the Bipartisan Policy Center's Working Group on Congress, Courts, and Administrative Law.",
+    "ALLYSON SCHWARTZ,\\1\\ SENIOR FELLOW AT THE BIPARTISAN POLICY CENTER AND FORMER MEMBER OF THE U.S.",
+    "I welcome the opportunity in particular to discuss the Bipartisan Policy Center's report, Legislating after Loper."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "Who knows what happens with artificial intelligence (AI) and who knows what's going to happen in the world, or whether there are other crises that intervene."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Congress",
+    "Loper Bright",
+    "Thank",
+    "You",
+    "Chevron",
+    "Supreme Court",
+    "There",
+    "Federal",
+    "What",
+    "House",
+    "OIRA",
+    "Bipartisan Policy Center",
+    "Senate",
+    "BPC",
+    "Representative Schwartz",
+    "Yes",
+    "When",
+    "Subcommittee",
+    "She",
+    "Court",
+    "Kisor",
+    "They",
+    "Appendix",
+    "For",
+    "Just",
+    "Laughter",
+    "Members",
+    "American",
+    "How",
+    "Again",
+    "America",
+    "Law",
+    "Professor Dudley",
+    "Office",
+    "Courts",
+    "Chair Lankford",
+    "Legislative Counsel",
+    "Right",
+    "Article",
+    "Skidmore"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61441/html/CHRG-119shrg61441.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "41d04ee9e8b883ef": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61836/html/CHRG-119shrg61836.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 22797,
+   "about": [],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Rachlin",
+     "turns": 40
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 27
+    },
+    {
+     "name": "Chairman Grassley",
+     "turns": 22
+    },
+    {
+     "name": "Senator Moody",
+     "turns": 21
+    },
+    {
+     "name": "Ms. Lewin",
+     "turns": 19
+    }
+   ],
+   "terms": [
+    {
+     "term": "jewish students",
+     "count": 42
+    },
+    {
+     "term": "civil rights",
+     "count": 30
+    },
+    {
+     "term": "college campuses",
+     "count": 28
+    },
+    {
+     "term": "jewish community",
+     "count": 18
+    },
+    {
+     "term": "hate crimes",
+     "count": 14
+    },
+    {
+     "term": "social media",
+     "count": 11
+    },
+    {
+     "term": "hearing attendees applaud",
+     "count": 11
+    },
+    {
+     "term": "trump administration",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "I said that the constant threats to cut money to the Office for Civil Rights in the Department of Education prevents the Federal Government from adequately investigating antisemitism, and other hate crimes on college campuses.",
+    "If the Trump administration is truly committed to combating antisemitism on college campuses, they would not be talking about eliminating the Education Department's Office for Civil Rights, which is responsible for enforcing anti-discrimination laws in schools.",
+    "The Department of Education's Office for Civil Rights handles cases of discrimination and harassment against Jewish students, providing a crucial avenue for Jews and other minorities to advocate for our rights."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "epidemic",
+     "quote": "An actual inclusive society means that we do not allow hate of any kind, and the kind that we have right now against our Jewish community is of epidemic proportions."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "Cojab talked about how, in 2019 at NYU, there was a BDS--a Boycott, Divestment, Sanction--resolution that was adopted by the student government and endorsed by 53 student groups."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 2,
+     "word": "invade",
+     "quote": "He claimed that Jewish Americans are conspiring to destroy the white race by encouraging nonwhite immigrants to invade our country."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 5,
+     "word": "illegal",
+     "quote": "This was illegal."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Jewish",
+    "Thank",
+    "Israel",
+    "They",
+    "Jews",
+    "You",
+    "Committee",
+    "America",
+    "October",
+    "Hamas",
+    "DEI",
+    "NYU",
+    "Now",
+    "What",
+    "Yes",
+    "Federal",
+    "United States",
+    "Trump",
+    "She",
+    "Civil Rights",
+    "Office",
+    "There",
+    "Department",
+    "Columbia",
+    "Okay",
+    "Education",
+    "Title VI",
+    "Hearing",
+    "Antisemitism",
+    "Congress",
+    "Let",
+    "Nazi",
+    "OCR",
+    "Palestinian",
+    "President Trump",
+    "President",
+    "Executive",
+    "When",
+    "Muslim",
+    "Palestine"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61836/html/CHRG-119shrg61836.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "2896a702d69f5410": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64564/html/CHRG-119hhrg64564.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17020,
+   "about": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 93,
+     "per_10k_words": 54.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Barrett",
+     "turns": 38
+    },
+    {
+     "name": "Ms. Budzinski",
+     "turns": 27
+    },
+    {
+     "name": "Ms. Harris",
+     "turns": 11
+    },
+    {
+     "name": "Mr. Gradison",
+     "turns": 9
+    },
+    {
+     "name": "Dr. Hausman",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "community care",
+     "count": 77
+    },
+    {
+     "term": "community care providers",
+     "count": 21
+    },
+    {
+     "term": "community providers",
+     "count": 15
+    },
+    {
+     "term": "eps program",
+     "count": 12
+    },
+    {
+     "term": "ann arbor",
+     "count": 11
+    },
+    {
+     "term": "wait times",
+     "count": 10
+    },
+    {
+     "term": "veterans affairs",
+     "count": 9
+    },
+    {
+     "term": "rural health",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "VA leverages data to identify and engage community care providers who specialize in a category of care with a high annual referral volume in geographic areas with limited EPS program coverage.",
+    "VA is also deploying EPS for VA schedulers to schedule veteran appointments directly online with community care providers, and deployments have been in progress since 2024.",
+    "This scheduling system eliminates a large portion of the time and labor-intensive aspects of community care scheduling by giving VA schedulers direct access to community providers' appointment availability."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "go to war",
+     "quote": "When servicemembers sign up, and when our sons and daughters go to war, they make a commitment to this country with the expectation that we will uphold our promise to them through high-quality VA healthcare access when they return home."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "EPS",
+    "Michigan",
+    "Yes",
+    "Ranking Member Budzinski",
+    "Then",
+    "There",
+    "Memorial",
+    "Nebraska",
+    "When",
+    "VHA",
+    "Veterans",
+    "Our",
+    "State",
+    "They",
+    "Saginaw",
+    "Nation",
+    "GAO",
+    "Shiawassee County",
+    "These",
+    "Owosso",
+    "For",
+    "What",
+    "With",
+    "Memorial Healthcare",
+    "Department",
+    "Veterans Affairs",
+    "Washington",
+    "From",
+    "Could",
+    "Okay",
+    "Ann Arbor",
+    "Major Reeve",
+    "Congress",
+    "America",
+    "Additionally",
+    "You",
+    "One",
+    "How",
+    "Sure"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64564/html/CHRG-119hhrg64564.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "b96d10775a5772e7": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64574/html/CHRG-119hhrg64574.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11990,
+   "about": [
+    {
+     "id": "digital_money",
+     "label": "Digital money, payments and crypto",
+     "mentions": 135,
+     "per_10k_words": 112.6
+    },
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 32,
+     "per_10k_words": 26.7
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 17,
+     "per_10k_words": 14.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman JACK",
+     "turns": 21
+    },
+    {
+     "name": "Mr. SHIRZAD",
+     "turns": 15
+    },
+    {
+     "name": "Ms. SCHOLTEN",
+     "turns": 9
+    },
+    {
+     "name": "Mr. LEVENTHAL",
+     "turns": 7
+    },
+    {
+     "name": "Mr. WILLIAMS",
+     "turns": 6
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 57
+    },
+    {
+     "term": "digital assets",
+     "count": 33
+    },
+    {
+     "term": "blockchain technology",
+     "count": 14
+    },
+    {
+     "term": "main street",
+     "count": 11
+    },
+    {
+     "term": "small business owners",
+     "count": 11
+    },
+    {
+     "term": "every dollar",
+     "count": 10
+    },
+    {
+     "term": "clarity act",
+     "count": 9
+    },
+    {
+     "term": "new technologies",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "So, while cryptocurrencies, digital assets, and blockchain technology present opportunities for small businesses and entrepreneurs, Congress has work to do.",
+    "Today, we are focused on what digital assets and blockchain technology can mean for small businesses across America.",
+    "And today, we are examining another significant development, an emerging tool for small businesses to add to their tool kit: digital assets and blockchain technology."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "So, Michigan, for example, the commissions did with data center tariffs."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "data center*",
+     "quote": "So, Michigan, for example, the commissions did with data center tariffs."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 107
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "Congress",
+    "For",
+    "Coinbase",
+    "Blackbird",
+    "Subcommittee",
+    "Today",
+    "Ranking Member",
+    "There",
+    "America",
+    "CLARITY Act",
+    "What",
+    "Now",
+    "Yes",
+    "Michigan",
+    "Shopify",
+    "You",
+    "Our",
+    "First",
+    "Flynet",
+    "Congressman",
+    "Committee",
+    "Senate",
+    "Ranking Member Scholten",
+    "They",
+    "How",
+    "GENIUS Act",
+    "Members",
+    "Small",
+    "Well",
+    "Most",
+    "Does",
+    "Can",
+    "Right",
+    "CBDC",
+    "Congressional District",
+    "State",
+    "Mrs",
+    "Internet",
+    "Before"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64574/html/CHRG-119hhrg64574.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "9982cf424f1885d3": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63115/html/CHRG-119shrg63115.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 19175,
+   "about": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 11,
+     "per_10k_words": 5.7
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 10,
+     "per_10k_words": 5.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Whitmore",
+     "turns": 55
+    },
+    {
+     "name": "Chairman Moran",
+     "turns": 39
+    },
+    {
+     "name": "Mr. Takano",
+     "turns": 19
+    },
+    {
+     "name": "Senator Cassidy",
+     "turns": 11
+    },
+    {
+     "name": "Senator Blumenthal",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "health care",
+     "count": 34
+    },
+    {
+     "term": "richard star act",
+     "count": 24
+    },
+    {
+     "term": "community care",
+     "count": 20
+    },
+    {
+     "term": "direct care",
+     "count": 14
+    },
+    {
+     "term": "major richard star",
+     "count": 14
+    },
+    {
+     "term": "women veterans",
+     "count": 13
+    },
+    {
+     "term": "pact act",
+     "count": 12
+    },
+    {
+     "term": "national commander",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "While the VA provides care equal to or better than non-VA settings, veterans still face fragmented care in the Community Care Networks, inconsistent mental health care access, persistent suicide risk, delays in disability claims, and uneven experience while making the PACT Act claims.",
+    "Finally, we urge the 119th Congress to pass the Major Richard Star Act, to end the unfair retirement offset for combat-injured veterans.",
+    "When it comes to education, training, the GI Bill, and yes, health care, including mental health care, we should have every veteran as a priority and meet their needs, constantly and consistently, without creating uncertainty that may cause them additional anxiety."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "government shutdown",
+     "quote": "Commander Whitmore, the VA's legal authority to care for homeless veterans expired during the government shutdown last fall."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 3,
+     "word": "semiconductor*",
+     "quote": "I introduced the Improving Emerging Tech Opportunities for Veterans Act, H.R. 7103, which broadens vet tech to include emerging fields like AI and semiconductor manufacturing."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 5
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "Congress",
+    "Veterans",
+    "VFW",
+    "Applause",
+    "You",
+    "Commander",
+    "Committee",
+    "They",
+    "Nation",
+    "Commander Whitmore",
+    "Chief",
+    "Members",
+    "Yes",
+    "JWV",
+    "When",
+    "HON",
+    "What",
+    "America",
+    "There",
+    "Richard Star Act",
+    "PACT Act",
+    "Major Richard Star Act",
+    "Senate",
+    "Now",
+    "Our",
+    "Good",
+    "Bill",
+    "House",
+    "National Commander",
+    "VSOs",
+    "United States",
+    "Appendix",
+    "Well",
+    "Alaska",
+    "Today",
+    "Ranking Members Blumenthal",
+    "Absolutely",
+    "First",
+    "IAVA"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63115/html/CHRG-119shrg63115.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c6846c66c4d7d0ab": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64661/html/CHRG-119hhrg64661.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12360,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 24,
+     "per_10k_words": 19.4
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 18,
+     "per_10k_words": 14.6
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 15,
+     "per_10k_words": 12.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman WILLIAMS",
+     "turns": 76
+    },
+    {
+     "name": "Ms. VELAZQUEZ",
+     "turns": 11
+    },
+    {
+     "name": "Mr. FINSTAD",
+     "turns": 8
+    },
+    {
+     "name": "Ms. KING-HINDS",
+     "turns": 6
+    },
+    {
+     "name": "Mr. WIED",
+     "turns": 4
+    }
+   ],
+   "terms": [
+    {
+     "term": "small businesses",
+     "count": 89
+    },
+    {
+     "term": "reported favorably",
+     "count": 25
+    },
+    {
+     "term": "great state",
+     "count": 19
+    },
+    {
+     "term": "recorded vote",
+     "count": 19
+    },
+    {
+     "term": "main street",
+     "count": 18
+    },
+    {
+     "term": "seeing none",
+     "count": 18
+    },
+    {
+     "term": "nature of substitute",
+     "count": 16
+    },
+    {
+     "term": "disaster loan",
+     "count": 13
+    }
+   ],
+   "key_lines": [
+    "And when disaster strikes, the SBA's Disaster Loan Program can help small businesses get back on their feet.",
+    "Seeing none, the question now occurs ordering H.R. 10355 reported favorably to the House.",
+    "You know, the 504 Loan Program is one of the most important tools that we have to help small businesses make long-term investments in their future, whether that means purchasing a facility, expanding a plant, or investing in new equipment."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "recession",
+     "quote": "That means when a small business needs help the most, like during a recession or, as we can recall, during a pandemic, they could be locked out of financing."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "That means when a small business needs help the most, like during a recession or, as we can recall, during a pandemic, they could be locked out of financing."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "But we cannot ignore the facts that the administration's tariff policies have weakened the economy's slow job growth and put an enormous strain on main street businesses."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "semiconductor*",
+     "quote": "So we saw the consequences of that during the dependence during COVID when Americans faced shortages of everything from semiconductors to basic medical supplies."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "SBA",
+    "House",
+    "Thank",
+    "All",
+    "Committee",
+    "American",
+    "Congress",
+    "Chair",
+    "Members",
+    "Are",
+    "Without",
+    "Okay",
+    "Seeing",
+    "America",
+    "Ranking Member",
+    "Member",
+    "Small",
+    "GAO",
+    "SBIC",
+    "For",
+    "Now",
+    "Act",
+    "New Jersey",
+    "Ranking Member Velazquez",
+    "Loan Program",
+    "These",
+    "New York",
+    "Does",
+    "Minnesota",
+    "When",
+    "Unfortunately",
+    "Van Duyne",
+    "Combating Foreign Threats",
+    "Main Street Act",
+    "They",
+    "Small Business Administration",
+    "Disaster Loan Outreach Consistency",
+    "United States",
+    "Yes",
+    "With"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64661/html/CHRG-119hhrg64661.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "541cf00790cb5568": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64579/html/CHRG-119shrg64579.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 13662,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 209,
+     "per_10k_words": 153.0
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 47,
+     "per_10k_words": 34.4
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 18,
+     "per_10k_words": 13.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Schmitt",
+     "turns": 21
+    },
+    {
+     "name": "Senator Shaheen",
+     "turns": 12
+    },
+    {
+     "name": "Mr. O'Brien",
+     "turns": 10
+    },
+    {
+     "name": "Senator Curtis",
+     "turns": 9
+    },
+    {
+     "name": "Senator Barrasso",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "shadow fleet",
+     "count": 25
+    },
+    {
+     "term": "undersea infrastructure",
+     "count": 18
+    },
+    {
+     "term": "nord stream",
+     "count": 15
+    },
+    {
+     "term": "baltic sea",
+     "count": 12
+    },
+    {
+     "term": "undersea cables",
+     "count": 12
+    },
+    {
+     "term": "russia and china",
+     "count": 12
+    },
+    {
+     "term": "subsea cables",
+     "count": 8
+    },
+    {
+     "term": "sanctions authority",
+     "count": 7
+    }
+   ],
+   "key_lines": [
+    "Russian shadow fleet vessels tend to travel through the Baltic Sea, carrying as much as 2/3 of the Russian oil exports that finance the invasion of Ukraine.",
+    "Because of the initial sanctions, and the 600 ships that the EU and U.K. have designated, more than half of the Russian shadow fleet really was not operating.",
+    "By January 2025 the U.S. had designated nearly 200 vessels in the Russian shadow fleet (around half of the Russia-only shadow fleet known at the time), and our partners in the U.S. and EU have since designated more."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "Innovative sectors such as life sciences, artificial intelligence, new defense technologies, and energy developments will grow more quickly and in ways that benefit our people with reliable markets, sources of materials, supply chains, partners, and--yes--competitors who will play by the …"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 4,
+     "word": "indict*",
+     "quote": "Obviously that is a precedent that the Taiwanese pointed out to me, like if there was a scam artist in Cambodia that was preying on citizens in Taiwan, they would indict that person."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 36
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Russia",
+    "Russian",
+    "Taiwan",
+    "Thank",
+    "China",
+    "Brien",
+    "They",
+    "United States",
+    "Baltic",
+    "There",
+    "Nord Stream",
+    "You",
+    "SubCom",
+    "NATO",
+    "Finland",
+    "Europe",
+    "Baltic Sea",
+    "European",
+    "These",
+    "Ukraine",
+    "Well",
+    "Straits",
+    "One",
+    "Yes",
+    "Putin",
+    "What",
+    "With",
+    "Indo-Pacific",
+    "Chinese",
+    "State",
+    "For",
+    "Government",
+    "Article",
+    "America",
+    "Why",
+    "Hormuz",
+    "Russian Federation",
+    "Estonia",
+    "Ranking Member Shaheen",
+    "Middle East"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64579/html/CHRG-119shrg64579.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "20d9743b42f17061": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63860/html/CHRG-119hhrg63860.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 41628,
+   "about": [
+    {
+     "id": "housing_credit",
+     "label": "Housing and consumer credit",
+     "mentions": 545,
+     "per_10k_words": 130.9
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 33,
+     "per_10k_words": 7.9
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 30,
+     "per_10k_words": 7.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Secretary Turner",
+     "turns": 389
+    },
+    {
+     "name": "Chairman Hill",
+     "turns": 71
+    },
+    {
+     "name": "Mr. Torres",
+     "turns": 36
+    },
+    {
+     "name": "Mr. Green",
+     "turns": 35
+    },
+    {
+     "name": "Ms. Waters",
+     "turns": 34
+    }
+   ],
+   "terms": [
+    {
+     "term": "housing affordability",
+     "count": 50
+    },
+    {
+     "term": "public housing",
+     "count": 46
+    },
+    {
+     "term": "home ownership",
+     "count": 28
+    },
+    {
+     "term": "opportunity zones",
+     "count": 28
+    },
+    {
+     "term": "housing authorities",
+     "count": 23
+    },
+    {
+     "term": "fair housing",
+     "count": 23
+    },
+    {
+     "term": "biden administration",
+     "count": 20
+    },
+    {
+     "term": "century act",
+     "count": 20
+    }
+   ],
+   "key_lines": [
+    "When we came in, a lot--during the Biden Administration a blind eye had been turned to transparency and accountability in our public housing authorities.",
+    "We eliminated nonpermanent residents' eligibility for the Federal Housing Administration (FHA)-ensured mortgages, and we are auditing public housing authorities to ensure taxpayer dollars do not support illegal aliens.",
+    "We have 3,800 public housing authorities around our country, urban and rural."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "boots on the ground",
+     "quote": "We have actually boots on the ground now, as you know, in Minnesota."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 3,
+     "word": "data center*",
+     "quote": "One of them--which I will get to the connection soon--was to demand that the builders of data centers build the power generation so that they do not cause the electric prices to get bid up."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 4,
+     "word": "illegal",
+     "quote": "Do you believe housing discrimination is illegal?"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 17
+    }
+   ],
+   "orgs": [
+    "Secretary Turner",
+    "HUD",
+    "Yes",
+    "Thank",
+    "You",
+    "Secretary",
+    "American",
+    "Well",
+    "Okay",
+    "What",
+    "Mrs",
+    "Housing",
+    "Americans",
+    "They",
+    "State",
+    "Federal",
+    "How",
+    "Congress",
+    "When",
+    "Texas",
+    "Department",
+    "President",
+    "There",
+    "Now",
+    "Let",
+    "Biden Administration",
+    "FHA",
+    "Sir",
+    "Century Act",
+    "America",
+    "States",
+    "One",
+    "Williams",
+    "With",
+    "NYCHA",
+    "Continuum",
+    "California",
+    "Can",
+    "Are",
+    "Georgia"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63860/html/CHRG-119hhrg63860.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "2adfb738a5e67db8": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64183/html/CHRG-118hhrg64183.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 21245,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 340,
+     "per_10k_words": 160.0
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 189,
+     "per_10k_words": 89.0
+    },
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 18,
+     "per_10k_words": 8.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Turpin",
+     "turns": 61
+    },
+    {
+     "name": "Mr. Lee-Ashley",
+     "turns": 35
+    },
+    {
+     "name": "Mr. Duncan",
+     "turns": 32
+    },
+    {
+     "name": "Mr. Weber",
+     "turns": 19
+    },
+    {
+     "name": "Mr. Hairston",
+     "turns": 15
+    }
+   ],
+   "terms": [
+    {
+     "term": "clean energy",
+     "count": 31
+    },
+    {
+     "term": "army corps",
+     "count": 21
+    },
+    {
+     "term": "relicensing process",
+     "count": 15
+    },
+    {
+     "term": "renewable energy",
+     "count": 15
+    },
+    {
+     "term": "columbia river",
+     "count": 15
+    },
+    {
+     "term": "non-federal hydropower",
+     "count": 12
+    },
+    {
+     "term": "permitting process",
+     "count": 11
+    },
+    {
+     "term": "federal agencies",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "In acordance with the Federal Power Act, the Commission currently regulates over 1,600 non-Federal hydropower projects, comprised of over 2,500 dams.",
+    "Lee-Ashley, that CEQ and the Federal Agencies are working against energy reliability in our region and, ultimately, it is against your--their own climate goals when you are involved in jeopardizing 3,000 megawatts of clean energy sources in our region.",
+    "Hydropower is the largest source of renewable energy,and this legislation will ensure that this clean energy stays online, preserving the existing fleet and paving the way to bring more power online."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "artificial intelligence",
+     "quote": "And not so long ago I had an opportunity in my home county to see one innovator from Bowling Green State University is looking at using artificial intelligence to drive its fish shoring operation at their--at the Agriculture incubator experimental …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "FERC",
+    "Thank",
+    "Federal",
+    "Yes",
+    "CEQ",
+    "Commission",
+    "Congress",
+    "Agencies",
+    "State",
+    "United States",
+    "Hydropower",
+    "Army Corps",
+    "Well",
+    "Corps",
+    "Energy",
+    "Tribal",
+    "Chair",
+    "America",
+    "California",
+    "Federal Power Act",
+    "You",
+    "NEPA",
+    "Chair Rodgers",
+    "MOU",
+    "Federal Agencies",
+    "There",
+    "For",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF",
+    "FORMAT",
+    "Nation",
+    "Fiscal Responsibility Act",
+    "What",
+    "Arizona",
+    "They",
+    "Act",
+    "States",
+    "Ranking Member DeGette",
+    "Agency",
+    "Hydropower Clean Energy Future"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64183/html/CHRG-118hhrg64183.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "4ba03f08ef103d87": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64230/html/CHRG-119shrg64230.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17757,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 88,
+     "per_10k_words": 49.6
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 25,
+     "per_10k_words": 14.1
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 24,
+     "per_10k_words": 13.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Clayton",
+     "turns": 171
+    },
+    {
+     "name": "Chairman Cotton",
+     "turns": 41
+    },
+    {
+     "name": "Senator Ossoff",
+     "turns": 35
+    },
+    {
+     "name": "Senator King",
+     "turns": 26
+    },
+    {
+     "name": "Senator Wyden",
+     "turns": 13
+    }
+   ],
+   "terms": [
+    {
+     "term": "intelligence community",
+     "count": 46
+    },
+    {
+     "term": "national security",
+     "count": 35
+    },
+    {
+     "term": "national intelligence",
+     "count": 19
+    },
+    {
+     "term": "southern district",
+     "count": 19
+    },
+    {
+     "term": "new york",
+     "count": 17
+    },
+    {
+     "term": "district of new",
+     "count": 12
+    },
+    {
+     "term": "joe biden",
+     "count": 11
+    },
+    {
+     "term": "president trump",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "My question is whether you consulted or anybody in the Southern District of New York, consulted with anybody in Washington, DC, at the White House or the Department of Justice before those subpoenas were issued.",
+    "Jay is an accomplished lawyer with decades of experience, and he currently holds one of the most high profile and demanding posts in the Department of Justice as the US attorney for the Southern District of New York.",
+    "These efforts required extensive coordination with the Intelligence Community and larger national security enterprise, including the Department of Justice, the Department of the Treasury, the Department of Homeland Security, and the Federal Bureau of Investigation."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "crypto*",
+     "quote": "I think most observers would think, well, you know, that's for the stock markets, and a Wall Street lawyer goes in and hopefully gets fees down and markets do well and combats fraud and maybe tackles new issues like cryptocurrency."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "Chips that were sanctioned and subject to criminal sanction for being diverted to China, we brought that case."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "war with",
+     "quote": "It's interesting now because we're at war with Iran, and one of the principles is that they have a nuclear capacity that we didn't take out."
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "epidemic",
+     "quote": "Clayton chaired the SEC through a period of significant uncertainty for financial markets during the depths of the COVID-19 epidemic in 2020."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 4,
+     "word": "artificial intelligence",
+     "quote": "Jay's time at the SEC and in the private sector has given him valuable experience with issues that the DNI faces on a daily basis: cyber threats from state and non-state actors, illicit finance, economic competition with China, and the …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 23
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "Intelligence Community",
+    "President",
+    "You",
+    "Committee",
+    "SEC",
+    "ODNI",
+    "Vice Chairman Warner",
+    "United States",
+    "American",
+    "Yes",
+    "DNI",
+    "Southern District",
+    "Yeah",
+    "Director",
+    "National Intelligence",
+    "China",
+    "Well",
+    "Department",
+    "What",
+    "New York",
+    "Members",
+    "President Trump",
+    "There",
+    "Russia",
+    "Joe Biden",
+    "Are",
+    "FBI",
+    "Justice",
+    "Let",
+    "DOJ",
+    "Now",
+    "Administration",
+    "They",
+    "One",
+    "How",
+    "Director Gabbard",
+    "White House",
+    "Vice Chairman",
+    "Jay"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64230/html/CHRG-119shrg64230.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "481c04f4b89241ec": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65521/html/CHRG-119shrg65521.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11863,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 221,
+     "per_10k_words": 186.3
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 42,
+     "per_10k_words": 35.4
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 7,
+     "per_10k_words": 5.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Capito",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Barrett",
+     "turns": 18
+    },
+    {
+     "name": "Ms. Huff",
+     "turns": 16
+    },
+    {
+     "name": "Ms. McMurrian",
+     "turns": 12
+    },
+    {
+     "name": "Senator Blunt Rochester",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "nuclear waste",
+     "count": 73
+    },
+    {
+     "term": "nuclear fuel",
+     "count": 27
+    },
+    {
+     "term": "nuclear waste policy",
+     "count": 17
+    },
+    {
+     "term": "waste management",
+     "count": 16
+    },
+    {
+     "term": "federal government",
+     "count": 14
+    },
+    {
+     "term": "spent nuclear fuel",
+     "count": 14
+    },
+    {
+     "term": "nuclear energy",
+     "count": 12
+    },
+    {
+     "term": "spent fuel",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "First, Congress must re-establish a national integrated nuclear waste disposal program that includes four interconnected and necessary components: removal, transportation, storage, and essential permanent geologic disposal of spent nuclear fuel now stranded at numerous operating and shut-down commercial reactor sites in communities in 35 States.",
+    "Growing State interest in an integrated nuclear fuel cycle and disposal projects offers Congress an opportunity that can advance our nuclear waste management disposal policy, help fuel our next generation of nuclear reactors, and strengthen the U.S. nuclear industrial base all at the same time.",
+    "Ratepayers have paid the Federal Government to dispose of the spent nuclear fuel generated at nuclear power plants."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "data center*",
+     "quote": "This includes interim storage for intermediate and high-level waste, fuel reprocessing, reactors and even onsite manufacturing and data centers."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "nuclear weapon*",
+     "quote": "Once plutonium is separated from spent nuclear fuel, it can be used to produce nuclear weapons."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "States",
+    "DOE",
+    "State",
+    "NRC",
+    "Congress",
+    "Federal",
+    "Federal Government",
+    "What",
+    "You",
+    "There",
+    "Nation",
+    "Yes",
+    "America",
+    "They",
+    "Energy",
+    "Department",
+    "Nuclear Waste Policy Act",
+    "Yucca Mountain",
+    "Finland",
+    "However",
+    "American",
+    "Okay",
+    "Nuclear Waste Fund",
+    "Country",
+    "Madam Chair",
+    "NLIC",
+    "For",
+    "All",
+    "Utah",
+    "Canada",
+    "Nuclear",
+    "While",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF",
+    "FORMAT",
+    "American Nuclear Society",
+    "Our",
+    "Nuclear Lifecycle Innovation Campus",
+    "Chair Capito"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65521/html/CHRG-119shrg65521.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "0e572bccb2adf510": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63976/html/CHRG-119shrg63976.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 15752,
+   "about": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 46,
+     "per_10k_words": 29.2
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 16,
+     "per_10k_words": 10.2
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 14,
+     "per_10k_words": 8.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. McMaster",
+     "turns": 67
+    },
+    {
+     "name": "Senator Capito",
+     "turns": 27
+    },
+    {
+     "name": "Senator Sullivan",
+     "turns": 13
+    },
+    {
+     "name": "Senator Whitehouse",
+     "turns": 9
+    },
+    {
+     "name": "Senator Blunt Rochester",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "federal highway administration",
+     "count": 28
+    },
+    {
+     "term": "permitting reform",
+     "count": 15
+    },
+    {
+     "term": "roads and bridges",
+     "count": 11
+    },
+    {
+     "term": "trump administration",
+     "count": 10
+    },
+    {
+     "term": "surface transportation",
+     "count": 10
+    },
+    {
+     "term": "rural communities",
+     "count": 8
+    },
+    {
+     "term": "west virginia",
+     "count": 6
+    },
+    {
+     "term": "division offices",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "On mass transit, the Trump administration proposed cutting the budget for transit projects by nearly 25 percent.",
+    "For the Federal Highway Administration administered grants, we are moving forward with over 1,500 competitive grant awards from the backlog left by the prior administration.",
+    "FHWA is also working closely with our State and local partners to enhance crash responder safety for our traffic incident management training in support of the Trump administration's commitment to training one million responders."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "illegal",
+     "quote": "We did so because of repeated illegal stop work orders on projects that had hundreds of millions of dollars invested in them and nowhere nearing completion."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "State",
+    "Thank",
+    "States",
+    "Federal Highway Administration",
+    "You",
+    "Federal",
+    "FHWA",
+    "Department",
+    "Yes",
+    "Administrator",
+    "There",
+    "Alaska",
+    "Country",
+    "Congress",
+    "They",
+    "Secretary",
+    "NEPA",
+    "Trump",
+    "Administrator McMaster",
+    "IIJA",
+    "America",
+    "With",
+    "August",
+    "Fiscal Year",
+    "Well",
+    "Let",
+    "Okay",
+    "Highway Trust Fund",
+    "Our",
+    "Chair Capito",
+    "Great",
+    "What",
+    "How",
+    "One",
+    "Utah",
+    "EIS",
+    "Last",
+    "Secretary Duffy",
+    "Biden",
+    "Nebraska"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63976/html/CHRG-119shrg63976.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "2ca85497fe542c31": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64063/html/CHRG-119shrg64063.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 12168,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 12,
+     "per_10k_words": 9.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Olson",
+     "turns": 41
+    },
+    {
+     "name": "Senator Hawley",
+     "turns": 34
+    },
+    {
+     "name": "Mr. Lea",
+     "turns": 23
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 22
+    },
+    {
+     "name": "Senator Durbin",
+     "turns": 20
+    }
+   ],
+   "terms": [
+    {
+     "term": "department of justice",
+     "count": 12
+    },
+    {
+     "term": "private practice",
+     "count": 10
+    },
+    {
+     "term": "public service",
+     "count": 7
+    },
+    {
+     "term": "office of legal",
+     "count": 7
+    },
+    {
+     "term": "southern district",
+     "count": 6
+    },
+    {
+     "term": "district court",
+     "count": 6
+    },
+    {
+     "term": "legal policy",
+     "count": 6
+    },
+    {
+     "term": "loper bright",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "We are excited about all of our nominees here today, and I have the distinct pleasure of introducing President Trump's nominee to lead the Department of Justice's Office of Legal Policy, Mr.",
+    "You have been nominated to lead the Department of Justice's Office of Legal Policy, a role that helps shape the Department's legal direction and plays a central role in vetting and preparing judicial nominees.",
+    "For 5 years, Justin served his country as an assistant U.S. attorney in the Southern District of Indiana, and there he led efforts to combat healthcare fraud and address the opioid crisis."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "sanction*",
+     "quote": "What do you do, what do you recommend, what sanctions should be applied to prosecutors that repeatedly willfully ignore that basic principle of fairness?"
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "indict*",
+     "quote": "But it is clear that grand juries continue to refuse indictments and that a lot of the career attorneys are leaving that office in droves."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Judge Benton",
+    "State",
+    "You",
+    "Committee",
+    "Department",
+    "Brian",
+    "Federal",
+    "Well",
+    "President",
+    "Justice",
+    "Office",
+    "Missouri",
+    "Nation",
+    "President Trump",
+    "They",
+    "Yes",
+    "SENATOR FROM THE STATE",
+    "Justin",
+    "Very",
+    "What",
+    "Same",
+    "Let",
+    "She",
+    "Southern District",
+    "American",
+    "Government",
+    "Legal Policy",
+    "Loper Bright",
+    "Justice Manual",
+    "OPENING STATEMENT OF HON",
+    "Indiana",
+    "United States",
+    "Constitution",
+    "Western District",
+    "Tennessee",
+    "Memphis",
+    "After",
+    "United States Constitution",
+    "There"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64063/html/CHRG-119shrg64063.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ec59781ec43e5177": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64565/html/CHRG-119hhrg64565.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11810,
+   "about": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 19,
+     "per_10k_words": 16.1
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 11,
+     "per_10k_words": 9.3
+    },
+    {
+     "id": "inflation_prices",
+     "label": "Inflation and prices",
+     "mentions": 7,
+     "per_10k_words": 5.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Luttrell",
+     "turns": 51
+    },
+    {
+     "name": "Mr. Powers",
+     "turns": 34
+    },
+    {
+     "name": "Mr. McGarvey",
+     "turns": 25
+    },
+    {
+     "name": "Mr. Bergman",
+     "turns": 19
+    },
+    {
+     "name": "Ms. Witter",
+     "turns": 17
+    }
+   ],
+   "terms": [
+    {
+     "term": "national cemetery",
+     "count": 37
+    },
+    {
+     "term": "unclaimed veterans",
+     "count": 34
+    },
+    {
+     "term": "veterans legacy",
+     "count": 17
+    },
+    {
+     "term": "unclaimed remains",
+     "count": 14
+    },
+    {
+     "term": "legacy grant program",
+     "count": 12
+    },
+    {
+     "term": "veterans legacy grant",
+     "count": 11
+    },
+    {
+     "term": "funeral directors",
+     "count": 10
+    },
+    {
+     "term": "unclaimed veterans legacy",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "The Locating Our Unclaimed Veterans Act, the Hawaii National Cemetery Act, and the Unclaimed Veterans Legacy Grant Program.",
+    "This afternoon I would like to talk about H.R. 9321, the Unclaimed Veterans Legacy Grant program that I am working with my fellow combat aviator Don Davis, on, a fellow Air Force veteran.",
+    "My bill, H.R. 9321, the unclaimed veterans Legacy Grant Program act, would help nonprofits like Final Salute carry out this costly, labor intensive, and most importantly, deeply personal work."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "Hawaii",
+    "Thank",
+    "State",
+    "You",
+    "Yes",
+    "Okay",
+    "There",
+    "Well",
+    "United States",
+    "What",
+    "They",
+    "NFDA",
+    "Iowa",
+    "Our",
+    "For",
+    "How",
+    "Good",
+    "When",
+    "Unclaimed Veterans Legacy Grant",
+    "NCA",
+    "Punchbowl",
+    "Let",
+    "Congress",
+    "Hawaii National Cemetery Act",
+    "Now",
+    "American Legion",
+    "Nation",
+    "Department",
+    "Today",
+    "Ranking Member McGarvey",
+    "Since",
+    "Final Salute",
+    "American",
+    "Program",
+    "However",
+    "Provide Act",
+    "Veterans Administration",
+    "Does",
+    "Veterans Compensation Cost",
+    "Living Adjustment Act"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64565/html/CHRG-119hhrg64565.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "9a1bfea42ca65cad": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63867/html/CHRG-119shrg63867.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 11433,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 30,
+     "per_10k_words": 26.2
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 12,
+     "per_10k_words": 10.5
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 7,
+     "per_10k_words": 6.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Dr. Mason",
+     "turns": 36
+    },
+    {
+     "name": "Mr. Vance",
+     "turns": 25
+    },
+    {
+     "name": "Chairman Cotton",
+     "turns": 23
+    },
+    {
+     "name": "Senator Cornyn",
+     "turns": 8
+    },
+    {
+     "name": "Senator Budd",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "intelligence community",
+     "count": 14
+    },
+    {
+     "term": "space force",
+     "count": 14
+    },
+    {
+     "term": "national security",
+     "count": 12
+    },
+    {
+     "term": "national intelligence",
+     "count": 11
+    },
+    {
+     "term": "state department",
+     "count": 7
+    },
+    {
+     "term": "blue origin",
+     "count": 7
+    },
+    {
+     "term": "intelligence and research",
+     "count": 7
+    },
+    {
+     "term": "diplomatic security",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "When the role of the DNI was created, it was written into law that the person to be Director of National Intelligence should have some national security experience, let alone intelligence experience.",
+    "Vance, we've not had a chance to visit much, but I also want to congratulate you and your family on your nomination to lead the State Department's Bureau of Intelligence and Research, the INR.",
+    "Finally, I would like to thank the many colleagues from across the intelligence community, the State Department, and the White House who have offered encouragement throughout the nomination process."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "artificial intelligence",
+     "quote": "My opening question to you would be, the ongoing National Reconnaissance Office director gave a speech about the agency's use of artificial intelligence."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 3,
+     "word": "invade",
+     "quote": "The vice chairman pointed out one apt point, and that was Putin's intent to invade Ukraine."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "NRO",
+    "INR",
+    "Thank",
+    "You",
+    "Yes",
+    "Space Force",
+    "Vice Chairman Warner",
+    "State Department",
+    "Bureau",
+    "When",
+    "There",
+    "NGA",
+    "China",
+    "Blue Origin",
+    "Director",
+    "Intelligence",
+    "Research",
+    "American",
+    "Virginia",
+    "Vice Chairman",
+    "National Intelligence",
+    "Because",
+    "Well",
+    "What",
+    "Chinese",
+    "Soviet Union",
+    "How",
+    "National Reconnaissance Office",
+    "Should",
+    "Again",
+    "Congress",
+    "Number",
+    "Alexandria",
+    "All",
+    "One",
+    "PLA",
+    "Okay",
+    "European",
+    "NIP",
+    "MIP"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63867/html/CHRG-119shrg63867.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e4c3bdcedb55470d": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63067/html/CHRG-119shrg63067.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 8487,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 13,
+     "per_10k_words": 15.3
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 12,
+     "per_10k_words": 14.1
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 8,
+     "per_10k_words": 9.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Hall",
+     "turns": 26
+    },
+    {
+     "name": "Senator Capito",
+     "turns": 19
+    },
+    {
+     "name": "Ms. Scarlett",
+     "turns": 14
+    },
+    {
+     "name": "Senator Schiff",
+     "turns": 12
+    },
+    {
+     "name": "Senator Markey",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "environmental laws",
+     "count": 8
+    },
+    {
+     "term": "clean air",
+     "count": 8
+    },
+    {
+     "term": "environmental quality",
+     "count": 7
+    },
+    {
+     "term": "enforcement and compliance",
+     "count": 7
+    },
+    {
+     "term": "compliance assurance",
+     "count": 6
+    },
+    {
+     "term": "federal agencies",
+     "count": 6
+    },
+    {
+     "term": "environmental review",
+     "count": 6
+    },
+    {
+     "term": "president trump's",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "She also led efforts to modernize environmental review and permitting processes through President Trump's Permitting Technology Action Plan recently launching the Categorical Exclusion (CE) Explorer, which allows the easy identification of more than 2,000 categorical exclusions established by Federal agencies.",
+    "Crippling enforcement is the fast-track way to do President Trump's dirty work as proposed by Project 2025 dismantling EPA's Office of Enforcement and Compliance Assurance, OECA.",
+    "At this hearing, we will consider the President's nomination of Katherine Scarlett to serve as Chairman of the Council on Environmental Quality, and Jeffrey Hall to serve as the Assistant Administrator for the Office of Enforcement and Compliance Assurance at the Environmental Protection Agency."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "conflict of interest",
+     "quote": "Finally, do you know of any matters which you may or may not have disclosed that may place you in a conflict of interest if you are confirmed?"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "EPA",
+    "Thank",
+    "CEQ",
+    "Federal",
+    "OECA",
+    "NEPA",
+    "Yes",
+    "Congress",
+    "Trump",
+    "Ohio",
+    "President Trump",
+    "State",
+    "Katherine",
+    "Utah",
+    "Superfund",
+    "President",
+    "Office",
+    "Nation",
+    "DOJ",
+    "There",
+    "Well",
+    "Madam Chair",
+    "Council",
+    "America",
+    "Ranking Member Whitehouse",
+    "American",
+    "Environmental Quality",
+    "Enforcement",
+    "Compliance Assurance",
+    "GEO",
+    "Good",
+    "Jeffrey Hall",
+    "Ranking Member",
+    "Let",
+    "Over",
+    "States",
+    "Okay",
+    "One",
+    "Absolutely",
+    "They"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63067/html/CHRG-119shrg63067.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c75a56a343a1fbe9": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65667/html/CHRG-119shrg65667.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 52012,
+   "about": [
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 94,
+     "per_10k_words": 18.1
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 66,
+     "per_10k_words": 12.7
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 57,
+     "per_10k_words": 11.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Hedlund",
+     "turns": 10
+    },
+    {
+     "name": "Senator Baldwin",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Chapman",
+     "turns": 9
+    },
+    {
+     "name": "Mr. Lorenze",
+     "turns": 7
+    },
+    {
+     "name": "Senator Blunt Rochester",
+     "turns": 6
+    }
+   ],
+   "terms": [
+    {
+     "term": "product safety",
+     "count": 116
+    },
+    {
+     "term": "consumer product safety",
+     "count": 78
+    },
+    {
+     "term": "product safety commission",
+     "count": 62
+    },
+    {
+     "term": "potential conflicts",
+     "count": 52
+    },
+    {
+     "term": "conflicts of interest",
+     "count": 52
+    },
+    {
+     "term": "surface transportation",
+     "count": 36
+    },
+    {
+     "term": "board member",
+     "count": 36
+    },
+    {
+     "term": "commerce science",
+     "count": 31
+    }
+   ],
+   "key_lines": [
+    "John Hickenlooper to Karen Sessions Professional Background in Consumer Protection The Consumer Product Safety Commission is in charge of regulations for over 15,000 product types.",
+    "``CPSC Withdraws Rules That Are Outdated, Fail to Advance Safety; New Leadership Focuses on Hazards That Pose Real Risks.'' August 20, 2025. www.cpsc.gov/Newsroom/ News-Releases/2025/CPSC-Withdraws-Rules-That-Are-Outda ted-Fail-to-Advance-Safety-New-Leadership-Focuses-on-Hazards-That-Pose- Real-Risks. \\14\\ Consumer Product Safety Commission.",
+    "With approximately 49,000 product-related deaths, 34 million product-related injuries, and consumer product incidents accounting for $1 trillion in societal costs each year, the American public can ill afford foreseeable delays and denials.\\13\\ --------------------------------------------------------------------------- \\13\\ Consumer Product Safety Commission."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 5,
+     "word": "pandemic",
+     "quote": "Chief Data Officer, Pandemic Response Accountability Committee, 9/2020 to 8/2024."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 6,
+     "word": "artificial intelligence",
+     "quote": "In the private sector, I have led global policy strategy, regulatory engagement, and technology risk mitigation across artificial intelligence, telecommunications, digital infrastructure, and cybersecurity domains."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 80
+    }
+   ],
+   "orgs": [
+    "CPSC",
+    "Answer",
+    "Question",
+    "NTSB",
+    "Congress",
+    "Board",
+    "Committee",
+    "Commission",
+    "Department",
+    "List",
+    "Washington",
+    "Yes",
+    "Consumer Product Safety Commission",
+    "Transportation",
+    "Hon",
+    "Federal",
+    "Thank",
+    "Office",
+    "FAA",
+    "What",
+    "ADS-B In",
+    "May",
+    "Include",
+    "Science",
+    "President",
+    "STB",
+    "Member",
+    "Have",
+    "Senate",
+    "DOT",
+    "None",
+    "Commissioner",
+    "April",
+    "Nation",
+    "American",
+    "Provide",
+    "CFO",
+    "Surface Transportation Board",
+    "Please",
+    "Response"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65667/html/CHRG-119shrg65667.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "a81638bc32c3fba7": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64589/html/CHRG-119hhrg64589.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 69402,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 308,
+     "per_10k_words": 44.4
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 131,
+     "per_10k_words": 18.9
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 81,
+     "per_10k_words": 11.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "General George",
+     "turns": 190
+    },
+    {
+     "name": "Mr. Driscoll",
+     "turns": 169
+    },
+    {
+     "name": "Mr. Scott",
+     "turns": 37
+    },
+    {
+     "name": "Mr. Crow",
+     "turns": 19
+    },
+    {
+     "name": "Mr. Moulton",
+     "turns": 17
+    }
+   ],
+   "terms": [
+    {
+     "term": "army transformation initiative",
+     "count": 51
+    },
+    {
+     "term": "national guard",
+     "count": 47
+    },
+    {
+     "term": "states army",
+     "count": 32
+    },
+    {
+     "term": "supply chain",
+     "count": 30
+    },
+    {
+     "term": "fort drum",
+     "count": 28
+    },
+    {
+     "term": "department of defense",
+     "count": 24
+    },
+    {
+     "term": "army national guard",
+     "count": 23
+    },
+    {
+     "term": "command and control",
+     "count": 23
+    }
+   ],
+   "key_lines": [
+    "The FY 2026 budget will continue to prioritize Guam Army National Guard infrastructure, including unfunded FY25 projects such as the hardened operations center.",
+    "The Army participated in the June 2025 Department of Defense Supply Chain Risk Management Summit, which featured an overview of the contract and opportunities to engage with the selected vendors of the supply chain illumination tools and products.",
+    "In particular the Army National Guard has four AH-64 Apache battalions including the 151st Aviation Regiment in South Carolina."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 6,
+     "word": "nuclear weapon*",
+     "quote": "We don't think we have enough ships, we don't have enough nuclear weapons, we don't have enough planes."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 10,
+     "word": "artificial intelligence",
+     "quote": "We know the world is changing, commercial technology is rapidly evolving, especially AI [artificial intelligence] and autonomous systems, and this is impacting the character of war."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Army",
+    "General George",
+    "Thank",
+    "Secretary",
+    "Ukraine",
+    "Congressman",
+    "What",
+    "How",
+    "Department",
+    "Secretary Driscoll",
+    "Defense",
+    "ATI",
+    "You",
+    "These",
+    "Army Transformation Initiative",
+    "General",
+    "Congress",
+    "UAS",
+    "Fort Drum",
+    "There",
+    "RESPONSE TO QUESTIONS SUBMITTED",
+    "Guam",
+    "Yes",
+    "United States Army",
+    "They",
+    "Europe",
+    "Russia",
+    "Are",
+    "Soldiers",
+    "APS-",
+    "China",
+    "Well",
+    "Can",
+    "Committee",
+    "American",
+    "Additionally",
+    "Indo-Pacific",
+    "Contact",
+    "National Guard",
+    "Guard"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64589/html/CHRG-119hhrg64589.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "345916e871b530a4": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64316/html/CHRG-119hhrg64316.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 4661,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 15,
+     "per_10k_words": 32.2
+    },
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 7,
+     "per_10k_words": 15.0
+    }
+   ],
+   "witnesses": [
+    {
+     "name": "Hon. Christopher Smith",
+     "role": "Member of Congress, New Jersey, District 04"
+    },
+    {
+     "name": "Hon. Lois Frankel",
+     "role": "Member of Congress, Florida, District 22"
+    },
+    {
+     "name": "Hon. Nick Lalota",
+     "role": "Member of Congress, New York, District 01"
+    }
+   ],
+   "speakers": [
+    {
+     "name": "Chairman Mast",
+     "turns": 14
+    },
+    {
+     "name": "Mr. Smith",
+     "turns": 7
+    },
+    {
+     "name": "Mr. LaLota",
+     "turns": 3
+    },
+    {
+     "name": "Mr. Amo",
+     "turns": 2
+    },
+    {
+     "name": "Ms. Frankel",
+     "turns": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "religious freedom",
+     "count": 10
+    },
+    {
+     "term": "state department",
+     "count": 9
+    },
+    {
+     "term": "states of america",
+     "count": 7
+    },
+    {
+     "term": "belarus democracy act",
+     "count": 6
+    },
+    {
+     "term": "foreign policy",
+     "count": 5
+    },
+    {
+     "term": "human rights",
+     "count": 5
+    },
+    {
+     "term": "foreign affairs committee",
+     "count": 5
+    },
+    {
+     "term": "bytyqi brothers",
+     "count": 4
+    }
+   ],
+   "key_lines": [
+    "Today every member gets the same opportunity, if they wish, to bring bills forward that they would like to see the Foreign Affairs Committee take up.",
+    "Though you may not formally sit on the House Foreign Affairs Committee, you are here today because you understand just how deeply U.S. foreign policy affects your district and your constituents.",
+    "And I've, to date, had 107 congressional hearing focused exclusively on human rights abuses in China."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "invasion",
+     "quote": "They were getting ready for the invasion."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "American",
+    "United States",
+    "America",
+    "Congress",
+    "State Department",
+    "Peace",
+    "China",
+    "They",
+    "President",
+    "Belarus Democracy Act",
+    "Lukashenko",
+    "Belarus",
+    "House",
+    "USCIRF",
+    "Secretary",
+    "Food",
+    "Serbian",
+    "Americans",
+    "Senate",
+    "Nigeria",
+    "Representative Smith",
+    "Women",
+    "Representative Frankel",
+    "Bytyqi",
+    "Foreign Affairs Committee",
+    "Today",
+    "Every",
+    "Our",
+    "Ranking Member",
+    "President Trump",
+    "State",
+    "Serbia",
+    "These",
+    "Representative LaLota",
+    "What",
+    "Nation",
+    "Good",
+    "You",
+    "Representative Amo"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64316/html/CHRG-119hhrg64316.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c7d79e93f75c0fb6": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64626/html/CHRG-119hhrg64626.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17223,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 100,
+     "per_10k_words": 58.1
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 33,
+     "per_10k_words": 19.2
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 24,
+     "per_10k_words": 13.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Mazol",
+     "turns": 32
+    },
+    {
+     "name": "Mr. Beck",
+     "turns": 28
+    },
+    {
+     "name": "Mr. Bacon",
+     "turns": 25
+    },
+    {
+     "name": "Mr. Rumford",
+     "turns": 16
+    },
+    {
+     "name": "Mr. Ryan",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "defense innovation",
+     "count": 15
+    },
+    {
+     "term": "national security",
+     "count": 14
+    },
+    {
+     "term": "tech sector",
+     "count": 12
+    },
+    {
+     "term": "small businesses",
+     "count": 12
+    },
+    {
+     "term": "new york",
+     "count": 10
+    },
+    {
+     "term": "department of defense",
+     "count": 10
+    },
+    {
+     "term": "defense innovation unit",
+     "count": 9
+    },
+    {
+     "term": "test resource management",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "The Department of Defense (DOD) has taken steps to expand the use of the Defense Innovation Unit's (DIU's) innovative and rapid acquisition approach, leveraging the commercial solutions opening (CSO) process to award other transaction agreements for software acquisitions.",
+    "Beck.The Defense Innovation Unit (DIU) engages with the Test Resource Management Center (TRMC) to identify and employ test infrastructure necessary for large, persistent projects.",
+    "In particular, the Defense Innovation Summer Fellowship (DISF) immerses students with DoD organizations to encourage innovators to pursue national security careers."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "invasion",
+     "quote": "And having traveled to Ukraine 14 times since the start of the invasion in 2022, I have got a sense of what that looks like."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 3,
+     "word": "tariff*",
+     "quote": "And I don't know if it is going to cause you grief, but I have Democrats in my district praising you for your being so thoughtful on issues of tariffs and on the issue of the leadership of the Defense …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 5
+    }
+   ],
+   "orgs": [
+    "DIU",
+    "Department",
+    "Thank",
+    "DOD",
+    "R&E",
+    "Defense",
+    "TRMC",
+    "Congress",
+    "How",
+    "Yeah",
+    "Nation",
+    "What",
+    "DoD",
+    "Because",
+    "MACH-TB",
+    "OUSD",
+    "United States",
+    "INDOPACOM",
+    "Absolutely",
+    "Chair",
+    "You",
+    "One",
+    "New York",
+    "First",
+    "Research",
+    "With",
+    "Appendix",
+    "Ukraine",
+    "CSO",
+    "Well",
+    "Under Secretary",
+    "Defense Innovation Unit",
+    "Test Resource Management Center",
+    "Office",
+    "For",
+    "Army",
+    "Excellent",
+    "STRATCOM",
+    "RESPONSE TO QUESTIONS SUBMITTED",
+    "These"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64626/html/CHRG-119hhrg64626.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "6f8380605baf440e": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61403/html/CHRG-119hhrg61403.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 35585,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 1102,
+     "per_10k_words": 309.7
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 119,
+     "per_10k_words": 33.4
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 33,
+     "per_10k_words": 9.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Garbarino",
+     "turns": 27
+    },
+    {
+     "name": "Mr. Swalwell",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Faehl",
+     "turns": 14
+    },
+    {
+     "name": "Mr. Chinnagangannagari",
+     "turns": 12
+    },
+    {
+     "name": "Mr. Dambrot",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "critical infrastructure",
+     "count": 32
+    },
+    {
+     "term": "artificial intelligence",
+     "count": 30
+    },
+    {
+     "term": "federal government",
+     "count": 29
+    },
+    {
+     "term": "cyber defense",
+     "count": 28
+    },
+    {
+     "term": "threat actors",
+     "count": 24
+    },
+    {
+     "term": "life cycle",
+     "count": 19
+    },
+    {
+     "term": "security operations",
+     "count": 18
+    },
+    {
+     "term": "best practices",
+     "count": 15
+    }
+   ],
+   "key_lines": [
+    "With the digital landscape blinking red and nation-state adversaries targeting U.S. critical infrastructure, using AI to improve cyber defense posture is necessary for all organizations.",
+    "Dual-Use Nature of Open-Source AI The rise of powerful open-source artificial intelligence models represents a profound inflection point for technology, innovation, and national security.",
+    "As was highlighted in the testimony, AI development and deployment must systematically embed cybersecurity from inception through the operational life cycle, aligning closely with broader national security objectives."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "export control*",
+     "quote": "Address emerging threats directly.--Update policies to recognize new risks like autonomous AI-enabled cyber crime, support export controls for high-risk models, and work with allies to establish norms prohibiting the development or use of AI for malicious cyber operations."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 2,
+     "word": "crypto*",
+     "quote": "As we look at the defensive side of that for post-quantum cryptography, you mentioned the ``store now, decrypt later'' tactics that adversaries could be using on data, that means we need to move faster as it relates to crypto agility …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 39
+    }
+   ],
+   "orgs": [
+    "Microsoft",
+    "Government",
+    "Thank",
+    "Federal",
+    "GenAI",
+    "Answer",
+    "Our",
+    "United States",
+    "Question",
+    "These",
+    "For",
+    "Federal Government",
+    "CISA",
+    "What",
+    "Cranium",
+    "How",
+    "Trellix",
+    "DeepSeek",
+    "Members",
+    "Security",
+    "There",
+    "State",
+    "While",
+    "Securin",
+    "One",
+    "You",
+    "However",
+    "NIST",
+    "States",
+    "Without",
+    "China",
+    "They",
+    "Chinese",
+    "Please",
+    "Congress",
+    "Nation",
+    "Ranking Member",
+    "With",
+    "Ranking Member Swalwell",
+    "AI-powered"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61403/html/CHRG-119hhrg61403.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "75eec2a535ef529a": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg64649/html/CHRG-118shrg64649.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 76341,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 99,
+     "per_10k_words": 13.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Stanford",
+     "turns": 15
+    },
+    {
+     "name": "Ms. Manley",
+     "turns": 13
+    },
+    {
+     "name": "Senator Crapo",
+     "turns": 11
+    },
+    {
+     "name": "Senator Hassan",
+     "turns": 9
+    },
+    {
+     "name": "Senator Cortez Masto",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "behavioral health",
+     "count": 324
+    },
+    {
+     "term": "residential treatment",
+     "count": 128
+    },
+    {
+     "term": "residential facilities",
+     "count": 113
+    },
+    {
+     "term": "treatment center",
+     "count": 106
+    },
+    {
+     "term": "piney ridge",
+     "count": 98
+    },
+    {
+     "term": "child welfare",
+     "count": 73
+    },
+    {
+     "term": "ridge treatment center",
+     "count": 72
+    },
+    {
+     "term": "acadia arkansas",
+     "count": 71
+    }
+   ],
+   "key_lines": [
+    "Across Acadia facilities, Resource Treatment Center (Acadia; Indiana), Little Creek Behavioral Health (Acadia; Arkansas), and Piney Ridge Treatment Center (Acadia; Arkansas) had the longest average LOS.",
+    "In 2018, a contractor conducted a Medicaid compliance visit at Piney Ridge Treatment Center (Acadia; Arkansas).",
+    "Another said: I feel that I can't prepare for the real world if I can't be in the real world.\\15\\ --------------------------------------------------------------------------- \\15\\ Acadia, Beacon Health Options--Inspection of Care Report: Piney Ridge Treatment Center (Apr. 9-12, 2018) 20180409 Piney Ridge AR Beacon Report at p. 4."
+   ],
+   "side_topics": [
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 1,
+     "word": "state of emergency",
+     "quote": "In 2021, Colorado Children's Hospital declared a ``pediatric mental health state of emergency.'' Since that time, I have repeatedly heard from our pediatric emergency medicine providers about the volume of children coming to the emergency department with a mental health …"
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "outbreak",
+     "quote": "The mother of a 15-year-old in Willow Springs Center (UHS; Nevada) only learned about the extent of the COVID-19 outbreak from a local TV report."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 4,
+     "word": "sanction*",
+     "quote": "There are no actual sanctions."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 5,
+     "word": "indict*",
+     "quote": "Systemic failures at even a handful of these facilities is an indictment of a flawed model."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "UHS",
+    "Acadia",
+    "RTFs",
+    "Committee",
+    "UHS-FINHELP-",
+    "State",
+    "States",
+    "Arkansas",
+    "Devereux",
+    "May",
+    "Medicaid",
+    "Children",
+    "Vivant",
+    "Federal",
+    "Health",
+    "Oct",
+    "RTF",
+    "Apr",
+    "Department",
+    "Piney Ridge Treatment Center",
+    "According",
+    "Plan",
+    "Sep",
+    "Report",
+    "Utah",
+    "HHS",
+    "Sequel",
+    "Nov",
+    "When",
+    "For",
+    "Millcreek",
+    "GAO",
+    "Jan",
+    "July",
+    "Aug",
+    "There",
+    "These",
+    "Answer",
+    "CMS",
+    "Mar"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg64649/html/CHRG-118shrg64649.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c7193ee57461d16d": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64590/html/CHRG-119hhrg64590.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 14547,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 125,
+     "per_10k_words": 85.9
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 74,
+     "per_10k_words": 50.9
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 16,
+     "per_10k_words": 11.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Arrington",
+     "turns": 66
+    },
+    {
+     "name": "Mr. Whitesides",
+     "turns": 25
+    },
+    {
+     "name": "Mr. Bacon",
+     "turns": 24
+    },
+    {
+     "name": "Dr. Matty",
+     "turns": 17
+    },
+    {
+     "name": "Mr. Crank",
+     "turns": 13
+    }
+   ],
+   "terms": [
+    {
+     "term": "zero trust",
+     "count": 37
+    },
+    {
+     "term": "department of defense",
+     "count": 21
+    },
+    {
+     "term": "national security",
+     "count": 16
+    },
+    {
+     "term": "golden dome",
+     "count": 15
+    },
+    {
+     "term": "artificial intelligence",
+     "count": 11
+    },
+    {
+     "term": "zero trust implementation",
+     "count": 9
+    },
+    {
+     "term": "dod cio",
+     "count": 7
+    },
+    {
+     "term": "dod components",
+     "count": 7
+    }
+   ],
+   "key_lines": [
+    "The Department of Defense is committed to achieving full Zero Trust implementation by FY2027, and Thunderdome plays a key role in this effort.",
+    "With threats ramping up and target level Zero Trust implementation required across DoD by FY2027, it is critical that military departments and other DoD components begin expeditiously deploying proven, scalable solutions to protect their networks and data.",
+    "Today is my first appearance before Congress as the Chief Digital and Artificial Intelligence Officer, and I am glad to be alongside my teammate and our acting chief information officer, to communicate our shared commitment and efforts in modernizing defense digital enterprise."
+   ],
+   "side_topics": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 1,
+     "word": "crypto*",
+     "quote": "Cryptographic modernization also remains a real priority to develop the next generation of quantum-resistant encryption to ensure our continued security."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 14
+    }
+   ],
+   "orgs": [
+    "Department",
+    "Thank",
+    "DOD",
+    "DoD",
+    "CDAO",
+    "Defense",
+    "Zero Trust",
+    "Thunderdome",
+    "Golden Dome",
+    "Okay",
+    "What",
+    "You",
+    "Yes",
+    "Because",
+    "Smarsh",
+    "Secretary",
+    "CIO",
+    "There",
+    "Absolutely",
+    "MIT",
+    "Signal",
+    "RESPONSE TO QUESTIONS SUBMITTED",
+    "Congress",
+    "These",
+    "GIDE",
+    "TeleMessage",
+    "President",
+    "MSS",
+    "With",
+    "Appendix",
+    "United States",
+    "Army",
+    "Are",
+    "National Security Advisor",
+    "Yeah",
+    "Well",
+    "Good",
+    "ICAM",
+    "CJADC",
+    "How"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64590/html/CHRG-119hhrg64590.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "49862bf14e97013d": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65604/html/CHRG-119shrg65604.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 15161,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 54,
+     "per_10k_words": 35.6
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 45,
+     "per_10k_words": 29.7
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 27,
+     "per_10k_words": 17.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Rounds",
+     "turns": 22
+    },
+    {
+     "name": "General Hartman",
+     "turns": 17
+    },
+    {
+     "name": "Senator Rosen",
+     "turns": 16
+    },
+    {
+     "name": "Secretary Sutton",
+     "turns": 11
+    },
+    {
+     "name": "Senator Gillibrand",
+     "turns": 6
+    }
+   ],
+   "terms": [
+    {
+     "term": "cyber command",
+     "count": 33
+    },
+    {
+     "term": "cyber forces",
+     "count": 21
+    },
+    {
+     "term": "joint force",
+     "count": 19
+    },
+    {
+     "term": "force generation",
+     "count": 16
+    },
+    {
+     "term": "cyber domain",
+     "count": 16
+    },
+    {
+     "term": "artificial intelligence",
+     "count": 15
+    },
+    {
+     "term": "cyber mission force",
+     "count": 14
+    },
+    {
+     "term": "military operations",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "We are eager to hear specifics of the plan, particularly given the $1.25 billion Congress allocated through reconciliation for offensive cyber operations and artificial intelligence capabilities.",
+    "Our legacy force generation model is inconsistent, hindering our ability to adapt at speed and scale to counter threats like Volt Typhoon and Salt Typhoon, and quickly integrate emerging technologies like artificial intelligence.",
+    "CYBERCOM 2.0 establishes dedicated pathways for our cyber forces to develop deep expertise in highly specialized fields such as cloud security architecture, industrial control systems, and artificial intelligence."
+   ],
+   "side_topics": [],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 15
+    }
+   ],
+   "orgs": [
+    "CYBERCOM",
+    "Department",
+    "Thank",
+    "General Hartman",
+    "Cyber Command",
+    "Joint Force",
+    "War",
+    "Cyber Mission Force",
+    "Brigadier General Messer",
+    "Secretary Sutton",
+    "What",
+    "These",
+    "Our",
+    "Nation",
+    "Defense",
+    "Committee",
+    "For",
+    "Subcommittee",
+    "Secretary",
+    "USCYBERCOM",
+    "Service",
+    "How",
+    "While",
+    "They",
+    "ACTEC",
+    "CIWC",
+    "You",
+    "China",
+    "Congress",
+    "United States",
+    "Because",
+    "Members",
+    "Reserve",
+    "DOD",
+    "Assistant Secretary",
+    "Venezuela",
+    "Cyber",
+    "Ranking Member Rosen",
+    "Advanced Cyber Training",
+    "Education Center"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65604/html/CHRG-119shrg65604.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "66254c7070665295": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64416/html/CHRG-119shrg64416.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 34099,
+   "about": [
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 355,
+     "per_10k_words": 104.1
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 309,
+     "per_10k_words": 90.6
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 185,
+     "per_10k_words": 54.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Secretary Cadenazzi",
+     "turns": 118
+    },
+    {
+     "name": "Mr. Cadenazzi",
+     "turns": 61
+    },
+    {
+     "name": "Chairman Wicker",
+     "turns": 31
+    },
+    {
+     "name": "Mr. Frankston",
+     "turns": 14
+    },
+    {
+     "name": "Senator Reed",
+     "turns": 13
+    }
+   ],
+   "terms": [
+    {
+     "term": "industrial base",
+     "count": 124
+    },
+    {
+     "term": "critical minerals",
+     "count": 122
+    },
+    {
+     "term": "supply chain",
+     "count": 103
+    },
+    {
+     "term": "national security",
+     "count": 73
+    },
+    {
+     "term": "supply chains",
+     "count": 67
+    },
+    {
+     "term": "rare earth",
+     "count": 48
+    },
+    {
+     "term": "defense industrial base",
+     "count": 37
+    },
+    {
+     "term": "national defense",
+     "count": 31
+    }
+   ],
+   "key_lines": [
+    "That Reserve would invest in domestic and allied production capacity for critical minerals and supporting more secure and robust critical minerals supply chains for key industries, including autos, tech, energy and defense, thereby reducing reliance on China and strengthening our economic and national security.",
+    "This dependence presents a clear vulnerability to the resilience of the defense industrial base and broader national security supply chains.",
+    "Senator, it's very clear that the willingness of China to turn off the spigot on rare earths last year, represented a significant threat to national security, and would've been debilitating to both domestic industry and to the defense industrial base."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 5,
+     "word": "conflicts of interest",
+     "quote": "I have concerns about potential conflicts of interest given the financial interest that certain stakeholders appear to have in this transaction."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 9
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 8
+    }
+   ],
+   "orgs": [
+    "Secretary Cadenazzi",
+    "Department",
+    "DOD",
+    "China",
+    "Thank",
+    "Congress",
+    "OSC",
+    "Office",
+    "Our",
+    "DOW",
+    "War",
+    "IBP",
+    "United States",
+    "Alaska",
+    "Defense",
+    "State",
+    "Materials",
+    "DPA",
+    "Secretary",
+    "What",
+    "These",
+    "Australia",
+    "American",
+    "Industrial Base Policy",
+    "Nation",
+    "How",
+    "Committee",
+    "Defense Production Act",
+    "Strategic Capital",
+    "Yes",
+    "Questions Submitted",
+    "Vulcan Elements",
+    "National Defense Stockpile",
+    "Administration",
+    "Well",
+    "AUKUS",
+    "Chinese",
+    "However",
+    "For",
+    "There"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64416/html/CHRG-119shrg64416.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "ff9aadf225c05f3e": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64505/html/CHRG-119hhrg64505.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 33253,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 92,
+     "per_10k_words": 27.7
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 18,
+     "per_10k_words": 5.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Kelley",
+     "turns": 41
+    },
+    {
+     "name": "Chairman Garbarino",
+     "turns": 39
+    },
+    {
+     "name": "Mr. McLaughlin",
+     "turns": 28
+    },
+    {
+     "name": "Mr. Sununu",
+     "turns": 24
+    },
+    {
+     "name": "Mr. Pfluger",
+     "turns": 21
+    }
+   ],
+   "terms": [
+    {
+     "term": "aviation security",
+     "count": 57
+    },
+    {
+     "term": "collective bargaining",
+     "count": 34
+    },
+    {
+     "term": "work force",
+     "count": 30
+    },
+    {
+     "term": "tsa officers",
+     "count": 30
+    },
+    {
+     "term": "transportation security",
+     "count": 23
+    },
+    {
+     "term": "tsa workers",
+     "count": 23
+    },
+    {
+     "term": "homeland security",
+     "count": 21
+    },
+    {
+     "term": "tsa modernization",
+     "count": 21
+    }
+   ],
+   "key_lines": [
+    "Then, despite a Federal court issuing an injunction to keep a May 2024 collective bargaining agreement in place, then-Secretary Kristi Noem decided to ignore the rule of law and attempted to again terminate collective bargaining rights for TSA officers.",
+    "The administration has repeatedly tried to rescind 45,000 TSOs' collective bargaining rights, creating uncertainty about their work force protections.",
+    "To start, the administration tried to rescind collective bargaining rights of TSA officers and cancel their legally binding contracts with TSA."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "Over the past few years, TSA officers have had to endure a global pandemic, two record-setting Republican-led Government shutdowns, and daily aviation security threats."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "bombing",
+     "quote": "The 1990 President's Commission on Aviation Security and Terrorism, convened in the aftermath, concluded that the bombing ``may well have been preventable'' and that stricter passenger and baggage screening procedures would have increased the chance of intercepting the device."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 3,
+     "word": "illegal",
+     "quote": "In fact, AFGE communicates unequivocally to our membership that such actions are illegal and would never be supported in any way by the union."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 9
+    }
+   ],
+   "orgs": [
+    "TSA",
+    "Congress",
+    "They",
+    "Federal",
+    "Thank",
+    "Government",
+    "TSOs",
+    "You",
+    "DFW",
+    "SPP",
+    "American",
+    "September",
+    "United States",
+    "AFGE",
+    "Americans",
+    "Members",
+    "TSO",
+    "Well",
+    "OSS",
+    "Nation",
+    "DHS",
+    "Yes",
+    "Homeland Security",
+    "When",
+    "Our",
+    "Today",
+    "Trump",
+    "These",
+    "America",
+    "RSSP",
+    "ICE",
+    "How",
+    "SAFEGUARDS Act",
+    "Republicans",
+    "Van Epps",
+    "For",
+    "With",
+    "Ranking Member",
+    "Ranking Member Thompson",
+    "Let"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64505/html/CHRG-119hhrg64505.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e18f7fa400d7a594": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65541/html/CHRG-119hhrg65541.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 23176,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 56,
+     "per_10k_words": 24.2
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 26,
+     "per_10k_words": 11.2
+    },
+    {
+     "id": "inflation_prices",
+     "label": "Inflation and prices",
+     "mentions": 23,
+     "per_10k_words": 9.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Dr. Morgan",
+     "turns": 37
+    },
+    {
+     "name": "Chairman Owens",
+     "turns": 33
+    },
+    {
+     "name": "Dr. Akers",
+     "turns": 16
+    },
+    {
+     "name": "Mr. Scott",
+     "turns": 11
+    },
+    {
+     "name": "Mr. Landward",
+     "turns": 9
+    }
+   ],
+   "terms": [
+    {
+     "term": "higher education",
+     "count": 95
+    },
+    {
+     "term": "student loan",
+     "count": 27
+    },
+    {
+     "term": "health care",
+     "count": 27
+    },
+    {
+     "term": "student loans",
+     "count": 16
+    },
+    {
+     "term": "working families",
+     "count": 15
+    },
+    {
+     "term": "college costs",
+     "count": 15
+    },
+    {
+     "term": "financial aid",
+     "count": 13
+    },
+    {
+     "term": "federal government",
+     "count": 11
+    }
+   ],
+   "key_lines": [
+    "The Working Families Tax Cut simplifies student loan repayment plans from over 50 options down to just two.",
+    "My Republican colleagues say that greater privatization of higher education will protect the American taxpayer from subsidizing student loans.",
+    "Before the passage of the Working Families Tax Cut Act, colleges were incentivized to raise the cost of attendance far beyond the pace of inflation, because they knew they could count on the Federal Government to subsidize the increase."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "There are members of this majority who had millions of dollars in PPP loans forgiven during the pandemic, but refuse to help nurses and teachers go to school, so that they can do some of the most important jobs that …"
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "war with",
+     "quote": "I always argued, you know, it is hard for Republicans to win to spending war with the Democrats and the teachers union on K through 12."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "unconstitutional",
+     "quote": "When I ran that bill, people were concerned about courts finding unconstitutional."
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "At the same time, all the other costs are going up because of chaotic tariff policies, not addressing things like affordable housing."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 9
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "State",
+    "Florida",
+    "Federal",
+    "They",
+    "You",
+    "Utah",
+    "What",
+    "Americans",
+    "There",
+    "Congress",
+    "American",
+    "Committee",
+    "Republicans",
+    "How",
+    "Yes",
+    "When",
+    "Subcommittee",
+    "Well",
+    "Now",
+    "These",
+    "For",
+    "Federal Government",
+    "Our",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF",
+    "FORMAT",
+    "Education",
+    "Higher Education",
+    "Chair",
+    "Let",
+    "Republican",
+    "Medicaid",
+    "Trump",
+    "With",
+    "Instead",
+    "Pell Grants",
+    "Without",
+    "Nation",
+    "SNAP"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65541/html/CHRG-119hhrg65541.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "77cbd61f6a96fe69": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg58086/html/CHRG-118shrg58086.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 14762,
+   "about": [],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Kennedy",
+     "turns": 27
+    },
+    {
+     "name": "Ms. Miller",
+     "turns": 24
+    },
+    {
+     "name": "Ms. Frye",
+     "turns": 9
+    },
+    {
+     "name": "Senator Lee",
+     "turns": 9
+    },
+    {
+     "name": "Dr. Skop",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "abortion care",
+     "count": 24
+    },
+    {
+     "term": "supreme court",
+     "count": 19
+    },
+    {
+     "term": "new york",
+     "count": 14
+    },
+    {
+     "term": "across state lines",
+     "count": 9
+    },
+    {
+     "term": "healthcare act",
+     "count": 8
+    },
+    {
+     "term": "late term",
+     "count": 8
+    },
+    {
+     "term": "roe wade",
+     "count": 8
+    },
+    {
+     "term": "another state",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "This represents 17 percent of all abortions provided in States without total bans, and is more than double the number of people who traveled across State lines for abortion care in 2019 or 2020, the most recent prior years of data available.",
+    "Since the right-wing majority of our captured Supreme Court took away women's right to an abortion, we've been hearing repeated horror stories caused by extreme abortion bans.",
+    "We could dispel any doubts about the legality of traveling for abortion care by passing the Freedom to Travel for Healthcare Act."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "use of force",
+     "quote": "Instead of a zero-sum conflict among strangers over the permissible use of force, think of it instead as a crisis facing a mother and her child."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "State",
+    "States",
+    "Chair Whitehouse",
+    "Thank",
+    "Texas",
+    "She",
+    "You",
+    "They",
+    "Roe",
+    "Supreme Court",
+    "What",
+    "Professor Snead",
+    "Now",
+    "New York",
+    "Well",
+    "These",
+    "Women",
+    "When",
+    "Dobbs",
+    "Travel",
+    "Yes",
+    "American",
+    "There",
+    "Healthcare Act",
+    "Wade",
+    "Let",
+    "Federal",
+    "Ranking Member Kennedy",
+    "Americans",
+    "Colorado",
+    "Representative Tenney",
+    "Freedom",
+    "Congress",
+    "Some",
+    "Members",
+    "OB-GYN",
+    "Constitution",
+    "Right",
+    "Planned Parenthood",
+    "Subcommittee"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg58086/html/CHRG-118shrg58086.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "f847fdc675de67a5": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64300/html/CHRG-119shrg64300.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 7991,
+   "about": [
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 9,
+     "per_10k_words": 11.3
+    },
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 5,
+     "per_10k_words": 6.3
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 4,
+     "per_10k_words": 5.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Lilly",
+     "turns": 37
+    },
+    {
+     "name": "Senator Capito",
+     "turns": 23
+    },
+    {
+     "name": "Senator Whitehouse",
+     "turns": 17
+    },
+    {
+     "name": "Senator Curtis",
+     "turns": 6
+    },
+    {
+     "name": "Senator Merkley",
+     "turns": 6
+    }
+   ],
+   "terms": [
+    {
+     "term": "national park",
+     "count": 20
+    },
+    {
+     "term": "fish and wildlife",
+     "count": 19
+    },
+    {
+     "term": "reflecting pool",
+     "count": 13
+    },
+    {
+     "term": "national park service",
+     "count": 13
+    },
+    {
+     "term": "national parks",
+     "count": 8
+    },
+    {
+     "term": "wildlife service",
+     "count": 8
+    },
+    {
+     "term": "endangered species",
+     "count": 7
+    },
+    {
+     "term": "new river gorge",
+     "count": 7
+    }
+   ],
+   "key_lines": [
+    "I remind you that you would be overseeing two bureaus, the National Park Service and the Fish and Wildlife Service, which have jurisdiction over some of God's greatest creations.",
+    "You say you have a tremendous appreciation of the land, rivers and wildlife management at the National Park Service and the Fish and Wildlife Service.",
+    "I am also grateful for the dedicated career men and women that serve faithfully in the Fish and Wildlife Service and National Park Service."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "conflict of interest",
+     "quote": "And finally, do you know of any matters which you may or may not have disclosed that may place you in a conflict of interest if you are confirmed?"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "Fish",
+    "State",
+    "You",
+    "National Park Service",
+    "Texas",
+    "Reflecting Pool",
+    "Department",
+    "Interior",
+    "Yes",
+    "Wildlife",
+    "Assistant Secretary",
+    "ESA",
+    "Wildlife Service",
+    "Kevin",
+    "American",
+    "Country",
+    "There",
+    "States",
+    "West Virginia",
+    "One",
+    "Arches",
+    "Federal",
+    "These",
+    "Well",
+    "Americans",
+    "Nation",
+    "Also",
+    "President Trump",
+    "Endangered Species Act",
+    "National Park",
+    "With",
+    "Eagle Scouts",
+    "Congress",
+    "Director Nesvik",
+    "Park Police",
+    "Moab",
+    "SENATOR FROM THE STATE",
+    "Good",
+    "Kevin Lilly"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64300/html/CHRG-119shrg64300.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "86ba4f6c67df027e": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65540/html/CHRG-119hhrg65540.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 14915,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 251,
+     "per_10k_words": 168.3
+    },
+    {
+     "id": "labor_market",
+     "label": "Labor market",
+     "mentions": 24,
+     "per_10k_words": 16.1
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 22,
+     "per_10k_words": 14.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman Allen",
+     "turns": 19
+    },
+    {
+     "name": "Ms. Goldman",
+     "turns": 14
+    },
+    {
+     "name": "Mr. Kelley",
+     "turns": 13
+    },
+    {
+     "name": "Mr. Scott",
+     "turns": 10
+    },
+    {
+     "name": "Ms. Sharfuddin",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "artificial intelligence",
+     "count": 20
+    },
+    {
+     "term": "social media",
+     "count": 8
+    },
+    {
+     "term": "worker protection",
+     "count": 7
+    },
+    {
+     "term": "disparate impact",
+     "count": 7
+    },
+    {
+     "term": "american workers",
+     "count": 6
+    },
+    {
+     "term": "labor laws",
+     "count": 6
+    },
+    {
+     "term": "new technology",
+     "count": 6
+    },
+    {
+     "term": "written testimony",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "Today's hearing will examine how artificial intelligence or AI, as we all know, is reshaping American workplaces and what that means for job creators and employees.",
+    "We want to help American workers and job creators compete and succeed in an AI driven economy.",
+    "As AI adoption grows, labor laws and their enforcement should strike the right balance between protecting workers and allowing innovation to spur job creation and business growth."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "If the AI is used to screen applicants, you could have a discriminatory--you could have discrimination and that is illegal under present law."
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "invade",
+     "quote": "When they sell that information to employers, employers can use it in ways that are potentially discriminatory, invade their privacy or could be used for anti-union purposes."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 21
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "You",
+    "Yes",
+    "American",
+    "Congress",
+    "They",
+    "These",
+    "Subcommittee",
+    "Federal",
+    "There",
+    "Well",
+    "When",
+    "Committee",
+    "Chair",
+    "Labor",
+    "Americans",
+    "Let",
+    "America",
+    "With",
+    "What",
+    "Internet",
+    "Employers",
+    "Again",
+    "Then",
+    "Department",
+    "Good",
+    "Workers",
+    "Now",
+    "Right",
+    "Congressman",
+    "Without",
+    "Today",
+    "BLS",
+    "While",
+    "Ranking Member",
+    "Our",
+    "How",
+    "Industrial Revolution",
+    "Can",
+    "Why"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65540/html/CHRG-119hhrg65540.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d39e5bbec94f0138": {
+  "at": "2026-12-23T11:55:10+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63898/html/CHRG-119shrg63898.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 71,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63898/html/CHRG-119shrg63898.htm"
   },
   "rules": "40cc0502e4"
  }

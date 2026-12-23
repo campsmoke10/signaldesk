@@ -1,6 +1,69 @@
 {
- "generated": "2026-12-22T12:00:27+00:00",
+ "generated": "2026-12-23T11:59:54+00:00",
  "watch": [
+  {
+   "id": "fa16a5e008cc0b45",
+   "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+   "date": "2026-12-22",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "RBLX",
+     "company": "Roblox Corp",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "0c82111e8c976623",
+   "title": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+   "date": "2026-12-22",
+   "action": "merger_order",
+   "action_label": "Merger cleared with conditions",
+   "why": "The deal goes ahead under conditions such as selling off parts of the business or following conduct rules.",
+   "companies": [
+    {
+     "ticker": "SMTI",
+     "company": "Sanara MedTech Inc.",
+     "how": "name"
+    },
+    {
+     "ticker": "MDXG",
+     "company": "MIMEDX GROUP, INC.",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "ba0e9bdb455840a6",
+   "title": "20270063: TransDigm Group Incorporated; Woodward, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270063",
+   "date": "2026-12-22",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "WWD",
+     "company": "Woodward, Inc.",
+     "how": "name",
+     "role": "target"
+    },
+    {
+     "ticker": "TDG",
+     "company": "TransDigm Group INC",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
   {
    "id": "df726a3ad253257f",
    "title": "20270178: EnerSys; Ultralife Corporation",
@@ -282,42 +345,6 @@
    "crypto": false
   },
   {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "e549c1060acee29a",
-   "title": "20270486: Anglo American plc; Teck Resources Limited",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "TECK",
-     "company": "TECK RESOURCES LTD",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
    "id": "1c2ba72b3b58e30a",
    "title": "20270135: Mass General Brigham Incorporated; Fallon Community Health Plan, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270135",
@@ -391,6 +418,42 @@
      "company": "Bancorp, Inc.",
      "how": "name",
      "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e549c1060acee29a",
+   "title": "20270486: Anglo American plc; Teck Resources Limited",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TECK",
+     "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -866,8 +929,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     },
     {
@@ -876,8 +939,8 @@
      "how": "name"
     },
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -1077,75 +1140,83 @@
     }
    ],
    "crypto": false
-  },
-  {
-   "id": "c6e94cea5f0b7a9d",
-   "title": "20270134: William Dillard, II; Dillard's, Inc.",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270134",
-   "date": "2026-11-18",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "DDS",
-     "company": "DILLARD'S, INC.",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "be4cd755d828fee0",
-   "title": "20270160: Sentinel Capital Partners VII, L.P.; Crown Investment Fund LLC",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270160",
-   "date": "2026-11-18",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
-     "how": "name",
-     "role": null
-    },
-    {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
-     "how": "name",
-     "role": null
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "2e1d2186ddb2da03",
-   "title": "20270193: E. Merck KG, Darmstadt, Germany; Silence Therapeutics plc",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270193",
-   "date": "2026-11-18",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "SLN",
-     "company": "Silence Therapeutics plc",
-     "how": "name",
-     "role": "target"
-    },
-    {
-     "ticker": "MRK",
-     "company": "Merck & Co., Inc.",
-     "how": "name",
-     "role": null
-    }
-   ],
-   "crypto": false
   }
  ],
  "all": [
+  {
+   "id": "776aedaaed2b1d76",
+   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+   "date": "2026-12-22",
+   "action": "other",
+   "action_label": "Other FTC news",
+   "why": "",
+   "companies": [],
+   "crypto": false
+  },
+  {
+   "id": "fa16a5e008cc0b45",
+   "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+   "date": "2026-12-22",
+   "action": "lawsuit",
+   "action_label": "Enforcement action",
+   "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
+   "companies": [
+    {
+     "ticker": "RBLX",
+     "company": "Roblox Corp",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "0c82111e8c976623",
+   "title": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+   "date": "2026-12-22",
+   "action": "merger_order",
+   "action_label": "Merger cleared with conditions",
+   "why": "The deal goes ahead under conditions such as selling off parts of the business or following conduct rules.",
+   "companies": [
+    {
+     "ticker": "SMTI",
+     "company": "Sanara MedTech Inc.",
+     "how": "name"
+    },
+    {
+     "ticker": "MDXG",
+     "company": "MIMEDX GROUP, INC.",
+     "how": "name"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "ba0e9bdb455840a6",
+   "title": "20270063: TransDigm Group Incorporated; Woodward, Inc.",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270063",
+   "date": "2026-12-22",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "WWD",
+     "company": "Woodward, Inc.",
+     "how": "name",
+     "role": "target"
+    },
+    {
+     "ticker": "TDG",
+     "company": "TransDigm Group INC",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
   {
    "id": "047ffa72a2a2929c",
    "title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
@@ -1559,42 +1630,6 @@
    "crypto": false
   },
   {
-   "id": "551d7c9fce2d5828",
-   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "MXCT",
-     "company": "MAXCYTE, INC.",
-     "how": "name",
-     "role": "buyer"
-    }
-   ],
-   "crypto": false
-  },
-  {
-   "id": "e549c1060acee29a",
-   "title": "20270486: Anglo American plc; Teck Resources Limited",
-   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
-   "date": "2026-12-11",
-   "action": "hsr_early",
-   "action_label": "Merger cleared early (HSR)",
-   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
-   "companies": [
-    {
-     "ticker": "TECK",
-     "company": "TECK RESOURCES LTD",
-     "how": "name",
-     "role": "target"
-    }
-   ],
-   "crypto": false
-  },
-  {
    "id": "1c2ba72b3b58e30a",
    "title": "20270135: Mass General Brigham Incorporated; Fallon Community Health Plan, Inc.",
    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270135",
@@ -1690,6 +1725,42 @@
      "company": "Bancorp, Inc.",
      "how": "name",
      "role": null
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "551d7c9fce2d5828",
+   "title": "20270382: MaxCyte, Inc.; Arcline Capital Partners LP",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270382",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "MXCT",
+     "company": "MAXCYTE, INC.",
+     "how": "name",
+     "role": "buyer"
+    }
+   ],
+   "crypto": false
+  },
+  {
+   "id": "e549c1060acee29a",
+   "title": "20270486: Anglo American plc; Teck Resources Limited",
+   "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270486",
+   "date": "2026-12-11",
+   "action": "hsr_early",
+   "action_label": "Merger cleared early (HSR)",
+   "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
+   "companies": [
+    {
+     "ticker": "TECK",
+     "company": "TECK RESOURCES LTD",
+     "how": "name",
+     "role": "target"
     }
    ],
    "crypto": false
@@ -2396,8 +2467,8 @@
    "why": "Active litigation: possible penalties, refunds or required business changes. More states joining widens the exposure.",
    "companies": [
     {
-     "ticker": "UNF",
-     "company": "UNIFIRST CORP",
+     "ticker": "CTAS",
+     "company": "CINTAS CORP",
      "how": "name"
     },
     {
@@ -2406,8 +2477,8 @@
      "how": "name"
     },
     {
-     "ticker": "CTAS",
-     "company": "CINTAS CORP",
+     "ticker": "UNF",
+     "company": "UNIFIRST CORP",
      "how": "name"
     }
    ],
@@ -2812,14 +2883,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     }

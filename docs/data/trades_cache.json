@@ -11738,6 +11738,61 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
    "status": "scanned",
    "txns": []
+  },
+  "20037985": {
+   "last": "Moskowitz",
+   "first": "Jared",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "FL23",
+   "year": "2026",
+   "filed": "2026-12-21",
+   "doc_id": "20037985",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Dependent child",
+     "asset": "Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-20",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Morgan Stanley Active Assets (5) DC Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-27",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Morgan Stanley Active Assets (1) DC Palo Alto Networks, Inc. (PANW)",
+     "ticker": "PANW",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-27",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Morgan Stanley Active Assets (6) DC Palo Alto Networks, Inc. (PANW)",
+     "ticker": "PANW",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-27",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
   }
  },
  "ticker_cik": {
@@ -26513,6 +26568,121 @@
    "sic": "7374",
    "desc": "Services-Computer Processing & Data Preparation",
    "name": "Cars.com Inc."
+  },
+  "843006": {
+   "sic": "8742",
+   "desc": "Services-Management Consulting Services",
+   "name": "ACCESS Newswire Inc."
+  },
+  "712534": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "FIRST MERCHANTS CORP"
+  },
+  "731653": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "UNITED BANCORP INC /OH/"
+  },
+  "1476765": {
+   "sic": "",
+   "desc": "",
+   "name": "GOLUB CAPITAL BDC, Inc."
+  },
+  "1482541": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "BNB Standard Corp"
+  },
+  "1903382": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "Bluerock Homes Trust, Inc."
+  },
+  "1808997": {
+   "sic": "3949",
+   "desc": "Sporting & Athletic Goods, NEC",
+   "name": "American Outdoor Brands, Inc."
+  },
+  "2002660": {
+   "sic": "",
+   "desc": "",
+   "name": "Pershing Square USA, Ltd."
+  },
+  "1873951": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Exzeo Group, Inc."
+  },
+  "1376339": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "MIMEDX GROUP, INC."
+  },
+  "714256": {
+   "sic": "3842",
+   "desc": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "name": "Sanara MedTech Inc."
+  },
+  "1642896": {
+   "sic": "7373",
+   "desc": "Services-Computer Integrated Systems Design",
+   "name": "Samsara Inc."
+  },
+  "1393584": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "American Well Corp"
+  },
+  "1260221": {
+   "sic": "3728",
+   "desc": "Aircraft Parts & Auxiliary Equipment, NEC",
+   "name": "TransDigm Group INC"
+  },
+  "108312": {
+   "sic": "3620",
+   "desc": "Electrical Industrial Apparatus",
+   "name": "Woodward, Inc."
+  },
+  "1774675": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Skillsoft Corp."
+  },
+  "1128928": {
+   "sic": "2000",
+   "desc": "Food and Kindred Products",
+   "name": "FLOWERS FOODS INC"
+  },
+  "1920406": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Strive, Inc."
+  },
+  "1514416": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Bandwidth Inc."
+  },
+  "1610940": {
+   "sic": "6221",
+   "desc": "Commodity Contracts Brokers & Dealers",
+   "name": "Amplify Commodity Trust"
+  },
+  "889971": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "LIGHTPATH TECHNOLOGIES INC"
+  },
+  "1375365": {
+   "sic": "3571",
+   "desc": "Electronic Computers",
+   "name": "Super Micro Computer, Inc."
+  },
+  "1801368": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "MP Materials Corp. / DE"
   }
  }
 }
