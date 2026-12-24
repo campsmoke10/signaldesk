@@ -7415,6 +7415,124 @@
     "security": "Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/tm2632077-2_4seq1.xml"
    }
+  ],
+  "0001140361-26-049485": [
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-22",
+    "filed": "2026-12-23",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 2480.0,
+    "price": 345.04,
+    "value": 855699.2,
+    "direction": "sell",
+    "owned_after": 27016.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/form4.xml"
+   }
+  ],
+  "0000950103-26-019780": [
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-21",
+    "filed": "2026-12-23",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 837.0,
+    "price": 725.0,
+    "value": 606825.0,
+    "direction": "sell",
+    "owned_after": 6668.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-21",
+    "filed": "2026-12-23",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 725.0,
+    "value": 59450.0,
+    "direction": "sell",
+    "owned_after": 4932.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-21",
+    "filed": "2026-12-23",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 57.0,
+    "price": 725.0,
+    "value": 41325.0,
+    "direction": "sell",
+    "owned_after": 434.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-21",
+    "filed": "2026-12-23",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 725.0,
+    "value": 59450.0,
+    "direction": "sell",
+    "owned_after": 4932.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-21",
+    "filed": "2026-12-23",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 408.0,
+    "price": 725.0,
+    "value": 295800.0,
+    "direction": "sell",
+    "owned_after": 72133.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
+   }
   ]
  },
  "ptr": {
@@ -11790,6 +11908,2620 @@
      "type": "Purchase",
      "date": "2026-11-27",
      "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    }
+   ]
+  },
+  "20037998": {
+   "last": "Donalds",
+   "first": "Byron",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "FL19",
+   "year": "2026",
+   "filed": "2026-12-22",
+   "doc_id": "20037998",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+   "status": "unparsed",
+   "txns": []
+  },
+  "20038076": {
+   "last": "Hern",
+   "first": "Kevin",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "OK01",
+   "year": "2026",
+   "filed": "2026-12-22",
+   "doc_id": "20038076",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA JT Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-17",
+     "notified": "2026-12-18",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation CSX Corporation (CSX)",
+     "ticker": "CSX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-11-30",
+     "notified": "2026-12-18",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA CSX Corporation (CSX)",
+     "ticker": "CSX",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-17",
+     "notified": "2026-12-18",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-11-27",
+     "notified": "2026-12-18",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT Phillips 66 Common Stock (PSX)",
+     "ticker": "PSX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-12-15",
+     "notified": "2026-12-18",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-27",
+     "notified": "2026-12-18",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Foundation JT TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-11-27",
+     "notified": "2026-12-18",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Hern Family Revocable Trust Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-12-17",
+     "notified": "2026-12-18",
+     "amount": "$15,001 - $50,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Kevin Hern Traditional IRA Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-11-30",
+     "notified": "2026-12-18",
+     "amount": "$15,001 -"
+    }
+   ]
+  },
+  "20035402": {
+   "last": "McBath",
+   "first": "Lucia Kay Ms",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "GA07",
+   "year": "2026",
+   "filed": "2026-12-22",
+   "doc_id": "20035402",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Activision Blizzard, Inc (ATVI)",
+     "ticker": "ATVI",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Activision Blizzard, Inc (ATVI)",
+     "ticker": "ATVI",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-10-13",
+     "notified": "2023-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Activision Blizzard, Inc (ATVI)",
+     "ticker": "ATVI",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Acuity Inc. Common Stock (AYI)",
+     "ticker": "AYI",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Acuity Inc. Common Stock (AYI)",
+     "ticker": "AYI",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-03-14",
+     "notified": "2025-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Acuity Inc. Common Stock (AYI)",
+     "ticker": "AYI",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-04-14",
+     "notified": "2026-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Altria Group, Inc. (MO)",
+     "ticker": "MO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Altria Group, Inc. (MO)",
+     "ticker": "MO",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2024-07-31",
+     "notified": "2024-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Altria Group, Inc. (MO)",
+     "ticker": "MO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Altria Group, Inc. (MO)",
+     "ticker": "MO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Amcor Financial Corp (AFCL)",
+     "ticker": "AFCL",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-09-29",
+     "notified": "2025-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP AMETEK, Inc. (AME)",
+     "ticker": "AME",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-02-06",
+     "notified": "2025-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP AMETEK, Inc. (AME)",
+     "ticker": "AME",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-12-09",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA AMETEK, Inc. (AME)",
+     "ticker": "AME",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-02-04",
+     "notified": "2025-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP AMETEK, Inc. (AME)",
+     "ticker": "AME",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-05-08",
+     "notified": "2023-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP AMETEK, Inc. (AME)",
+     "ticker": "AME",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Anthem, Inc. (ANTM)",
+     "ticker": "ANTM",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 Anthem, Inc. (ANTM)",
+     "ticker": "ANTM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-05-19",
+     "notified": "2020-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-07-19",
+     "notified": "2023-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-08-21",
+     "notified": "2023-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-10-05",
+     "notified": "2022-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2021-11-23",
+     "notified": "2021-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP AT&T Inc. (T)",
+     "ticker": "T",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP ATI Inc. Common Stock (ATI)",
+     "ticker": "ATI",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "ATI Inc. Common Stock (ATI)",
+     "ticker": "ATI",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-06-30",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP ATI Inc. Common Stock (ATI)",
+     "ticker": "ATI",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-10-05",
+     "notified": "2026-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP BAYER AG S/ADR (BAYRY)",
+     "ticker": "BAYRY",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-08-12",
+     "notified": "2026-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-21",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-12-02",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-12-09",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-05-23",
+     "notified": "2024-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-11-13",
+     "notified": "2024-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-02-22",
+     "notified": "2024-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2023-03-30",
+     "notified": "2023-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2020-03-05",
+     "notified": "2020-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-07-31",
+     "notified": "2026-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Boeing Company (BA)",
+     "ticker": "BA",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-10-20",
+     "notified": "2026-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Celsius Holdings, Inc. (CELH)",
+     "ticker": "CELH",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2024-07-31",
+     "notified": "2024-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Ciena Corporation (CIEN)",
+     "ticker": "CIEN",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-09-04",
+     "notified": "2026-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ciena Corporation (CIEN)",
+     "ticker": "CIEN",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-10-05",
+     "notified": "2026-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ciena Corporation (CIEN)",
+     "ticker": "CIEN",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-10-20",
+     "notified": "2026-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ciena Corporation (CIEN)",
+     "ticker": "CIEN",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-11-12",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Clorox Company (CLX)",
+     "ticker": "CLX",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-04-29",
+     "notified": "2024-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Clorox Company (CLX)",
+     "ticker": "CLX",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-07-14",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2019-11-27",
+     "notified": "2019-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-06-17",
+     "notified": "2020-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Coca-Cola Company (KO)",
+     "ticker": "KO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-03-05",
+     "notified": "2020-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Crown Holdings, Inc. (CCK)",
+     "ticker": "CCK",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-12-09",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Crown Holdings, Inc. (CCK)",
+     "ticker": "CCK",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-06-22",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Diageo plc Common Stock (DEO)",
+     "ticker": "DEO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-10-07",
+     "notified": "2024-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Diageo plc Common Stock (DEO)",
+     "ticker": "DEO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-02-22",
+     "notified": "2024-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Diageo plc Common Stock (DEO)",
+     "ticker": "DEO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-07-25",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Dow Inc. Common Stock (DOW)",
+     "ticker": "DOW",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-09-29",
+     "notified": "2025-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Duke Energy Corporation (DUK)",
+     "ticker": "DUK",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Duke Energy Corporation (DUK)",
+     "ticker": "DUK",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-05-19",
+     "notified": "2020-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Equinor ASA (EQNR)",
+     "ticker": "EQNR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Equinor ASA (EQNR)",
+     "ticker": "EQNR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Equinor ASA (EQNR)",
+     "ticker": "EQNR",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-11-13",
+     "notified": "2024-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Eversource Energy (ES)",
+     "ticker": "ES",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-12-30",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Eversource Energy (ES)",
+     "ticker": "ES",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-04-08",
+     "notified": "2025-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Eversource Energy (ES)",
+     "ticker": "ES",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-11-12",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Fabrinet Ordinary Shares (FN)",
+     "ticker": "FN",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-09-16",
+     "notified": "2026-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Fabrinet Ordinary Shares (FN)",
+     "ticker": "FN",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-06-22",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Gartner, Inc. Common Stock (IT)",
+     "ticker": "IT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Gartner, Inc. Common Stock (IT)",
+     "ticker": "IT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Gartner, Inc. Common Stock (IT)",
+     "ticker": "IT",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-07-03",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Gartner, Inc. Common Stock (IT)",
+     "ticker": "IT",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-07-14",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Gartner, Inc. Common Stock (IT)",
+     "ticker": "IT",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-06-23",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Goldman Sachs Group, Inc. (GS)",
+     "ticker": "GS",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Goldman Sachs Group, Inc. (GS)",
+     "ticker": "GS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-27",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-05-19",
+     "notified": "2020-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-06-17",
+     "notified": "2020-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-06-09",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Home Depot, Inc. (HD)",
+     "ticker": "HD",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Invesco Ltd Common Stock (IVZ)",
+     "ticker": "IVZ",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP KBR, Inc. Common Stock (KBR)",
+     "ticker": "KBR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-06-22",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP KeyCorp Common Stock (KEY)",
+     "ticker": "KEY",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-10-05",
+     "notified": "2026-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Kroger Company (KR)",
+     "ticker": "KR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-07",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Kroger Company (KR)",
+     "ticker": "KR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-07-25",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Kroger Company (KR)",
+     "ticker": "KR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-12-30",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Kroger Company (KR)",
+     "ticker": "KR",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-03-23",
+     "notified": "2026-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Marsh Common Stock (MRSH)",
+     "ticker": "MRSH",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Marsh Common Stock (MRSH)",
+     "ticker": "MRSH",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-04-24",
+     "notified": "2026-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-05-21",
+     "notified": "2025-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-07-03",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-07",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-21",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-12-30",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-03-23",
+     "notified": "2026-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Mosaic Company (MOS)",
+     "ticker": "MOS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-06-30",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-07-25",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-11-12",
+     "notified": "2025-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-06-04",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-06-23",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-04-09",
+     "notified": "2024-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Newmont Corporation (NEM)",
+     "ticker": "NEM",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-01-09",
+     "notified": "2025-01-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Nike, Inc. Common Stock (NKE)",
+     "ticker": "NKE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Nike, Inc. Common Stock (NKE)",
+     "ticker": "NKE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Nike, Inc. Common Stock (NKE)",
+     "ticker": "NKE",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-08-07",
+     "notified": "2024-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Nike, Inc. Common Stock (NKE)",
+     "ticker": "NKE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-09-23",
+     "notified": "2024-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Nike, Inc. Common Stock (NKE)",
+     "ticker": "NKE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA NortonLifeLock Inc. (NLOK)",
+     "ticker": "NLOK",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Oshkosh Corporation (OSK)",
+     "ticker": "OSK",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2023-05-08",
+     "notified": "2023-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Oshkosh Corporation (OSK)",
+     "ticker": "OSK",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Oshkosh Corporation (OSK)",
+     "ticker": "OSK",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-04-09",
+     "notified": "2024-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Oshkosh Corporation (OSK)",
+     "ticker": "OSK",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ovintiv Inc. (OVV)",
+     "ticker": "OVV",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ovintiv Inc. (OVV)",
+     "ticker": "OVV",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-11-13",
+     "notified": "2024-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ovintiv Inc. (OVV)",
+     "ticker": "OVV",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Ovintiv Inc. (OVV)",
+     "ticker": "OVV",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Palo Alto Networks, Inc. (PANW)",
+     "ticker": "PANW",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-03-07",
+     "notified": "2025-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Palo Alto Networks, Inc. (PANW)",
+     "ticker": "PANW",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-06-30",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-11-30",
+     "notified": "2022-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-06-17",
+     "notified": "2020-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2021-02-25",
+     "notified": "2021-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-09-29",
+     "notified": "2025-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-10-31",
+     "notified": "2025-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-21",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pepsico, Inc. (PEP)",
+     "ticker": "PEP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-02-25",
+     "notified": "2025-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-05-28",
+     "notified": "2025-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-06-23",
+     "notified": "2026-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-10-24",
+     "notified": "2023-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-09-21",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-06-17",
+     "notified": "2020-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-12-26",
+     "notified": "2023-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-12-20",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-02-22",
+     "notified": "2024-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Pfizer, Inc. Common Stock (PFE)",
+     "ticker": "PFE",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-07-22",
+     "notified": "2026-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-10-30",
+     "notified": "2025-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-07-03",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-07",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Procter & Gamble Company (PG)",
+     "ticker": "PG",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-11-25",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-11-13",
+     "notified": "2025-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-06-06",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-11-12",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-06-04",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-06-23",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-08-04",
+     "notified": "2023-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-06-30",
+     "notified": "2023-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-08-04",
+     "notified": "2023-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Progressive Corporation (PGR)",
+     "ticker": "PGR",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-09-23",
+     "notified": "2026-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Raytheon Company (RTN)",
+     "ticker": "RTN",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2020-05-19",
+     "notified": "2020-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA RH Common Stock (RH)",
+     "ticker": "RH",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP RH Common Stock (RH)",
+     "ticker": "RH",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP RH Common Stock (RH)",
+     "ticker": "RH",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-03-23",
+     "notified": "2026-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Roper Technologies, Inc. (ROP)",
+     "ticker": "ROP",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-01-09",
+     "notified": "2025-01-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 Roper Technologies, Inc. (ROP)",
+     "ticker": "ROP",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2022-06-28",
+     "notified": "2022-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP SAP SE ADS (SAP)",
+     "ticker": "SAP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP SAP SE ADS (SAP)",
+     "ticker": "SAP",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP SAP SE ADS (SAP)",
+     "ticker": "SAP",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-04-02",
+     "notified": "2025-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP SAP SE ADS (SAP)",
+     "ticker": "SAP",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-05-21",
+     "notified": "2025-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP SAP SE ADS (SAP)",
+     "ticker": "SAP",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-12-30",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP SAP SE ADS (SAP)",
+     "ticker": "SAP",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Southern Company (SO)",
+     "ticker": "SO",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2025-07-03",
+     "notified": "2025-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Southern Company (SO)",
+     "ticker": "SO",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-06-23",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Southern Company (SO)",
+     "ticker": "SO",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2024-07-31",
+     "notified": "2024-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Southern Company (SO)",
+     "ticker": "SO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Southern Company (SO)",
+     "ticker": "SO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Southern Company (SO)",
+     "ticker": "SO",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-06-23",
+     "notified": "2025-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-05-21",
+     "notified": "2025-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-08",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2024-09-17",
+     "notified": "2024-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP TJX Companies, Inc. (TJX)",
+     "ticker": "TJX",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-05-27",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP T-Mobile US, Inc. (TMUS)",
+     "ticker": "TMUS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-02-06",
+     "notified": "2025-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-04-02",
+     "notified": "2025-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-07-05",
+     "notified": "2024-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-07-09",
+     "notified": "2024-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-06-14",
+     "notified": "2023-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-12-09",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-03-27",
+     "notified": "2023-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2023-06-15",
+     "notified": "2023-06-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Trane Technologies plc (TT)",
+     "ticker": "TT",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP UCB SA UNSP/ADR (UCBJY)",
+     "ticker": "UCBJY",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-05-23",
+     "notified": "2024-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-12-19",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-10-29",
+     "notified": "2019-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2019-09-26",
+     "notified": "2019-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-12-09",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-11-13",
+     "notified": "2024-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-09-11",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-03-14",
+     "notified": "2022-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-03-05",
+     "notified": "2020-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Visa Inc. (V)",
+     "ticker": "V",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-05-19",
+     "notified": "2020-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-08-23",
+     "notified": "2019-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2019-10-29",
+     "notified": "2019-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2019-11-27",
+     "notified": "2019-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-08-21",
+     "notified": "2025-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-01-09",
+     "notified": "2025-01-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-01-24",
+     "notified": "2025-01-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2025-12-02",
+     "notified": "2025-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-02-06",
+     "notified": "2025-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2025-04-02",
+     "notified": "2025-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-01-08",
+     "notified": "2026-01-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-15",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2023-01-06",
+     "notified": "2023-01-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-07-19",
+     "notified": "2023-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2020-04-16",
+     "notified": "2020-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2020-03-05",
+     "notified": "2020-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2019-12-30",
+     "notified": "2019-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2022-10-05",
+     "notified": "2022-10-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-08-04",
+     "notified": "2022-08-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2022-07-06",
+     "notified": "2022-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2022-11-07",
+     "notified": "2022-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Brokerage #2 SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-05-23",
+     "notified": "2024-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Spouse",
+     "asset": "Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-02-22",
+     "notified": "2024-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2024-12-09",
+     "notified": "2024-12-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-07-31",
+     "notified": "2026-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-05-14",
+     "notified": "2026-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Walt Disney Company (DIS)",
+     "ticker": "DIS",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2026-11-12",
+     "notified": "2026-11-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-02-23",
+     "notified": "2023-02-28",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-03-10",
+     "notified": "2023-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2023-09-08",
+     "notified": "2023-09-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2023-03-13",
+     "notified": "2023-03-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Sale",
+     "date": "2024-07-29",
+     "notified": "2024-07-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Lucy - Fidelity Rollover IRA SP Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-04-24",
+     "notified": "2024-04-30",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Purchase",
+     "date": "2024-05-23",
+     "notified": "2024-05-31",
+     "amount": "$1,001 - $15,000"
+    },
+    {
+     "owner": "Self",
+     "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Curtis - Fidelity Rollover IRA SP Yum! Brands, Inc. (YUM)",
+     "ticker": "YUM",
+     "asset_type": "ST",
+     "type": "Partial sale",
+     "date": "2024-07-31",
+     "notified": "2024-07-31",
      "amount": "$1,001 - $15,000"
     }
    ]
@@ -26683,6 +29415,201 @@
    "sic": "1000",
    "desc": "Metal Mining",
    "name": "MP Materials Corp. / DE"
+  },
+  "1283699": {
+   "sic": "4812",
+   "desc": "Radiotelephone Communications",
+   "name": "T-Mobile US, Inc."
+  },
+  "775158": {
+   "sic": "3711",
+   "desc": "Motor Vehicles & Passenger Car Bodies",
+   "name": "OSHKOSH CORP"
+  },
+  "1041061": {
+   "sic": "5812",
+   "desc": "Retail-Eating  Places",
+   "name": "YUM BRANDS INC"
+  },
+  "1144215": {
+   "sic": "3640",
+   "desc": "Electric Lighting & Wiring Equipment",
+   "name": "ACUITY INC. (DE)"
+  },
+  "91576": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "KEYCORP /NEW/"
+  },
+  "1000184": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "SAP SE"
+  },
+  "1164727": {
+   "sic": "1040",
+   "desc": "Gold and Silver Ores",
+   "name": "NEWMONT Corp /DE/"
+  },
+  "835403": {
+   "sic": "2080",
+   "desc": "Beverages",
+   "name": "DIAGEO PLC"
+  },
+  "764180": {
+   "sic": "2111",
+   "desc": "Cigarettes",
+   "name": "ALTRIA GROUP, INC."
+  },
+  "1018963": {
+   "sic": "3317",
+   "desc": "Steel Pipe & Tubes",
+   "name": "ATI INC"
+  },
+  "1466258": {
+   "sic": "3822",
+   "desc": "Auto Controls For Regulating Residential & Comml Environments",
+   "name": "Trane Technologies plc"
+  },
+  "749251": {
+   "sic": "8741",
+   "desc": "Services-Management Services",
+   "name": "GARTNER INC"
+  },
+  "1751788": {
+   "sic": "2821",
+   "desc": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
+   "name": "DOW INC."
+  },
+  "72741": {
+   "sic": "4911",
+   "desc": "Electric Services",
+   "name": "EVERSOURCE ENERGY"
+  },
+  "914208": {
+   "sic": "6282",
+   "desc": "Investment Advice",
+   "name": "Invesco Ltd."
+  },
+  "1357615": {
+   "sic": "1600",
+   "desc": "Heavy Construction Other Than Bldg Const - Contractors",
+   "name": "KBR, INC."
+  },
+  "1140625": {
+   "sic": "2911",
+   "desc": "Petroleum Refining",
+   "name": "EQUINOR ASA"
+  },
+  "882835": {
+   "sic": "3823",
+   "desc": "Industrial Instruments For Measurement, Display, and Control",
+   "name": "ROPER TECHNOLOGIES INC"
+  },
+  "1792580": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Ovintiv Inc."
+  },
+  "1006830": {
+   "sic": "6021",
+   "desc": "National Commercial Banks",
+   "name": "CONSUMERS BANCORP INC /OH/"
+  },
+  "1357971": {
+   "sic": "1623",
+   "desc": "Water, Sewer, Pipeline, Comm & Power Line Construction",
+   "name": "Energy Services of America CORP"
+  },
+  "1046179": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+  },
+  "1678660": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Prelude Therapeutics Inc"
+  },
+  "1170299": {
+   "sic": "",
+   "desc": "",
+   "name": "PIMCO MUNICIPAL INCOME FUND II"
+  },
+  "1207179": {
+   "sic": "4400",
+   "desc": "Water Transportation",
+   "name": "GOLAR LNG LTD"
+  },
+  "1620393": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "NexPoint Residential Trust, Inc."
+  },
+  "1799788": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "Greenwich LifeSciences, Inc."
+  },
+  "718332": {
+   "sic": "5140",
+   "desc": "Wholesale-Groceries & Related Products",
+   "name": "RAVE RESTAURANT GROUP, INC."
+  },
+  "2027360": {
+   "sic": "5990",
+   "desc": "Retail-Retail Stores, NEC",
+   "name": "RedCloud Holdings plc"
+  },
+  "2058584": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "DarkIris Inc."
+  },
+  "1341439": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "ORACLE CORP"
+  },
+  "1857475": {
+   "sic": "0100",
+   "desc": "Agricultural Production-Crops",
+   "name": "Dole plc"
+  },
+  "731766": {
+   "sic": "6324",
+   "desc": "Hospital & Medical Service Plans",
+   "name": "UNITEDHEALTH GROUP INC"
+  },
+  "2094496": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Securitize Corp."
+  },
+  "1050446": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Strategy Inc"
+  },
+  "1385849": {
+   "sic": "1400",
+   "desc": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "name": "ENERGY FUELS INC"
+  },
+  "2026053": {
+   "sic": "6282",
+   "desc": "Investment Advice",
+   "name": "PERSHING SQUARE INC."
+  },
+  "1788060": {
+   "sic": "3760",
+   "desc": "Guided Missiles & Space Vehicles & Parts",
+   "name": "Voyager Technologies, Inc./TX"
+  },
+  "1670061": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "Almonty Industries Inc."
   }
  }
 }
