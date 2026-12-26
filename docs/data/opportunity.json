@@ -1,82 +1,6 @@
 {
- "updated": "2026-12-25T11:52:09+00:00",
+ "updated": "2026-12-26T11:46:40+00:00",
  "board": [
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "sector": null,
-   "industry": "Optical Instruments & Lenses",
-   "score": 3,
-   "families": [
-    "insiders",
-    "politicians",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "PAGLIUCA STEPHEN G (Director) bought $47,858 on 2026-11-25",
-      "value": 47857.61,
-      "who": "PAGLIUCA STEPHEN G",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt"
-     },
-     {
-      "text": "PAGLIUCA STEPHEN G (Director) bought $138,541 on 2026-11-25",
-      "value": 138541.18,
-      "who": "PAGLIUCA STEPHEN G",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt"
-     },
-     {
-      "text": "PAGLIUCA STEPHEN G (Director) bought $310,082 on 2026-11-25",
-      "value": 310081.52,
-      "who": "PAGLIUCA STEPHEN G",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt"
-     },
-     {
-      "text": "PAGLIUCA STEPHEN G (Director) bought $283,692 on 2026-11-25",
-      "value": 283692.45,
-      "who": "PAGLIUCA STEPHEN G",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt"
-     }
-    ],
-    "politicians": [
-     {
-      "text": "Gilbert Ray Cisneros, Jr. (D-CA31) bought $1,001 - $15,000 on 2026-11-20",
-      "date": "2026-11-20",
-      "who": "Gilbert Ray Cisneros, Jr.",
-      "overlap": 0,
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 52"
-     }
-    ]
-   },
-   "tech": {
-    "close": 257.4,
-    "chg_5d": -10.4,
-    "chg_20d": 31.2,
-    "rsi": 52,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 207.24,
-    "high_20d": 295.19,
-    "atr_pct": 8.1,
-    "typical_10d_move_pct": 8.6,
-    "vol_ratio": 0.95,
-    "dollar_vol_20d_m": 1894.7,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
   {
    "ticker": "MOS",
    "company": "MOSAIC CO",
@@ -123,7 +47,7 @@
     "typical_10d_move_pct": 10.7,
     "vol_ratio": 2.23,
     "dollar_vol_20d_m": 270.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": true
    }
@@ -192,10 +116,10 @@
     "low_20d": 3.53,
     "high_20d": 5.28,
     "atr_pct": 9.9,
-    "typical_10d_move_pct": 12.5,
+    "typical_10d_move_pct": 12.4,
     "vol_ratio": 1.58,
     "dollar_vol_20d_m": 2.1,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": true
    }
@@ -258,10 +182,10 @@
     "low_20d": 14.37,
     "high_20d": 31.98,
     "atr_pct": 6.4,
-    "typical_10d_move_pct": 12.1,
+    "typical_10d_move_pct": 12.3,
     "vol_ratio": 2.34,
     "dollar_vol_20d_m": 4.7,
-    "days": 78,
+    "days": 77,
     "uptrend": false,
     "volume_surge": true
    }
@@ -324,10 +248,10 @@
     "low_20d": 1.12,
     "high_20d": 2.47,
     "atr_pct": 13.9,
-    "typical_10d_move_pct": 21.7,
+    "typical_10d_move_pct": 21.9,
     "vol_ratio": 1.12,
     "dollar_vol_20d_m": 5.1,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -367,62 +291,10 @@
     "low_20d": 9.62,
     "high_20d": 18.58,
     "atr_pct": 7.5,
-    "typical_10d_move_pct": 17.8,
+    "typical_10d_move_pct": 17.9,
     "vol_ratio": 0.82,
     "dollar_vol_20d_m": 126.9,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "LUMN",
-   "company": "Lumen Technologies, Inc.",
-   "sector": "Telecom",
-   "industry": "Telephone Communications (No Radiotelephone)",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "Hinshaw John M (Director) bought $105,000 on 2026-11-25",
-      "value": 105000.0,
-      "who": "Hinshaw John M",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1534787/0000018926-26-000080.txt"
-     },
-     {
-      "text": "Hinshaw John M (Director) bought $105,000 on 2026-11-25",
-      "value": 105000.0,
-      "who": "Hinshaw John M",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/18926/0000018926-26-000080.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 63"
-     }
-    ]
-   },
-   "tech": {
-    "close": 5.22,
-    "chg_5d": 8.2,
-    "chg_20d": 42.8,
-    "rsi": 63,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 3.69,
-    "high_20d": 5.51,
-    "atr_pct": 6.6,
-    "typical_10d_move_pct": 10.1,
-    "vol_ratio": 1.0,
-    "dollar_vol_20d_m": 69.7,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -485,10 +357,10 @@
     "low_20d": 18.55,
     "high_20d": 27.59,
     "atr_pct": 5.9,
-    "typical_10d_move_pct": 8.7,
+    "typical_10d_move_pct": 8.8,
     "vol_ratio": 1.0,
     "dollar_vol_20d_m": 31.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -551,10 +423,10 @@
     "low_20d": 27.18,
     "high_20d": 39.54,
     "atr_pct": 4.1,
-    "typical_10d_move_pct": 10.3,
+    "typical_10d_move_pct": 10.7,
     "vol_ratio": 0.62,
     "dollar_vol_20d_m": 10.3,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -617,10 +489,10 @@
     "low_20d": 46,
     "high_20d": 69.54,
     "atr_pct": 5.8,
-    "typical_10d_move_pct": 9.9,
+    "typical_10d_move_pct": 10.0,
     "vol_ratio": 1.11,
     "dollar_vol_20d_m": 48.8,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -683,10 +555,10 @@
     "low_20d": 4.81,
     "high_20d": 6.81,
     "atr_pct": 7.6,
-    "typical_10d_move_pct": 17.8,
+    "typical_10d_move_pct": 17.7,
     "vol_ratio": 0.76,
     "dollar_vol_20d_m": 46.3,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -704,13 +576,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "Ellison Douglas T (Chief Commercial Officer) bought $39,990 on 2026-11-25",
-      "value": 39990.0,
-      "who": "Ellison Douglas T",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1349479/0001193125-26-482442.txt"
-     },
-     {
       "text": "Ellison Douglas T (Chief Commercial Officer) bought $28,100 on 2026-11-27",
       "value": 28100.0,
       "who": "Ellison Douglas T",
@@ -725,10 +590,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1349479/0001193125-26-482442.txt"
      },
      {
-      "text": "Ellison Douglas T (Chief Commercial Officer) bought $39,990 on 2026-11-25",
-      "value": 39990.0,
+      "text": "Ellison Douglas T (Chief Commercial Officer) bought $28,100 on 2026-11-27",
+      "value": 28100.0,
       "who": "Ellison Douglas T",
-      "date": "2026-11-25",
+      "date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489993/0001193125-26-482442.txt"
+     },
+     {
+      "text": "Ellison Douglas T (Chief Commercial Officer) bought $71,350 on 2026-11-30",
+      "value": 71350.0,
+      "who": "Ellison Douglas T",
+      "date": "2026-11-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1489993/0001193125-26-482442.txt"
      }
     ],
@@ -749,10 +621,55 @@
     "low_20d": 14,
     "high_20d": 20.66,
     "atr_pct": 8.7,
-    "typical_10d_move_pct": 13.5,
+    "typical_10d_move_pct": 13.3,
     "vol_ratio": 0.85,
     "dollar_vol_20d_m": 5.7,
-    "days": 78,
+    "days": 77,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "COHR",
+   "company": "COHERENT CORP.",
+   "sector": null,
+   "industry": "Optical Instruments & Lenses",
+   "score": 2,
+   "families": [
+    "politicians",
+    "trend"
+   ],
+   "evidence": {
+    "politicians": [
+     {
+      "text": "Gilbert Ray Cisneros, Jr. (D-CA31) bought $1,001 - $15,000 on 2026-11-20",
+      "date": "2026-11-20",
+      "who": "Gilbert Ray Cisneros, Jr.",
+      "overlap": 0,
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 52"
+     }
+    ]
+   },
+   "tech": {
+    "close": 257.4,
+    "chg_5d": -10.4,
+    "chg_20d": 31.2,
+    "rsi": 52,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 207.24,
+    "high_20d": 295.19,
+    "atr_pct": 8.1,
+    "typical_10d_move_pct": 8.6,
+    "vol_ratio": 0.95,
+    "dollar_vol_20d_m": 1894.7,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -794,10 +711,10 @@
     "low_20d": 164.8,
     "high_20d": 210.97,
     "atr_pct": 3.7,
-    "typical_10d_move_pct": 8.3,
+    "typical_10d_move_pct": 8.4,
     "vol_ratio": 1.14,
     "dollar_vol_20d_m": 3578.8,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -860,10 +777,10 @@
     "low_20d": 21.41,
     "high_20d": 28.41,
     "atr_pct": 4.4,
-    "typical_10d_move_pct": 8.1,
+    "typical_10d_move_pct": 7.7,
     "vol_ratio": 1.11,
     "dollar_vol_20d_m": 97.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -929,7 +846,7 @@
     "typical_10d_move_pct": 10.3,
     "vol_ratio": 1.13,
     "dollar_vol_20d_m": 4.5,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -995,125 +912,7 @@
     "typical_10d_move_pct": 11.6,
     "vol_ratio": 0.94,
     "dollar_vol_20d_m": 15.2,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "LINC",
-   "company": "LINCOLN EDUCATIONAL SERVICES CORP",
-   "sector": null,
-   "industry": "Services-Educational Services",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "BURKE JAMES J JR (Director) bought $318,750 on 2026-11-25",
-      "value": 318750.0,
-      "who": "BURKE JAMES J JR",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1091323/0001286613-26-000102.txt"
-     },
-     {
-      "text": "BURKE JAMES J JR (Director) bought $318,750 on 2026-11-25",
-      "value": 318750.0,
-      "who": "BURKE JAMES J JR",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1286613/0001286613-26-000102.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 64"
-     }
-    ]
-   },
-   "tech": {
-    "close": 26.83,
-    "chg_5d": 5.7,
-    "chg_20d": 23.6,
-    "rsi": 64,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 21.76,
-    "high_20d": 27.59,
-    "atr_pct": 4.9,
-    "typical_10d_move_pct": 7.7,
-    "vol_ratio": 0.9,
-    "dollar_vol_20d_m": 15.2,
-    "days": 78,
-    "uptrend": true,
-    "volume_surge": false
-   }
-  },
-  {
-   "ticker": "SEI",
-   "company": "Solaris Energy Infrastructure, Inc.",
-   "sector": "Industrial machinery",
-   "industry": "Oil & Gas Field Machinery & Equipment",
-   "score": 2,
-   "families": [
-    "insiders",
-    "trend"
-   ],
-   "evidence": {
-    "insiders": [
-     {
-      "text": "TEAGUE AJ (Director) bought $22,388 on 2026-11-25",
-      "value": 22388.0,
-      "who": "TEAGUE AJ",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1183251/0001628280-26-076084.txt"
-     },
-     {
-      "text": "TEAGUE AJ (Director) bought $22,388 on 2026-11-25",
-      "value": 22388.0,
-      "who": "TEAGUE AJ",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1697500/0001628280-26-076084.txt"
-     },
-     {
-      "text": "BURKE JAMES R (Director) bought $22,388 on 2026-11-25",
-      "value": 22388.0,
-      "who": "BURKE JAMES R",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1227489/0001628280-26-076231.txt"
-     },
-     {
-      "text": "BURKE JAMES R (Director) bought $22,388 on 2026-11-25",
-      "value": 22388.0,
-      "who": "BURKE JAMES R",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1697500/0001628280-26-076231.txt"
-     }
-    ],
-    "trend": [
-     {
-      "text": "above 20- and 50-day averages, RSI 56"
-     }
-    ]
-   },
-   "tech": {
-    "close": 71.05,
-    "chg_5d": 3.5,
-    "chg_20d": 22.0,
-    "rsi": 56,
-    "above_sma20": true,
-    "above_sma50": true,
-    "sma20_over_sma50": true,
-    "low_20d": 58.69,
-    "high_20d": 76.53,
-    "atr_pct": 5.9,
-    "typical_10d_move_pct": 9.4,
-    "vol_ratio": 0.78,
-    "dollar_vol_20d_m": 140.6,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1153,10 +952,10 @@
     "low_20d": 620.8,
     "high_20d": 744.64,
     "atr_pct": 3.3,
-    "typical_10d_move_pct": 6.6,
+    "typical_10d_move_pct": 6.5,
     "vol_ratio": 0.84,
     "dollar_vol_20d_m": 9446.6,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1196,10 +995,10 @@
     "low_20d": 92.11,
     "high_20d": 110.5,
     "atr_pct": 3.5,
-    "typical_10d_move_pct": 7.5,
+    "typical_10d_move_pct": 7.4,
     "vol_ratio": 0.84,
     "dollar_vol_20d_m": 368.1,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1265,7 +1064,7 @@
     "typical_10d_move_pct": 6.4,
     "vol_ratio": 0.98,
     "dollar_vol_20d_m": 54.3,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1328,10 +1127,10 @@
     "low_20d": 4.09,
     "high_20d": 5.16,
     "atr_pct": 5.3,
-    "typical_10d_move_pct": 11.8,
+    "typical_10d_move_pct": 12.0,
     "vol_ratio": 0.71,
     "dollar_vol_20d_m": 37.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1376,7 +1175,7 @@
     "typical_10d_move_pct": 4.6,
     "vol_ratio": 1.18,
     "dollar_vol_20d_m": 148.6,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1425,10 +1224,10 @@
     "low_20d": 243.57,
     "high_20d": 290.34,
     "atr_pct": 3.4,
-    "typical_10d_move_pct": 5.0,
+    "typical_10d_move_pct": 5.1,
     "vol_ratio": 0.93,
     "dollar_vol_20d_m": 1928.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1446,13 +1245,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $3,992,369 on 2026-11-25",
-      "value": 3992369.0,
-      "who": "BIGLARI, SARDAR",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003269.txt"
-     },
-     {
       "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $181,315 on 2026-11-30",
       "value": 181315.0,
       "who": "BIGLARI, SARDAR",
@@ -1467,10 +1259,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1334426/0000921895-26-003269.txt"
      },
      {
-      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $3,992,369 on 2026-11-25",
-      "value": 3992369.0,
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $181,315 on 2026-11-30",
+      "value": 181315.0,
       "who": "BIGLARI, SARDAR",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334429/0000921895-26-003269.txt"
+     },
+     {
+      "text": "BIGLARI, SARDAR (Director, Chairman and CEO, 10% owner) bought $115,590 on 2026-11-30",
+      "value": 115590.4,
+      "who": "BIGLARI, SARDAR",
+      "date": "2026-11-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1334429/0000921895-26-003269.txt"
      }
     ],
@@ -1494,7 +1293,7 @@
     "typical_10d_move_pct": 6.8,
     "vol_ratio": 0.92,
     "dollar_vol_20d_m": 19.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1560,7 +1359,7 @@
     "typical_10d_move_pct": 6.4,
     "vol_ratio": 0.64,
     "dollar_vol_20d_m": 3.0,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1605,7 +1404,7 @@
     "typical_10d_move_pct": 3.6,
     "vol_ratio": 0.96,
     "dollar_vol_20d_m": 1489.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1645,10 +1444,10 @@
     "low_20d": 1.11,
     "high_20d": 1.64,
     "atr_pct": 8.8,
-    "typical_10d_move_pct": 12.4,
+    "typical_10d_move_pct": 12.6,
     "vol_ratio": 0.67,
     "dollar_vol_20d_m": 2.0,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1711,10 +1510,10 @@
     "low_20d": 12.04,
     "high_20d": 13.93,
     "atr_pct": 3.9,
-    "typical_10d_move_pct": 5.1,
+    "typical_10d_move_pct": 5.0,
     "vol_ratio": 0.5,
     "dollar_vol_20d_m": 152.3,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1754,10 +1553,10 @@
     "low_20d": 13.39,
     "high_20d": 15.81,
     "atr_pct": 3.9,
-    "typical_10d_move_pct": 5.0,
+    "typical_10d_move_pct": 4.9,
     "vol_ratio": 0.7,
     "dollar_vol_20d_m": 79.5,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1797,10 +1596,10 @@
     "low_20d": 1158.77,
     "high_20d": 1304.02,
     "atr_pct": 2.2,
-    "typical_10d_move_pct": 3.0,
+    "typical_10d_move_pct": 2.9,
     "vol_ratio": 0.98,
     "dollar_vol_20d_m": 402.2,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1866,7 +1665,7 @@
     "typical_10d_move_pct": 3.2,
     "vol_ratio": 0.97,
     "dollar_vol_20d_m": 9.7,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1906,10 +1705,10 @@
     "low_20d": 245.56,
     "high_20d": 275.6,
     "atr_pct": 2.2,
-    "typical_10d_move_pct": 2.9,
+    "typical_10d_move_pct": 3.0,
     "vol_ratio": 1.04,
     "dollar_vol_20d_m": 10418.3,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -1952,7 +1751,7 @@
     "typical_10d_move_pct": 4.9,
     "vol_ratio": 0.8,
     "dollar_vol_20d_m": 208.9,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -2018,7 +1817,7 @@
     "typical_10d_move_pct": 4.2,
     "vol_ratio": 0.38,
     "dollar_vol_20d_m": 2.0,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -2058,10 +1857,10 @@
     "low_20d": 19.25,
     "high_20d": 24.8,
     "atr_pct": 4.6,
-    "typical_10d_move_pct": 7.9,
+    "typical_10d_move_pct": 8.2,
     "vol_ratio": 0.71,
     "dollar_vol_20d_m": 32.9,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -2124,10 +1923,10 @@
     "low_20d": 39.06,
     "high_20d": 45.64,
     "atr_pct": 4.4,
-    "typical_10d_move_pct": 5.8,
+    "typical_10d_move_pct": 5.9,
     "vol_ratio": 2.04,
     "dollar_vol_20d_m": 7.5,
-    "days": 78,
+    "days": 77,
     "uptrend": false,
     "volume_surge": true
    }
@@ -2186,7 +1985,7 @@
     "typical_10d_move_pct": 7.7,
     "vol_ratio": 0.69,
     "dollar_vol_20d_m": 3.1,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -2226,10 +2025,10 @@
     "low_20d": 12.54,
     "high_20d": 14.18,
     "atr_pct": 2.5,
-    "typical_10d_move_pct": 4.4,
+    "typical_10d_move_pct": 4.3,
     "vol_ratio": 0.88,
     "dollar_vol_20d_m": 19.4,
-    "days": 78,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -2269,10 +2068,153 @@
     "low_20d": 115.58,
     "high_20d": 200.35,
     "atr_pct": 8.1,
-    "typical_10d_move_pct": 5.7,
+    "typical_10d_move_pct": 5.6,
     "vol_ratio": 0.7,
     "dollar_vol_20d_m": 53.8,
-    "days": 78,
+    "days": 77,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "WWD",
+   "company": "Woodward, Inc.",
+   "sector": "Electrical equipment & batteries",
+   "industry": "Electrical Industrial Apparatus",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270063: TransDigm Group Incorporated; Woodward, Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270063",
+      "date": "2026-12-22"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 62"
+     }
+    ]
+   },
+   "tech": {
+    "close": 377.28,
+    "chg_5d": 4.4,
+    "chg_20d": 9.6,
+    "rsi": 62,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 341.75,
+    "high_20d": 379.18,
+    "atr_pct": 2.9,
+    "typical_10d_move_pct": 3.2,
+    "vol_ratio": 0.86,
+    "dollar_vol_20d_m": 238.1,
+    "days": 77,
+    "uptrend": true,
+    "volume_surge": false
+   }
+  },
+  {
+   "ticker": "USAC",
+   "company": "USA Compression Partners, LP",
+   "sector": "Utilities & power",
+   "industry": "Natural Gas Transmission",
+   "score": 2,
+   "families": [
+    "insiders",
+    "volume"
+   ],
+   "evidence": {
+    "insiders": [
+     {
+      "text": "Whitehurst Bradford D. (Director) bought $119,900 on 2026-11-30",
+      "value": 119900.0,
+      "who": "Whitehurst Bradford D.",
+      "date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1522727/0001779172-26-000008.txt"
+     },
+     {
+      "text": "Whitehurst Bradford D. (Director) bought $119,900 on 2026-11-30",
+      "value": 119900.0,
+      "who": "Whitehurst Bradford D.",
+      "date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1779172/0001779172-26-000008.txt"
+     }
+    ],
+    "volume": [
+     {
+      "text": "volume 1.57x its 20-day average"
+     }
+    ]
+   },
+   "tech": {
+    "close": 25.34,
+    "chg_5d": 1.7,
+    "chg_20d": 8.2,
+    "rsi": 59,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": false,
+    "low_20d": 23.07,
+    "high_20d": 25.54,
+    "atr_pct": 2.8,
+    "typical_10d_move_pct": 2.3,
+    "vol_ratio": 1.57,
+    "dollar_vol_20d_m": 9.2,
+    "days": 77,
+    "uptrend": false,
+    "volume_surge": true
+   }
+  },
+  {
+   "ticker": "CAE",
+   "company": "CAE INC",
+   "sector": "Electrical equipment & batteries",
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "score": 2,
+   "families": [
+    "gov_mention",
+    "trend"
+   ],
+   "evidence": {
+    "gov_mention": [
+     {
+      "text": "FTC: 20270286: Sita Group Foundation; CAE Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270286",
+      "date": "2026-12-04"
+     },
+     {
+      "text": "FTC: 20270287: Societe Internationale de Telecommunications Aeronautiques; CAE Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270287",
+      "date": "2026-12-04"
+     }
+    ],
+    "trend": [
+     {
+      "text": "above 20- and 50-day averages, RSI 63"
+     }
+    ]
+   },
+   "tech": {
+    "close": 29.76,
+    "chg_5d": 3.7,
+    "chg_20d": 7.7,
+    "rsi": 63,
+    "above_sma20": true,
+    "above_sma50": true,
+    "sma20_over_sma50": true,
+    "low_20d": 27.68,
+    "high_20d": 30.18,
+    "atr_pct": 2.0,
+    "typical_10d_move_pct": 3.5,
+    "vol_ratio": 0.96,
+    "dollar_vol_20d_m": 25.6,
+    "days": 77,
     "uptrend": true,
     "volume_surge": false
    }
@@ -2324,9 +2266,7 @@
    "breadth_pct": 79,
    "themes": [],
    "gov_money_m": 0,
-   "players": [
-    "LUMN"
-   ],
+   "players": [],
    "rank_score": 8.7
   },
   {
@@ -2383,7 +2323,7 @@
     "FLNC",
     "GE",
     "WWD",
-    "NRGV"
+    "CAE"
    ],
    "rank_score": 7.2
   },
@@ -3005,19 +2945,6 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_36C10G27N0008_3600_36C10G23D0017_3600"
   },
   {
-   "recipient": "IRON SWORD ENTERPRISES, LLC",
-   "ticker": null,
-   "amount": 26245200.0,
-   "agency": "Department of Veterans Affairs",
-   "start": "2026-12-01",
-   "naics": {
-    "code": "236220",
-    "description": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION"
-   },
-   "description": "Renovate b 14 ab/cd",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36C24227C0008_3600_-NONE-_-NONE-"
-  },
-  {
    "recipient": "ROSS GROUP CONSTRUCTION CORPORATION, LLC",
    "ticker": null,
    "amount": 25270905.86,
@@ -3040,9 +2967,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -1.0,
-    "d10": -2.9,
-    "d20": -5.3,
+    "d5": -2.9,
+    "d10": -4.1,
+    "d20": -4.6,
     "since_filed": 1.8
    },
    {
@@ -3052,9 +2979,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -3.2,
-    "d10": -7.4,
-    "d20": -12.4,
+    "d5": -2.6,
+    "d10": -2.7,
+    "d20": -8.6,
     "since_filed": 0.6
    },
    {
@@ -3064,9 +2991,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 3.1,
-    "d10": -1.0,
-    "d20": -1.6,
+    "d5": 1.3,
+    "d10": -1.2,
+    "d20": -1.0,
     "since_filed": 3.1
    },
    {
@@ -3076,9 +3003,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 2.5,
-    "d10": -0.5,
-    "d20": -1.5,
+    "d5": 2.4,
+    "d10": 0.7,
+    "d20": 0.6,
     "since_filed": 1.3
    },
    {
@@ -3088,9 +3015,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.9,
-    "d10": -5.2,
-    "d20": -9.2,
+    "d5": -0.5,
+    "d10": -6.2,
+    "d20": -9.9,
     "since_filed": 0.7
    },
    {
@@ -3100,9 +3027,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.6,
-    "d10": -2.5,
-    "d20": -3.7,
+    "d5": -0.9,
+    "d10": 0.5,
+    "d20": -1.0,
     "since_filed": 1.7
    },
    {
@@ -3112,9 +3039,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -4.6,
-    "d10": -0.8,
-    "d20": 1.8,
+    "d5": -3.4,
+    "d10": 1.5,
+    "d20": 6.3,
     "since_filed": 1.5
    },
    {
@@ -3124,9 +3051,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 1.5,
-    "d10": -1.1,
-    "d20": -1.8,
+    "d5": 0.4,
+    "d10": 0.3,
+    "d20": -2.5,
     "since_filed": 0.8
    },
    {
@@ -3136,9 +3063,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 0.1,
-    "d10": -1.4,
-    "d20": -1.4,
+    "d5": 1.9,
+    "d10": -1.8,
+    "d20": 0.5,
     "since_filed": 2.0
    },
    {
@@ -3148,9 +3075,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 3.1,
-    "d10": -1.0,
-    "d20": -1.6,
+    "d5": 1.3,
+    "d10": -1.2,
+    "d20": -1.0,
     "since_filed": 3.1
    },
    {
@@ -3160,9 +3087,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 3.1,
-    "d10": -1.0,
-    "d20": -1.6,
+    "d5": 1.3,
+    "d10": -1.2,
+    "d20": -1.0,
     "since_filed": 3.1
    },
    {
@@ -3172,9 +3099,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 0.1,
-    "d10": -1.4,
-    "d20": -1.4,
+    "d5": 1.9,
+    "d10": -1.8,
+    "d20": 0.5,
     "since_filed": 2.0
    },
    {
@@ -3184,9 +3111,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 3.2,
-    "d10": -0.9,
-    "d20": -5.6,
+    "d5": 4.4,
+    "d10": -2.0,
+    "d20": -4.6,
     "since_filed": 2.0
    },
    {
@@ -3196,9 +3123,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.9,
-    "d10": -5.2,
-    "d20": -9.2,
+    "d5": -0.5,
+    "d10": -6.2,
+    "d20": -9.9,
     "since_filed": 0.7
    },
    {
@@ -3208,9 +3135,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 1.5,
-    "d10": -1.1,
-    "d20": -1.8,
+    "d5": 0.4,
+    "d10": 0.3,
+    "d20": -2.5,
     "since_filed": 0.8
    },
    {
@@ -3220,9 +3147,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -3.2,
-    "d10": -7.4,
-    "d20": -12.4,
+    "d5": -2.6,
+    "d10": -2.7,
+    "d20": -8.6,
     "since_filed": 0.6
    },
    {
@@ -3232,9 +3159,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.9,
-    "d10": -5.8,
-    "d20": -8.7,
+    "d5": -2.1,
+    "d10": -5.2,
+    "d20": -9.2,
     "since_filed": 2.0
    },
    {
@@ -3244,9 +3171,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.6,
-    "d10": -2.5,
-    "d20": -3.7,
+    "d5": -0.9,
+    "d10": 0.5,
+    "d20": -1.0,
     "since_filed": 1.7
    },
    {
@@ -3256,9 +3183,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.2,
-    "d10": -0.2,
-    "d20": -0.3,
+    "d5": 0.7,
+    "d10": 1.8,
+    "d20": 1.9,
     "since_filed": 1.5
    },
    {
@@ -3268,9 +3195,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 0.1,
-    "d10": -1.4,
-    "d20": -1.4,
+    "d5": 1.9,
+    "d10": -1.8,
+    "d20": 0.5,
     "since_filed": 2.0
    },
    {
@@ -3280,9 +3207,9 @@
     "filed": "2026-12-22",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 3.1,
-    "d10": -1.0,
-    "d20": -1.6,
+    "d5": 1.3,
+    "d10": -1.2,
+    "d20": -1.0,
     "since_filed": 3.1
    },
    {
@@ -3445,9 +3372,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.9,
-    "d10": -7.0,
-    "d20": -8.2,
+    "d5": -0.4,
+    "d10": -5.8,
+    "d20": -4.9,
     "since_filed": 3.5
    },
    {
@@ -3457,9 +3384,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.9,
-    "d10": -7.0,
-    "d20": -8.2,
+    "d5": -0.4,
+    "d10": -5.8,
+    "d20": -4.9,
     "since_filed": 3.5
    },
    {
@@ -3469,9 +3396,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -1.7,
-    "d10": 1.5,
-    "d20": 6.0,
+    "d5": -1.4,
+    "d10": 3.2,
+    "d20": 6.7,
     "since_filed": 4.4
    },
    {
@@ -3481,9 +3408,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": 3.2,
-    "d10": -0.9,
-    "d20": -5.6,
+    "d5": 4.4,
+    "d10": -2.0,
+    "d20": -4.6,
     "since_filed": 9.6
    },
    {
@@ -3493,9 +3420,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -3.2,
-    "d10": -7.4,
-    "d20": -12.4,
+    "d5": -2.6,
+    "d10": -2.7,
+    "d20": -8.6,
     "since_filed": -3.9
    },
    {
@@ -3505,9 +3432,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -3.5,
-    "d10": -6.0,
-    "d20": -11.6,
+    "d5": -4.9,
+    "d10": -5.2,
+    "d20": -9.2,
     "since_filed": -1.4
    },
    {
@@ -3517,9 +3444,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.9,
-    "d10": -5.8,
-    "d20": -8.7,
+    "d5": -2.1,
+    "d10": -5.2,
+    "d20": -9.2,
     "since_filed": 1.2
    },
    {
@@ -3529,9 +3456,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -2.6,
-    "d10": -2.5,
-    "d20": -3.7,
+    "d5": -0.9,
+    "d10": 0.5,
+    "d20": -1.0,
     "since_filed": -2.5
    },
    {
@@ -3541,9 +3468,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.2,
-    "d10": -0.2,
-    "d20": -0.3,
+    "d5": 0.7,
+    "d10": 1.8,
+    "d20": 1.9,
     "since_filed": 4.1
    },
    {
@@ -3553,9 +3480,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -1.3,
-    "d10": -3.0,
-    "d20": -4.9,
+    "d5": -3.4,
+    "d10": -4.3,
+    "d20": -4.0,
     "since_filed": 1.4
    },
    {
@@ -3565,9 +3492,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.2,
-    "d10": -0.2,
-    "d20": -0.3,
+    "d5": 0.7,
+    "d10": 1.8,
+    "d20": 1.9,
     "since_filed": 4.1
    },
    {
@@ -3577,9 +3504,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.2,
-    "d10": -0.2,
-    "d20": -0.3,
+    "d5": 0.7,
+    "d10": 1.8,
+    "d20": 1.9,
     "since_filed": 4.1
    },
    {
@@ -3589,9 +3516,9 @@
     "filed": "2026-11-23",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -0.2,
-    "d10": -0.2,
-    "d20": -0.3,
+    "d5": 0.7,
+    "d10": 1.8,
+    "d20": 1.9,
     "since_filed": 4.1
    },
    {
@@ -3721,9 +3648,9 @@
     "filed": "2026-10-02",
     "amount": "$1,001 - $15,000",
     "overlap": 0,
-    "d5": -4.8,
-    "d10": -7.6,
-    "d20": -14.0,
+    "d5": -5.8,
+    "d10": -8.4,
+    "d20": -13.4,
     "since_filed": -9.2
    },
    {
@@ -3754,18 +3681,18 @@
   "tally": {
    "d5": {
     "n": 188,
-    "median": -0.9,
-    "pct_up": 38
+    "median": -0.5,
+    "pct_up": 44
    },
    "d10": {
     "n": 188,
-    "median": -2.9,
-    "pct_up": 13
+    "median": -1.9,
+    "pct_up": 31
    },
    "d20": {
     "n": 185,
-    "median": -3.7,
-    "pct_up": 21
+    "median": -2.5,
+    "pct_up": 32
    },
    "since_filed": {
     "n": 188,
@@ -3829,7 +3756,7 @@
     "vol": 21,
     "worst_drop": -13,
     "trend": "down",
-    "window_days": 78,
+    "window_days": 77,
     "source": "Massive end-of-day prices (computed here)"
    },
    {
@@ -3843,7 +3770,7 @@
     "vol": 62,
     "worst_drop": -37,
     "trend": "down",
-    "window_days": 78,
+    "window_days": 77,
     "source": "Massive end-of-day prices (computed here)"
    },
    {
@@ -3857,7 +3784,7 @@
     "vol": 26,
     "worst_drop": -19,
     "trend": "down",
-    "window_days": 78,
+    "window_days": 77,
     "source": "Massive end-of-day prices (computed here)"
    },
    {
@@ -3869,9 +3796,9 @@
     "m3": 6.4,
     "y1": null,
     "vol": 24,
-    "worst_drop": -12,
+    "worst_drop": -11,
     "trend": "up",
-    "window_days": 78,
+    "window_days": 77,
     "source": "Massive end-of-day prices (computed here)"
    },
    {
@@ -3883,9 +3810,9 @@
     "m3": -15.5,
     "y1": null,
     "vol": 25,
-    "worst_drop": -21,
+    "worst_drop": -20,
     "trend": "down",
-    "window_days": 78,
+    "window_days": 77,
     "source": "Massive end-of-day prices (computed here)"
    },
    {
@@ -3899,7 +3826,7 @@
     "vol": 46,
     "worst_drop": -39,
     "trend": "down",
-    "window_days": 78,
+    "window_days": 77,
     "source": "Massive end-of-day prices (computed here)"
    },
    {
@@ -3907,9 +3834,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": 13.1,
-    "m1": -16.6,
-    "y1": -43.2,
+    "d7": 4.6,
+    "m1": -19.8,
+    "y1": -43.6,
     "source": "CoinPaprika"
    },
    {
@@ -3917,9 +3844,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 11.8,
-    "m1": -4.9,
-    "y1": -45.8,
+    "d7": 0.9,
+    "m1": -8.9,
+    "y1": -46.2,
     "source": "CoinPaprika"
    },
    {
@@ -3955,12 +3882,12 @@
  },
  "notes": {
   "prices": {
-   "calls": 4,
-   "days_added": 4,
+   "calls": 5,
+   "days_added": 5,
    "days_held": 82
   },
-  "contracts": "30 new awards (started in 90 days) of $25M+, 5 matched to listed companies",
-  "insiders": "5400 open-market purchases in 60 days, all companies",
+  "contracts": "29 new awards (started in 90 days) of $25M+, 5 matched to listed companies",
+  "insiders": "5398 open-market purchases in 60 days, all companies",
   "sector_coverage": "513 of 3463 liquid stocks have a sector code so far"
  },
  "errors": [],
