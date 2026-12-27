@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:46:40+00:00",
+ "updated": "2026-12-27T11:50:50+00:00",
  "board": [
   {
    "ticker": "MOS",
@@ -3714,7 +3714,7 @@
     "vol": 16,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3728,7 +3728,7 @@
     "vol": 22,
     "worst_drop": -18,
     "trend": "up",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3742,7 +3742,7 @@
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 328,
+    "window_days": 327,
     "source": "FRED (computed here)"
    },
    {
@@ -3834,9 +3834,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": 4.6,
-    "m1": -19.8,
-    "y1": -43.6,
+    "d7": 7.4,
+    "m1": -15.9,
+    "y1": -43.3,
     "source": "CoinPaprika"
    },
    {
@@ -3844,9 +3844,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 0.9,
-    "m1": -8.9,
-    "y1": -46.2,
+    "d7": 2.7,
+    "m1": -3.2,
+    "y1": -45.9,
     "source": "CoinPaprika"
    },
    {
@@ -3887,7 +3887,7 @@
    "days_held": 82
   },
   "contracts": "29 new awards (started in 90 days) of $25M+, 5 matched to listed companies",
-  "insiders": "5398 open-market purchases in 60 days, all companies",
+  "insiders": "5396 open-market purchases in 60 days, all companies",
   "sector_coverage": "513 of 3463 liquid stocks have a sector code so far"
  },
  "errors": [],
