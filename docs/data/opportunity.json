@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:50:50+00:00",
+ "updated": "2026-12-28T11:58:56+00:00",
  "board": [
   {
    "ticker": "MOS",
@@ -576,25 +576,11 @@
    "evidence": {
     "insiders": [
      {
-      "text": "Ellison Douglas T (Chief Commercial Officer) bought $28,100 on 2026-11-27",
-      "value": 28100.0,
-      "who": "Ellison Douglas T",
-      "date": "2026-11-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1349479/0001193125-26-482442.txt"
-     },
-     {
       "text": "Ellison Douglas T (Chief Commercial Officer) bought $71,350 on 2026-11-30",
       "value": 71350.0,
       "who": "Ellison Douglas T",
       "date": "2026-11-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1349479/0001193125-26-482442.txt"
-     },
-     {
-      "text": "Ellison Douglas T (Chief Commercial Officer) bought $28,100 on 2026-11-27",
-      "value": 28100.0,
-      "who": "Ellison Douglas T",
-      "date": "2026-11-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1489993/0001193125-26-482442.txt"
      },
      {
       "text": "Ellison Douglas T (Chief Commercial Officer) bought $71,350 on 2026-11-30",
@@ -1082,20 +1068,6 @@
    "evidence": {
     "insiders": [
      {
-      "text": "Troim Tor Olav (Director) bought $2,087,850 on 2026-11-27",
-      "value": 2087850.0,
-      "who": "Troim Tor Olav",
-      "date": "2026-11-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1709630/0001628280-26-076150.txt"
-     },
-     {
-      "text": "Troim Tor Olav (Director) bought $2,087,850 on 2026-11-27",
-      "value": 2087850.0,
-      "who": "Troim Tor Olav",
-      "date": "2026-11-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-076150.txt"
-     },
-     {
       "text": "Vaaler Magnus (Chief Financial Officer) bought $913,000 on 2026-12-09",
       "value": 913000.0,
       "who": "Vaaler Magnus",
@@ -1108,6 +1080,20 @@
       "who": "Mawjee Jehan",
       "date": "2026-12-16",
       "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-080296.txt"
+     },
+     {
+      "text": "Mawjee Jehan (Chief Accounting Officer) bought $83,000 on 2026-12-17",
+      "value": 83000.0,
+      "who": "Mawjee Jehan",
+      "date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-080296.txt"
+     },
+     {
+      "text": "Snowling Harvey Edward (Chief Operating Officer) bought $249,000 on 2026-12-17",
+      "value": 249000.0,
+      "who": "Snowling Harvey Edward",
+      "date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-080305.txt"
      }
     ],
     "trend": [
@@ -3714,7 +3700,7 @@
     "vol": 16,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 326,
+    "window_days": 325,
     "source": "FRED (computed here)"
    },
    {
@@ -3728,7 +3714,7 @@
     "vol": 22,
     "worst_drop": -18,
     "trend": "up",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3742,7 +3728,7 @@
     "vol": 15,
     "worst_drop": -12,
     "trend": "down",
-    "window_days": 327,
+    "window_days": 326,
     "source": "FRED (computed here)"
    },
    {
@@ -3834,9 +3820,9 @@
     "label": "Bitcoin",
     "how": "Price only, no income; adoption and scarcity",
     "risk": "Has dropped 70–80% several times; trades around the clock",
-    "d7": 7.4,
-    "m1": -15.9,
-    "y1": -43.3,
+    "d7": 6.8,
+    "m1": -17.6,
+    "y1": -45.1,
     "source": "CoinPaprika"
    },
    {
@@ -3844,9 +3830,9 @@
     "label": "Ether",
     "how": "Price only; demand for the Ethereum network",
     "risk": "Falls further than bitcoin in selloffs",
-    "d7": 2.7,
-    "m1": -3.2,
-    "y1": -45.9,
+    "d7": 2.6,
+    "m1": -5.0,
+    "y1": -48.3,
     "source": "CoinPaprika"
    },
    {
@@ -3882,12 +3868,12 @@
  },
  "notes": {
   "prices": {
-   "calls": 5,
-   "days_added": 5,
-   "days_held": 82
+   "calls": 4,
+   "days_added": 4,
+   "days_held": 81
   },
   "contracts": "29 new awards (started in 90 days) of $25M+, 5 matched to listed companies",
-  "insiders": "5396 open-market purchases in 60 days, all companies",
+  "insiders": "5392 open-market purchases in 60 days, all companies",
   "sector_coverage": "513 of 3463 liquid stocks have a sector code so far"
  },
  "errors": [],

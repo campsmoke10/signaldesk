@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:50:50+00:00",
+ "generated": "2026-12-28T11:58:56+00:00",
  "congress": 119,
  "count": 400,
  "stages": {
@@ -10,6 +10,28 @@
   "5": "Law"
  },
  "bills": [
+  {
+   "id": "109-hr-4912",
+   "label": "H.R. 4912",
+   "url": "https://www.congress.gov/bill/109th-congress/house-bill/4912",
+   "title": "Rural Health Care Capital Access Act of 2006",
+   "stage": 2,
+   "events": [
+    {
+     "date": "2026-12-27T18:32:00+00:00",
+     "what": "Reported in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh",
+     "item_id": "be24d18d61cb4ebd",
+     "quiet": true,
+     "doc_type": "bill:committee"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-27T18:32:00+00:00",
+   "stage_label": "Committee action"
+  },
   {
    "id": "119-hr-3286",
    "label": "H.R. 3286",
@@ -9710,28 +9732,6 @@
      "org": "GovInfo",
      "url": "https://www.govinfo.gov/app/details/BILLS-119s5919is",
      "item_id": "7befbea1a6e4b982",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T06:32:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5961",
-   "label": "S. 5961",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5961",
-   "title": "Strengthening Holding Foreign Companies Accountable Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T06:32:03+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5961is",
-     "item_id": "609932b3f2994dec",
      "quiet": false,
      "doc_type": "bill:introduced"
     }

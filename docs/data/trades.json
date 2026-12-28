@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:50:50+00:00",
+ "generated": "2026-12-28T11:58:56+00:00",
  "insiders": [
   {
    "kind": "insider",
@@ -4180,25 +4180,6 @@
    "plan_10b5_1": false,
    "security": "Common Stock",
    "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520826008974/doc4.xml"
-  },
-  {
-   "kind": "insider",
-   "ticker": "AAPL",
-   "company": "Apple Inc.",
-   "insider": "Newstead Jennifer",
-   "role": "SVP, GC and Government Affairs",
-   "date": "2026-11-10",
-   "filed": "2026-11-12",
-   "code": "S",
-   "code_label": "Open-market sale",
-   "shares": 2399.0,
-   "price": 351.36,
-   "value": 842912.64,
-   "direction": "sell",
-   "owned_after": 27598.0,
-   "plan_10b5_1": true,
-   "security": "Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126043484/form4.xml"
   }
  ],
  "clusters": {},
