@@ -7533,6 +7533,48 @@
     "security": "Class A Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
    }
+  ],
+  "0001219888-26-000004": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "HUDSON DAWN E",
+    "role": "Director",
+    "date": "2026-12-23",
+    "filed": "2026-12-28",
+    "code": "G",
+    "code_label": "Gift",
+    "shares": 35000.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "sell",
+    "owned_after": 335098.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/wk-form4_1798494426.xml"
+   }
+  ],
+  "0001197649-26-000017": [
+   {
+    "kind": "insider",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "insider": "HUANG JEN HSUN",
+    "role": "Director, President and CEO",
+    "date": "2026-12-22",
+    "filed": "2026-12-28",
+    "code": "G",
+    "code_label": "Gift",
+    "shares": 933000.0,
+    "price": 0.0,
+    "value": null,
+    "direction": "sell",
+    "owned_after": 500655849.0,
+    "plan_10b5_1": false,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/wk-form4_1798494380.xml"
+   }
   ]
  },
  "ptr": {
@@ -29689,6 +29731,91 @@
    "sic": "4412",
    "desc": "Deep Sea Foreign Transportation of  Freight",
    "name": "DHT Holdings, Inc."
+  },
+  "1680378": {
+   "sic": "2870",
+   "desc": "Agricultural Chemicals",
+   "name": "SenesTech, Inc."
+  },
+  "1336917": {
+   "sic": "2300",
+   "desc": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+   "name": "Under Armour, Inc."
+  },
+  "1855485": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "Calidi Biotherapeutics, Inc."
+  },
+  "1514281": {
+   "sic": "6798",
+   "desc": "Real Estate Investment Trusts",
+   "name": "TPG Mortgage Investment Trust, Inc."
+  },
+  "1872302": {
+   "sic": "3674",
+   "desc": "Semiconductors & Related Devices",
+   "name": "Nano Labs Ltd"
+  },
+  "318306": {
+   "sic": "2834",
+   "desc": "Pharmaceutical Preparations",
+   "name": "ABEONA THERAPEUTICS INC."
+  },
+  "2023796": {
+   "sic": "7990",
+   "desc": "Services-Miscellaneous Amusement & Recreation",
+   "name": "Fitness Champs Holdings Ltd"
+  },
+  "2055592": {
+   "sic": "6199",
+   "desc": "Finance Services",
+   "name": "Gemini Space Station, Inc."
+  },
+  "1847806": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Genius Group Ltd"
+  },
+  "1995807": {
+   "sic": "6792",
+   "desc": "Oil Royalty Traders",
+   "name": "LandBridge Corp"
+  },
+  "1982961": {
+   "sic": "8742",
+   "desc": "Services-Management Consulting Services",
+   "name": "ENIGMATIG LTD"
+  },
+  "1856485": {
+   "sic": "2621",
+   "desc": "Paper Mills",
+   "name": "Sylvamo Corp"
+  },
+  "107687": {
+   "sic": "3716",
+   "desc": "Motor Homes",
+   "name": "WINNEBAGO INDUSTRIES INC"
+  },
+  "1804745": {
+   "sic": "7500",
+   "desc": "Services-Automotive Repair, Services & Parking",
+   "name": "Driven Brands Holdings Inc."
+  },
+  "1397187": {
+   "sic": "2300",
+   "desc": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+   "name": "lululemon athletica inc."
+  },
+  "860748": {
+   "sic": "6331",
+   "desc": "Fire, Marine & Casualty Insurance",
+   "name": "KEMPER Corp"
+  },
+  "1438133": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "TANDEM DIABETES CARE INC"
   }
  }
 }

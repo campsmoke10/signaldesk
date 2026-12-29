@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T11:58:56+00:00",
+ "updated": "2026-12-29T11:56:50+00:00",
  "events": [
+  {
+   "date": "2027-01-05",
+   "time": "10:00 ET",
+   "kind": "data",
+   "title": "Job openings (JOLTS)",
+   "why": "Hiring demand; falling openings cool wages.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Jobs report",
+   "why": "Payrolls and the unemployment rate; the Fed watches it closely.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Inflation (CPI)",
+   "why": "The inflation number markets react to most.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Wholesale inflation (PPI)",
+   "why": "Prices businesses pay; often leads CPI.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
   {
    "date": "2027-01-26",
    "time": "2:00 PM ET",
@@ -18,6 +54,51 @@
    "why": "The FOMC sets the overnight rate; the statement and press conference move stocks, bonds, the dollar and crypto.",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Wage costs (ECI)",
+   "why": "Labor cost growth, a Fed favorite for inflation pressure.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-02-02",
+   "time": "10:00 ET",
+   "kind": "data",
+   "title": "Job openings (JOLTS)",
+   "why": "Hiring demand; falling openings cool wages.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Jobs report",
+   "why": "Payrolls and the unemployment rate; the Fed watches it closely.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-02-11",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Inflation (CPI)",
+   "why": "The inflation number markets react to most.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "date": "2027-02-12",
+   "time": "08:30 ET",
+   "kind": "data",
+   "title": "Wholesale inflation (PPI)",
+   "why": "Prices businesses pay; often leads CPI.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/"
   }
  ],
  "next_fed": {
@@ -32,12 +113,12 @@
  },
  "fed_expectation": {
   "fed_rate": 4.14,
-  "bill_3m": 4.45,
+  "bill_3m": 4.46,
   "two_year": 4.85,
-  "gap": 0.31,
+  "gap": 0.32,
   "lean": "a hike",
   "change_90d": 0.26,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-25",
   "rule": "* My rough read: 3-month Treasury bill yield minus the Fed's current overnight rate. +0.15 or more = traders lean toward a hike; -0.15 or less = toward a cut; between = hold. Bills can drift from the Fed rate for other reasons (supply, quarter-ends), so check the market's odds at CME FedWatch before relying on it.",
   "fedwatch_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
  },
