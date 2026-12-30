@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:56:50+00:00",
+ "generated": "2026-12-30T23:03:00+00:00",
  "congress": 119,
  "count": 400,
  "stages": {
@@ -10,6 +10,944 @@
   "5": "Law"
  },
  "bills": [
+  {
+   "id": "119-hr-197",
+   "label": "H.R. 197",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
+   "title": "Lake Winnibigoshish Land Exchange Act of 2025",
+   "stage": 4,
+   "events": [
+    {
+     "date": "2026-12-30T22:56:31+00:00",
+     "what": "President Trump Signed 65 Congressional Bills Into Law",
+     "source": "White House briefings and statements",
+     "org": "White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+     "item_id": "a5594ad95a9e5c29",
+     "quiet": false,
+     "doc_type": "release"
+    },
+    {
+     "date": "2026-12-22T07:11:00+00:00",
+     "what": "Enrolled: passed both chambers",
+     "source": "Enrolled bills, passed both chambers (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr197enr",
+     "item_id": "291ecc54cc5d7951",
+     "quiet": true,
+     "doc_type": "bill:enrolled"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-30T22:56:31+00:00",
+   "stage_label": "Passed both chambers"
+  },
+  {
+   "id": "119-hr-255",
+   "label": "H.R. 255",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
+   "title": "An Act To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-30T22:56:31+00:00",
+     "what": "President Trump Signed 65 Congressional Bills Into Law",
+     "source": "White House briefings and statements",
+     "org": "White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+     "item_id": "a5594ad95a9e5c29",
+     "quiet": false,
+     "doc_type": "release"
+    },
+    {
+     "date": "2026-12-17T05:53:00+00:00",
+     "what": "Referred in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr255rfs",
+     "item_id": "f1de4cdabc42c9c6",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    },
+    {
+     "date": "2026-12-16T04:15:06+00:00",
+     "what": "Passed House (engrossed)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr255eh",
+     "item_id": "b735c0206905af7e",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-30T22:56:31+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hjres-210",
+   "label": "H.J.Res. 210",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+   "stage": 4,
+   "events": [
+    {
+     "date": "2026-12-30T20:26:20+00:00",
+     "what": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+     "source": "White House briefings and statements",
+     "org": "White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "item_id": "f41cf769eb687b67",
+     "quiet": false,
+     "doc_type": "release"
+    },
+    {
+     "date": "2026-12-09T07:44:03+00:00",
+     "what": "Enrolled: passed both chambers",
+     "source": "Enrolled bills, passed both chambers (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hjres210enr",
+     "item_id": "2373e6740d5a9b5a",
+     "quiet": true,
+     "doc_type": "bill:enrolled"
+    },
+    {
+     "date": "2026-12-09T07:42:08+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hjres210rds",
+     "item_id": "b4318e5830c6b6d5",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-09-15T13:29:54+00:00",
+     "what": "House Rules: H.J. Res. 210 – Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".; H.J.…",
+     "source": "House committee hearings and markups",
+     "org": "US House",
+     "url": "http://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118858",
+     "item_id": "79f64a58b0889e91",
+     "quiet": false,
+     "doc_type": "house_meeting"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-30T20:26:20+00:00",
+   "stage_label": "Passed both chambers"
+  },
+  {
+   "id": "119-hjres-213",
+   "label": "H.J.Res. 213",
+   "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of…",
+   "stage": 4,
+   "events": [
+    {
+     "date": "2026-12-30T20:26:20+00:00",
+     "what": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+     "source": "White House briefings and statements",
+     "org": "White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+     "item_id": "f41cf769eb687b67",
+     "quiet": false,
+     "doc_type": "release"
+    },
+    {
+     "date": "2026-12-10T05:55:09+00:00",
+     "what": "Received in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hjres213rds",
+     "item_id": "c0fcf479d739bddb",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    },
+    {
+     "date": "2026-12-09T07:44:02+00:00",
+     "what": "Enrolled: passed both chambers",
+     "source": "Enrolled bills, passed both chambers (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hjres213enr",
+     "item_id": "698edc3cb127213e",
+     "quiet": true,
+     "doc_type": "bill:enrolled"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-30T20:26:20+00:00",
+   "stage_label": "Passed both chambers"
+  },
+  {
+   "id": "119-hr-11490",
+   "label": "H.R. 11490",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11490",
+   "title": "Keep Kids in School Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:43:13+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11490ih",
+     "item_id": "79c423835361de63",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:43:13+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6008",
+   "label": "S. 6008",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6008",
+   "title": "Advancing Women and Girls Through United States Foreign Policy Accountability Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:43:13+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6008is",
+     "item_id": "cde1642c010ab21d",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:43:13+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11418",
+   "label": "H.R. 11418",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11418",
+   "title": "Alternatives to Guardianship Education Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:05+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11418ih",
+     "item_id": "ef7344161543f53c",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:05+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-sres-1012",
+   "label": "S.Res. 1012",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1012",
+   "title": "Honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.",
+   "stage": 3,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Agreed to (Senate)",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119sres1012ats",
+     "item_id": "a197ec6252f874cc",
+     "quiet": true,
+     "doc_type": "bill:passed_chamber"
+    }
+   ],
+   "quiet": true,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Passed one chamber"
+  },
+  {
+   "id": "119-hr-11588",
+   "label": "H.R. 11588",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11588",
+   "title": "Biomass Clean Energy Tax Credit Clarification Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11588ih",
+     "item_id": "a04c14cac761cb64",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6004",
+   "label": "S. 6004",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+   "title": "Independent Artificial Intelligence Examiner Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6004is",
+     "item_id": "e8b60c7c017a1d5c",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11474",
+   "label": "H.R. 11474",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+   "title": "Real-time Enforcement and Verification for Ethical AI Labeling Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11474ih",
+     "item_id": "74119b9bd1bf8560",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11416",
+   "label": "H.R. 11416",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11416",
+   "title": "Lily’s Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11416ih",
+     "item_id": "6aea21c58ef77d57",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11417",
+   "label": "H.R. 11417",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11417",
+   "title": "Reauthorizing and Equipping States to Provide Outreach and Needed behavioral health services Delivery Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11417ih",
+     "item_id": "5cfe705347b2219a",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11478",
+   "label": "H.R. 11478",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11478",
+   "title": "Strengthening Civics Education Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11478ih",
+     "item_id": "5a2d14b880aa2f93",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11479",
+   "label": "H.R. 11479",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11479",
+   "title": "Better Earning, Eating, Farming Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11479ih",
+     "item_id": "2d4f768447c0de9e",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11611",
+   "label": "H.R. 11611",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11611",
+   "title": "Fast Records for Veterans Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:04+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11611ih",
+     "item_id": "983542df31cb658b",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:04+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11494",
+   "label": "H.R. 11494",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11494",
+   "title": "Modern Steel Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11494ih",
+     "item_id": "15bc79e5f5cb73eb",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11597",
+   "label": "H.R. 11597",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11597",
+   "title": "Heat Equipment Awareness and Training Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11597ih",
+     "item_id": "7b2911cbaf3a901f",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11607",
+   "label": "H.R. 11607",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+   "title": "Transparency in Grant Review Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11607ih",
+     "item_id": "be730dac776b909c",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11608",
+   "label": "H.R. 11608",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11608",
+   "title": "Keep Physicians Serving Patients Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11608ih",
+     "item_id": "febf78d19a84a866",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5905",
+   "label": "S. 5905",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5905",
+   "title": "Vaccine Injury Protection Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5905is",
+     "item_id": "d3922e2247164cdc",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-5991",
+   "label": "S. 5991",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5991",
+   "title": "Better Mental Health Care for Americans Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s5991is",
+     "item_id": "f4fed0a5eb14f0f6",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6005",
+   "label": "S. 6005",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6005",
+   "title": "Forest Protection and Electric Reliability Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6005is",
+     "item_id": "a3109e88a662292f",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6006",
+   "label": "S. 6006",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6006",
+   "title": "SPC Joey Lenz Health Assessment Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6006is",
+     "item_id": "170239d2650741ee",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6007",
+   "label": "S. 6007",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6007",
+   "title": "Protecting Home Deliveries Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6007is",
+     "item_id": "16ec31865a58fc8f",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6009",
+   "label": "S. 6009",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6009",
+   "title": "Native American Graves Protection and Repatriation Improvement Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6009is",
+     "item_id": "d94d236681aa044a",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6010",
+   "label": "S. 6010",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6010",
+   "title": "Magnus White and Safe Streets for Everyone Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6010is",
+     "item_id": "c300ae48a2a483ec",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6012",
+   "label": "S. 6012",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6012",
+   "title": "Rabun County Parcel 041-023 Access Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6012is",
+     "item_id": "7886b904c67e9229",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6014",
+   "label": "S. 6014",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6014",
+   "title": "Grayfield Redevelopment and Economic Advancement Through Effective Repurposing and Revitalization of Shopping Centers Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6014is",
+     "item_id": "ee83e6fe6852811b",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6015",
+   "label": "S. 6015",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6015",
+   "title": "Private Prison Information Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6015is",
+     "item_id": "90693360f3354b4f",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6017",
+   "label": "S. 6017",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6017",
+   "title": "Stop Illegal Impoundments Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6017is",
+     "item_id": "600d70c3aa609051",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-s-6034",
+   "label": "S. 6034",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6034",
+   "title": "Tracking and Recognizing Unlawful ExpenditureS in Congressional scoring, Oversight, Reporting, and EstimateS Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:03+00:00",
+     "what": "Introduced in Senate",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119s6034is",
+     "item_id": "623b9c9a61925e83",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:03+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11573",
+   "label": "H.R. 11573",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11573",
+   "title": "PRC Military and Human Rights Capital Markets Sanctions Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11573ih",
+     "item_id": "5dd62ddeee5664ef",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11595",
+   "label": "H.R. 11595",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11595",
+   "title": "Extending Oversight of Critical Minerals Procurement Act",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11595ih",
+     "item_id": "f627698c43ccb543",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11594",
+   "label": "H.R. 11594",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11594",
+   "title": "To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11594ih",
+     "item_id": "b55c5d9d3a935eb2",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11475",
+   "label": "H.R. 11475",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11475",
+   "title": "Cady Housh and Gemesha Thomas Student Suicide Prevention Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11475ih",
+     "item_id": "dceded82486f781a",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11582",
+   "label": "H.R. 11582",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11582",
+   "title": "SNAP Staffing Flexibility Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11582ih",
+     "item_id": "9e22cfe675fbfe9e",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11584",
+   "label": "H.R. 11584",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11584",
+   "title": "Transparent Leadership Act of 2026",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11584ih",
+     "item_id": "32e8f0784c9a0ec5",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
+  {
+   "id": "119-hr-11606",
+   "label": "H.R. 11606",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11606",
+   "title": "To amend the Internal Revenue Code of 1986 to exclude from gross income any gain from the involuntary conversion of a principal residence.",
+   "stage": 1,
+   "events": [
+    {
+     "date": "2026-12-30T15:34:02+00:00",
+     "what": "Introduced in House",
+     "source": "Bill text versions (GovInfo)",
+     "org": "GovInfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11606ih",
+     "item_id": "cd14c33689afbf69",
+     "quiet": false,
+     "doc_type": "bill:introduced"
+    }
+   ],
+   "quiet": false,
+   "last_activity": "2026-12-30T15:34:02+00:00",
+   "stage_label": "Introduced"
+  },
   {
    "id": "119-hr-7466",
    "label": "H.R. 7466",
@@ -5723,28 +6661,6 @@
    "stage_label": "Passed both chambers"
   },
   {
-   "id": "119-hr-197",
-   "label": "H.R. 197",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
-   "title": "Lake Winnibigoshish Land Exchange Act of 2025",
-   "stage": 4,
-   "events": [
-    {
-     "date": "2026-12-22T07:11:00+00:00",
-     "what": "Enrolled: passed both chambers",
-     "source": "Enrolled bills, passed both chambers (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr197enr",
-     "item_id": "291ecc54cc5d7951",
-     "quiet": true,
-     "doc_type": "bill:enrolled"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-22T07:11:00+00:00",
-   "stage_label": "Passed both chambers"
-  },
-  {
    "id": "119-hr-2306",
    "label": "H.R. 2306",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2306",
@@ -8902,892 +9818,6 @@
    ],
    "quiet": false,
    "last_activity": "2026-12-19T06:43:08+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5942",
-   "label": "S. 5942",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5942",
-   "title": "Afghanistan War Commission Extension Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:43:08+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5942is",
-     "item_id": "1421869f3fc364fc",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:43:08+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5948",
-   "label": "S. 5948",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5948",
-   "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
-   "stage": 4,
-   "events": [
-    {
-     "date": "2026-12-19T06:43:07+00:00",
-     "what": "Considered and passed Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5948cps",
-     "item_id": "832e4d355854162e",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-17T05:50:06+00:00",
-     "what": "Enrolled: passed both chambers",
-     "source": "Enrolled bills, passed both chambers (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5948enr",
-     "item_id": "e292d162b1591414",
-     "quiet": true,
-     "doc_type": "bill:enrolled"
-    },
-    {
-     "date": "2026-12-12T12:24:04+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5948es",
-     "item_id": "0cc0a9513e2dc351",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-19T06:43:07+00:00",
-   "stage_label": "Passed both chambers"
-  },
-  {
-   "id": "119-s-5933",
-   "label": "S. 5933",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5933",
-   "title": "Coordinating Responses for Overcoming Semiconductor Security Threats through Agreements, Liaison, and Knowledge-sharing (CROSSTALK) Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:43:07+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5933is",
-     "item_id": "cfa83dc82407aabb",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:43:07+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5935",
-   "label": "S. 5935",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5935",
-   "title": "To require the establishment of a Coast Guard Arctic Strike Team.",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:43:07+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5935is",
-     "item_id": "50ca4154bc0cc167",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:43:07+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5938",
-   "label": "S. 5938",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5938",
-   "title": "Military Officer Promotion Fairness Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:43:07+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5938is",
-     "item_id": "8151e0b021cfc48c",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:43:07+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5940",
-   "label": "S. 5940",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5940",
-   "title": "Procurement Authority of Medical Countermeasures for Radiation Emergencies Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:43:07+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5940is",
-     "item_id": "e486b5876074200c",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:43:07+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5959",
-   "label": "S. 5959",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5959",
-   "title": "China Wrongful Detention Accountability Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:42:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5959is",
-     "item_id": "e623b6dc58b998d2",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:42:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5928",
-   "label": "S. 5928",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928",
-   "title": "Preventing Deepfakes of Intimate Images Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:42:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5928is",
-     "item_id": "177f9b9a9228bb08",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:42:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5931",
-   "label": "S. 5931",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5931",
-   "title": "Wildland Firefighter Family Benefits Fund Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:42:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5931is",
-     "item_id": "68d9ce4a75a4959c",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:42:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5936",
-   "label": "S. 5936",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5936",
-   "title": "Multi-Year F–15EX Procurement Authority Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:42:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5936is",
-     "item_id": "4846ef4c86eb62b1",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:42:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5943",
-   "label": "S. 5943",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5943",
-   "title": "Building Indo-Pacific Partner Capacity on Asymmetric Experimentation Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:42:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5943is",
-     "item_id": "6ef22eb7531a3bf7",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:42:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5963",
-   "label": "S. 5963",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5963",
-   "title": "Head Start on Housing Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:41:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5963is",
-     "item_id": "1d673ad2f285cf1e",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:41:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5941",
-   "label": "S. 5941",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5941",
-   "title": "Defense Workforce Changes Transparency Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:41:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5941is",
-     "item_id": "906c5897a0d695c4",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:41:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5937",
-   "label": "S. 5937",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5937",
-   "title": "Extending the Southeast Asia Partnership Expansion Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:41:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5937is",
-     "item_id": "6ea192ac7ebda002",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:41:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5955",
-   "label": "S. 5955",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5955",
-   "title": "To amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes.",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:41:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5955is",
-     "item_id": "101998037014e3fa",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:41:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5960",
-   "label": "S. 5960",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5960",
-   "title": "Butcher Block Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:41:00+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5960is",
-     "item_id": "92e6c1db398996ac",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:41:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5954",
-   "label": "S. 5954",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5954",
-   "title": "MFP Reauthorization Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:39:05+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5954is",
-     "item_id": "6c2334c4d04aee70",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:39:05+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5956",
-   "label": "S. 5956",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5956",
-   "title": "Safety is Not For Sale Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:39:05+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5956is",
-     "item_id": "b61168f728993e11",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:39:05+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5958",
-   "label": "S. 5958",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5958",
-   "title": "Pakistan Freedom and Accountability Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:39:05+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5958is",
-     "item_id": "9e2fc6c97e262a33",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:39:05+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5970",
-   "label": "S. 5970",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970",
-   "title": "Entity List Transparency Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:39:05+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5970is",
-     "item_id": "45b8f0552a71c864",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:39:05+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5965",
-   "label": "S. 5965",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5965",
-   "title": "Fight Book Bans Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:39:04+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5965is",
-     "item_id": "b57a79ff681ac4f1",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:39:04+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5985",
-   "label": "S. 5985",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
-   "title": "An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
-   "stage": 4,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:05+00:00",
-     "what": "Enrolled: passed both chambers",
-     "source": "Enrolled bills, passed both chambers (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
-     "item_id": "a7cffebbf53c48bc",
-     "quiet": true,
-     "doc_type": "bill:enrolled"
-    },
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Considered and passed Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5985cps",
-     "item_id": "0d685967f65598ef",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-17T05:50:06+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5985es",
-     "item_id": "1288d6127c7f73e0",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-19T06:33:05+00:00",
-   "stage_label": "Passed both chambers"
-  },
-  {
-   "id": "119-s-6019",
-   "label": "S. 6019",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
-   "title": "James T. Woods Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Considered and passed Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s6019cps",
-     "item_id": "aaee1227d1a00e57",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    },
-    {
-     "date": "2026-12-17T05:50:05+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s6019es",
-     "item_id": "e28c1901633f4c6e",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-19T06:33:04+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-s-5966",
-   "label": "S. 5966",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5966",
-   "title": "Medicare Advantage Cost Transparency Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5966is",
-     "item_id": "a001bfc88bcf06e3",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:33:04+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5969",
-   "label": "S. 5969",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5969",
-   "title": "Biotechnology Workforce Alignment Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5969is",
-     "item_id": "2c4cd87e088d323e",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:33:04+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5971",
-   "label": "S. 5971",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5971",
-   "title": "Modernizing Access to Talents, Credentials, and Hiring Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5971is",
-     "item_id": "cf3954f5fb78f019",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:33:04+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5973",
-   "label": "S. 5973",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5973",
-   "title": "GLOVES Off Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5973is",
-     "item_id": "70a4a5bcf2953b0d",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:33:04+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5974",
-   "label": "S. 5974",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5974",
-   "title": "Student Civic Participation Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:04+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5974is",
-     "item_id": "937c3c2c98dee310",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:33:04+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-5968",
-   "label": "S. 5968",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5968",
-   "title": "Biotechnology for All High School Students Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-19T06:33:03+00:00",
-     "what": "Introduced in Senate",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s5968is",
-     "item_id": "ad36ae91a45afe5e",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-19T06:33:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "118-hres-992",
-   "label": "H.Res. 992",
-   "url": "https://www.congress.gov/bill/118th-congress/house-resolution/992",
-   "title": "Recognizing February 4, 2024, as \"World Cancer Day\", and its theme \"Close the Care Gap\", to raise awareness about and launch efforts to eliminate racial and ethnic inequities and disparities in cancer care both in the United States and globally.",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T19:03:00+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-118hres992ih",
-     "item_id": "7de4ea22c33aa6bd",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T19:03:00+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-s-1784",
-   "label": "S. 1784",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1784",
-   "title": "Mapping America's Pharmaceutical Supply Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-18T11:03:00+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s1784es",
-     "item_id": "7e3810c3855e9359",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-18T11:03:00+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-s-1924",
-   "label": "S. 1924",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1924",
-   "title": "Improving Mental Health Access for Students Act",
-   "stage": 3,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:03+00:00",
-     "what": "Passed Senate (engrossed)",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119s1924es",
-     "item_id": "3067e1b3e4668c75",
-     "quiet": true,
-     "doc_type": "bill:passed_chamber"
-    }
-   ],
-   "quiet": true,
-   "last_activity": "2026-12-18T11:01:03+00:00",
-   "stage_label": "Passed one chamber"
-  },
-  {
-   "id": "119-hr-11540",
-   "label": "H.R. 11540",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11540",
-   "title": "Creating Access to Residency Education Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:03+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11540ih",
-     "item_id": "ad3a591a1bd5dc69",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T11:01:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11551",
-   "label": "H.R. 11551",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11551",
-   "title": "Commission on the American Workforce Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:03+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11551ih",
-     "item_id": "c0405a23edb34ab6",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T11:01:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11555",
-   "label": "H.R. 11555",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11555",
-   "title": "Heart Event Avoidance, Research, and Treatment Foundation Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:03+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11555ih",
-     "item_id": "e8c13a661eb6135b",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T11:01:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11556",
-   "label": "H.R. 11556",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11556",
-   "title": "Stopping Widespread Illegal Network Deception and Limiting Exploitation Act",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:03+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11556ih",
-     "item_id": "a6597fc315c48960",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T11:01:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11564",
-   "label": "H.R. 11564",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11564",
-   "title": "Panama Canal Zone Veterans Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:03+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11564ih",
-     "item_id": "5ab7536c479b41f1",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T11:01:03+00:00",
-   "stage_label": "Introduced"
-  },
-  {
-   "id": "119-hr-11560",
-   "label": "H.R. 11560",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11560",
-   "title": "Safer Sports for Athletes Act of 2026",
-   "stage": 1,
-   "events": [
-    {
-     "date": "2026-12-18T11:01:02+00:00",
-     "what": "Introduced in House",
-     "source": "Bill text versions (GovInfo)",
-     "org": "GovInfo",
-     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11560ih",
-     "item_id": "888de516007b8ad9",
-     "quiet": false,
-     "doc_type": "bill:introduced"
-    }
-   ],
-   "quiet": false,
-   "last_activity": "2026-12-18T11:01:02+00:00",
    "stage_label": "Introduced"
   }
  ]

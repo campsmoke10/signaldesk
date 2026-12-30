@@ -13807,56 +13807,6 @@
   },
   "rules": "40cc0502e4"
  },
- "453be2e5f6e027ee": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-27/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 61,
-   "about": [],
-   "topics": [
-    "COMMEMORATING THE INTERNATIONAL DAY AGAINST NUCLEAR TESTS AND THE CLOSURE OF THE SEMIPALATINSK NUCLEAR TEST SITE",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "HONORING AUGUSTUS \"GUS\" TART",
-    "REMEMBERING THE LIFE AND LEGACY OF DALE GRIFFIN",
-    "HONORING COLONEL BRUCE BREDLOW",
-    "HONORING DR. AMIRA GOHARA FOR 50 YEARS OF SERVICE IN ACADEMIC MEDICINE",
-    "INTRODUCTION OF A BILL TO AMEND TITLE 38, UNITED STATES CODE, TO EXTEND ELIGIBILITY FOR SURVIVORS' AND DEPENDENTS' EDUCATIONAL ASSISTANCE TO THE DEPENDENT PARENT OF A PERSON WHO DIES OF A SERVICE",
-    "HONORING THE PLUMSTEAD TOWNSHIP FIRE AND RESCUE COMPANY",
-    "RECOGNIZING THE AMERICAN ACADEMY OF ENVIRONMENTAL ENGINEERS AND SCIENTISTS"
-   ],
-   "speakers": [
-    {
-     "name": "Brian K. Fitzpatrick",
-     "turns": 3
-    },
-    {
-     "name": "Bennie G. Thompson",
-     "turns": 2
-    },
-    {
-     "name": "J. Luis Correa",
-     "turns": 2
-    },
-    {
-     "name": "Bill Foster",
-     "turns": 1
-    },
-    {
-     "name": "Jimmy Patronis",
-     "turns": 1
-    },
-    {
-     "name": "Donald G. Davis",
-     "turns": 1
-    }
-   ],
-   "flags": [],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-27/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -35184,16 +35134,6 @@
   },
   "rules": "40cc0502e4"
  },
- "d39e5bbec94f0138": {
-  "at": "2026-12-23T11:55:10+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63898/html/CHRG-119shrg63898.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 71,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63898/html/CHRG-119shrg63898.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "f011c54bcf8683a9": {
   "at": "2026-12-24T11:56:43+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64184/html/CHRG-118hhrg64184.htm",
@@ -45591,6 +45531,1401 @@
    "kind": "stub",
    "words": 212,
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-95hhrg87000Op1/html/CHRG-95hhrg87000Op1.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d154406fa5ef6abf": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60949/html/CHRG-119hhrg60949.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 30684,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 301,
+     "per_10k_words": 98.1
+    },
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 46,
+     "per_10k_words": 15.0
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 25,
+     "per_10k_words": 8.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Tiffany",
+     "turns": 44
+    },
+    {
+     "name": "Ms. Wolff",
+     "turns": 24
+    },
+    {
+     "name": "Mr. Munsey",
+     "turns": 22
+    },
+    {
+     "name": "Ms. Stansbury",
+     "turns": 10
+    },
+    {
+     "name": "Mr. Bentz",
+     "turns": 8
+    }
+   ],
+   "terms": [
+    {
+     "term": "forest service",
+     "count": 53
+    },
+    {
+     "term": "federal government",
+     "count": 32
+    },
+    {
+     "term": "land management",
+     "count": 31
+    },
+    {
+     "term": "forests act",
+     "count": 21
+    },
+    {
+     "term": "wildland fire",
+     "count": 20
+    },
+    {
+     "term": "san bernardino",
+     "count": 20
+    },
+    {
+     "term": "early detection",
+     "count": 19
+    },
+    {
+     "term": "new technologies",
+     "count": 18
+    }
+   ],
+   "key_lines": [
+    "There is no downside to scaling new technologies across the Federal Government, especially innovative technologies that improve wildfire suppression and response and facilitate more proactive land management.",
+    "Forest Service stations open at a given time, 25 in the San Bernardino National Forest, and there are about 12 staff.",
+    "I recommend that the House version of FOFA become more focused on how the Federal Government can effectively evaluate, integrate, and adopt technologies for our nation's wildland fire fighters independent of land management research efforts."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 3,
+     "word": "boots on the ground",
+     "quote": "We need to be able to respond with robotics to suppress and control these fires, and then follow up by boots on the ground."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 9
+    }
+   ],
+   "orgs": [
+    "Federal",
+    "Thank",
+    "Forest Service",
+    "State",
+    "You",
+    "Yes",
+    "Federal Government",
+    "They",
+    "These",
+    "Commission",
+    "Committee",
+    "Vibrant Planet",
+    "Department",
+    "Subcommittee",
+    "For",
+    "While",
+    "However",
+    "United States",
+    "Chief Munsey",
+    "Chair",
+    "Nation",
+    "FireSat",
+    "West",
+    "There",
+    "Slide",
+    "Earth Fire Alliance",
+    "California",
+    "Congress",
+    "Our",
+    "Fix Our Forests Act",
+    "President Trump",
+    "With",
+    "New Mexico",
+    "One",
+    "San Bernardino County",
+    "COP",
+    "Without",
+    "Altadena",
+    "Utah",
+    "Bureau"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60949/html/CHRG-119hhrg60949.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "623d0c931c553c97": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62194/html/CHRG-119shrg62194.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 23650,
+   "about": [
+    {
+     "id": "labor_market",
+     "label": "Labor market",
+     "mentions": 52,
+     "per_10k_words": 22.0
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 16,
+     "per_10k_words": 6.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Ms. Friedman",
+     "turns": 21
+    },
+    {
+     "name": "Senator Sanders",
+     "turns": 20
+    },
+    {
+     "name": "Mr. Coleman",
+     "turns": 11
+    },
+    {
+     "name": "Mrs. Onwuka",
+     "turns": 10
+    },
+    {
+     "name": "Ms. Kavin",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "independent contractors",
+     "count": 77
+    },
+    {
+     "term": "health insurance",
+     "count": 65
+    },
+    {
+     "term": "health care",
+     "count": 56
+    },
+    {
+     "term": "portable benefits",
+     "count": 33
+    },
+    {
+     "term": "health plans",
+     "count": 24
+    },
+    {
+     "term": "large group",
+     "count": 23
+    },
+    {
+     "term": "independent workers",
+     "count": 22
+    },
+    {
+     "term": "small businesses",
+     "count": 21
+    }
+   ],
+   "key_lines": [
+    "Through an association health plan, otherwise known as an AHP, small businesses can band together and access the large group health insurance market that already covers over 80 million workers and dependents in big businesses.",
+    "Opponents of AHPs have sought to prevent access to large group health insurance by small businesses.",
+    "Within the context of these financial and legal conditions, association health plans offer small businesses, including the self- employed, a means by which health insurance is made more affordable."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "I would say about 95 percent of my time now as a researcher is actually spent on the issue of the application of artificial intelligence within health care because it is one of the most promising mechanisms we might have …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "They",
+    "Federal",
+    "Americans",
+    "Congress",
+    "American",
+    "Yes",
+    "Mrs",
+    "AHPs",
+    "Social Security",
+    "AHP",
+    "These",
+    "She",
+    "PHSA",
+    "Committee",
+    "There",
+    "Now",
+    "America",
+    "Ranking Member Sanders",
+    "Act",
+    "According",
+    "California",
+    "Members",
+    "Independent Women",
+    "United States",
+    "One",
+    "Right",
+    "Pension Rights Center",
+    "Labor",
+    "All",
+    "Well",
+    "ERISA",
+    "Today",
+    "What",
+    "Department",
+    "Government",
+    "Independent Workers Act",
+    "New Jersey",
+    "PRO Act",
+    "Pensions"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62194/html/CHRG-119shrg62194.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "6aabeb67232249a2": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62207/html/CHRG-119shrg62207.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 20829,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 44,
+     "per_10k_words": 21.1
+    },
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 23,
+     "per_10k_words": 11.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Senator Tuberville",
+     "turns": 18
+    },
+    {
+     "name": "Ms. Gentles",
+     "turns": 16
+    },
+    {
+     "name": "Mr. Barrera",
+     "turns": 14
+    },
+    {
+     "name": "Senator Kaine",
+     "turns": 11
+    },
+    {
+     "name": "Senator Husted",
+     "turns": 10
+    }
+   ],
+   "terms": [
+    {
+     "term": "charter schools",
+     "count": 48
+    },
+    {
+     "term": "san diego",
+     "count": 35
+    },
+    {
+     "term": "special education",
+     "count": 33
+    },
+    {
+     "term": "private schools",
+     "count": 30
+    },
+    {
+     "term": "science of reading",
+     "count": 30
+    },
+    {
+     "term": "school choice",
+     "count": 20
+    },
+    {
+     "term": "office of special",
+     "count": 20
+    },
+    {
+     "term": "federal government",
+     "count": 19
+    }
+   ],
+   "key_lines": [
+    "I have been, in the last 25 years, to hundreds of schools, public schools, private schools, charter schools.",
+    "And again, the $58 billion going into this tax credit private school scheme is four times the amount that the Federal Government is currently spending on special education.",
+    "We estimate in San Diego Unified that the Federal Government meeting its responsibility would result in over $50 million that we are right now spending out of our general fund, that were that money available to us, here is what we could do."
+   ],
+   "side_topics": [
+    {
+     "category": "emergency_powers",
+     "label": "Emergency powers",
+     "mentions": 2,
+     "word": "national emergency",
+     "quote": "The state of American K-12 education should be considered a national emergency."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 2,
+     "word": "recession",
+     "quote": "Coming out of the recession, our base salaries have increased by nearly 40 percent in our district."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 5
+    }
+   ],
+   "orgs": [
+    "Alabama",
+    "Federal",
+    "IDEA",
+    "Thank",
+    "They",
+    "Nation",
+    "Office",
+    "Federal Government",
+    "There",
+    "Department",
+    "Congress",
+    "Education",
+    "San Diego",
+    "You",
+    "Our",
+    "NAEP",
+    "America",
+    "Administration",
+    "Members",
+    "San Diego Unified",
+    "Special Education",
+    "President",
+    "Rehabilitative Services",
+    "Committee",
+    "American",
+    "English",
+    "These",
+    "California",
+    "Yes",
+    "While",
+    "Director",
+    "Part",
+    "Subcommittee",
+    "Ranking Member Blunt Rochester",
+    "Since",
+    "One",
+    "Ohio",
+    "Louisiana",
+    "When",
+    "How"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg62207/html/CHRG-119shrg62207.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "edfa719ae46f6e46": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64523/html/CHRG-118hhrg64523.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17334,
+   "about": [
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 12,
+     "per_10k_words": 6.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Latta",
+     "turns": 30
+    },
+    {
+     "name": "Mr. Spalter",
+     "turns": 22
+    },
+    {
+     "name": "Ms. Nichols",
+     "turns": 18
+    },
+    {
+     "name": "Mr. Forde",
+     "turns": 17
+    },
+    {
+     "name": "Dr. Wallsten",
+     "turns": 14
+    }
+   ],
+   "terms": [
+    {
+     "term": "digital divide",
+     "count": 27
+    },
+    {
+     "term": "universal service fund",
+     "count": 18
+    },
+    {
+     "term": "rural areas",
+     "count": 17
+    },
+    {
+     "term": "internet service",
+     "count": 12
+    },
+    {
+     "term": "rural broadband",
+     "count": 12
+    },
+    {
+     "term": "broadband deployment",
+     "count": 11
+    },
+    {
+     "term": "affordable connectivity program",
+     "count": 11
+    },
+    {
+     "term": "broadband programs",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "That includes the $65 billion for broadband deployment, affordability, and adoption in the IIJA, as well as existing programs like the Universal Service Fund, or USF.",
+    "I commend the Biden administration's commitment to closing the digital divide by signing into law the historic bipartisan infrastructure law, which made a $65 billion broadband investment to bring high speed reliable and affordable internet services to every U.S. household.",
+    "In the absence of access to the ACP, at a time where we are tantalizingly close to closing the digital divide fully and finally, it would deal a devastating blow to the promise and future of universal connectivity."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 2,
+     "word": "pandemic",
+     "quote": "This COVID-era program was supposed to be a temporary Band- Aid to help families economically impacted by the pandemic stay connected to broadband."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 2,
+     "word": "artificial intelligence",
+     "quote": "It will only be exacerbated with the rush to artificial intelligence and other emerging technologies unless we ensure that all communities have equal access to robust, affordable internet service with the digital skills necessary to take advantage of it."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "ACP",
+    "USF",
+    "Americans",
+    "Congress",
+    "Yes",
+    "BEAD",
+    "Federal",
+    "FCC",
+    "America",
+    "Well",
+    "Universal Service Fund",
+    "American",
+    "States",
+    "You",
+    "Midco",
+    "Gentleman",
+    "For",
+    "Affordable Connectivity Program",
+    "Today",
+    "Nation",
+    "Let",
+    "RDOF",
+    "Communications",
+    "There",
+    "Members",
+    "Lifeline",
+    "Ranking Member Matsui",
+    "How",
+    "Technology",
+    "Federal Government",
+    "These",
+    "With",
+    "All",
+    "Again",
+    "State",
+    "Can",
+    "Florida",
+    "Right",
+    "Hon"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64523/html/CHRG-118hhrg64523.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c416efffd0e6b8ec": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66109/html/CHRG-119hhrg66109.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 13885,
+   "about": [
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 77,
+     "per_10k_words": 55.5
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 25,
+     "per_10k_words": 18.0
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 8,
+     "per_10k_words": 5.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Issa",
+     "turns": 32
+    },
+    {
+     "name": "Mr. Toth",
+     "turns": 28
+    },
+    {
+     "name": "Mr. Raskin",
+     "turns": 19
+    },
+    {
+     "name": "Mr. Johnson",
+     "turns": 19
+    },
+    {
+     "name": "Ms. Hollis-Brusky",
+     "turns": 16
+    }
+   ],
+   "terms": [
+    {
+     "term": "supreme court",
+     "count": 39
+    },
+    {
+     "term": "climate change",
+     "count": 20
+    },
+    {
+     "term": "judicial education",
+     "count": 17
+    },
+    {
+     "term": "climate science",
+     "count": 13
+    },
+    {
+     "term": "dark money",
+     "count": 12
+    },
+    {
+     "term": "shadow docket",
+     "count": 11
+    },
+    {
+     "term": "west virginia",
+     "count": 11
+    },
+    {
+     "term": "federal judges",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "Solicitor General Williams, West Virginia led 27 States in asking the Federal Judicial Center to withdraw the climate science chapter from the reference manual and scientific evidence from the perspective of a major energy- producing State.",
+    "The Center's judicial education program claims on its website to have trained 5,600 State and Federal judges from all 50 States and the District of Columbia, and they claim that includes four sitting Supreme Court Justices.",
+    "The Federal Judicial Center's reference manual on scientific evidence has gone to more than 3,000 Federal judges, and its newest addition added a climate chapter."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "If we look at this Supreme Court term or the last Supreme Court term, Justices that are appointed by Republican presidents came out in all different kinds of ways in high-profile cases, in the birthright citizenship case, in the tariff …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 6
+    }
+   ],
+   "orgs": [
+    "Thank",
+    "Congress",
+    "Committee",
+    "CJP",
+    "Supreme Court",
+    "Chair",
+    "They",
+    "Federal",
+    "You",
+    "Yes",
+    "Ranking Member",
+    "State",
+    "American",
+    "There",
+    "Well",
+    "Without",
+    "What",
+    "Now",
+    "Justices",
+    "West Virginia",
+    "With",
+    "States",
+    "All",
+    "Republican",
+    "Professor",
+    "Members",
+    "Congresswoman",
+    "Harlan Crow",
+    "New York",
+    "Clarence Thomas",
+    "Supreme Court Justices",
+    "Right-wing",
+    "Federalist Society",
+    "Leonard Leo",
+    "Americans",
+    "One",
+    "North Carolina",
+    "Subcommittee",
+    "Can",
+    "Judges"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66109/html/CHRG-119hhrg66109.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "20ea6ca8cc44052f": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64524/html/CHRG-118hhrg64524.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 27122,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 41,
+     "per_10k_words": 15.1
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 36,
+     "per_10k_words": 13.3
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 19,
+     "per_10k_words": 7.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. Breen",
+     "turns": 133
+    },
+    {
+     "name": "Mr. Johnson",
+     "turns": 46
+    },
+    {
+     "name": "Mr. Joyce",
+     "turns": 30
+    },
+    {
+     "name": "Ms. Tincher",
+     "turns": 25
+    },
+    {
+     "name": "Mr. Ford",
+     "turns": 18
+    }
+   ],
+   "terms": [
+    {
+     "term": "brownfields program",
+     "count": 91
+    },
+    {
+     "term": "discussion draft",
+     "count": 28
+    },
+    {
+     "term": "rural communities",
+     "count": 25
+    },
+    {
+     "term": "local governments",
+     "count": 25
+    },
+    {
+     "term": "technical assistance",
+     "count": 19
+    },
+    {
+     "term": "environmental justice",
+     "count": 19
+    },
+    {
+     "term": "economic development",
+     "count": 18
+    },
+    {
+     "term": "private sector",
+     "count": 17
+    }
+   ],
+   "key_lines": [
+    "Today we are discussing the EPA's Brownfields Program and the Majority's discussion draft to update and reauthorize the program through Fiscal Year 2028.",
+    "Chair, for holding this hearing on the Majority's discussion draft to reauthorize the EPA's Brownfields Program.",
+    "Breen, the discussion draft includes a rural Brownfields showcase program to provide tools for smaller non- suburban communities to take advantage of EPA's Brownfields Program."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "sanction*",
+     "quote": "Furthermore the discussion draft also private--I'm sorry, the discussion draft allows private for-profit limited liability partnerships whose application has the backing of the local government, a State sanctioned redevelopment agency, or a nonprofit in order to receive grants under the …"
+    },
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "boots on the ground",
+     "quote": "I believe it is--it would be very helpful to provide opportunities to these rural counties and communities to just have--have promotion of the program, to be able to have interest and show the communities that there's opportunity, that instead of …"
+    },
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 3,
+     "word": "pandemic",
+     "quote": "In your testimony, you spoke about how during the COVID-19 pandemic, it was clear that having access to outdoor space was a critical need for your community."
+    },
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 5,
+     "word": "government shutdown",
+     "quote": "Chairman, it is important to recognize that all the great work being done at EPA on the Brownfields Program would be jeopardized if House Republicans cave to the extreme elements in their party and forced the government shutdown."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "EPA",
+    "Brownfields Program",
+    "Brownfields",
+    "Yes",
+    "State",
+    "Brownfield",
+    "You",
+    "Well",
+    "Mrs",
+    "Federal",
+    "There",
+    "IIJA",
+    "What",
+    "Chair",
+    "Congress",
+    "Lawrence",
+    "For",
+    "All",
+    "How",
+    "Agency",
+    "They",
+    "Justice",
+    "Mayor",
+    "West Virginia",
+    "CERCLA",
+    "Inspector General",
+    "Fiscal Year",
+    "Pennsylvania",
+    "Absolutely",
+    "Our",
+    "Georgia",
+    "Federal Government",
+    "Now",
+    "Can",
+    "One",
+    "Groundwork Lawrence",
+    "Jobs Act",
+    "These",
+    "With"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg64524/html/CHRG-118hhrg64524.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e61fca7d68fa634b": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66168/html/CHRG-119hhrg66168.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 9714,
+   "about": [
+    {
+     "id": "macro_outlook",
+     "label": "Growth and economic outlook",
+     "mentions": 30,
+     "per_10k_words": 30.9
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 25,
+     "per_10k_words": 25.7
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 20,
+     "per_10k_words": 20.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Chairman VAN DUYNE",
+     "turns": 16
+    },
+    {
+     "name": "Mr. WILLIAMS",
+     "turns": 10
+    },
+    {
+     "name": "Ms. PATRICK",
+     "turns": 10
+    },
+    {
+     "name": "Mr. SCHRAM",
+     "turns": 9
+    },
+    {
+     "name": "Ms. MCIVER",
+     "turns": 7
+    }
+   ],
+   "terms": [
+    {
+     "term": "small business",
+     "count": 24
+    },
+    {
+     "term": "creator economy",
+     "count": 23
+    },
+    {
+     "term": "small businesses",
+     "count": 15
+    },
+    {
+     "term": "content creators",
+     "count": 12
+    },
+    {
+     "term": "social media",
+     "count": 8
+    },
+    {
+     "term": "intellectual property",
+     "count": 8
+    },
+    {
+     "term": "creators caucus",
+     "count": 7
+    },
+    {
+     "term": "theorist media",
+     "count": 6
+    }
+   ],
+   "key_lines": [
+    "So in October, the SBA issued the first federal guidance recognizing content creators as small businesses, and that guidance gives creators and lenders a clear path to participate in SBA programs.",
+    "That growth supports the editors, the designers, the accountants, and other small businesses that creators hire.",
+    "My name is Stephanie Patrick, and 15 years ago, I co- founded Theorist Media, a creator-led small business specializing in educational entertainment on YouTube."
+   ],
+   "side_topics": [
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 1,
+     "word": "artificial intelligence",
+     "quote": "Tools like artificial intelligence can help small creators produce content at a lower cost, but also raise questions about how creators are compensated when their work is used to train AI models."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Thank",
+    "SBA",
+    "YouTube",
+    "Committee",
+    "Congress",
+    "Mike",
+    "Americans",
+    "They",
+    "There",
+    "You",
+    "State",
+    "For",
+    "Subcommittee",
+    "Madam Chair",
+    "Theorist Media",
+    "When",
+    "What",
+    "Our",
+    "New York",
+    "Representative Clarke",
+    "All",
+    "American",
+    "Let",
+    "United States",
+    "Syracuse University",
+    "Ranking Member",
+    "Chairwoman",
+    "With",
+    "Creator Economy",
+    "Theorist",
+    "Ranking Member McIver",
+    "Center",
+    "IRS",
+    "Good",
+    "Without",
+    "Today",
+    "Small Business Committee",
+    "These",
+    "Many",
+    "Their"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg66168/html/CHRG-119hhrg66168.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d39e5bbec94f0138": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63898/html/CHRG-119shrg63898.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 71,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63898/html/CHRG-119shrg63898.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e81a476f2c082e5b": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt173/html/CRPT-119srpt173.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 2444,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 29,
+     "per_10k_words": 118.7
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 4,
+     "per_10k_words": 16.4
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "new york",
+     "count": 50
+    },
+    {
+     "term": "regis mohawk tribe",
+     "count": 31
+    },
+    {
+     "term": "saint regis mohawk",
+     "count": 30
+    },
+    {
+     "term": "state of new",
+     "count": 23
+    },
+    {
+     "term": "mohawk council",
+     "count": 14
+    },
+    {
+     "term": "council of akwesasne",
+     "count": 13
+    },
+    {
+     "term": "akwesasne mohawk land",
+     "count": 10
+    },
+    {
+     "term": "mohawk land claim",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "(2025) (testimony of Chief Beverly Cook, Saint Regis Mohawk Tribe). \\9\\Id. \\10\\Parties included Saint Regis Mohawk Tribe, Mohawk Council of Akwesasne, Mohawk Nation Council of Chiefs, the State of New York, New York Power Authority, Franklin County, N.Y., and St.",
+    "The first MOU is between Franklin County, the towns of Fort Covington and Bombay, the Saint Regis Mohawk Tribe, the Mohawk Council of Akwesasne, and the State of New York (Franklin County MOU).",
+    "Lawrence County, and the Towns of Fort Covington and Bombay within Franklin County.\\16\\ --------------------------------------------------------------------------- \\16\\Mohawk Council Finalizes Updated NY State Land Claim Settlement, Mohawk Council of Akwesasne, https://www.akwesasne.ca/news/ posts/mohawk-council-finalizes-updated-ny-state-land-claim-settlement/; Signed Agreement of Settlement on file with Committee. --------------------------------------------------------------------------- Negotiated Settlement Agreement Summary."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "New York",
+    "Saint Regis Mohawk Tribe",
+    "State",
+    "Akwesasne",
+    "Mohawk Council",
+    "Tribe",
+    "Indian",
+    "Committee",
+    "Indian Affairs",
+    "Settlement",
+    "Akwesasne Mohawk Land Claim",
+    "New York Power Authority",
+    "Franklin County",
+    "Lawrence County",
+    "Agreement",
+    "Fort Covington",
+    "Bombay",
+    "Hearing",
+    "Cong",
+    "CV-",
+    "Mohawk Indians",
+    "December",
+    "Compromise",
+    "Resolve",
+    "Towns",
+    "United States",
+    "Chiefs",
+    "Comm",
+    "Nat",
+    "Res",
+    "Regis Mohawk Tribe",
+    "June",
+    "Senate",
+    "Canadian Saint Regis Band",
+    "Counties",
+    "Franklin",
+    "Saint Lawrence",
+    "Canada",
+    "Tribal",
+    "Oversight Hearing"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt173/html/CRPT-119srpt173.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "997c8ddb82ed2017": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt893/html/CRPT-119hrpt893.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 7195,
+   "about": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 68,
+     "per_10k_words": 94.5
+    },
+    {
+     "id": "monetary_policy",
+     "label": "Monetary policy and rates",
+     "mentions": 26,
+     "per_10k_words": 36.1
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 16,
+     "per_10k_words": 22.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "credit union",
+     "count": 56
+    },
+    {
+     "term": "insured credit union",
+     "count": 35
+    },
+    {
+     "term": "interest rate",
+     "count": 14
+    },
+    {
+     "term": "depository institutions",
+     "count": 14
+    },
+    {
+     "term": "clause of rule",
+     "count": 12
+    },
+    {
+     "term": "state-chartered banks",
+     "count": 11
+    },
+    {
+     "term": "rule xiii",
+     "count": 10
+    },
+    {
+     "term": "interest rates",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "As a result, a state could continue to regulate the interest rates charged by its own state-chartered banks but could not apply its opt-out to loans made by out-of-state state banks that lawfully export the interest rates authorized by their home states.",
+    "Interest rate applicable to out-of-state chartered financial institutions Section 2 amends federal law to allow a state to opt-out of federal interest rate exportation protections for its own state-chartered banks and credit unions through state law or voter approval.",
+    "(1978) that national banks could export their home state interest rates to borrowers in other states."
+   ],
+   "side_topics": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 1,
+     "word": "illegal",
+     "quote": "They contend that a variety of predatory nonbank lenders use rent-a-bank schemes where they launder their loans through out-of-state, state-chartered banks so they can charge 100 percent to 200 percent APR-rates that are otherwise illegal for many nonbank installment loans …"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "Earmark Statement In compliance with clause 9 of rule XXI of the Rules of the House of Representatives, this bill, as reported, contains no congressional earmarks, limited tax benefits, or limited tariff benefits as defined in clause 9(e), 9(f), or …"
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 20
+    }
+   ],
+   "orgs": [
+    "State",
+    "Board",
+    "Committee",
+    "DIDMCA",
+    "House",
+    "Representatives",
+    "Section",
+    "Rules",
+    "XIII",
+    "Congress",
+    "Federal",
+    "Colorado",
+    "Depository Institutions Deregulation",
+    "Monetary Control Act",
+    "Federal Reserve",
+    "Sec",
+    "Administration",
+    "Financial Services",
+    "However",
+    "April",
+    "For",
+    "American Lending Fairness Act",
+    "Act",
+    "Oregon",
+    "National Association",
+    "September",
+    "Director",
+    "CBO",
+    "Except",
+    "Consent",
+    "Federal Advisory Committee Act",
+    "Federal Deposit Insurance Act",
+    "Weiser",
+    "Tenth Circuit",
+    "Furthermore",
+    "President",
+    "Notwithstanding",
+    "With",
+    "Paragraph",
+    "November"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt893/html/CRPT-119hrpt893.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "744212b05689d5ec": {
+  "at": "2026-12-30T23:03:00+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt172/html/CRPT-119srpt172.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 2132,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 3,
+     "per_10k_words": 14.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "eastern band",
+     "count": 16
+    },
+    {
+     "term": "indian affairs",
+     "count": 16
+    },
+    {
+     "term": "band of cherokee",
+     "count": 14
+    },
+    {
+     "term": "cherokee indians",
+     "count": 11
+    },
+    {
+     "term": "approximately acres",
+     "count": 10
+    },
+    {
+     "term": "permanent easements",
+     "count": 7
+    },
+    {
+     "term": "legislative hearing",
+     "count": 7
+    },
+    {
+     "term": "section requires",
+     "count": 7
+    }
+   ],
+   "key_lines": [
+    "(2026) (testimony of Principal Chief Michell Hicks, Eastern Band of Cherokee Indians). --------------------------------------------------------------------------- The Tellico Dam was constructed by the Tennessee Valley Authority (TVA) between 1967 and 1979.",
+    "R. 226 directs the transfer of approximately 76 acres of federal land managed by the Tennessee Valley Authority (TVA) in Monroe County, Tennessee, into trust status for the Eastern Band of Cherokee Indians.",
+    "Returning ancestral and historic lands to tribal stewardship honors the enduring legacy and sacred traditions of the Eastern Band of Cherokee Indians."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "Section",
+    "TVA",
+    "Indian Affairs",
+    "Eastern Band",
+    "Tribe",
+    "Act",
+    "Cherokee Indians",
+    "Tennessee",
+    "Cong",
+    "Tellico Reservoir",
+    "Cherokee",
+    "Interior",
+    "Senate",
+    "Congress",
+    "Little Tennessee River",
+    "Monroe County",
+    "Legislative Hearing",
+    "Hearing",
+    "Comm",
+    "Senate Committee",
+    "November",
+    "Committee",
+    "Tennessee Valley Authority",
+    "February",
+    "Chota",
+    "Sequoyah Birthplace Museum",
+    "Representative Chuck Fleischmann",
+    "R-TN-",
+    "Representatives",
+    "Natural Resources",
+    "Secretary",
+    "Federal",
+    "North Carolina",
+    "Principal Chief Michell Hicks",
+    "Tanasi",
+    "Tellico Dam",
+    "These",
+    "III",
+    "Indian Gaming Regulatory Act",
+    "January"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt172/html/CRPT-119srpt172.htm"
   },
   "rules": "40cc0502e4"
  }
