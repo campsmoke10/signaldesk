@@ -1,6 +1,120 @@
 {
- "generated": "2026-12-30T23:03:00+00:00",
+ "generated": "2026-12-31T18:50:14+00:00",
  "insiders": [
+  {
+   "kind": "insider",
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "insider": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "date": "2026-12-29",
+   "filed": "2026-12-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 2480.0,
+   "price": 344.24,
+   "value": 853715.2,
+   "direction": "sell",
+   "owned_after": 24536.0,
+   "plan_10b5_1": true,
+   "security": "Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/form4.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-28",
+   "filed": "2026-12-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 837.0,
+   "price": 725.77,
+   "value": 607469.49,
+   "direction": "sell",
+   "owned_after": 5831.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-28",
+   "filed": "2026-12-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 82.0,
+   "price": 725.77,
+   "value": 59513.14,
+   "direction": "sell",
+   "owned_after": 4850.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-28",
+   "filed": "2026-12-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 57.0,
+   "price": 725.77,
+   "value": 41368.89,
+   "direction": "sell",
+   "owned_after": 377.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-28",
+   "filed": "2026-12-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 82.0,
+   "price": 725.77,
+   "value": 59513.14,
+   "direction": "sell",
+   "owned_after": 4850.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+   "kind": "insider",
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "insider": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-28",
+   "filed": "2026-12-30",
+   "code": "S",
+   "code_label": "Open-market sale",
+   "shares": 408.0,
+   "price": 725.77,
+   "value": 296114.16,
+   "direction": "sell",
+   "owned_after": 71725.0,
+   "plan_10b5_1": true,
+   "security": "Class A Common Stock",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
   {
    "kind": "insider",
    "ticker": "GOOGL",
@@ -4487,25 +4601,6 @@
   },
   {
    "kind": "insider",
-   "ticker": "META",
-   "company": "Meta Platforms, Inc.",
-   "insider": "Arnold John Douglas",
-   "role": "Director",
-   "date": "2026-11-15",
-   "filed": "2026-11-17",
-   "code": "M",
-   "code_label": "Option exercise",
-   "shares": 168.0,
-   "price": 0.0,
-   "value": null,
-   "direction": "buy",
-   "owned_after": 3497.0,
-   "plan_10b5_1": false,
-   "security": "Class A Common Stock",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326017706/ownership.xml"
-  },
-  {
-   "kind": "insider",
    "ticker": "BRK.B",
    "company": "BERKSHIRE HATHAWAY INC",
    "insider": "O'Sullivan Michael J.",
@@ -4545,6 +4640,50 @@
  ],
  "clusters": {},
  "congress": [
+  {
+   "kind": "congress",
+   "chamber": "House",
+   "member": "Mark B. Messmer",
+   "matched": true,
+   "party": "Republican",
+   "state_dst": "IN08",
+   "committees": [
+    {
+     "id": "HSAG",
+     "name": "House Committee on Agriculture"
+    },
+    {
+     "id": "HSAS",
+     "name": "House Committee on Armed Services"
+    },
+    {
+     "id": "HSED",
+     "name": "House Committee on Education and Workforce"
+    }
+   ],
+   "filed": "2026-12-30",
+   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+   "report_status": "parsed",
+   "owner": "Self",
+   "asset": "2026 Promissory Note",
+   "ticker": null,
+   "asset_type": "CS",
+   "type": "Exchange",
+   "date": "2026-12-15",
+   "amount": "$500,001 - $1,000,000",
+   "company": null,
+   "sic": null,
+   "sic_desc": null,
+   "days_to_file": 15,
+   "late": false,
+   "overlap": {
+    "level": 0,
+    "industry": null,
+    "committees": [],
+    "broad": [],
+    "meetings": []
+   }
+  },
   {
    "kind": "congress",
    "chamber": "House",
@@ -23012,245 +23151,6 @@
    ],
    "filed": "2026-10-02",
    "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf",
-   "report_status": "scanned",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "David J. Taylor",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OH02",
-   "committees": [
-    {
-     "id": "HSAG",
-     "name": "House Committee on Agriculture"
-    },
-    {
-     "id": "HSPW",
-     "name": "House Committee on Transportation and Infrastructure"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave Home Depot, Inc. (HD)",
-   "ticker": "HD",
-   "asset_type": "ST",
-   "type": "Purchase",
-   "date": "2026-09-22",
-   "amount": "$1,001 - $15,000",
-   "company": "HOME DEPOT, INC.",
-   "sic": "5211",
-   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
-   "days_to_file": 9,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "David J. Taylor",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "OH02",
-   "committees": [
-    {
-     "id": "HSAG",
-     "name": "House Committee on Agriculture"
-    },
-    {
-     "id": "HSPW",
-     "name": "House Committee on Transportation and Infrastructure"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf",
-   "report_status": "parsed",
-   "owner": "Self",
-   "asset": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave Home Depot, Inc. (HD)",
-   "ticker": "HD",
-   "asset_type": "ST",
-   "type": "Purchase",
-   "date": "2026-09-22",
-   "amount": "$1,001 - $15,000",
-   "company": "HOME DEPOT, INC.",
-   "sic": "5211",
-   "sic_desc": "Retail-Lumber & Other Building Materials Dealers",
-   "days_to_file": 9,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Donald S. Beyer, Jr.",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "VA08",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    },
-    {
-     "id": "JSEC",
-     "name": "Joint Economic Committee"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035555.pdf",
-   "report_status": "parsed",
-   "owner": "Joint",
-   "asset": "Indiana ST 5.00% 02/01/32",
-   "ticker": null,
-   "asset_type": "GS",
-   "type": "Purchase",
-   "date": "2026-09-15",
-   "amount": "$50,001 - $100,000",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": 16,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "industry": null,
-    "committees": [],
-    "broad": [
-     "HSWM",
-     "JSEC"
-    ],
-    "meetings": []
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Cleo Fields",
-   "matched": true,
-   "party": "Democrat",
-   "state_dst": "LA06",
-   "committees": [
-    {
-     "id": "HSBA",
-     "name": "House Committee on Financial Services"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035464.pdf",
-   "report_status": "unparsed",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Diana Harshbarger",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "TN01",
-   "committees": [
-    {
-     "id": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116355.pdf",
-   "report_status": "scanned",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Diana Harshbarger",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "TN01",
-   "committees": [
-    {
-     "id": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116356.pdf",
-   "report_status": "scanned",
-   "company": null,
-   "sic": null,
-   "sic_desc": null,
-   "days_to_file": null,
-   "late": false,
-   "overlap": {
-    "level": 0,
-    "committees": [],
-    "broad": [],
-    "meetings": [],
-    "industry": null
-   }
-  },
-  {
-   "kind": "congress",
-   "chamber": "House",
-   "member": "Diana Harshbarger",
-   "matched": true,
-   "party": "Republican",
-   "state_dst": "TN01",
-   "committees": [
-    {
-     "id": "HSIF",
-     "name": "House Committee on Energy and Commerce"
-    }
-   ],
-   "filed": "2026-10-01",
-   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116357.pdf",
    "report_status": "scanned",
    "company": null,
    "sic": null,

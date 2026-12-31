@@ -13750,63 +13750,6 @@
   },
   "rules": "40cc0502e4"
  },
- "8a86202eed90e6b1": {
-  "at": "2026-11-29T21:00:13+00:00",
-  "url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-31/mods.xml",
-  "digest": {
-   "kind": "record",
-   "sections": 120,
-   "about": [],
-   "topics": [
-    "APPOINTMENT OF ACTING PRESIDENT PRO TEMPORE",
-    "RECOGNIZING THE DIXON FAMILY FOR BEING AWARDED ALABAMA'S OUTSTANDING YOUNG FARM FAMILY",
-    "COST ESTIMATE OF H.R. 4795, PROTECT ECONOMIC AND ACADEMIC FREEDOM ACT OF 2026",
-    "COST ESTIMATE OF H.R. 7661, STOP THE SEXUALIZATION OF CHILDREN ACT",
-    "RECOGNIZING THE SECOND HARVEST FOOD BANK OF ORANGE COUNTY",
-    "PUBLIC BILLS AND RESOLUTIONS",
-    "DELETIONS OF SPONSORS FROM PUBLIC BILLS AND RESOLUTIONS",
-    "AFTER RECESS",
-    "ANNOUNCEMENT BY THE SPEAKER PRO TEMPORE",
-    "PRISON STAFF SAFETY ENHANCEMENT ACT"
-   ],
-   "speakers": [
-    {
-     "name": "Jamie Raskin",
-     "turns": 13
-    },
-    {
-     "name": "Brittany Pettersen",
-     "turns": 10
-    },
-    {
-     "name": "Derek Schmidt",
-     "turns": 7
-    },
-    {
-     "name": "Jack Bergman",
-     "turns": 5
-    },
-    {
-     "name": "Darren Soto",
-     "turns": 5
-    },
-    {
-     "name": "Guy Reschenthaler",
-     "turns": 3
-    }
-   ],
-   "flags": [
-    {
-     "category": "emergency_powers",
-     "label": "Emergency powers",
-     "mentions": 1,
-     "quote": "RECOGNIZING NATIONAL EMERGENCY MANAGEMENT AWARENESS MONTH"
-    }
-   ],
-   "text_url": "https://www.govinfo.gov/metadata/pkg/CREC-2026-08-31/mods.xml"
-  },
-  "rules": "40cc0502e4"
- },
  "81f1db5355ec6cd0": {
   "at": "2026-11-29T21:00:13+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56863/html/CHRG-117shrg56863.htm",
@@ -35291,16 +35234,6 @@
   },
   "rules": "40cc0502e4"
  },
- "3dfd81529e7bb405": {
-  "at": "2026-12-24T11:56:43+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62785/html/CHRG-119hhrg62785.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 80,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62785/html/CHRG-119hhrg62785.htm"
-  },
-  "rules": "40cc0502e4"
- },
  "4ace27980b039b46": {
   "at": "2026-12-24T11:56:43+00:00",
   "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64467/html/CHRG-119hhrg64467.htm",
@@ -37600,16 +37533,6 @@
     "Our"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63365/html/CHRG-119shrg63365.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "bf96bc3a71d87feb": {
-  "at": "2026-12-24T11:56:43+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg66088/html/CHRG-119jhrg66088.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 55,
-   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg66088/html/CHRG-119jhrg66088.htm"
   },
   "rules": "40cc0502e4"
  },
@@ -40058,16 +39981,6 @@
     "Natural Resources"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt900/html/CRPT-119hrpt900.htm"
-  },
-  "rules": "40cc0502e4"
- },
- "365cb3fa220db303": {
-  "at": "2026-12-24T11:56:43+00:00",
-  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt165/html/CRPT-119srpt165.htm",
-  "digest": {
-   "kind": "stub",
-   "words": 206,
-   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt165/html/CRPT-119srpt165.htm"
   },
   "rules": "40cc0502e4"
  },
@@ -46926,6 +46839,1694 @@
     "January"
    ],
    "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt172/html/CRPT-119srpt172.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "bfff749932d1761a": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64091/html/CHRG-119shrg64091.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 14567,
+   "about": [
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 63,
+     "per_10k_words": 43.2
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 24,
+     "per_10k_words": 16.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [
+    {
+     "name": "Mr. O'Leary",
+     "turns": 33
+    },
+    {
+     "name": "Mr. Chamberlain",
+     "turns": 29
+    },
+    {
+     "name": "Ms. Cleveland",
+     "turns": 29
+    },
+    {
+     "name": "Senator Whitehouse",
+     "turns": 19
+    },
+    {
+     "name": "Senator Kennedy",
+     "turns": 19
+    }
+   ],
+   "terms": [
+    {
+     "term": "jack smith",
+     "count": 39
+    },
+    {
+     "term": "department of justice",
+     "count": 21
+    },
+    {
+     "term": "toll records",
+     "count": 19
+    },
+    {
+     "term": "arctic frost",
+     "count": 18
+    },
+    {
+     "term": "president trump",
+     "count": 16
+    },
+    {
+     "term": "members of congress",
+     "count": 15
+    },
+    {
+     "term": "kash patel",
+     "count": 13
+    },
+    {
+     "term": "law enforcement",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "They reported first that in 2022 and 2023, Jack Smith and the Biden Justice Department subpoenaed toll records of calls from Kash Patel and Susie Wiles as part of the now infamous Arctic Frost investigation.",
+    "In early 2022, senior leadership within the Biden Department of Justice made the decision to open an investigation targeting President Trump and his campaign apparatus.",
+    "Biden's Department of Justice subpoenaed the toll records of now-FBI Director Kash Patel and now-White House Chief of Staff Susie Wiles."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 4,
+     "word": "war with",
+     "quote": "If it seems like a bad decision to fire career law enforcement professionals who specialize in defending against Iranian threats just days before we start a war with Iran, that is because it is."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 69
+    }
+   ],
+   "orgs": [
+    "FBI",
+    "Leary",
+    "Chair Cruz",
+    "Jack Smith",
+    "Committee",
+    "Smith",
+    "Members",
+    "Thank",
+    "President Trump",
+    "DOJ",
+    "Trump",
+    "Congress",
+    "Justice",
+    "Arctic Frost",
+    "Judge Boasberg",
+    "Patel",
+    "Republicans",
+    "You",
+    "Watergate",
+    "Department",
+    "Well",
+    "They",
+    "Republican",
+    "President",
+    "What",
+    "Yes",
+    "Would",
+    "Kash Patel",
+    "January",
+    "Verizon",
+    "Democrats",
+    "Poster",
+    "There",
+    "Wiles",
+    "Donald Trump",
+    "Nation",
+    "Senators",
+    "Now",
+    "Democrat",
+    "Iran"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64091/html/CHRG-119shrg64091.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "3dfd81529e7bb405": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62785/html/CHRG-119hhrg62785.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 80,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg62785/html/CHRG-119hhrg62785.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d2ae2de37b241cba": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt164/html/CRPT-119srpt164.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 1637,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 8,
+     "per_10k_words": 48.9
+    },
+    {
+     "id": "competition_consumer",
+     "label": "Competition and consumer protection",
+     "mentions": 6,
+     "per_10k_words": 36.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "social media",
+     "count": 32
+    },
+    {
+     "term": "warning label",
+     "count": 16
+    },
+    {
+     "term": "mental health",
+     "count": 10
+    },
+    {
+     "term": "social media platforms",
+     "count": 9
+    },
+    {
+     "term": "commerce science",
+     "count": 5
+    },
+    {
+     "term": "science and transportation",
+     "count": 5
+    },
+    {
+     "term": "state attorneys",
+     "count": 4
+    },
+    {
+     "term": "standing rules",
+     "count": 4
+    }
+   ],
+   "key_lines": [
+    "Economic Impact S. 1885's primary economic impact would be from costs to or changes in revenue for social media platforms that result from displaying the warning label to minor users.",
+    "BACKGROUND AND NEEDS Although social media platforms may offer certain benefits for children and adolescents, their use has also been linked to mental and physical harms.",
+    "Prohibit the disappearance of the warning label unless the user exits the social media platform or affirmatively dismisses the warning label."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "Act",
+    "State",
+    "Committee",
+    "Section",
+    "Senate",
+    "Surgeon General",
+    "FTC",
+    "Standing Rules",
+    "Commerce",
+    "Science",
+    "Transportation",
+    "Congressional Budget Office",
+    "Federal Trade Commission",
+    "Health",
+    "Human Services",
+    "May",
+    "XXVI",
+    "Congress",
+    "Report SENATE",
+    "Session",
+    "STOP THE SCROLL ACT",
+    "SCIENCE",
+    "AND TRANSPORTATION",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF",
+    "FORMAT",
+    "November",
+    "Ordered",
+    "Social Media",
+    "Youth Mental Health",
+    "Department",
+    "June",
+    "Murthy",
+    "Such",
+    "Ibid",
+    "Require"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt164/html/CRPT-119srpt164.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "3720b2cbc07df84b": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt870/html/CRPT-119hrpt870.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 7263,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 38,
+     "per_10k_words": 52.3
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 14,
+     "per_10k_words": 19.3
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "department of education",
+     "count": 34
+    },
+    {
+     "term": "foreign medical",
+     "count": 32
+    },
+    {
+     "term": "human services",
+     "count": 25
+    },
+    {
+     "term": "health and human",
+     "count": 25
+    },
+    {
+     "term": "medical education",
+     "count": 23
+    },
+    {
+     "term": "medical schools",
+     "count": 15
+    },
+    {
+     "term": "less bureaucracy better",
+     "count": 15
+    },
+    {
+     "term": "effective date",
+     "count": 12
+    }
+   ],
+   "key_lines": [
+    "Transfer of Department of Education functions related to national committee on foreign medical education and accreditation (NCFMEA) Transfers administration of NCFMEA from the Secretary of Education to the Secretary of Health and Human Services.",
+    "PURPOSE H.R. 9605, Less Bureaucracy, Better Foreign Medical Accreditation Act, ensures the Department of Health and Human Services (HHS) will manage accreditation for foreign medical schools.",
+    "Dep't of Educ., Fact Sheet: Department of Education (ED) and Department of Health and Human Services (HHS) Foreign Medical Accreditation Partnership, (Nov. 18, 2025), https://www.ed.gov/media/document/fact-sheet-department-of- education-ed-and-department-of-health-and-human-services-hhs-foreign- medical-accreditation-partnership-112462.pdf [hereafter NCFMEA IAA Factsheet]. \\18\\NCFMEA IAA Factsheet, supra note 27, at 2. \\19\\U.S."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 1,
+     "word": "tariff*",
+     "quote": "EARMARK STATEMENT H.R. 9605 does not contain any congressional earmarks, limited tax benefits, or limited tariff benefits as defined in clause 9 of House Rule XXI."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 2,
+     "word": "illegal",
+     "quote": "By permanently moving NCFMEA to HHS, H.R. 9605 codifies the Administration's efforts to move key functions of the Department of Education in service of their illegal goal of eliminating the agency altogether."
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Department",
+    "Act",
+    "Education",
+    "Secretary",
+    "HHS",
+    "Health",
+    "NCFMEA",
+    "Human Services",
+    "Committee",
+    "Less Bureaucracy",
+    "Dep",
+    "House",
+    "Representatives",
+    "Educ",
+    "Congress",
+    "SEC",
+    "Accreditation",
+    "IAAs",
+    "Sec",
+    "Section",
+    "IAA",
+    "Office",
+    "Federal",
+    "Director",
+    "XIII",
+    "Rules",
+    "Administration",
+    "July",
+    "Mar",
+    "Workforce",
+    "Foreign Medical Education",
+    "Except",
+    "Under",
+    "May",
+    "National Committee",
+    "Management",
+    "Budget",
+    "President",
+    "Washington",
+    "Press Release"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt870/html/CRPT-119hrpt870.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "69dda27f78231e7a": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt159/html/CRPT-119srpt159.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 2005,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 10,
+     "per_10k_words": 49.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "public safety",
+     "count": 17
+    },
+    {
+     "term": "federal communications commission",
+     "count": 8
+    },
+    {
+     "term": "commission's rules concerning",
+     "count": 6
+    },
+    {
+     "term": "rules concerning disruptions",
+     "count": 6
+    },
+    {
+     "term": "commerce science",
+     "count": 5
+    },
+    {
+     "term": "science and transportation",
+     "count": 5
+    },
+    {
+     "term": "disasters and emergencies",
+     "count": 5
+    },
+    {
+     "term": "disaster information reporting",
+     "count": 5
+    }
+   ],
+   "key_lines": [
+    "PURPOSE OF THE BILL The purpose of S. 4691 is to require the Federal Communications Commission (FCC) to consider potential improvements to disaster communications coordination and awareness, including enhancements to disaster reporting notifications, opportunities for public safety coordination, and the development of educational resources.",
+    "Evaluate opportunities to enhance coordination with public safety officials during disasters and emergencies, including via use of the FCC's 24-hour operations center.",
+    "Review of Disaster Information Reporting System activation notices This section would require the FCC, within 180 days of enactment, to review and, as appropriate, update FCC procedures for notifying stakeholders when DIRS is activated or deactivated."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "FCC",
+    "DIRS",
+    "MDRI",
+    "Commission",
+    "Federal Communications Commission",
+    "Committee",
+    "July",
+    "Rules Concerning Disruptions",
+    "Communications",
+    "State",
+    "Disaster Information Reporting System",
+    "FCC Rcd",
+    "Order",
+    "Senate",
+    "Section",
+    "Commerce",
+    "Science",
+    "Transportation",
+    "Congressional Budget Office",
+    "Public Safety",
+    "Mandatory Disaster Response Initiative",
+    "Winter Storm Fern",
+    "Resilient Networks",
+    "Amendments",
+    "Part",
+    "New Part",
+    "Docket",
+    "Standing Rules",
+    "CBO",
+    "Tribal",
+    "Lastly",
+    "Congress",
+    "Report SENATE",
+    "Session",
+    "DISASTER COMMUNICATIONS COORDINATION AND",
+    "PREPAREDNESS ACT",
+    "SCIENCE",
+    "AND TRANSPORTATION",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt159/html/CRPT-119srpt159.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "1354915da65085e7": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt160/html/CRPT-119srpt160.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 2058,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 13,
+     "per_10k_words": 63.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "supersonic aircraft",
+     "count": 15
+    },
+    {
+     "term": "supersonic flight",
+     "count": 9
+    },
+    {
+     "term": "civil supersonic aircraft",
+     "count": 8
+    },
+    {
+     "term": "sonic boom",
+     "count": 7
+    },
+    {
+     "term": "national airspace",
+     "count": 6
+    },
+    {
+     "term": "noise-based certification standard",
+     "count": 6
+    },
+    {
+     "term": "commerce science",
+     "count": 5
+    },
+    {
+     "term": "final rule",
+     "count": 5
+    }
+   ],
+   "key_lines": [
+    "Allowing for the operation of civil supersonic flight This section would require, no later than 2 years after enactment, the FAA Administrator to issue a final rule establishing a noise-based certification standard to enable civil supersonic aircraft to operate within the national airspace system.",
+    "Over time, a noise-based certification standard may generate positive economic benefits by allowing civil supersonic aircraft to operate within the national airspace.",
+    "The legislation would be limited to requiring the FAA to establish a final rule permitting civil supersonic aircraft to operate within the national airspace."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "FAA",
+    "Committee",
+    "Mach",
+    "Transportation",
+    "June",
+    "Senate",
+    "Standing Rules",
+    "CBO",
+    "Commerce",
+    "Science",
+    "Congressional Budget Office",
+    "United States",
+    "Ibid",
+    "House",
+    "XXVI",
+    "FAA Administrator",
+    "Congress",
+    "Report SENATE",
+    "Session",
+    "SUPERSONIC AVIATION MODERNIZATION ACT",
+    "SCIENCE",
+    "AND TRANSPORTATION",
+    "GRAPHIC",
+    "NOT AVAILABLE IN TIFF",
+    "FORMAT",
+    "November",
+    "Ordered",
+    "Administrator",
+    "Federal Aviation Administration",
+    "March",
+    "Space Administration",
+    "NASA",
+    "Quesst",
+    "Executive Order",
+    "Leading",
+    "World",
+    "Supersonic Flight",
+    "NPRM",
+    "July",
+    "Require"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt160/html/CRPT-119srpt160.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "7b01a57213d52a5f": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt162/html/CRPT-119srpt162.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 17882,
+   "about": [
+    {
+     "id": "tech_ai_semis",
+     "label": "Technology, AI and semiconductors",
+     "mentions": 519,
+     "per_10k_words": 290.2
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 104,
+     "per_10k_words": 58.2
+    },
+    {
+     "id": "trade_tariffs",
+     "label": "Trade and tariffs",
+     "mentions": 55,
+     "per_10k_words": 30.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "quantum information science",
+     "count": 140
+    },
+    {
+     "term": "engineering and technology",
+     "count": 92
+    },
+    {
+     "term": "information science engineering",
+     "count": 68
+    },
+    {
+     "term": "national science foundation",
+     "count": 52
+    },
+    {
+     "term": "national quantum",
+     "count": 51
+    },
+    {
+     "term": "institute of standards",
+     "count": 46
+    },
+    {
+     "term": "national institute",
+     "count": 45
+    },
+    {
+     "term": "standards and technology",
+     "count": 45
+    }
+   ],
+   "key_lines": [
+    "(2) Alignment.--In carrying out this section, the Director of the National Institute of Standards and Technology shall ensure alignment with the National Quantum Information Science Strategy and the U.S.",
+    "(f) Funding.-- (1) Authorization of appropriations.--There is authorized to be appropriated to the Director of the National Institute of Standards and Technology to carry out this section $85,000,000 for each of fiscal years 2026 through 2030.",
+    "(e) Funding.--The Director of the National Institute of Standards and Technology shall allocate up to $18,000,000 for each center established under this section for each of fiscal years 2026 through 2030, subject to the availability of appropriations."
+   ],
+   "side_topics": [
+    {
+     "category": "public_health",
+     "label": "Public health emergency",
+     "mentions": 1,
+     "word": "pandemic",
+     "quote": "(17) Supply chain shock.--The term ``supply chain shock''-- (A) means an event causing severe or serious disruption to normal operations or capacity in a supply chain; and (B) includes-- (i) a natural disaster; (ii) a pandemic; (iii) a biological threat; …"
+    },
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 3,
+     "word": "export control*",
+     "quote": "It would also strengthen coordination across National Laboratories and with international partners, including supply chains and export controls, and add a new purpose to improve the maturity and scale of the quantum industry."
+    },
+    {
+     "category": "ai_tech",
+     "label": "AI / chips / data centers",
+     "mentions": 4,
+     "word": "artificial intelligence",
+     "quote": "This section would also require improved interagency metrics, budget tracking, and reporting, while directing the Subcommittee to identify quantum use cases for Federal agencies, support agency ``on-ramp'' planning, assess interplay with artificial intelligence, and report on progress."
+    }
+   ],
+   "main_alerts": [
+    {
+     "category": "markets_money",
+     "label": "Markets / money",
+     "mentions": 16
+    }
+   ],
+   "orgs": [
+    "Federal",
+    "Director",
+    "United States",
+    "National Science Foundation",
+    "Subcommittee",
+    "National Institute",
+    "Standards",
+    "Technology",
+    "Program",
+    "Congress",
+    "Committee",
+    "Secretary",
+    "Act",
+    "Commerce",
+    "Science",
+    "Quantum Information Science",
+    "SEC",
+    "Section",
+    "NIST",
+    "Energy",
+    "Office",
+    "NSF",
+    "National Aeronautics",
+    "Space Administration",
+    "Not",
+    "Advisory Committee",
+    "QIS",
+    "Quantum",
+    "Administrator",
+    "Senate",
+    "STEM",
+    "President",
+    "Department",
+    "Center",
+    "Economic",
+    "Security Implications",
+    "Strategy",
+    "NASA",
+    "National Quantum Initiative Reauthorization",
+    "Federal Government"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt162/html/CRPT-119srpt162.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "95c5f9a1091fcd47": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt876/html/CRPT-119hrpt876.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 3727,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 39,
+     "per_10k_words": 104.6
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 31,
+     "per_10k_words": 83.2
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 28,
+     "per_10k_words": 75.1
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "covered positions",
+     "count": 16
+    },
+    {
+     "term": "nuclear regulatory commission",
+     "count": 15
+    },
+    {
+     "term": "states code",
+     "count": 13
+    },
+    {
+     "term": "title united",
+     "count": 12
+    },
+    {
+     "term": "section of title",
+     "count": 11
+    },
+    {
+     "term": "atomic energy act",
+     "count": 10
+    },
+    {
+     "term": "clause of rule",
+     "count": 10
+    },
+    {
+     "term": "annual rate",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "Statement of General Performance Goals and Objectives Pursuant to clause 3(c)(4) of rule XIII, the general performance goal or objective of this legislation is to support workforce development and retention necessary for the timely and efficient review of nuclear reactor license applications.",
+    "Background and Need for Legislation The Nuclear Regulatory Commission (NRC) maintains special workforce and employment authorities granted by Congress because of the unique and complicated nature of its work.",
+    "L. 118-67. --------------------------------------------------------------------------- The ADVANCE Act provisions did not apply to career Senior Executive Service (SES) employees."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Purpose and Summary.............................................. 1 Background and Need for Legislation.............................. 2 Committee Action................................................. 3 Committee Votes.................................................. 3 Oversight Findings and Recommendations........................... 5 New Budget Authority, Entitlement Authority, and Tax Expenditures 5 Congressional Budget Office Estimate............................. 5 Federal Mandates Statement....................................... …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Commission",
+    "Committee",
+    "Nuclear Regulatory Commission",
+    "United States Code",
+    "Energy",
+    "Congress",
+    "NRC",
+    "XIII",
+    "Atomic Energy Act",
+    "Act",
+    "CEO",
+    "Commissioner",
+    "Subcommittee",
+    "President",
+    "Senior Executive Service",
+    "September",
+    "Commerce",
+    "ADVANCE Act",
+    "SES",
+    "Director",
+    "Legislation",
+    "Applicability",
+    "Maria Korsnick",
+    "Nuclear Energy Institute",
+    "House",
+    "Compensation",
+    "Section",
+    "Sec",
+    "Oversight",
+    "Budget",
+    "Congressional Budget Office",
+    "Representatives",
+    "Notwithstanding",
+    "Limitations",
+    "III",
+    "Any",
+    "Office",
+    "Summary",
+    "Background",
+    "Need"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt876/html/CRPT-119hrpt876.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "c85bebe9ab6adb66": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt874/html/CRPT-119hrpt874.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 2434,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 77,
+     "per_10k_words": 316.4
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 61,
+     "per_10k_words": 250.6
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 27,
+     "per_10k_words": 110.9
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "nuclear facilities",
+     "count": 20
+    },
+    {
+     "term": "documented safety analysis",
+     "count": 18
+    },
+    {
+     "term": "nuclear regulatory commission",
+     "count": 13
+    },
+    {
+     "term": "department of energy",
+     "count": 12
+    },
+    {
+     "term": "covered doe nuclear",
+     "count": 10
+    },
+    {
+     "term": "preliminary documented safety",
+     "count": 10
+    },
+    {
+     "term": "nuclear energy",
+     "count": 9
+    },
+    {
+     "term": "clause of rule",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "STATEMENT OF GENERAL PERFORMANCE GOALS AND OBJECTIVES Pursuant to clause 3(c)(4) of rule XIII, the general performance goal or objective of this legislation is to increase transparency relating to the Department of Energy's safety authorizations of certain nuclear facilities.",
+    "H.R. 9084 would increase transparency relating to the Department of Energy's safety authorizations of certain nuclear facilities.",
+    "Subsection (e) of this section lays out definitions used through the legislation, including ``Covered DOE Nuclear Facility'' and ``Documented Safety Analysis; Preliminary Documented Safety Analysis'' CHANGES IN EXISTING LAW MADE BY THE BILL, AS REPORTED This legislation does not amend any existing Federal statute. [all]"
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Purpose and Summary.............................................. 2 Background and Need for Legislation.............................. 2 Committee Action................................................. 4 Committee Votes.................................................. 4 Oversight Findings and Recommendations........................... 6 New Budget Authority, Entitlement Authority, and Tax Expenditures 6 Congressional Budget Office Estimate............................. 6 Federal Mandates Statement....................................... …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Energy",
+    "DOE",
+    "Committee",
+    "Nuclear Regulatory Commission",
+    "Department",
+    "Secretary",
+    "CEO",
+    "Commissioner",
+    "XIII",
+    "Subcommittee",
+    "President",
+    "Commerce",
+    "Congressional Budget Office",
+    "Pursuant",
+    "Director",
+    "Subsection",
+    "Congress",
+    "Legislation",
+    "Not",
+    "Idaho National Laboratory",
+    "Maria Korsnick",
+    "Nuclear Energy Institute",
+    "Energy Nuclear Transparency Act",
+    "Public",
+    "House",
+    "June",
+    "Last",
+    "Aug",
+    "Federal",
+    "Inclusion",
+    "Each",
+    "Documented Safety Analysis",
+    "January",
+    "Natural Resources",
+    "Senate",
+    "Code",
+    "Federal Regulations",
+    "Atomic Energy Act",
+    "For",
+    "Advanced Reactor Demonstration Program"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt874/html/CRPT-119hrpt874.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "6b43d0f1c03e6931": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt871/html/CRPT-119hrpt871.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 4761,
+   "about": [
+    {
+     "id": "energy_technology",
+     "label": "Energy technology, machinery and processes",
+     "mentions": 153,
+     "per_10k_words": 321.4
+    },
+    {
+     "id": "energy_commodities",
+     "label": "Energy and commodities",
+     "mentions": 54,
+     "per_10k_words": 113.4
+    },
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 22,
+     "per_10k_words": 46.2
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "nuclear regulatory commission",
+     "count": 22
+    },
+    {
+     "term": "spent nuclear fuel",
+     "count": 14
+    },
+    {
+     "term": "special nuclear material",
+     "count": 13
+    },
+    {
+     "term": "nuclear incident",
+     "count": 10
+    },
+    {
+     "term": "clause of rule",
+     "count": 10
+    },
+    {
+     "term": "nuclear refuel",
+     "count": 9
+    },
+    {
+     "term": "atomic energy",
+     "count": 9
+    },
+    {
+     "term": "reprocessing facilities",
+     "count": 9
+    }
+   ],
+   "key_lines": [
+    "Exclusion from definition of production facility This section amends section 11 v. of the Atomic Energy Act of 1954 to specify that equipment and devices capable of reprocessing spent nuclear fuel in a manner that does not isolate plutonium are not considered production facilities.",
+    "H.R. 3978 amends the definition of a production facility in the Atomic Energy Act to clarify that spent fuel reprocessing facilities that do not isolate plutonium may be licensed under the same regulatory process as other fuel cycle facilities.",
+    "This provides regulatory certainty for more efficient licensing of reprocessing facilities necessary for access to the energy and the useful isotopes contained within spent nuclear fuel."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Purpose and Summary.............................................. 2 Background and Need for Legislation.............................. 2 Committee Action................................................. 4 Committee Votes.................................................. 4 Oversight Findings and Recommendations........................... 6 New Budget Authority, Entitlement Authority, and Tax Expenditures 6 Congressional Budget Office Estimate............................. 6 Federal Mandates Statement....................................... …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "United States",
+    "Energy",
+    "Nuclear Regulatory Commission",
+    "Committee",
+    "State",
+    "Commission",
+    "Secretary",
+    "SNF",
+    "XIII",
+    "Act",
+    "CEO",
+    "Commissioner",
+    "Subcommittee",
+    "Federal",
+    "President",
+    "Atomic Energy Act",
+    "Director",
+    "Government",
+    "Congress",
+    "Commerce",
+    "Legislation",
+    "AEA",
+    "Maria Korsnick",
+    "Nuclear Energy Institute",
+    "Nuclear REFUEL",
+    "Recycling Efficient Fuels Utilizing",
+    "Expedited Licensing",
+    "June",
+    "Spent Nuclear Fuel",
+    "Pub",
+    "Nuclear REFUEL Act",
+    "House",
+    "Congressional Budget Office",
+    "Summary",
+    "Background",
+    "Need",
+    "Oversight Findings",
+    "New Budget Authority",
+    "Entitlement Authority",
+    "Congressional Budget Office Estimate"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt871/html/CRPT-119hrpt871.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "e920ef1c620f9758": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt852/html/CRPT-119hrpt852.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 3128,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 29,
+     "per_10k_words": 92.7
+    },
+    {
+     "id": "research_funding",
+     "label": "Research grants and funding opportunities",
+     "mentions": 10,
+     "per_10k_words": 32.0
+    },
+    {
+     "id": "climate_environment",
+     "label": "Climate and environment",
+     "mentions": 10,
+     "per_10k_words": 32.0
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "san francisco bay",
+     "count": 31
+    },
+    {
+     "term": "francisco bay restoration",
+     "count": 13
+    },
+    {
+     "term": "project activity",
+     "count": 10
+    },
+    {
+     "term": "existing law",
+     "count": 9
+    },
+    {
+     "term": "rule xiii",
+     "count": 9
+    },
+    {
+     "term": "clause of rule",
+     "count": 9
+    },
+    {
+     "term": "amounts provided",
+     "count": 8
+    },
+    {
+     "term": "foreign country",
+     "count": 8
+    }
+   ],
+   "key_lines": [
+    "Purpose of Legislation The purpose of H.R. 1382, as amended, is to amend the Federal Water Pollution Control Act with respect to San Francisco Bay restoration, and for other purposes.",
+    "That act provided $5 million annually from 2022 through 2026 for the San Francisco Bay restoration activities.",
+    "San Francisco Bay Restoration Program This section authorizes the San Francisco Bay Restoration Program to enter into contracts and interagency agreements with Federal and certain non-Federal entities."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "CONTENTS Page Purpose of Legislation........................................... 2 Background and Need for Legislation.............................. 2 Hearings......................................................... 3 Legislative History and Consideration............................ 3 Committee Votes.................................................. 4 Committee Oversight Findings and Recommendations................. 4 New Budget Authority and Tax Expenditures........................ 4 Congressional Budget Office Cost Estimate........................ …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Federal",
+    "Director",
+    "San Francisco Bay",
+    "Representatives",
+    "House",
+    "Committee",
+    "XIII",
+    "Rules",
+    "State",
+    "Not",
+    "EPA",
+    "Federal Water Pollution Control",
+    "Act",
+    "San Francisco Bay Plan",
+    "Congressional Budget Office",
+    "Estuary Partnership",
+    "Transportation",
+    "Infrastructure",
+    "Maximum",
+    "Amounts",
+    "Congress",
+    "Changes",
+    "Existing Law Made",
+    "Bill",
+    "SAN FRANCISCO BAY RESTORATION",
+    "PROGRAM",
+    "Section",
+    "Non-federal",
+    "Research",
+    "Development",
+    "Competition",
+    "Innovation Act",
+    "February",
+    "Larsen",
+    "Congressional Budget Act",
+    "Environmental Protection Agency",
+    "Public Law",
+    "San Francisco Bay Restoration",
+    "Office",
+    "Graves"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt852/html/CRPT-119hrpt852.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "bf96bc3a71d87feb": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg66088/html/CHRG-119jhrg66088.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 55,
+   "text_url": "https://www.govinfo.gov/content/pkg/CHRG-119jhrg66088/html/CHRG-119jhrg66088.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "d222de7397c74d4b": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt902/html/CRPT-119hrpt902.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 6927,
+   "about": [
+    {
+     "id": "fiscal_budget",
+     "label": "Fiscal policy, budget and debt",
+     "mentions": 75,
+     "per_10k_words": 108.3
+    },
+    {
+     "id": "corporate_actions",
+     "label": "Corporate actions (deals, earnings, leadership)",
+     "mentions": 4,
+     "per_10k_words": 5.8
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "freely associated states",
+     "count": 31
+    },
+    {
+     "term": "health care",
+     "count": 19
+    },
+    {
+     "term": "direct spending",
+     "count": 14
+    },
+    {
+     "term": "cbo estimates",
+     "count": 14
+    },
+    {
+     "term": "traveling physicians",
+     "count": 11
+    },
+    {
+     "term": "department facility",
+     "count": 11
+    },
+    {
+     "term": "examination treatment",
+     "count": 10
+    },
+    {
+     "term": "clause of rule",
+     "count": 10
+    }
+   ],
+   "key_lines": [
+    "Provisions that affect direct spending and spending subject to appropriation: CBO estimates that, in total, the changes to VA health care under H.R. 6652 would cost $25 million over the 2027-2036 period.",
+    "H.R. 6652 would affect health care that benefits veterans with and without toxic exposures; therefore, enacting the bill would increase direct spending from the TEF as well as spending subject to appropriation.",
+    "In addition to the health care changes described under ``Provisions That Affect Direct Spending and Spending Subject to Appropriation,'' H.R. 6652 would require VA to submit quarterly reports to the Congress on the bill's implementation and associated costs."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 2,
+     "word": "tariff*",
+     "quote": "Committee Oversight Findings..................................... 5 Statement of General Performance Goals and Objectives............ 5 New Budget Authority, Entitlement Authority, and Tax Expenditures 5 Earmarks and Tax and Tariff Benefits............................. 5 Committee Cost Estimate.......................................... 6 Congressional Budget Office Cost Estimate........................ 6 Federal Mandates …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Secretary",
+    "Department",
+    "CBO",
+    "Committee",
+    "Freely Associated States",
+    "FAS",
+    "House",
+    "Congress",
+    "Representatives",
+    "Sec",
+    "Veterans Affairs",
+    "Medicaid",
+    "Rules",
+    "Veterans",
+    "Compact",
+    "Section",
+    "XIII",
+    "Congressional Budget Office",
+    "United States Code",
+    "Republic",
+    "United States",
+    "Vets",
+    "November",
+    "Statement",
+    "Act",
+    "January",
+    "Director",
+    "Palau",
+    "Estimated Outlays",
+    "TEF",
+    "Except",
+    "Government",
+    "Affairs",
+    "Estimate",
+    "Bill",
+    "FAS Act",
+    "Traveling",
+    "Under",
+    "Health",
+    "Marshall Islands"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt902/html/CRPT-119hrpt902.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "43d5ed24e8417aaf": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt898/html/CRPT-119hrpt898.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 13020,
+   "about": [
+    {
+     "id": "banking_financial_stability",
+     "label": "Banking, capital rules and financial stability",
+     "mentions": 27,
+     "per_10k_words": 20.7
+    },
+    {
+     "id": "enforcement_legal",
+     "label": "Enforcement and legal actions",
+     "mentions": 17,
+     "per_10k_words": 13.1
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 10,
+     "per_10k_words": 7.7
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "local candidate",
+     "count": 36
+    },
+    {
+     "term": "house rule",
+     "count": 25
+    },
+    {
+     "term": "campaign funds",
+     "count": 24
+    },
+    {
+     "term": "freedom hall",
+     "count": 21
+    },
+    {
+     "term": "allegations relating",
+     "count": 17
+    },
+    {
+     "term": "nehls' campaign",
+     "count": 16
+    },
+    {
+     "term": "sec sec",
+     "count": 16
+    },
+    {
+     "term": "matter of allegations",
+     "count": 16
+    }
+   ],
+   "key_lines": [
+    "Deposits into Liberty 1776's Bank Account According to Representative Nehls, he agreed to rent Freedom Hall with three other state and local candidates--Local Candidate 1, Local Candidate 2, and Local Candidate 3.",
+    "Further, Representative Nehls' campaign benefitted from renovations to Freedom Hall which were provided at no cost by the corporation owned by Local Candidate 1.",
+    "Sec. 113.1(g)(1)(i)(E)(2). \\20\\Comm. on Ethics, In the Matter of Allegations Relating to Representative George Santos, H."
+   ],
+   "side_topics": [
+    {
+     "category": "trade_sanctions",
+     "label": "Trade / tariffs / sanctions",
+     "mentions": 3,
+     "word": "sanction*",
+     "quote": "Consistent with the Committee's longstanding practice when considering a sanction vote, Representative Nehls was provided with a draft of the report under consideration."
+    },
+    {
+     "category": "ethics_legal",
+     "label": "Ethics / legal jeopardy",
+     "mentions": 4,
+     "word": "subpoena*",
+     "quote": "Rept. 118-943, 118th Cong. 2d Sess. 34-35 (2024) (finding Representative Gaetz failed to produce ``exonerating'' evidence, declined to provide voluntary testimony and failed to appear pursuant to a subpoena, and ``routinely ignored or significantly delayed producing relevant information'' and that …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Representative Nehls",
+    "Committee",
+    "Liberty",
+    "Landlord",
+    "House",
+    "Sec",
+    "Local Candidate",
+    "Member",
+    "Congress",
+    "Letter",
+    "Members",
+    "However",
+    "Ethics",
+    "Counsel",
+    "Freedom Hall",
+    "OCC",
+    "Matter",
+    "Nehls",
+    "Allegations Relating",
+    "Comm",
+    "FEC",
+    "Federal",
+    "Rept",
+    "Cong",
+    "Sess",
+    "Deposition",
+    "FECA",
+    "Sept",
+    "February",
+    "December",
+    "Statements",
+    "When",
+    "Interview",
+    "Patriot Media LLC",
+    "November",
+    "Report",
+    "LLC",
+    "January",
+    "See",
+    "Gribble"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt898/html/CRPT-119hrpt898.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "88327fbdda56345c": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt933/html/CRPT-119hrpt933.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 623,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 12,
+     "per_10k_words": 192.6
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "points of order",
+     "count": 5
+    },
+    {
+     "term": "austin scott",
+     "count": 4
+    },
+    {
+     "term": "record vote",
+     "count": 4
+    },
+    {
+     "term": "resolution provides",
+     "count": 4
+    },
+    {
+     "term": "members vote",
+     "count": 4
+    },
+    {
+     "term": "foreign intelligence",
+     "count": 3
+    },
+    {
+     "term": "resolution waives",
+     "count": 3
+    }
+   ],
+   "key_lines": [
+    "SUMMARY OF PROVISIONS OF THE RESOLUTION The resolution provides for consideration of H.R. 11245, the Foreign Intelligence Accountability Act, under a closed rule.",
+    "The resolution waives all points of order against consideration of the bill.",
+    "The resolution provides that the amendment printed in the report shall be considered as adopted and the bill, as amended, shall be considered as read."
+   ],
+   "side_topics": [],
+   "main_alerts": [],
+   "orgs": [
+    "Yea Mr",
+    "Nay Mr",
+    "Austin Scott",
+    "Committee",
+    "House",
+    "Mrs",
+    "December",
+    "Rules",
+    "McGovern",
+    "Yea Ms",
+    "Nay Ms",
+    "AND FOR OTHER PURPOSES",
+    "Rules Committee",
+    "Motion",
+    "United States",
+    "Majority Members Vote Minority",
+    "Members Vote",
+    "Fischbach",
+    "Norman",
+    "Scanlon",
+    "Roy",
+    "Neguse",
+    "Houchin",
+    "Leger Fernandez",
+    "Langworthy",
+    "Griffith",
+    "Jack",
+    "Foxx",
+    "Chairwoman",
+    "September"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt933/html/CRPT-119hrpt933.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "aa86d997f043d6db": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt932/html/CRPT-119hrpt932.htm",
+  "digest": {
+   "kind": "transcript",
+   "words": 708,
+   "about": [
+    {
+     "id": "global_development",
+     "label": "Global development and the UN agenda",
+     "mentions": 13,
+     "per_10k_words": 183.6
+    },
+    {
+     "id": "sanctions_geopolitics",
+     "label": "Sanctions, security and geopolitics",
+     "mentions": 4,
+     "per_10k_words": 56.5
+    }
+   ],
+   "witnesses": [],
+   "speakers": [],
+   "terms": [
+    {
+     "term": "members vote",
+     "count": 6
+    },
+    {
+     "term": "austin scott",
+     "count": 5
+    },
+    {
+     "term": "record vote",
+     "count": 5
+    },
+    {
+     "term": "points of order",
+     "count": 5
+    },
+    {
+     "term": "senate amendment",
+     "count": 4
+    },
+    {
+     "term": "resolution provides",
+     "count": 4
+    },
+    {
+     "term": "leger fernandez",
+     "count": 4
+    },
+    {
+     "term": "resolution waives",
+     "count": 3
+    }
+   ],
+   "key_lines": [
+    "COMMITTEE VOTES The results of each record vote on an amendment or motion to report, together with the names of those voting for and against, are printed below: Rules Committee Record Vote No. 439 Motion by Mr.",
+    "The resolution waives all points of order against consideration of the bill.",
+    "SUMMARY OF PROVISIONS OF THE RESOLUTION The resolution provides for consideration of H.R. 11244, the Michael D."
+   ],
+   "side_topics": [
+    {
+     "category": "military_force",
+     "label": "Military force / war",
+     "mentions": 1,
+     "word": "use of force",
+     "quote": "McGovern to make in order amendment #4 to H.R. 11244, offered by Representative Crow, which adds a prohibition on the use of force against Iran and directs the submission of a plan for U.S. military force posture and diplomatic engagement …"
+    }
+   ],
+   "main_alerts": [],
+   "orgs": [
+    "Nay Mr",
+    "Yea Mr",
+    "Mrs",
+    "Austin Scott",
+    "Committee",
+    "House",
+    "Senate",
+    "McGovern",
+    "Nay Ms",
+    "Leger Fernandez",
+    "Rules",
+    "Rules Committee Record Vote",
+    "Motion",
+    "Majority Members Vote Minority",
+    "Members Vote",
+    "Fischbach",
+    "Norman",
+    "Scanlon",
+    "Roy",
+    "Neguse",
+    "Houchin",
+    "Langworthy",
+    "Griffith",
+    "Jack",
+    "Foxx",
+    "Chairwoman",
+    "Yea Ms",
+    "THE BILL",
+    "AND FOR OTHER PURPOSES",
+    "Defeated",
+    "Nay"
+   ],
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt932/html/CRPT-119hrpt932.htm"
+  },
+  "rules": "40cc0502e4"
+ },
+ "365cb3fa220db303": {
+  "at": "2026-12-31T18:50:14+00:00",
+  "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt165/html/CRPT-119srpt165.htm",
+  "digest": {
+   "kind": "stub",
+   "words": 206,
+   "text_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt165/html/CRPT-119srpt165.htm"
   },
   "rules": "40cc0502e4"
  }

@@ -8461,6 +8461,124 @@
     "security": "Class C Capital Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513818/ownership.xml"
    }
+  ],
+  "0001140361-26-049908": [
+   {
+    "kind": "insider",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "role": "SVP, GC and Government Affairs",
+    "date": "2026-12-29",
+    "filed": "2026-12-30",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 2480.0,
+    "price": 344.24,
+    "value": 853715.2,
+    "direction": "sell",
+    "owned_after": 24536.0,
+    "plan_10b5_1": true,
+    "security": "Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/form4.xml"
+   }
+  ],
+  "0000950103-26-020033": [
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-28",
+    "filed": "2026-12-30",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 837.0,
+    "price": 725.77,
+    "value": 607469.49,
+    "direction": "sell",
+    "owned_after": 5831.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-28",
+    "filed": "2026-12-30",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 725.77,
+    "value": 59513.14,
+    "direction": "sell",
+    "owned_after": 4850.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-28",
+    "filed": "2026-12-30",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 57.0,
+    "price": 725.77,
+    "value": 41368.89,
+    "direction": "sell",
+    "owned_after": 377.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-28",
+    "filed": "2026-12-30",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 725.77,
+    "value": 59513.14,
+    "direction": "sell",
+    "owned_after": 4850.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+   },
+   {
+    "kind": "insider",
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "role": "Chief Operating Officer",
+    "date": "2026-12-28",
+    "filed": "2026-12-30",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 408.0,
+    "price": 725.77,
+    "value": 296114.16,
+    "direction": "sell",
+    "owned_after": 71725.0,
+    "plan_10b5_1": true,
+    "security": "Class A Common Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+   }
   ]
  },
  "ptr": {
@@ -15495,6 +15613,31 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
    "status": "unparsed",
    "txns": []
+  },
+  "20038123": {
+   "last": "Messmer",
+   "first": "Mark",
+   "prefix": "Hon.",
+   "suffix": "",
+   "type": "P",
+   "state_dst": "IN08",
+   "year": "2026",
+   "filed": "2026-12-30",
+   "doc_id": "20038123",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+   "status": "parsed",
+   "txns": [
+    {
+     "owner": "Self",
+     "asset": "2026 Promissory Note",
+     "ticker": null,
+     "asset_type": "CS",
+     "type": "Exchange",
+     "date": "2026-12-15",
+     "notified": "2026-12-15",
+     "amount": "$500,001 - $1,000,000"
+    }
+   ]
   }
  },
  "ticker_cik": {
@@ -30790,6 +30933,141 @@
    "sic": "7372",
    "desc": "Services-Prepackaged Software",
    "name": "Okta, Inc."
+  },
+  "750558": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "QNB CORP."
+  },
+  "1030469": {
+   "sic": "6022",
+   "desc": "State Commercial Banks",
+   "name": "OFG BANCORP"
+  },
+  "825202": {
+   "sic": "0000",
+   "desc": "",
+   "name": "SPROTT FOCUS TRUST INC."
+  },
+  "1944558": {
+   "sic": "1311",
+   "desc": "Crude Petroleum & Natural Gas",
+   "name": "Vitesse Energy, Inc."
+  },
+  "1411342": {
+   "sic": "6500",
+   "desc": "Real Estate",
+   "name": "Ellington Financial Inc."
+  },
+  "874238": {
+   "sic": "1600",
+   "desc": "Heavy Construction Other Than Bldg Const - Contractors",
+   "name": "STERLING INFRASTRUCTURE, INC."
+  },
+  "1534880": {
+   "sic": "",
+   "desc": "",
+   "name": "PGIM High Yield Bond Fund, Inc."
+  },
+  "1812923": {
+   "sic": "",
+   "desc": "",
+   "name": "PGIM Short Duration High Yield Opportunities Fund"
+  },
+  "1659494": {
+   "sic": "8200",
+   "desc": "Services-Educational Services",
+   "name": "51Talk Online Education Group"
+  },
+  "919567": {
+   "sic": "",
+   "desc": "",
+   "name": "RENN Fund, Inc."
+  },
+  "1848416": {
+   "sic": "0100",
+   "desc": "Agricultural Production-Crops",
+   "name": "Verano Holdings Corp."
+  },
+  "1140411": {
+   "sic": "",
+   "desc": "",
+   "name": "PIMCO CALIFORNIA MUNICIPAL INCOME FUND"
+  },
+  "2044950": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "Bambusa Therapeutics, Inc."
+  },
+  "2092592": {
+   "sic": "6221",
+   "desc": "Commodity Contracts Brokers & Dealers",
+   "name": "Evernorth Holdings Inc."
+  },
+  "1624326": {
+   "sic": "3841",
+   "desc": "Surgical & Medical Instruments & Apparatus",
+   "name": "PAVmed Inc."
+  },
+  "2029138": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "SAGTEC GLOBAL Ltd"
+  },
+  "2099039": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "Wise Group plc"
+  },
+  "1777921": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "AvePoint, Inc."
+  },
+  "1094366": {
+   "sic": "7389",
+   "desc": "Services-Business Services, NEC",
+   "name": "RADWARE LTD"
+  },
+  "1685040": {
+   "sic": "6311",
+   "desc": "Life Insurance",
+   "name": "Brighthouse Financial, Inc."
+  },
+  "1070235": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "BLACKBERRY Ltd"
+  },
+  "1169561": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "COMMVAULT SYSTEMS INC"
+  },
+  "1015922": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "CHECK POINT SOFTWARE TECHNOLOGIES LTD"
+  },
+  "320121": {
+   "sic": "7373",
+   "desc": "Services-Computer Integrated Systems Design",
+   "name": "TELOS CORP"
+  },
+  "1044777": {
+   "sic": "7373",
+   "desc": "Services-Computer Integrated Systems Design",
+   "name": "OneSpan Inc."
+  },
+  "807863": {
+   "sic": "3577",
+   "desc": "Computer Peripheral Equipment, NEC",
+   "name": "MITEK SYSTEMS INC"
+  },
+  "814453": {
+   "sic": "3089",
+   "desc": "Plastics Products, NEC",
+   "name": "NEWELL BRANDS INC."
   }
  }
 }
