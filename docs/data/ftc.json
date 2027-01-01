@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:53:43+00:00",
+ "generated": "2027-01-01T18:58:32+00:00",
  "watch": [
   {
    "id": "f794d3eb84b288e7",
@@ -74,16 +74,16 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "TDG",
-     "company": "TransDigm Group INC",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
      "ticker": "WWD",
      "company": "Woodward, Inc.",
      "how": "name",
      "role": "target"
+    },
+    {
+     "ticker": "TDG",
+     "company": "TransDigm Group INC",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -98,16 +98,16 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "ENS",
-     "company": "EnerSys",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
      "ticker": "ULBI",
      "company": "ULTRALIFE CORP",
      "how": "name",
      "role": "target"
+    },
+    {
+     "ticker": "ENS",
+     "company": "EnerSys",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -1233,16 +1233,16 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "TDG",
-     "company": "TransDigm Group INC",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
      "ticker": "WWD",
      "company": "Woodward, Inc.",
      "how": "name",
      "role": "target"
+    },
+    {
+     "ticker": "TDG",
+     "company": "TransDigm Group INC",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -1290,16 +1290,16 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "ENS",
-     "company": "EnerSys",
-     "how": "name",
-     "role": "buyer"
-    },
-    {
      "ticker": "ULBI",
      "company": "ULTRALIFE CORP",
      "how": "name",
      "role": "target"
+    },
+    {
+     "ticker": "ENS",
+     "company": "EnerSys",
+     "how": "name",
+     "role": "buyer"
     }
    ],
    "crypto": false
@@ -2913,14 +2913,14 @@
    "why": "The antitrust waiting period for this deal was ended early by the FTC and Justice Department. One regulatory hurdle is gone, so the deal can close sooner.",
    "companies": [
     {
-     "ticker": "CCK",
-     "company": "CROWN HOLDINGS, INC.",
+     "ticker": "SNTL",
+     "company": "Sentinel Holdings Ltd.",
      "how": "name",
      "role": null
     },
     {
-     "ticker": "SNTL",
-     "company": "Sentinel Holdings Ltd.",
+     "ticker": "CCK",
+     "company": "CROWN HOLDINGS, INC.",
      "how": "name",
      "role": null
     }

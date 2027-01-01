@@ -8579,6 +8579,48 @@
     "security": "Class A Common Stock",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
    }
+  ],
+  "0001193125-26-516472": [
+   {
+    "kind": "insider",
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "role": "Director",
+    "date": "2026-12-31",
+    "filed": "2026-12-31",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 82.0,
+    "price": 277.24,
+    "value": 22733.68,
+    "direction": "sell",
+    "owned_after": 19319.0,
+    "plan_10b5_1": true,
+    "security": "Class C Capital Stock",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/ownership.xml"
+   }
+  ],
+  "0002058309-26-000025": [
+   {
+    "kind": "insider",
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "insider": "Dallaire Seth",
+    "role": "Executive Vice President",
+    "date": "2026-12-29",
+    "filed": "2026-12-31",
+    "code": "S",
+    "code_label": "Open-market sale",
+    "shares": 1150.0,
+    "price": 124.0,
+    "value": 142600.0,
+    "direction": "sell",
+    "owned_after": 181701.0,
+    "plan_10b5_1": true,
+    "security": "Common",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000025/wk-form4_1798770671.xml"
+   }
   ]
  },
  "ptr": {
@@ -31068,6 +31110,66 @@
    "sic": "3089",
    "desc": "Plastics Products, NEC",
    "name": "NEWELL BRANDS INC."
+  },
+  "2020932": {
+   "sic": "2836",
+   "desc": "Biological Products, (No Diagnostic Substances)",
+   "name": "AgomAb Therapeutics NV"
+  },
+  "1178839": {
+   "sic": "",
+   "desc": "",
+   "name": "NEUBERGER MUNICIPAL FUND INC."
+  },
+  "1698514": {
+   "sic": "1389",
+   "desc": "Oil & Gas Field Services, NEC",
+   "name": "National Energy Services Reunited Corp."
+  },
+  "1953021": {
+   "sic": "7812",
+   "desc": "Services-Motion Picture & Video Tape Production",
+   "name": "Mega Matrix Inc"
+  },
+  "47111": {
+   "sic": "2060",
+   "desc": "Sugar & Confectionery Products",
+   "name": "HERSHEY CO"
+  },
+  "1787803": {
+   "sic": "2840",
+   "desc": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "name": "Meiwu Technology Co Ltd"
+  },
+  "1847986": {
+   "sic": "3690",
+   "desc": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "name": "Dragonfly Energy Holdings Corp."
+  },
+  "878518": {
+   "sic": "1040",
+   "desc": "Gold and Silver Ores",
+   "name": "Trekor Metals Ltd"
+  },
+  "1479247": {
+   "sic": "6221",
+   "desc": "Commodity Contracts Brokers & Dealers",
+   "name": "United States Commodity Index Funds Trust"
+  },
+  "831259": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "FREEPORT-MCMORAN INC"
+  },
+  "1322422": {
+   "sic": "1000",
+   "desc": "Metal Mining",
+   "name": "Hudbay Minerals Inc."
+  },
+  "1569345": {
+   "sic": "7372",
+   "desc": "Services-Prepackaged Software",
+   "name": "Sprinklr, Inc."
   }
  }
 }
